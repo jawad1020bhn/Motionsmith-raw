@@ -32,7 +32,7 @@ export function draw(ctx, t, { W, H }) {
     // Big number
     latin(ctx, p.big, x, y - H * .02, 120, { font: P.numFont, color: P.accent });
     arabic(ctx, p.unit, x, y + H * .10, 46, { color: P.ink, weight: 900 });
-    arabic(ctx, p.sub, x, y + H * .215, 44, { color: P.inkSoft, weight: 700 });
+    arabic(ctx, p.sub, x, y + H * .215, 46, { color: P.ink, weight: 700 });
 
     // impact ring on drop
     ctx.save(); ctx.globalAlpha = ease(inv(t - p.at, .18), 'card') * .5;
@@ -43,8 +43,8 @@ export function draw(ctx, t, { W, H }) {
 
     // Latin tag
     ctx.save(); ctx.globalAlpha = ease(inv(t - p.at - .15, .4), 'card');
-    latin(ctx, p.bigLatin, W * (i === 1 ? .5 : i === 0 ? .18 : .82), H * .925, 30,
-      { font: P.metaFont, color: P.inkSoft, tracking: 3 });
+    latin(ctx, p.bigLatin, W * (i === 1 ? .5 : i === 0 ? .18 : .82), H * .925, 32,
+      { font: P.metaFont, color: P.ink, tracking: 3 });
     ctx.restore();
   });
 

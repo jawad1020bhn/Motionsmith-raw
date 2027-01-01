@@ -18,14 +18,14 @@ export function draw(ctx, t, { W, H }) {
   const drop1 = (1 - card1) * 80;
   card(ctx, W * .28, H * .52 + drop1, W * .44, H * .30, { rot: -.03, fill: P.cream });
   drawBelt(ctx, W * .28, H * .50 + drop1, W * .38, H * .10);
-  latin(ctx, 'NO BELT', W * .28, H * .66 + drop1, 40, { font: P.metaFont, color: P.inkSoft, tracking: 3 });
+  latin(ctx, 'NO BELT', W * .28, H * .66 + drop1, 42, { font: P.metaFont, color: P.ink, tracking: 3 });
   if (strike1 > 0) slash(ctx, W * .08, H * .40 + drop1, W * .48, H * .64 + drop1, 16, P.accent);
 
   // Stretching card (right) — struck out
   const drop2 = (1 - card2) * 80;
   card(ctx, W * .72, H * .52 + drop2, W * .44, H * .30, { rot: .03, fill: P.cream });
   drawStretches(ctx, W * .72, H * .50 + drop2, W * .36, H * .12);
-  latin(ctx, 'NO STRETCHING ALONE', W * .72, H * .66 + drop2, 38, { font: P.metaFont, color: P.inkSoft, tracking: 2 });
+  latin(ctx, 'NO STRETCHING ALONE', W * .72, H * .66 + drop2, 40, { font: P.metaFont, color: P.ink, tracking: 2 });
   if (strike2 > 0) slash(ctx, W * .52, H * .40 + drop2, W * .92, H * .64 + drop2, 16, P.accent);
 
   // Truth strip rising at the bottom

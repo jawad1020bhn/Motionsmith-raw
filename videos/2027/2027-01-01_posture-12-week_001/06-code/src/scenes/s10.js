@@ -40,7 +40,7 @@ export function draw(ctx, t, { W, H }) {
     // weeks big
     latin(ctx, b.weeks, x, y - H * .04, 78, { font: P.numFont, color: P.accent });
     arabic(ctx, b.label, x, y + H * .07, 40, { color: P.ink, weight: 900, maxWidth: bw - 20 });
-    latin(ctx, b.en, x, y + H * .15, 26, { font: P.metaFont, color: P.inkSoft, tracking: 2 });
+    latin(ctx, b.en, x, y + H * .15, 30, { font: P.metaFont, color: P.ink, tracking: 2 });
 
     // tick on drop
     ctx.save(); ctx.globalAlpha = ease(inv(t - b.at - .15, .3), 'slap') * .8;
