@@ -43,6 +43,6 @@ export function draw(ctx, t, { W, H }) {
     ctx.restore();
   }
 
-  latin(ctx, 'START TODAY · SAVE THE PLAN', W * .5, H * .945, 30, { font: P.metaFont, color: P.inkSoft, tracking: 3 });
+  latin(ctx, 'START TODAY · SAVE THE PLAN', W * .5, H * .945, 32, { font: P.metaFont, color: P.ink, tracking: 3 });
   printFinish(ctx, W, H, .35);
 }

@@ -313,63 +313,86 @@ export function sideFigure(ctx, cx, cy, s, o = {}) {
   ctx.restore();
 }
 
-// Small performed pictogram figure for the exercise montage (filled body volumes, angled poses).
+// Performed exercise pictogram for the montage — filled silhouette quality matching the
+// hook figure (filled torso volume, articulated limbs, dumbbell where used, red muscle highlight).
+// Local space ~ 320 tall; subject faces right unless noted. s scales the whole figure.
 export function exerciseFigure(ctx, x, y, s, pose, o = {}) {
   ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
-  const fill = o.fill || P.heroFill, red = o.accent || P.accent;
-  const poses = {
-    row: {
-      head: [112, -168], shoulder: [56, -142], hip: [-74, -92],
-      knee: [-140, 62], ankle: [-156, 196], elbow: [44, -56], hand: [86, 40],
-      floor: 216, bench: [-40, -52, 210, 30], db: [94, 52],
-    },
-    rdl: {
-      head: [182, -58], shoulder: [132, -44], hip: [-40, 20],
-      knee: [-24, 184], ankle: [-30, 320], elbow: [124, 116], hand: [112, 240],
-      floor: 336, db: [112, 256],
-    },
-    yraise: {
-      head: [-18, -190], shoulder: [-12, -132], hip: [-10, 22],
-      knee: [-14, 188], ankle: [-16, 330], elbow: [76, -198], hand: [168, -262],
-      floor: 348, db: null,
-    },
-    thrust: {
-      head: [-172, -66], shoulder: [-116, -54], hip: [20, 6],
-      knee: [124, -34], ankle: [158, 178], elbow: [-128, 12], hand: [-128, 90],
-      floor: 196, bench: [-190, 34, 130, 26], db: [-26, -34],
-    },
-    deadbug: {
-      head: [-172, -30], shoulder: [-112, -18], hip: [24, 20],
-      knee: [110, -96], ankle: [208, -128], elbow: [-72, -116], hand: [-16, -178],
-      floor: 76, db: null,
-    },
+  const fill = o.fill || P.heroFill, red = o.accent || P.accent, grid = o.grid || P.inkSoft;
+  // limb: thick round-capped capsule
+  const limb = (ax, ay, bx, by, r1, r2) => capsule(ctx, ax, ay, bx, by, r1, r2, fill);
+  // torso: filled volume between hip and shoulder (tapered)
+  const torso = (hip, sho, r1, r2) => {
+    ctx.save(); ctx.fillStyle = fill;
+    const dx = sho[0] - hip[0], dy = sho[1] - hip[1], len = Math.hypot(dx, dy) || 1;
+    const a = Math.atan2(dy, dx), nx = Math.cos(a + Math.PI / 2), ny = Math.sin(a + Math.PI / 2);
+    ctx.beginPath();
+    ctx.moveTo(hip[0] + nx * r1, hip[1] + ny * r1);
+    ctx.lineTo(sho[0] + nx * r2, sho[1] + ny * r2);
+    ctx.arc(sho[0], sho[1], r2, a + Math.PI / 2, a - Math.PI / 2, true);
+    ctx.lineTo(hip[0] - nx * r1, hip[1] - ny * r1);
+    ctx.arc(hip[0], hip[1], r1, a - Math.PI / 2, a + Math.PI / 2, true);
+    ctx.closePath(); ctx.fill(); ctx.restore();
   };
-  const p = poses[pose] || poses.row;
-  // Ground + bench
-  ctx.strokeStyle = o.grid || P.inkSoft; ctx.lineWidth = 5;
-  ctx.beginPath(); ctx.moveTo(-240, p.floor); ctx.lineTo(250, p.floor); ctx.stroke();
+  const head = (hx, hy, r = 30) => { ctx.fillStyle = fill; ctx.beginPath(); ctx.arc(hx, hy, r, 0, Math.PI * 2); ctx.fill(); };
+  // red muscle / movement highlight arc
+  const highlight = (cx, cy, r, a0, a1) => {
+    ctx.save(); ctx.strokeStyle = red; ctx.lineWidth = 8; ctx.lineCap = 'round';
+    ctx.setLineDash([13, 10]);
+    ctx.beginPath(); ctx.arc(cx, cy, r, a0, a1); ctx.stroke();
+    ctx.setLineDash([]); ctx.restore();
+  };
+  // ground line
+  ctx.strokeStyle = grid; ctx.lineWidth = 6; ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.moveTo(-230, 195); ctx.lineTo(235, 195); ctx.stroke();
+
+  const P = {
+    // Chest-Supported Row: prone on incline bench, pulling dumbbell to chest
+    row: { hip: [-30, 45], sho: [-95, -10], head: [-130, -55],
+      el: [-60, 8], hand: [-125, 48], el2: [-78, 30], hand2: [-110, 62],
+      bench: [-185, 70, 190, 26], db: [-125, 48], hl: () => highlight(-90, 24, 70, -1.0, 0.4) },
+    // Romanian Deadlift: standing hinged at hips, dumbbell held in front of legs
+    rdl: { hip: [-15, 15], sho: [-75, -95], head: [-105, -150],
+      el: [-45, -58], hand: [-95, -108], el2: [-32, -70], hand2: [-80, -120],
+      knee: [-22, 115], ankle: [-24, 192], knee2: [-72, 115], ankle2: [-78, 192],
+      db: [-95, -108], hl: () => highlight(-48, 60, 75, 0.2, 1.4) },
+    // Prone Y Raise: face-down, arms raised in Y
+    yraise: { hip: [0, 45], sho: [0, -28], head: [0, -92],
+      el: [72, -92], hand: [150, -132], el2: [-72, -92], hand2: [-150, -132],
+      knee: [0, 112], ankle: [0, 192], db: null,
+      hl: () => highlight(0, -30, 95, -2.4, -0.6) },
+    // Hip Thrust: supine, hips thrust up, dumbbell on hips
+    thrust: { hip: [0, -22], sho: [0, -95], head: [0, -150],
+      el: [-52, -72], hand: [-52, -40], el2: [52, -72], hand2: [52, -40],
+      knee: [-62, 118], ankle: [-72, 192], knee2: [62, 118], ankle2: [72, 192],
+      bench: [-130, 150, 260, 32], db: [0, -22], hl: () => highlight(0, -22, 60, -2.6, -0.4) },
+    // Dead Bug: supine, opposite arm + leg extended
+    deadbug: { hip: [0, 22], sho: [0, -42], head: [0, -104],
+      el: [62, -92], hand: [128, -132], el2: [-52, -72], hand2: [-108, -58],
+      knee: [72, 92], ankle: [128, 58], knee2: [-62, 112], ankle2: [-118, 152],
+      db: null, hl: () => highlight(0, 22, 58, -2.4, -0.6) },
+  };
+  const p = P[pose] || P.row;
+  // bench / pad
   if (p.bench) {
-    ctx.fillStyle = P.inkSoft;
+    ctx.fillStyle = grid;
     ctx.beginPath(); ctx.roundRect(p.bench[0], p.bench[1], p.bench[2], p.bench[3], 8); ctx.fill();
-    ctx.fillRect(p.bench[0] + 20, p.bench[1] + p.bench[3], 10, p.floor - p.bench[1] - p.bench[3]);
-    ctx.fillRect(p.bench[0] + p.bench[2] - 30, p.bench[1] + p.bench[3], 10, p.floor - p.bench[1] - p.bench[3]);
+    ctx.fillRect(p.bench[0] + 24, p.bench[1] + p.bench[3], 12, 195 - (p.bench[1] + p.bench[3]));
+    ctx.fillRect(p.bench[0] + p.bench[2] - 36, p.bench[1] + p.bench[3], 12, 195 - (p.bench[1] + p.bench[3]));
   }
-  // Torso + limbs
-  capsule(ctx, p.hip[0], p.hip[1], p.shoulder[0], p.shoulder[1], 36, 42, fill);
-  capsule(ctx, p.hip[0], p.hip[1], p.knee[0], p.knee[1], 34, 24, fill);
-  capsule(ctx, p.knee[0], p.knee[1], p.ankle[0], p.ankle[1], 24, 15, fill);
-  capsule(ctx, p.shoulder[0], p.shoulder[1], p.elbow[0], p.elbow[1], 24, 18, fill);
-  capsule(ctx, p.elbow[0], p.elbow[1], p.hand[0], p.hand[1], 18, 13, fill);
-  ctx.fillStyle = fill;
-  ctx.beginPath(); ctx.arc(p.head[0], p.head[1], 30, 0, Math.PI * 2); ctx.fill();
-  if (p.db) dumbbell(ctx, p.db[0], p.db[1], .34, { color: red });
-  // red working-muscle / movement arc
-  ctx.strokeStyle = red; ctx.lineWidth = 7; ctx.setLineDash([12, 10]);
-  ctx.beginPath();
-  if (pose === 'row' || pose === 'rdl') ctx.arc(p.elbow[0], p.elbow[1], 56, -.6, 1.6);
-  else if (pose === 'yraise') ctx.arc(p.shoulder[0], p.shoulder[1], 70, -1.5, -.2);
-  else ctx.arc(p.hip[0], p.hip[1], 62, -1.4, -.2);
-  ctx.stroke(); ctx.setLineDash([]);
+  // legs
+  if (p.knee) { limb(p.hip[0], p.hip[1], p.knee[0], p.knee[1], 30, 22); limb(p.knee[0], p.knee[1], p.ankle[0], p.ankle[1], 22, 14); }
+  if (p.knee2) { limb(p.hip[0] - 10, p.hip[1] + 6, p.knee2[0], p.knee2[1], 26, 20); limb(p.knee2[0], p.knee2[1], p.ankle2[0], p.ankle2[1], 20, 13); }
+  // torso + head
+  torso(p.hip, p.sho, 40, 46);
+  head(p.head[0], p.head[1]);
+  // arms
+  limb(p.sho[0] + 14, p.sho[1] + 8, p.el[0], p.el[1], 22, 17); limb(p.el[0], p.el[1], p.hand[0], p.hand[1], 17, 13);
+  limb(p.sho[0] - 8, p.sho[1] + 10, p.el2[0], p.el2[1], 20, 15); limb(p.el2[0], p.el2[1], p.hand2[0], p.hand2[1], 15, 11);
+  // dumbbell where used
+  if (p.db) dumbbell(ctx, p.db[0], p.db[1], .42, { color: red });
+  // red muscle highlight
+  if (p.hl) p.hl();
   ctx.restore();
 }
 

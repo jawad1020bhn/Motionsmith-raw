@@ -84,6 +84,6 @@ export function draw(ctx, t, { W, H }) {
     W * .30, H * .115, 60, { weight: 900 });
   tape(ctx, `${PROBLEMS.filter(p => t > p.at).length} / 4`, W * .80, H * .12, 150, 60,
     { rot: .04, color: P.ink, size: 38, font: P.numFont });
-  latin(ctx, 'POSTURE CHECKLIST', W * .30, H * .915, 30, { font: P.metaFont, color: P.inkSoft, tracking: 4 });
+  latin(ctx, 'POSTURE CHECKLIST', W * .30, H * .915, 32, { font: P.metaFont, color: P.ink, tracking: 4 });
   printFinish(ctx, W, H, .35);
 }
