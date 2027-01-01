@@ -14,6 +14,9 @@ temp/
 temp/**
 !temp/.gitkeep
 
+# runtime render logs (regenerated each render)
+**/06-code/renders/logs/
+
 # never ignore deliverables
 !videos/
 !outputs/

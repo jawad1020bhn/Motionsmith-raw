@@ -1,6 +1,6 @@
 # TASTE.md — 12-week posture plan (Arabic)
 
-*Status: proposed for style approval (2027-01-01). Style pack: `vox` (installed in `04-design/style/vox/`).*
+*Status: **approved style (locked), human choice 2027-01-01**. Style pack: `vox` (installed in `04-design/style/vox/`).*
 
 ## 1. Concept & pipeline
 

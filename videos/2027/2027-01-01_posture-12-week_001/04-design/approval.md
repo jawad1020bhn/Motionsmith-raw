@@ -1,10 +1,20 @@
-# Approval log — style gate (STOP 1)
+# Approval log — style gate (STOP 1) + first frame (STOP 2)
 
 - 2027-01-01 · Style frames rendered from real scene code (`s01`, `s08`) in both styles via
   `06-code/render-style-frames.sh`; 1080×1920 PNGs in `04-design/style-frames/`.
 - Recommended: **vox** (see `TASTE.md` §2 for taste-frame justification).
-- Status: **AWAITING HUMAN CHOICE** — no self-approval; full build does not start until the human
-  names a style.
+- 2027-01-01 · **HUMAN APPROVAL: `vox`** (style gate passed at STOP 1).
+- Status after STOP 1: style locked; scene 1 built fully, first frame rendered, **STOP 2 awaited**.
+
+## STOP 2 — FIRST-FRAME GATE (v001, awaiting human)
+
+- 2027-01-01 · Scene 1 (hook, 0.0–4.2 s) built in `06-code/src/scenes/s01.js`; geometry helpers
+  fixed in `06-code/src/lib/art.js` (`capsule()` now a smooth filled limb outline — no joint seams).
+- First frame (t=0.10 s, 1080×1920): **`first-frame-v001.png`**
+  sha256 `c88e257743c7e5ba17e87eb70e4809cf9ba03aae1e268d0fec9f11f6d5e2549f`.
+- Animation check frames (same render, `07-renders/drafts/`):
+  `posture-12-week_s01_0.10s_v001.png` · `1.40s` · `2.90s` · `3.90s`.
+- Next: human approves the first frame → build all remaining scenes → critic pass → chunked render.
 
 | Style | Scene | File | sha256 |
 |---|---|---|---|

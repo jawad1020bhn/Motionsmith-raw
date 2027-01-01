@@ -186,14 +186,17 @@ export function slash(ctx, x1, y1, x2, y2, width = 14, color = P.accent) {
 }
 
 export function capsule(ctx, x1, y1, x2, y2, r1, r2, color) {
-  // Tapered limb: two overlapping round-capped strokes (no self-intersecting polygon caps).
-  const mx = lerp(x1, x2, .55), my = lerp(y1, y2, .55);
-  ctx.save();
-  ctx.strokeStyle = color; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
-  ctx.lineWidth = r1 * 2;
-  ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(mx, my); ctx.stroke();
-  ctx.lineWidth = r2 * 2;
-  ctx.beginPath(); ctx.moveTo(mx, my); ctx.lineTo(x2, y2); ctx.stroke();
+  // Tapered limb: smooth filled outline + round caps (no joint seams, no dark discs).
+  const dx = x2 - x1, dy = y2 - y1, len = Math.hypot(dx, dy) || 1;
+  const a = Math.atan2(dy, dx), nx = Math.cos(a + Math.PI / 2), ny = Math.sin(a + Math.PI / 2);
+  ctx.save(); ctx.fillStyle = color; ctx.strokeStyle = color;
+  ctx.beginPath();
+  ctx.moveTo(x1 + nx * r1, y1 + ny * r1);
+  ctx.lineTo(x2 + nx * r2, y2 + ny * r2);
+  ctx.arc(x2, y2, r2, a + Math.PI / 2, a - Math.PI / 2, true);
+  ctx.lineTo(x1 - nx * r1, y1 - ny * r1);
+  ctx.arc(x1, y1, r1, a - Math.PI / 2, a + Math.PI / 2, true);
+  ctx.closePath(); ctx.fill();
   ctx.restore();
 }
 
