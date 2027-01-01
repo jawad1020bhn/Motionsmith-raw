@@ -27,6 +27,10 @@ temp/**
 **/08-audio/sfx-events/
 **/08-audio/sfx-stereo/
 
+# A/B test render artifacts (source + evidence sheets kept, renders/ dropped)
+**/ab-test/*/renders/
+**/ab-test/*/node_modules
+
 # never ignore deliverables
 !videos/
 !outputs/

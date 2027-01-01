@@ -107,6 +107,17 @@
       "sha256": "112261aa0daaea5acf367f4e179258aba397b341fe027040a2f46da04e781011",
       "used_in": "2027-01-01_posture-12-week_001",
       "note": "SFX: CTA resolve sub-boom (1 event)"
+    },
+    {
+      "id": "img-hook-hero-cutout",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/05-assets/used/images/hook-hero-cutout.png",
+      "source": "agent image tool (generate_image), text-to-image per 04-design/image-prompts.md",
+      "tool": "generate_image (Arena image generation)",
+      "date": "2027-01-01",
+      "licence": "agent-generated; owner-approved generated images (Part 3 pipeline)",
+      "sha256": "9c18d15a32f4878402f18c644e165995428fe8114d4d0c2da5c23c43c6def58a",
+      "used_in": "2027-01-01_posture-12-week_001 (A/B hook test: vox/pictogram/flatspace)",
+      "note": "Character/world sheet + posture hook hero: side-profile posture figure (slouched vs tall), teal/cream palette, red correction line. No text baked in; all type is MotionSmith."
     }
   ]
 }
