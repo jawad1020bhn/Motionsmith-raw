@@ -1,0 +1,151 @@
+{
+ "file": "D:\\Motion-Graphics\\References\\talking-head\\r07.mp4",
+ "fps": 30.0,
+ "frames": 1067,
+ "duration": 35.57,
+ "mean_energy": 5.86,
+ "still_ratio": 0.113,
+ "bursts": [
+  {
+   "t": 3.533,
+   "frames": 1,
+   "ms": 33,
+   "peak": 9.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 5.4,
+   "frames": 13,
+   "ms": 433,
+   "peak": 63.2,
+   "rise_frames": 4,
+   "decay_frames": 8,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 7.6,
+   "frames": 18,
+   "ms": 600,
+   "peak": 21.3,
+   "rise_frames": 4,
+   "decay_frames": 13,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 8.4,
+   "frames": 9,
+   "ms": 300,
+   "peak": 16.6,
+   "rise_frames": 2,
+   "decay_frames": 6,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 11.733,
+   "frames": 19,
+   "ms": 633,
+   "peak": 58.7,
+   "rise_frames": 5,
+   "decay_frames": 13,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 18.033,
+   "frames": 24,
+   "ms": 800,
+   "peak": 98.4,
+   "rise_frames": 0,
+   "decay_frames": 23,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 20.1,
+   "frames": 65,
+   "ms": 2167,
+   "peak": 57.9,
+   "rise_frames": 4,
+   "decay_frames": 60,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 22.367,
+   "frames": 44,
+   "ms": 1467,
+   "peak": 79.3,
+   "rise_frames": 43,
+   "decay_frames": 0,
+   "shape": "ease-in (slow start, hard end)"
+  },
+  {
+   "t": 25.333,
+   "frames": 31,
+   "ms": 1033,
+   "peak": 79.6,
+   "rise_frames": 6,
+   "decay_frames": 24,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 28.267,
+   "frames": 48,
+   "ms": 1600,
+   "peak": 85.3,
+   "rise_frames": 0,
+   "decay_frames": 47,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 30.6,
+   "frames": 41,
+   "ms": 1367,
+   "peak": 11.1,
+   "rise_frames": 9,
+   "decay_frames": 31,
+   "shape": "ease-out (fast start, long settle)"
+  }
+ ],
+ "burst_count": 11,
+ "bursts_per_10s": 3.09,
+ "median_burst_ms": 800,
+ "hard_cuts": 0,
+ "drift_px_per_s_while_calm": {
+  "x": 2.7,
+  "y": 4.6
+ },
+ "palette": [
+  {
+   "hex": "#999691",
+   "share": 0.211
+  },
+  {
+   "hex": "#b4b1ac",
+   "share": 0.193
+  },
+  {
+   "hex": "#756e64",
+   "share": 0.142
+  },
+  {
+   "hex": "#f9f9f9",
+   "share": 0.124
+  },
+  {
+   "hex": "#4c483f",
+   "share": 0.121
+  },
+  {
+   "hex": "#1a1b18",
+   "share": 0.115
+  },
+  {
+   "hex": "#cfdad8",
+   "share": 0.085
+  },
+  {
+   "hex": "#d58a1f",
+   "share": 0.008
+  }
+ ]
+}

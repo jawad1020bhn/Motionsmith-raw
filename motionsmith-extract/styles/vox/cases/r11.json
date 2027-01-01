@@ -1,0 +1,631 @@
+{
+ "reel": "r11",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16",
+  "fps": 30.0,
+  "duration_s": 39.45,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "AI cinematic history story (9:16)",
+ "sub_look": "cinematic-archive: AI period scenes (church trial, candles, crimson robes), warm parchment desk, sepia portrait cards, red paper document",
+ "palette": [
+  {
+   "hex": "#292323",
+   "share": 0.307
+  },
+  {
+   "hex": "#4e4038",
+   "share": 0.176
+  },
+  {
+   "hex": "#b88b68",
+   "share": 0.142
+  },
+  {
+   "hex": "#8a5d49",
+   "share": 0.132
+  },
+  {
+   "hex": "#d8b995",
+   "share": 0.091
+  },
+  {
+   "hex": "#97111e",
+   "share": 0.078
+  },
+  {
+   "hex": "#e8e7e3",
+   "share": 0.048
+  },
+  {
+   "hex": "#4397d9",
+   "share": 0.027
+  }
+ ],
+ "fonts": [
+  {
+   "role": "title caps",
+   "look": "heavy block caps, yellow or white with black shadow/3D extrude",
+   "lookalike": "Anton / Archivo Black (OFL)"
+  },
+  {
+   "role": "narration words",
+   "look": "small serif italic / roman, white, word by word",
+   "lookalike": "Libre Caslon / DM Serif (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 4.5
+  },
+  {
+   "beat": "who/when",
+   "t0": 4.5,
+   "t1": 12.0
+  },
+  {
+   "beat": "story",
+   "t0": 12.0,
+   "t1": 24.25
+  },
+  {
+   "beat": "evidence",
+   "t0": 24.25,
+   "t1": 28.75
+  },
+  {
+   "beat": "twist",
+   "t0": 28.75,
+   "t1": 36.0
+  },
+  {
+   "beat": "end",
+   "t0": 36.0,
+   "t1": 39.4
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 0.6,
+   "beat": "hook",
+   "screen": "blossoms, then top-down green grave with a figure",
+   "technique": "cold-open",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "from first frame",
+   "transition_out": "cut",
+   "colour": "green",
+   "dur_ms": 600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.035,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.232,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 0.75,
+   "t1": 3.0,
+   "beat": "hook",
+   "screen": "figure in an open grave seen from above, 'OUT OF HIS GRAVE' yellow caps, sky above",
+   "technique": "block-caps over scene",
+   "text_anim": "caps stamp",
+   "camera": "pull-back",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "blue sky + yellow",
+   "dur_ms": 2250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 1.184,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.416,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.707,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.974,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 3.0,
+   "t1": 4.5,
+   "beat": "hook",
+   "screen": "trial scene, 'PUT ON TRIAL' yellow caps",
+   "technique": "block-caps over scene",
+   "text_anim": "stamp",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "crimson",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 3.123,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.495,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 4.5,
+   "t1": 7.0,
+   "beat": "who/when",
+   "screen": "warm parchment surface, '897 AD' serif fades",
+   "technique": "date-on-parchment",
+   "text_anim": "serif fades",
+   "camera": "slow drift",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "amber",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 4.598,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.783,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.992,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.236,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 7.0,
+   "t1": 11.6,
+   "beat": "who/when",
+   "screen": "sepia engraved portrait cards drop on parchment one after another, name labels",
+   "technique": "photo-card drop",
+   "text_anim": "labels",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "iris",
+   "colour": "amber + sepia",
+   "dur_ms": 4600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 7.233,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.15,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.417,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.591,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 12.0,
+   "t1": 16.0,
+   "beat": "story",
+   "screen": "AI scene: robed figure pointing in a candlelit hall, small captions",
+   "technique": "ai-period-scene",
+   "text_anim": "captions",
+   "camera": "slow push",
+   "transition_in": "iris",
+   "transition_out": "cut",
+   "colour": "crimson + gold",
+   "dur_ms": 4000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 12.225,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.771,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.096,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.444,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 16.0,
+   "t1": 22.5,
+   "beat": "story",
+   "screen": "trial scene variations, colour pop on the red robe",
+   "technique": "ai-period-scene + colour-pop",
+   "text_anim": "-",
+   "camera": "slow push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "grey + red",
+   "dur_ms": 6500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 16.335,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.66,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.753,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 17.043,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 22.75,
+   "t1": 24.25,
+   "beat": "story",
+   "screen": "red-tinted crowd",
+   "technique": "mood-flash",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "red",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 23.034,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 23.731,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 24.25,
+   "t1": 28.75,
+   "beat": "evidence",
+   "screen": "parchment document 'The Trial and Aftermath' on red, red highlight bar",
+   "technique": "document-on-colour",
+   "text_anim": "highlight bar",
+   "camera": "rotate settle",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "red + cream",
+   "dur_ms": 4500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 24.358,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 24.52,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 24.718,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 24.996,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 28.75,
+   "t1": 30.75,
+   "beat": "twist",
+   "screen": "dark: serif italic words scatter 'One of history's strangest trials'",
+   "technique": "scattered-serif words",
+   "text_anim": "words appear at angles",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark grey",
+   "dur_ms": 2000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 29.199,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 29.663,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 29.965,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.081,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 30.75,
+   "t1": 33.5,
+   "beat": "twist",
+   "screen": "top-down figure, then 'WHO WAS ALREADY' caps with red glitch over the face",
+   "technique": "glitch-title",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "sepia + red",
+   "dur_ms": 2750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 31.718,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 31.788,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 32.566,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 32.752,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 34.5,
+   "t1": 36.0,
+   "beat": "twist",
+   "screen": "'MAKE …' red caps on dark texture",
+   "technique": "block-caps",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark + red",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 34.54,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 34.714,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 35.143,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 35.538,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 36.25,
+   "t1": 39.4,
+   "beat": "end",
+   "screen": "retro monitor ad (self-promo)",
+   "technique": "promo",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "cream",
+   "dur_ms": 3150,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 36.328,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 36.931,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 37.071,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 37.535,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "portrait card drop",
+   "t0": 7.0,
+   "t1": 7.7,
+   "mode": "enter",
+   "active_ms": 733,
+   "curve": [
+    0.0,
+    0.62,
+    1.01,
+    1.27,
+    1.35,
+    1.32,
+    1.24,
+    1.15,
+    1.12,
+    1.05,
+    1.0
+   ],
+   "bezier": [
+    0.31,
+    2.04,
+    0.42,
+    1.19
+   ],
+   "from_to": "size_pct: [33.9, 50.67]",
+   "notes": "fit rmse 0.011"
+  },
+  {
+   "name": "document settle",
+   "t0": 24.5,
+   "t1": 25.5,
+   "mode": "settle",
+   "active_ms": 1033,
+   "curve": [
+    0.0,
+    0.0,
+    0.01,
+    0.47,
+    0.55,
+    0.63,
+    0.7,
+    0.76,
+    0.82,
+    0.9,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "closeness_to_end: [-0.0, 0.98]",
+   "notes": "fit rmse 0.048; curve shape only, read the strip"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "ai-period-scene",
+   "name": "AI period scene",
+   "description": "Story beats are AI-generated cinematic period scenes (lit like film stills), animated with slow push and small parallax; one colour (red) pops while the rest desaturates.",
+   "numbers": "push 5-10% over 2-4 s",
+   "sfx": "room tone + low hit on cuts"
+  },
+  {
+   "id": "block-caps-over-scene",
+   "name": "Block caps over the scene",
+   "description": "Heavy yellow or white block caps with a hard shadow stamp onto the scene for the hook line.",
+   "numbers": "caps 10-15% height, 2-3 lines",
+   "sfx": "impact"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 96,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 1,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 433,
+  "still_ratio": 0.058,
+  "shots": 13,
+  "hits_per_s": 2.46,
+  "cuts_per_s": 0.2,
+  "notes": "8 detected cuts; 24.7 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 96, 'click / tick / pop': 1}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "Hook = the strangest image + 4-word block caps.",
+  "Parchment + sepia cards give the who/when beat.",
+  "Red colour-pop keeps AI scenes on brand.",
+  "Skip the ad tail."
+ ]
+}

@@ -1,0 +1,23 @@
+[
+{
+"label": "scribble + pull back 0-2.0",
+"video": "D:/Motion-Graphics/References/saas-launch/r19.mp4",
+"t0": 0,
+"t1": 2.0,
+"n": 10
+},
+{
+"label": "giant word pan 4.3-4.7",
+"video": "D:/Motion-Graphics/References/saas-launch/r19.mp4",
+"t0": 4.3,
+"t1": 4.7,
+"n": 10
+},
+{
+"label": "icon -> reminder sheet morph 9.6-11.2",
+"video": "D:/Motion-Graphics/References/saas-launch/r19.mp4",
+"t0": 9.6,
+"t1": 11.2,
+"n": 10
+}
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "name": "date_slide",
+  "mode": "camera",
+  "t": [
+   47.5,
+   49.0
+  ],
+  "fps": 30.0,
+  "frames": 46,
+  "duration_ms": 1533,
+  "channels": {
+   "zoom": [
+    1.0,
+    0.91
+   ],
+   "rotate_deg": [
+    0.0,
+    -0.23
+   ],
+   "pan_x_pct": [
+    0.17,
+    -54.49
+   ],
+   "pan_y_pct": [
+    0.13,
+    4.96
+   ]
+  },
+  "dominant": "pan_x_pct",
+  "curve": [
+   -0.0,
+   -0.01,
+   0.32,
+   0.54,
+   0.62,
+   0.78,
+   0.92,
+   1.0,
+   1.07,
+   1.02,
+   1.0
+  ],
+  "bezier": [
+   0.07,
+   -0.34,
+   0.4,
+   1.29
+  ],
+  "fit_rmse": 0.034,
+  "shape": "overshoot (goes past, settles back)"
+ },
+ {
+  "name": "highlight_wipe",
+  "mode": "wipe",
+  "t": [
+   38.0,
+   39.0
+  ],
+  "fps": 30.0,
+  "frames": 31,
+  "duration_ms": 1033,
+  "channels": {
+   "reveal_area": [
+    0.27,
+    0.5
+   ]
+  },
+  "dominant": "reveal_area",
+  "curve": [
+   0.0,
+   1.1,
+   1.11,
+   1.09,
+   1.07,
+   1.05,
+   1.03,
+   1.02,
+   1.02,
+   1.02,
+   1.0
+  ],
+  "bezier": [
+   0.06,
+   1.72,
+   0.0,
+   0.95
+  ],
+  "fit_rmse": 0.021,
+  "shape": "overshoot (goes past, settles back)"
+ }
+]

@@ -1,0 +1,715 @@
+{
+ "reel": "r22",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16",
+  "fps": 30.0,
+  "duration_s": 40.96,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "AI cinematic science history (9:16)",
+ "sub_look": "mixed: red-lit hospital, green fields under blue sky, priest-doctor portrait scenes, grid-paper with photos and chalkboard chart, white corridor doors, top-down sink, red newspaper with stethoscope",
+ "palette": [
+  {
+   "hex": "#d9dbdb",
+   "share": 0.25
+  },
+  {
+   "hex": "#1b1c19",
+   "share": 0.2
+  },
+  {
+   "hex": "#4f3535",
+   "share": 0.157
+  },
+  {
+   "hex": "#b2aca9",
+   "share": 0.155
+  },
+  {
+   "hex": "#6b6f75",
+   "share": 0.086
+  },
+  {
+   "hex": "#a9423f",
+   "share": 0.074
+  },
+  {
+   "hex": "#3fbbed",
+   "share": 0.055
+  },
+  {
+   "hex": "#5ba90c",
+   "share": 0.023
+  }
+ ],
+ "fonts": [
+  {
+   "role": "title caps",
+   "look": "heavy block caps, yellow or white with black shadow/3D extrude",
+   "lookalike": "Anton / Archivo Black (OFL)"
+  },
+  {
+   "role": "narration words",
+   "look": "small serif italic / roman, white, word by word",
+   "lookalike": "Libre Caslon / DM Serif (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 3.5
+  },
+  {
+   "beat": "discovery",
+   "t0": 3.5,
+   "t1": 7.75
+  },
+  {
+   "beat": "who",
+   "t0": 7.75,
+   "t1": 10.0
+  },
+  {
+   "beat": "evidence",
+   "t0": 10.0,
+   "t1": 15.5
+  },
+  {
+   "beat": "method",
+   "t0": 15.5,
+   "t1": 23.0
+  },
+  {
+   "beat": "rejection",
+   "t0": 23.0,
+   "t1": 31.0
+  },
+  {
+   "beat": "close",
+   "t0": 31.0,
+   "t1": 35.5
+  },
+  {
+   "beat": "promo",
+   "t0": 35.5,
+   "t1": 40.9
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 1.75,
+   "beat": "hook",
+   "screen": "hospital building lit red with a cross, push in",
+   "technique": "ai-scene",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "from first frame",
+   "transition_out": "cut",
+   "colour": "red night",
+   "dur_ms": 1750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.046,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.29,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.441,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.731,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 2.0,
+   "t1": 3.0,
+   "beat": "hook",
+   "screen": "surgeons operating (old OR)",
+   "technique": "ai-period-scene",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "teal",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 2.043,
+     "type": "low impact / boom",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.264,
+     "type": "low impact / boom",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.798,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 3.25,
+   "t1": 7.5,
+   "beat": "discovery",
+   "screen": "red paper flap opens to green field, 'DISCOVERED A SIMPLE HABIT THAT COULD SAVE LIVES' scrolls",
+   "technique": "flap-reveal + scrolling caps",
+   "text_anim": "caps scroll",
+   "camera": "static",
+   "transition_in": "flap",
+   "transition_out": "cut",
+   "colour": "sky + grass + red",
+   "dur_ms": 4250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 3.39,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.471,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.727,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.808,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 7.75,
+   "t1": 9.9,
+   "beat": "who",
+   "screen": "doctor in black coat in a lab",
+   "technique": "ai-period-scene",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "circle",
+   "transition_out": "cut",
+   "colour": "dark",
+   "dur_ms": 2150,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 8.394,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.475,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.928,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.392,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 10.0,
+   "t1": 11.5,
+   "beat": "evidence",
+   "screen": "grid paper: '1840s' + b/w group photo (hidden)",
+   "technique": "photo-card",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 10.019,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.24,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.403,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.366,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 11.5,
+   "t1": 15.4,
+   "beat": "evidence",
+   "screen": "chalkboard chart cards slide on grid paper, red line rises",
+   "technique": "chart-card",
+   "text_anim": "line draws",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "grey + red",
+   "dur_ms": 3900,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 11.598,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.68,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.749,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.446,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 15.5,
+   "t1": 20.0,
+   "beat": "method",
+   "screen": "white corridor: doctor walks between doors labelled Autopsy Room / Patient Room",
+   "technique": "walk-between-doors",
+   "text_anim": "door labels",
+   "camera": "track",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white + blue",
+   "dur_ms": 4500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 15.523,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.604,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.033,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.196,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 20.0,
+   "t1": 23.0,
+   "beat": "method",
+   "screen": "top-down: hands wash in a white sink",
+   "technique": "top-down action",
+   "text_anim": "-",
+   "camera": "top-down",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white",
+   "dur_ms": 3000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 20.48,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 21.269,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 21.583,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 21.664,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 23.0,
+   "t1": 25.0,
+   "beat": "rejection",
+   "screen": "green chalk graph rises on a dark board",
+   "technique": "chart-draw",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "green",
+   "dur_ms": 2000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 23.127,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 23.719,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 24.021,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 24.137,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 25.25,
+   "t1": 27.0,
+   "beat": "rejection",
+   "screen": "red wood: clipboard 'DOCTORS REJECTED' stamp",
+   "technique": "document + stamp",
+   "text_anim": "stamp",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "red wood",
+   "dur_ms": 1750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 25.356,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 25.612,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 26.03,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 26.273,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 27.25,
+   "t1": 30.75,
+   "beat": "rejection",
+   "screen": "newspaper on red with stethoscope + thermometer, headline highlighted",
+   "technique": "newspaper-on-desk",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "red",
+   "dur_ms": 3500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 28.189,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 28.549,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 28.874,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 29.257,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 31.0,
+   "t1": 32.25,
+   "beat": "rejection",
+   "screen": "red germs microscope circle",
+   "technique": "macro-micro shot",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "circle",
+   "transition_out": "cut",
+   "colour": "red",
+   "dur_ms": 1250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 31.045,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 31.219,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 31.417,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 31.614,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 32.5,
+   "t1": 35.5,
+   "beat": "close",
+   "screen": "white light shaft on white wall, serif words, one hand raised",
+   "technique": "light-shaft close",
+   "text_anim": "word by word",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white",
+   "dur_ms": 3000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 33.1,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 33.448,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 33.681,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 34.261,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 35.5,
+   "t1": 40.9,
+   "beat": "promo",
+   "screen": "'THE EDITORS' promo (self-promo)",
+   "technique": "promo",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "white + red",
+   "dur_ms": 5400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 36.2,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 36.328,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 36.444,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 36.885,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "caps scroll",
+   "t0": 4.75,
+   "t1": 7.5,
+   "mode": "camera",
+   "active_ms": 2800,
+   "curve": [
+    -0.0,
+    0.07,
+    0.17,
+    0.34,
+    0.53,
+    0.7,
+    0.81,
+    0.88,
+    0.94,
+    0.97,
+    1.0
+   ],
+   "bezier": [
+    0.45,
+    0.25,
+    0.29,
+    0.86
+   ],
+   "from_to": "pan_x_pct: [-0.87, -148.11]",
+   "notes": "fit rmse 0.004"
+  },
+  {
+   "name": "stamp",
+   "t0": 26.0,
+   "t1": 26.75,
+   "mode": "settle",
+   "active_ms": 800,
+   "curve": [
+    0.0,
+    0.07,
+    0.16,
+    0.27,
+    0.38,
+    0.47,
+    0.55,
+    0.64,
+    0.75,
+    0.87,
+    1.0
+   ],
+   "bezier": [
+    0.0,
+    -0.03,
+    0.96,
+    0.87
+   ],
+   "from_to": "closeness_to_end: [0.02, 0.96]",
+   "notes": "fit rmse 0.012"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "walk-between-doors",
+   "name": "Walk between labelled doors",
+   "description": "A character walks along a clean corridor between doors labelled with the two places of the story (cause and effect).",
+   "numbers": "track ~4 s",
+   "sfx": "footsteps"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "cuts, slams, new worlds",
+   "type": "low impact / boom",
+   "count": 2,
+   "gain_db": -6,
+   "lead_s": 0.0
+  },
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 98,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 5,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 33,
+  "still_ratio": 0.08,
+  "shots": 14,
+  "hits_per_s": 2.56,
+  "cuts_per_s": 0.12,
+  "notes": "5 detected cuts; 25.7 sound onsets/10s ({'low impact / boom': 2, 'whoosh / swell': 98, 'click / tick / pop': 5}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "Clean white corridor and sink shots make a medical story legible.",
+  "Each beat has one location; no clutter.",
+  "End on a light shaft and one raised hand: quiet, emotional."
+ ],
+ "hidden_ranges": {
+  "why": "frames show women; never shown in sheets, strips, taste or frames.jpg",
+  "ranges": [
+   [
+    10.2,
+    12.1
+   ]
+  ]
+ }
+}

@@ -1,0 +1,311 @@
+[
+ {
+  "name": "blob-reveal",
+  "mode": "iris",
+  "t": [
+   3.96,
+   5.4
+  ],
+  "fps": 24.0,
+  "frames": 36,
+  "duration_ms": 1500,
+  "channels": {
+   "reveal_radius": [
+    0.13,
+    0.99
+   ]
+  },
+  "dominant": "reveal_radius",
+  "curve": [
+   0.0,
+   0.3,
+   0.39,
+   0.46,
+   0.53,
+   0.61,
+   0.69,
+   0.82,
+   0.96,
+   1.0,
+   1.0
+  ],
+  "bezier": [
+   0.0,
+   0.35,
+   1.0,
+   1.07
+  ],
+  "fit_rmse": 0.042,
+  "shape": "near-linear"
+ },
+ {
+  "name": "automate-pan",
+  "mode": "camera",
+  "t": [
+   5.7,
+   8.2
+  ],
+  "fps": 24.0,
+  "frames": 61,
+  "duration_ms": 2542,
+  "channels": {
+   "zoom": [
+    0.99,
+    0.97
+   ],
+   "rotate_deg": [
+    0.13,
+    -0.64
+   ],
+   "pan_x_pct": [
+    -4.23,
+    -165.03
+   ],
+   "pan_y_pct": [
+    -0.13,
+    1.95
+   ]
+  },
+  "dominant": "pan_x_pct",
+  "curve": [
+   -0.0,
+   0.21,
+   0.32,
+   0.38,
+   0.43,
+   0.47,
+   0.53,
+   0.62,
+   0.74,
+   0.9,
+   1.0
+  ],
+  "bezier": [
+   0.29,
+   0.7,
+   0.32,
+   0.04
+  ],
+  "fit_rmse": 0.012,
+  "shape": "near-linear"
+ },
+ {
+  "name": "nine-pan",
+  "mode": "camera",
+  "t": [
+   15.17,
+   16.95
+  ],
+  "fps": 24.0,
+  "frames": 44,
+  "duration_ms": 1833,
+  "channels": {
+   "zoom": [
+    1.0,
+    0.98
+   ],
+   "rotate_deg": [
+    0.0,
+    0.22
+   ],
+   "pan_x_pct": [
+    0.0,
+    -70.11
+   ],
+   "pan_y_pct": [
+    0.0,
+    0.63
+   ]
+  },
+  "dominant": "pan_x_pct",
+  "curve": [
+   -0.0,
+   0.1,
+   0.25,
+   0.4,
+   0.51,
+   0.59,
+   0.64,
+   0.72,
+   0.8,
+   0.8,
+   1.0
+  ],
+  "bezier": [
+   0.86,
+   1.18,
+   0.88,
+   0.56
+  ],
+  "fit_rmse": 0.024,
+  "shape": "near-linear"
+ },
+ {
+  "name": "logo-wipe",
+  "mode": "wipe",
+  "t": [
+   21.0,
+   21.85
+  ],
+  "fps": 24.0,
+  "frames": 21,
+  "duration_ms": 875,
+  "channels": {
+   "reveal_area": [
+    0.02,
+    0.18
+   ]
+  },
+  "dominant": "reveal_area",
+  "curve": [
+   0.0,
+   0.23,
+   0.34,
+   0.43,
+   0.56,
+   0.62,
+   0.67,
+   0.8,
+   0.88,
+   0.97,
+   1.0
+  ],
+  "bezier": [
+   0.0,
+   0.29,
+   1.0,
+   1.05
+  ],
+  "fit_rmse": 0.02,
+  "shape": "ease-in-out"
+ },
+ {
+  "name": "redact-bar",
+  "mode": "wipe",
+  "t": [
+   3.0,
+   3.4
+  ],
+  "fps": 24.0,
+  "frames": 11,
+  "duration_ms": 458,
+  "channels": {
+   "reveal_area": [
+    0.04,
+    0.21
+   ]
+  },
+  "dominant": "reveal_area",
+  "curve": [
+   0.0,
+   0.26,
+   0.45,
+   0.55,
+   0.64,
+   0.73,
+   0.81,
+   0.87,
+   0.93,
+   0.98,
+   1.0
+  ],
+  "bezier": [
+   0.15,
+   0.69,
+   1.0,
+   1.05
+  ],
+  "fit_rmse": 0.008,
+  "shape": "ease-out (fast start, long settle)"
+ },
+ {
+  "name": "many-blur",
+  "mode": "blur",
+  "t": [
+   13.76,
+   14.3
+  ],
+  "fps": 24.0,
+  "frames": 14,
+  "duration_ms": 583,
+  "channels": {
+   "blur_px": [
+    45.0,
+    0.0
+   ]
+  },
+  "dominant": "blur_px",
+  "curve": [
+   -0.0,
+   0.64,
+   0.79,
+   0.88,
+   0.96,
+   0.99,
+   0.99,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "bezier": [
+   0.0,
+   0.95,
+   0.38,
+   1.03
+  ],
+  "fit_rmse": 0.019,
+  "shape": "ease-out (fast start, long settle)"
+ },
+ {
+  "name": "prompt-punch",
+  "mode": "camera",
+  "t": [
+   20.0,
+   20.7
+  ],
+  "fps": 24.0,
+  "frames": 18,
+  "duration_ms": 750,
+  "channels": {
+   "zoom": [
+    1.0,
+    0.99
+   ],
+   "rotate_deg": [
+    0.01,
+    0.05
+   ],
+   "pan_x_pct": [
+    -1.64,
+    -15.14
+   ],
+   "pan_y_pct": [
+    0.02,
+    0.33
+   ]
+  },
+  "dominant": "pan_x_pct",
+  "curve": [
+   -0.0,
+   0.27,
+   0.48,
+   0.63,
+   0.74,
+   0.82,
+   0.88,
+   0.93,
+   0.96,
+   0.99,
+   1.0
+  ],
+  "bezier": [
+   0.06,
+   0.03,
+   0.12,
+   0.89
+  ],
+  "fit_rmse": 0.001,
+  "shape": "ease-out (fast start, long settle)"
+ }
+]

@@ -1,0 +1,681 @@
+{
+ "reel": "r16",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16",
+  "fps": 30.0,
+  "duration_s": 43.47,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "AI cinematic crime story (9:16)",
+ "sub_look": "cinematic-archive: cloudy skies, 1970s airport and plane cabin, money bags, wanted posters on wood, bold yellow condensed caps with black shadow",
+ "palette": [
+  {
+   "hex": "#151515",
+   "share": 0.318
+  },
+  {
+   "hex": "#3e3126",
+   "share": 0.182
+  },
+  {
+   "hex": "#888a86",
+   "share": 0.143
+  },
+  {
+   "hex": "#947424",
+   "share": 0.1
+  },
+  {
+   "hex": "#655a4f",
+   "share": 0.098
+  },
+  {
+   "hex": "#b5b1a6",
+   "share": 0.098
+  },
+  {
+   "hex": "#dfdad3",
+   "share": 0.05
+  },
+  {
+   "hex": "#e3dc1f",
+   "share": 0.011
+  }
+ ],
+ "fonts": [
+  {
+   "role": "title caps",
+   "look": "heavy block caps, yellow or white with black shadow/3D extrude",
+   "lookalike": "Anton / Archivo Black (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 7.0
+  },
+  {
+   "beat": "evidence",
+   "t0": 7.0,
+   "t1": 8.5
+  },
+  {
+   "beat": "when",
+   "t0": 8.5,
+   "t1": 11.5
+  },
+  {
+   "beat": "story",
+   "t0": 11.5,
+   "t1": 23.75
+  },
+  {
+   "beat": "aftermath",
+   "t0": 23.75,
+   "t1": 33.0
+  },
+  {
+   "beat": "end",
+   "t0": 33.0,
+   "t1": 38.0
+  },
+  {
+   "beat": "promo",
+   "t0": 38.0,
+   "t1": 43.5
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 2.5,
+   "beat": "hook",
+   "screen": "man in a suit with sunglasses in front of a plane, 'HE HIJACKED A PLANE' yellow caps",
+   "technique": "block-caps over scene",
+   "text_anim": "caps stamp",
+   "camera": "push",
+   "transition_in": "from first frame",
+   "transition_out": "cloud wipe",
+   "colour": "grey sky + yellow",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.43,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.871,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.277,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.707,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 2.75,
+   "t1": 4.75,
+   "beat": "hook",
+   "screen": "cabin seat with a briefcase of money turning green",
+   "technique": "ai-period-scene + colour-pop",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cloud",
+   "transition_out": "cut",
+   "colour": "beige + green",
+   "dur_ms": 2000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 2.856,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.995,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.204,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.68,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 5.0,
+   "t1": 7.0,
+   "beat": "hook",
+   "screen": "skydiver jumps into a storm, 'JUMP INTO A STORM'",
+   "technique": "block-caps over scene",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark storm",
+   "dur_ms": 2000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 5.294,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.515,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.666,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.863,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 7.0,
+   "t1": 8.5,
+   "beat": "evidence",
+   "screen": "WANTED poster and newspaper on a wooden desk",
+   "technique": "newspaper-on-desk",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cloud wipe",
+   "colour": "wood",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 7.233,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 8.5,
+   "t1": 11.5,
+   "beat": "when",
+   "screen": "clouds, 'NOVEMBER 24 1971' yellow date",
+   "technique": "date-in-sky",
+   "text_anim": "date builds",
+   "camera": "static",
+   "transition_in": "cloud",
+   "transition_out": "cut",
+   "colour": "sky + yellow",
+   "dur_ms": 3000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 8.533,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.673,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.8,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.056,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 11.5,
+   "t1": 13.75,
+   "beat": "story",
+   "screen": "man on the airfield, name tag",
+   "technique": "ai-period-scene",
+   "text_anim": "label",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "grey",
+   "dur_ms": 2250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 11.575,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.26,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.376,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.713,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 13.75,
+   "t1": 17.0,
+   "beat": "story",
+   "screen": "plane flying over clouds, 'OVER THE …'",
+   "technique": "plane-track",
+   "text_anim": "caps",
+   "camera": "track",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "sky",
+   "dur_ms": 3250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 13.897,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.919,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.232,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.697,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 17.0,
+   "t1": 20.6,
+   "beat": "story",
+   "screen": "man at a desk, 'HE DEMANDED $200,000 AND 4 PARACHUTES' caps",
+   "technique": "block-caps over scene",
+   "text_anim": "stack",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 3600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 17.055,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 17.171,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 17.554,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.007,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 20.75,
+   "t1": 23.75,
+   "beat": "story",
+   "screen": "top-down plane on wood, yellow banner 'AFTER RELEASING THE PASSENGERS'",
+   "technique": "top-down plane + banner",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "wood + yellow",
+   "dur_ms": 3000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 20.84,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.187,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.756,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 23.382,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 23.75,
+   "t1": 28.5,
+   "beat": "aftermath",
+   "screen": "newspapers on wood, headline, \"HE DISAPPEARED\"",
+   "technique": "newspaper-on-desk",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "wood",
+   "dur_ms": 4750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 24.079,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 24.358,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 24.509,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 24.59,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 28.5,
+   "t1": 31.0,
+   "beat": "aftermath",
+   "screen": "man by a river with money, \"RANSOM MONEY\"",
+   "technique": "ai-period-scene",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark green",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 29.385,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 29.629,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 29.849,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.0,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 31.0,
+   "t1": 33.0,
+   "beat": "aftermath",
+   "screen": "TVs on a desk, \"COOPER WAS NEVER IDENTIFIED\"",
+   "technique": "tv-desk",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 2000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 31.138,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 31.405,
+     "type": "low impact / boom",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 31.788,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 32.345,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 33.0,
+   "t1": 38.0,
+   "beat": "end",
+   "screen": "mustard field: 'ONE MAN', 'MYSTERY REMAINS'",
+   "technique": "flat-colour end title",
+   "text_anim": "caps",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "mustard",
+   "dur_ms": 5000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 33.205,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 33.367,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 33.506,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 34.052,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 38.0,
+   "t1": 43.5,
+   "beat": "promo",
+   "screen": "phone mockups promo (self-promo)",
+   "technique": "promo",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "teal",
+   "dur_ms": 5500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 38.092,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 38.371,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 38.882,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 39.288,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "caps stamp",
+   "t0": 1.0,
+   "t1": 1.75,
+   "mode": "enter",
+   "active_ms": 800,
+   "curve": [
+    -0.0,
+    0.22,
+    0.76,
+    0.85,
+    0.88,
+    0.9,
+    0.92,
+    0.94,
+    0.93,
+    0.92,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "angle_deg: [-34.6, -79.35]",
+   "notes": "fit rmse 0.051; curve shape only, read the strip"
+  },
+  {
+   "name": "date build",
+   "t0": 9.5,
+   "t1": 10.5,
+   "mode": "settle",
+   "active_ms": 1033,
+   "curve": [
+    0.0,
+    0.07,
+    0.14,
+    0.17,
+    0.21,
+    0.35,
+    0.43,
+    0.59,
+    0.74,
+    0.81,
+    1.0
+   ],
+   "bezier": [
+    0.61,
+    0.46,
+    0.08,
+    -0.26
+   ],
+   "from_to": "closeness_to_end: [0.01, 0.93]",
+   "notes": "fit rmse 0.021"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "cloud-wipe",
+   "name": "Cloud wipe",
+   "description": "Transitions pass through clouds/fog, which suits a sky story and hides AI-scene seams.",
+   "numbers": "~0.5 s",
+   "sfx": "air whoosh"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "cuts, slams, new worlds",
+   "type": "low impact / boom",
+   "count": 4,
+   "gain_db": -6,
+   "lead_s": 0.0
+  },
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 101,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 13,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 33,
+  "still_ratio": 0.512,
+  "shots": 14,
+  "hits_per_s": 2.71,
+  "cuts_per_s": 0.28,
+  "notes": "12 detected cuts; 27.2 sound onsets/10s ({'low impact / boom': 4, 'whoosh / swell': 101, 'click / tick / pop': 13}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "Block caps + AI scene per beat is the core of this sub-genre.",
+  "Use one transition family (clouds) for the whole story.",
+  "Flat mustard end card is a strong close."
+ ]
+}

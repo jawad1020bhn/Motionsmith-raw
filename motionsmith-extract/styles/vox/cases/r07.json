@@ -1,0 +1,858 @@
+{
+ "reel": "r07",
+ "format": {
+  "w": 960,
+  "h": 720,
+  "aspect": "4:3",
+  "fps": 30.0,
+  "duration_s": 51.5,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "news-documentary explainer (4:3, 51 s)",
+ "sub_look": "news-doc: dark grade, real news footage and portraits, article screenshots with yellow highlights, small white serif words on black",
+ "palette": [
+  {
+   "hex": "#09090a",
+   "share": 0.449
+  },
+  {
+   "hex": "#1b1b1d",
+   "share": 0.141
+  },
+  {
+   "hex": "#f1f0f0",
+   "share": 0.087
+  },
+  {
+   "hex": "#383133",
+   "share": 0.083
+  },
+  {
+   "hex": "#574a4b",
+   "share": 0.065
+  },
+  {
+   "hex": "#a28d80",
+   "share": 0.064
+  },
+  {
+   "hex": "#756c6f",
+   "share": 0.057
+  },
+  {
+   "hex": "#c1b9b6",
+   "share": 0.054
+  }
+ ],
+ "fonts": [
+  {
+   "role": "narration words",
+   "look": "small serif italic / roman, white, word by word",
+   "lookalike": "Libre Caslon / DM Serif (OFL)"
+  },
+  {
+   "role": "article",
+   "look": "screenshot of a news article, yellow marker on the key line",
+   "lookalike": "n/a"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 9.0
+  },
+  {
+   "beat": "context",
+   "t0": 9.0,
+   "t1": 12.0
+  },
+  {
+   "beat": "twist",
+   "t0": 12.0,
+   "t1": 20.0
+  },
+  {
+   "beat": "scale",
+   "t0": 20.0,
+   "t1": 25.5
+  },
+  {
+   "beat": "evidence",
+   "t0": 25.5,
+   "t1": 36.0
+  },
+  {
+   "beat": "analysis",
+   "t0": 36.0,
+   "t1": 45.0
+  },
+  {
+   "beat": "close",
+   "t0": 45.0,
+   "t1": 51.5
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 9.0,
+   "beat": "hook",
+   "screen": "news anchor footage, crosshair target over a portrait, row of portraits (contains women: hidden)",
+   "technique": "target-reticle on footage",
+   "text_anim": "tiny caption",
+   "camera": "push",
+   "transition_in": "from first frame",
+   "transition_out": "cut",
+   "colour": "dark + green reticle",
+   "dur_ms": 9000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.07,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.163,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.232,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.499,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 9.0,
+   "t1": 10.0,
+   "beat": "context",
+   "screen": "white news article screenshot with yellow highlighted headline and a portrait thumbnail",
+   "technique": "article-highlight",
+   "text_anim": "marker wipes along the line",
+   "camera": "slow push",
+   "transition_in": "cut",
+   "transition_out": "invert flash",
+   "colour": "white + yellow",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 9.067,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.59,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.66,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 12.0,
+   "t1": 13.5,
+   "beat": "twist",
+   "screen": "black stage: white spy-hat icon with red corner brackets, small words 'But the spy claim'",
+   "technique": "icon-bracket-reveal",
+   "text_anim": "word by word",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "black + red",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 12.26,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.388,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.469,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.55,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 13.5,
+   "t1": 15.0,
+   "beat": "twist",
+   "screen": "manila folder slides in, 'ANONYMOUS SOURCES' white stencil caps",
+   "technique": "evidence-object + stencil",
+   "text_anim": "caps fade",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "tan + white",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 13.665,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.222,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.292,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.396,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 15.0,
+   "t1": 16.6,
+   "beat": "twist",
+   "screen": "grid of b/w faces with a scanning ring (hidden)",
+   "technique": "face-grid scan",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "b/w",
+   "dur_ms": 1600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 15.209,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.499,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.022,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.266,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 16.6,
+   "t1": 18.4,
+   "beat": "twist",
+   "screen": "chip silicon die spins in from darkness over a faint logo",
+   "technique": "3d-object spin",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "black + grey",
+   "dur_ms": 1800,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 16.753,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.846,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 17.752,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.274,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 18.4,
+   "t1": 20.0,
+   "beat": "twist",
+   "screen": "tech article screenshot, highlight",
+   "technique": "article-highlight",
+   "text_anim": "-",
+   "camera": "scroll",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white",
+   "dur_ms": 1600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 18.646,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.773,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.377,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.574,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 20.0,
+   "t1": 21.25,
+   "beat": "scale",
+   "screen": "black: 'Here's the real story' types word by word",
+   "technique": "vo-word-reveal",
+   "text_anim": "word by word",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "black",
+   "dur_ms": 1250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 20.341,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 20.434,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 20.584,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 20.782,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 22.5,
+   "t1": 23.6,
+   "beat": "scale",
+   "screen": "server racks with '$4 TRILLION COMPANY' white caps",
+   "technique": "number-over-footage",
+   "text_anim": "caps slam",
+   "camera": "pan",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "purple-grey",
+   "dur_ms": 1100,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 22.616,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.767,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 23.034,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 23.336,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 23.7,
+   "t1": 25.2,
+   "beat": "scale",
+   "screen": "black: '33 YEARS' small caps",
+   "technique": "number card",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "black",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 23.835,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 24.033,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 24.195,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 24.381,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 25.5,
+   "t1": 29.0,
+   "beat": "evidence",
+   "screen": "founder footage, signing, captions",
+   "technique": "news footage",
+   "text_anim": "words",
+   "camera": "handheld",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 3500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 25.635,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 26.03,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 26.297,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 26.784,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 29.2,
+   "t1": 32.6,
+   "beat": "evidence",
+   "screen": "dark finance article with stock chart thumbnail, highlight",
+   "technique": "article-highlight (dark)",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "navy",
+   "dur_ms": 3400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 29.35,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 29.443,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 29.931,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.476,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 32.7,
+   "t1": 36.0,
+   "beat": "evidence",
+   "screen": "executive talking footage with name tag (woman: hidden)",
+   "technique": "interview + lower third",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white",
+   "dur_ms": 3300,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 32.787,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 33.216,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 33.657,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 33.773,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 36.25,
+   "t1": 40.8,
+   "beat": "analysis",
+   "screen": "black: words orbit/rotate 'Jensen is Nvidia / Nvidia is Jensen'",
+   "technique": "word-swap-rotate",
+   "text_anim": "words rotate places",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "black",
+   "dur_ms": 4550,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 37.082,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 37.326,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 37.744,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 38.069,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 42.5,
+   "t1": 45.0,
+   "beat": "analysis",
+   "screen": "founder on stage with event backdrop",
+   "technique": "news footage",
+   "text_anim": "words",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 42.701,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 42.91,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 43.41,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 43.7,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 45.0,
+   "t1": 47.4,
+   "beat": "close",
+   "screen": "Earth from space rotating, words over it",
+   "technique": "earth-b-roll + words",
+   "text_anim": "word by word",
+   "camera": "slow rotate",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "blue",
+   "dur_ms": 2400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 45.07,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 45.174,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 45.604,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 45.801,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 47.5,
+   "t1": 51.5,
+   "beat": "close",
+   "screen": "black: 'So spy story or leadership failure?' builds",
+   "technique": "question-close",
+   "text_anim": "word by word",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "black",
+   "dur_ms": 4000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 47.508,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 47.636,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 48.367,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 49.331,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "article highlight",
+   "t0": 9.25,
+   "t1": 9.9,
+   "mode": "wipe",
+   "active_ms": 700,
+   "curve": [
+    0.0,
+    0.39,
+    0.59,
+    0.61,
+    0.66,
+    0.69,
+    0.77,
+    0.84,
+    0.91,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.19,
+    0.77,
+    0.0,
+    0.39
+   ],
+   "from_to": "reveal_area: [0.06, 0.33]",
+   "notes": "fit rmse 0.021"
+  },
+  {
+   "name": "folder slide",
+   "t0": 13.5,
+   "t1": 14.2,
+   "mode": "enter",
+   "active_ms": 733,
+   "curve": [
+    0.0,
+    0.0,
+    0.5,
+    0.69,
+    0.8,
+    0.85,
+    0.98,
+    1.01,
+    1.02,
+    1.03,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "area_pct: [nan, 35.89]",
+   "notes": "fit rmse 0.038; curve shape only, read the strip"
+  },
+  {
+   "name": "chip spin",
+   "t0": 16.75,
+   "t1": 18.0,
+   "mode": "settle",
+   "active_ms": 1300,
+   "curve": [
+    0.0,
+    -0.01,
+    -0.03,
+    -0.05,
+    0.02,
+    0.1,
+    0.23,
+    0.38,
+    0.68,
+    0.91,
+    1.0
+   ],
+   "bezier": [
+    0.78,
+    -0.25,
+    0.77,
+    0.98
+   ],
+   "from_to": "closeness_to_end: [0.01, 0.97]",
+   "notes": "fit rmse 0.019"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "article-highlight",
+   "name": "News article with a marker highlight",
+   "description": "A real-looking article screenshot slides in; a yellow marker sweeps along the key sentence while the camera pushes. Proof without a talking head.",
+   "numbers": "marker wipe ~0.4 s; push 5-10%",
+   "sfx": "marker squeak or soft whoosh"
+  },
+  {
+   "id": "question-close",
+   "name": "Question close on black",
+   "description": "End on black with the open question built word by word; no logo.",
+   "numbers": "~0.25 s per word",
+   "sfx": "none"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 148,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 8,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 33,
+  "still_ratio": 0.722,
+  "shots": 17,
+  "hits_per_s": 3.03,
+  "cuts_per_s": 0.64,
+  "notes": "33 detected cuts; 30.3 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 148, 'click / tick / pop': 8}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "News-doc pieces are carried by highlighted articles and black word cards.",
+  "Real people are the subject: in your own videos use anonymous stand-ins, never their likeness.",
+  "Black word cards are the breathers between footage.",
+  "51 s is long; the structure works at 25-30 s."
+ ],
+ "hidden_ranges": {
+  "why": "frames show women; never shown in sheets, strips, taste or frames.jpg",
+  "ranges": [
+   [
+    0.0,
+    9.1
+   ],
+   [
+    10.0,
+    12.0
+   ],
+   [
+    15.2,
+    16.6
+   ],
+   [
+    32.7,
+    36.1
+   ],
+   [
+    40.9,
+    42.6
+   ]
+  ]
+ }
+}

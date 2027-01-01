@@ -1,0 +1,615 @@
+{
+ "reel": "r02",
+ "format": {
+  "w": 1276,
+  "h": 718,
+  "aspect": "16:9",
+  "fps": 24,
+  "duration_s": 17.78,
+  "audio": true,
+  "music": true
+ },
+ "type": "finished",
+ "sub_look": "hot-pink agency/studio sizzle: product phone on pink/black satin, then a constantly drifting blurred blob gradient (hot pink, near-black, pale pink) under thin grid lines; all copy sits in small rectangular label boxes typed letter by letter; portfolio-card vortex, blueprint logo construction, slot-roll CTA",
+ "palette": [
+  "#e6276c",
+  "#eb5b91",
+  "#e9d6e0",
+  "#d4a9bb",
+  "#811f44",
+  "#361022",
+  "#0c0107",
+  "#8b7e77",
+  "#c8f03c"
+ ],
+ "fonts": [
+  {
+   "role": "label copy (Selected / creatives / brands / aova.studio/)",
+   "look": "neutral grotesk, regular, sentence/lower case, small (~2.5-4% frame height), inside solid rectangles (white box + pink text, or dark box + white/pink text)",
+   "lookalike": "Inter or Manrope (OFL)"
+  },
+  {
+   "role": "UI in phone mock",
+   "look": "SF-like grotesk, tiny",
+   "lookalike": "Inter (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook-product",
+   "t0": 0.0,
+   "t1": 2.58
+  },
+  {
+   "beat": "feature",
+   "t0": 2.58,
+   "t1": 4.25
+  },
+  {
+   "beat": "brand-mark",
+   "t0": 4.25,
+   "t1": 4.88
+  },
+  {
+   "beat": "tagline",
+   "t0": 4.88,
+   "t1": 8.9
+  },
+  {
+   "beat": "proof-portfolio",
+   "t0": 8.9,
+   "t1": 11.3
+  },
+  {
+   "beat": "logo-build",
+   "t0": 11.3,
+   "t1": 12.46
+  },
+  {
+   "beat": "social",
+   "t0": 12.46,
+   "t1": 13.21
+  },
+  {
+   "beat": "cta",
+   "t0": 13.21,
+   "t1": 17.78
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 1.3,
+   "beat": "hook-product",
+   "screen": "tiny phone emerges from black and rises/flips to fill frame; upload UI with pink Upload button; pink/black diagonal satin background",
+   "technique": "phone-rise-flip",
+   "text_anim": "none",
+   "camera": "2D: object grows 13%->92% of frame while rotating -50deg->0deg; heavy motion blur early",
+   "transition_in": "from black",
+   "transition_out": "hold",
+   "colour": "satin #e6276c / #0c0107, white phone UI",
+   "dur_ms": 1300,
+   "easing": "near-linear growth with mid plateau, fast final 25% (rmse 0.025)",
+   "sfx": [
+    {
+     "t": 0.18,
+     "type": "click/tick (unclear, under music)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 1.3,
+   "t1": 2.58,
+   "beat": "hook-product",
+   "screen": "upload screen close, progress bar filling, slight tilt",
+   "technique": "ui-hold-drift",
+   "text_anim": "none",
+   "camera": "slow drift (~6 px/s)",
+   "transition_in": "continuous",
+   "transition_out": "blur to dark at 2.5, cut 2.583",
+   "colour": "white UI, pink accent button",
+   "dur_ms": 1280,
+   "easing": "linear drift",
+   "sfx": []
+  },
+  {
+   "t0": 2.58,
+   "t1": 4.25,
+   "beat": "feature",
+   "screen": "second phone screen (views/likes/comments, Share/Done), near-greyscale with vignette",
+   "technique": "phone-push",
+   "text_anim": "none",
+   "camera": "2D zoom 1.00->0.92 + pan ~5.6% x/y, rotate 0.6deg",
+   "transition_in": "cut from blurred dark frame",
+   "transition_out": "glass-tile shatter from ~4.17",
+   "colour": "grey/white, pink Done button",
+   "dur_ms": 1670,
+   "easing": "ease-out with 3% overshoot (bezier 0.14,0.2,0.13,1.18; rmse 0.006)",
+   "sfx": [
+    {
+     "t": 2.74,
+     "type": "whoosh/swell (unclear)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 4.25,
+   "t1": 4.88,
+   "beat": "brand-mark",
+   "screen": "frosted glass tile grid refracting pink liquid; black logo mark on a glass card with sound-wave arcs; tiny squares float",
+   "technique": "glass-grid-shatter",
+   "text_anim": "none",
+   "camera": "glass cards slide/rotate slightly; refraction shifts",
+   "transition_in": "phone screen breaks into rounded glass tiles (~170 ms)",
+   "transition_out": "tiles collapse; cut 4.875 to grid lines",
+   "colour": "#e6276c, white frosted glass, black mark",
+   "dur_ms": 630,
+   "easing": "ease-out",
+   "sfx": [
+    {
+     "t": 4.3,
+     "type": "whoosh/impact lift (+11 dB, brighter)",
+     "lead_ms": -30
+    }
+   ]
+  },
+  {
+   "t0": 4.88,
+   "t1": 5.9,
+   "beat": "tagline",
+   "screen": "thin white grid lines cross on pink/black blob bg; a curved line with a dot travels in from the left to a small box",
+   "technique": "label-type-in",
+   "text_anim": "'Selected' types letter by letter into a small white box",
+   "camera": "none; background blobs drift",
+   "transition_in": "grid lines slide in fast with light streaks",
+   "transition_out": "continuous",
+   "colour": "#e6276c bg, white lines",
+   "dur_ms": 1020,
+   "easing": "stepped reveal",
+   "sfx": [
+    {
+     "t": 5.11,
+     "type": "unclear",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 5.9,
+   "t1": 7.08,
+   "beat": "tagline",
+   "screen": "'Selected' + 'creatives' boxes; dot on a curved line runs right; small arrow particle blinks",
+   "technique": "connect-flash",
+   "text_anim": "second box types 'creatives'; white line flash across frame where the boxes connect (+327 ms)",
+   "camera": "none",
+   "transition_in": "continuous",
+   "transition_out": "cut 7.083",
+   "colour": "pink + black blobs, white boxes",
+   "dur_ms": 1180,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 6.06,
+     "type": "whoosh/swell (unclear)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 7.08,
+   "t1": 7.55,
+   "beat": "tagline",
+   "screen": "pale pink blob bg; 'Selective' in grey box; dot-on-curve path",
+   "technique": "label-type-in",
+   "text_anim": "'Selective' types in",
+   "camera": "none",
+   "transition_in": "cut",
+   "transition_out": "continuous",
+   "colour": "#e9d6e0 / #e6276c",
+   "dur_ms": 470,
+   "easing": "unclear",
+   "sfx": []
+  },
+  {
+   "t0": 7.55,
+   "t1": 8.9,
+   "beat": "tagline",
+   "screen": "black pill shoots right and becomes the 'brands' box; small glyph icons (crown, emoji-like) pop in a vertical column around it",
+   "technique": "pill-morph",
+   "text_anim": "pill stretches, then text appears; icons pop",
+   "camera": "none",
+   "transition_in": "continuous",
+   "transition_out": "cards burst from centre",
+   "colour": "dark boxes, pink text",
+   "dur_ms": 1350,
+   "easing": "overshoot (rough fit, rmse 0.076)",
+   "sfx": [
+    {
+     "t": 7.56,
+     "type": "swell (unclear)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 8.9,
+   "t1": 10.2,
+   "beat": "proof-portfolio",
+   "screen": "dozens of small portfolio cards (web/brand work) spiral outward into a ring",
+   "technique": "card-vortex",
+   "text_anim": "none",
+   "camera": "2.5D: cards scale up along a spiral, slight depth",
+   "transition_in": "burst out of the text",
+   "transition_out": "continuous into collage",
+   "colour": "mixed card colours, lime #c8f03c accents",
+   "dur_ms": 1300,
+   "easing": "ease-out (bezier 0.39,0.25,0,1.09; rmse 0.017)",
+   "sfx": [
+    {
+     "t": 9.15,
+     "type": "whoosh/swell",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 10.2,
+   "t1": 11.3,
+   "beat": "proof-portfolio",
+   "screen": "cards settle into a vertical collage at top centre, then fade/blur out",
+   "technique": "card-collage-settle",
+   "text_anim": "none",
+   "camera": "slow drift",
+   "transition_in": "continuous",
+   "transition_out": "blur-dissolve into blueprint",
+   "colour": "lime/blue/white cards on pink",
+   "dur_ms": 1100,
+   "easing": "unclear",
+   "sfx": []
+  },
+  {
+   "t0": 11.3,
+   "t1": 12.0,
+   "beat": "logo-build",
+   "screen": "blueprint construction: black hairlines, dimension dots, arc of the logo curve, counting numbers, halftone dots on pink",
+   "technique": "blueprint-construct",
+   "text_anim": "small numbers count up next to guide points",
+   "camera": "slight push",
+   "transition_in": "blur-dissolve",
+   "transition_out": "cut to filled logo",
+   "colour": "pink/pale pink, black hairlines",
+   "dur_ms": 700,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 11.4,
+     "type": "whoosh/impact lift (+9.6 dB)",
+     "lead_ms": -70
+    }
+   ]
+  },
+  {
+   "t0": 12.0,
+   "t1": 12.46,
+   "beat": "logo-build",
+   "screen": "logo shape filled with pink liquid texture, bezier handles visible; liquid clears and flashes to white",
+   "technique": "logo-fill-flash",
+   "text_anim": "none",
+   "camera": "none",
+   "transition_in": "cut",
+   "transition_out": "white flash then cut 12.458",
+   "colour": "white/pale pink fill, dark square",
+   "dur_ms": 460,
+   "easing": "ease-in: holds then snaps in last 2 frames (rmse 0.014)",
+   "sfx": [
+    {
+     "t": 12.53,
+     "type": "low hit (unclear)",
+     "lead_ms": -70
+    }
+   ]
+  },
+  {
+   "t0": 12.46,
+   "t1": 13.21,
+   "beat": "social",
+   "screen": "Instagram-profile phone mock close; then two tilted phones with the logo between",
+   "technique": "phone-mock-tumble",
+   "text_anim": "none",
+   "camera": "fast tilted push, phones rotate",
+   "transition_in": "cut",
+   "transition_out": "cut 13.208",
+   "colour": "white/pink phones on black blobs",
+   "dur_ms": 750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 12.95,
+     "type": "low hit (unclear)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 13.21,
+   "t1": 15.35,
+   "beat": "cta",
+   "screen": "'aova.studio/' centred, small, on drifting blob bg",
+   "technique": "label-type-in",
+   "text_anim": "types letter by letter in grey (~0.3 s), then dark box snaps behind it (~13.75)",
+   "camera": "none",
+   "transition_in": "cut",
+   "transition_out": "slot roll",
+   "colour": "#e6276c bg, dark box, white/pink text",
+   "dur_ms": 2140,
+   "easing": "stepped",
+   "sfx": []
+  },
+  {
+   "t0": 15.35,
+   "t1": 17.78,
+   "beat": "cta",
+   "screen": "'hello@aova.studio' in dark box, hold, black at the end",
+   "technique": "slot-roll",
+   "text_anim": "line rolls up, next line rolls in from below with ~15% overshoot",
+   "camera": "none",
+   "transition_in": "slot roll 292 ms",
+   "transition_out": "cut to black ~17.6",
+   "colour": "pink domain text in dark box",
+   "dur_ms": 2430,
+   "easing": "overshoot (bezier 0.53,1.41,0.37,1.22)",
+   "sfx": [
+    {
+     "t": 15.44,
+     "type": "soft swell (unclear, -14 dB)",
+     "lead_ms": -40
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "phone-rise-flip",
+   "t0": 0.0,
+   "t1": 1.3,
+   "active_ms": 1333,
+   "curve": [
+    0.0,
+    0.19,
+    0.32,
+    0.4,
+    0.45,
+    0.48,
+    0.51,
+    0.54,
+    0.6,
+    0.82,
+    1.0
+   ],
+   "bezier": [
+    0.49,
+    0.93,
+    0.59,
+    0.03
+   ],
+   "from_to": "size 13%->92% of frame, angle -50deg->0deg",
+   "notes": "rmse 0.025; plateau mid-way then fast final push: a two-stage grow"
+  },
+  {
+   "name": "phone-push",
+   "t0": 2.75,
+   "t1": 4.1,
+   "active_ms": 1375,
+   "curve": [
+    0.0,
+    0.29,
+    0.59,
+    0.77,
+    0.88,
+    0.94,
+    0.98,
+    1.01,
+    1.03,
+    1.03,
+    1.0
+   ],
+   "bezier": [
+    0.14,
+    0.2,
+    0.13,
+    1.18
+   ],
+   "from_to": "zoom 1.00->0.92, pan 5.6% x/y, rotate 0.6deg",
+   "notes": "camera mode, rmse 0.006; 3% overshoot"
+  },
+  {
+   "name": "card-vortex",
+   "t0": 8.9,
+   "t1": 10.15,
+   "active_ms": 1292,
+   "curve": [
+    0.0,
+    0.1,
+    0.34,
+    0.72,
+    0.85,
+    0.91,
+    0.99,
+    1.01,
+    0.99,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.39,
+    0.25,
+    0.0,
+    1.09
+   ],
+   "from_to": "cards cover 2%->59% of frame",
+   "notes": "rmse 0.017; slow first 10% then whips out"
+  },
+  {
+   "name": "slot-roll",
+   "t0": 15.4,
+   "t1": 15.65,
+   "active_ms": 292,
+   "curve": [
+    0.0,
+    0.27,
+    0.54,
+    0.79,
+    1.03,
+    1.09,
+    1.15,
+    1.11,
+    1.08,
+    1.04,
+    1.0
+   ],
+   "bezier": [
+    0.53,
+    1.41,
+    0.37,
+    1.22
+   ],
+   "from_to": "incoming line y 38%->55% of its crop",
+   "notes": "rmse 0.0; 15% overshoot, settles over the second half"
+  },
+  {
+   "name": "logo-fill-flash",
+   "t0": 12.0,
+   "t1": 12.42,
+   "active_ms": 458,
+   "curve": [
+    0.0,
+    0.13,
+    0.21,
+    0.23,
+    0.23,
+    0.22,
+    0.2,
+    0.18,
+    0.2,
+    0.49,
+    1.0
+   ],
+   "bezier": [
+    0.57,
+    0.77,
+    0.76,
+    -0.64
+   ],
+   "from_to": "closeness to end frame 0.09->0.63",
+   "notes": "rmse 0.014; hold, then snap to white in the last 2 frames"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "label-type-in",
+   "name": "Boxed label type-in",
+   "description": "Every line of copy is a small word in a solid rectangle; letters type in, then the box snaps behind or colour-inverts. Words chain left to right (Selected -> creatives) joined by a thin line with a travelling dot.",
+   "numbers": "text ~2.5-4% of frame height; ~0.3-0.5 s per word; box snap 1-2 frames",
+   "sfx": "unclear in ref (music); texter ticks fit"
+  },
+  {
+   "id": "blob-gradient-bg",
+   "name": "Drifting blurred blob background",
+   "description": "Huge soft blobs of hot pink, near-black and pale pink drift constantly behind everything so holds still feel alive; thin grid lines and halftone dots on top.",
+   "numbers": "still ratio 0.08; calm drift ~6 px/s",
+   "sfx": "none"
+  },
+  {
+   "id": "glass-grid-shatter",
+   "name": "Glass tile shatter",
+   "description": "The phone screen breaks into rounded frosted-glass tiles that refract the pink liquid behind; the brand mark appears on one glass card.",
+   "numbers": "~170 ms break, ~630 ms total",
+   "sfx": "whoosh/impact lift +11 dB at 4.30"
+  },
+  {
+   "id": "card-vortex",
+   "name": "Portfolio card vortex",
+   "description": "Dozens of small work thumbnails spiral out of the centre into a ring, then settle into a collage. Proof in about one second.",
+   "numbers": "1.3 s, 2%->59% frame coverage, bezier 0.39,0.25,0,1.09",
+   "sfx": "whoosh/swell at 9.15"
+  },
+  {
+   "id": "blueprint-construct",
+   "name": "Blueprint logo construction",
+   "description": "Drafting lines, arcs, dimension dots and counting numbers draw the logo geometry; cut to the filled logo with liquid texture that snaps to white.",
+   "numbers": "0.7 s construct + 0.46 s fill/flash",
+   "sfx": "lift +9.6 dB at 11.40, low hit 12.53"
+  },
+  {
+   "id": "slot-roll",
+   "name": "Slot-roll CTA swap",
+   "description": "URL rolls up and the email rolls in from below inside the same box, with overshoot.",
+   "numbers": "292 ms, 15% overshoot",
+   "sfx": "soft swell, lead ~40 ms"
+  },
+  {
+   "id": "phone-rise-flip",
+   "name": "Phone rise and flip",
+   "description": "Phone emerges small and tilted from black, rotates flat while growing to fill the frame, with motion blur.",
+   "numbers": "1.33 s, -50deg->0, 13%->92%",
+   "sfx": "unclear"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "glass-grid-shatter / blueprint (big transitions)",
+   "type": "whoosh into soft impact",
+   "gain_db": -8,
+   "lead_s": 0.2
+  },
+  {
+   "event": "phone-push / card-vortex / phone moves",
+   "type": "soft deep whoosh",
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "label-type-in letters",
+   "type": "texter tick (not clearly audible in ref)",
+   "gain_db": -16,
+   "lead_s": 0.025
+  },
+  {
+   "event": "box snap / pill-morph / icon pops",
+   "type": "pop",
+   "gain_db": -12,
+   "lead_s": 0.035
+  },
+  {
+   "event": "logo-fill-flash",
+   "type": "low hit",
+   "gain_db": -8,
+   "lead_s": 0.06
+  },
+  {
+   "event": "slot-roll",
+   "type": "short texter move",
+   "gain_db": -12,
+   "lead_s": 0.04
+  }
+ ],
+ "stats": {
+  "move_median_ms": 396,
+  "still_ratio": 0.08,
+  "shots": 15,
+  "hits_per_s": null,
+  "notes": "9 hard cuts in cuts.txt (motion.json says 0); audio is bass-heavy music (3.85 onsets/s, centroid 0.1-0.6 kHz) so per-event SFX are unclear; clear picture-linked lifts only at 4.30, 11.40, 12.53"
+ },
+ "lessons": [
+  "Put every word in a small solid box and type it in: reads as 'studio' and stays legible on a busy gradient.",
+  "Keep the background moving (blob drift) so holds never feel dead; still ratio 0.08.",
+  "Chain words with a thin line and a travelling dot so a sentence feels like a connection, not a list.",
+  "Use one big proof moment (card vortex, 1.3 s) instead of a slow portfolio scroll.",
+  "Show the logo being drafted (blueprint lines) before revealing it filled: craft signal in under 1.2 s.",
+  "End on a slot-roll swap URL -> email with overshoot instead of a fade.",
+  "Avoid: copy is tiny (2.5-4% of height) and cuts are fast; risky on phones.",
+  "In an SFX-only build every box snap and transition needs its own sound; the ref leans on music for punch."
+ ]
+}

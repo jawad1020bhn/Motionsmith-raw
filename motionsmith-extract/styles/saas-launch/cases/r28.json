@@ -1,0 +1,832 @@
+{
+ "reel": "r28",
+ "format": {
+  "w": 1276,
+  "h": 718,
+  "aspect": "16:9",
+  "fps": 24.0,
+  "duration_s": 72.58,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "hybrid live-action + UI piece (AI motion-design tool promo, 16:9, long)",
+ "sub_look": "filmed jungle adventure footage with flat UI cards, a yellow cartoon mascot, and white \"agent status\" title cards",
+ "palette": [
+  {
+   "hex": "#0c1110",
+   "share": 0.279
+  },
+  {
+   "hex": "#212621",
+   "share": 0.224
+  },
+  {
+   "hex": "#274f30",
+   "share": 0.163
+  },
+  {
+   "hex": "#6b6a50",
+   "share": 0.104
+  },
+  {
+   "hex": "#f6f3f5",
+   "share": 0.102
+  },
+  {
+   "hex": "#a9aaa5",
+   "share": 0.053
+  },
+  {
+   "hex": "#a3bf5f",
+   "share": 0.038
+  },
+  {
+   "hex": "#1f5c84",
+   "share": 0.036
+  }
+ ],
+ "fonts": [
+  {
+   "role": "title",
+   "look": "condensed serif display with tight tracking",
+   "lookalike": "DM Serif Display (OFL)"
+  },
+  {
+   "role": "agent status",
+   "look": "grotesk regular with a small coloured asterisk icon",
+   "lookalike": "Inter (OFL)"
+  },
+  {
+   "role": "code",
+   "look": "pixel/mono",
+   "lookalike": "Space Mono (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook / title",
+   "t0": 0,
+   "t1": 2.5
+  },
+  {
+   "beat": "story setup",
+   "t0": 2.5,
+   "t1": 13.0
+  },
+  {
+   "beat": "mascot + prompt",
+   "t0": 13.0,
+   "t1": 22.0
+  },
+  {
+   "beat": "AI working",
+   "t0": 22.0,
+   "t1": 36.5
+  },
+  {
+   "beat": "story 2",
+   "t0": 36.5,
+   "t1": 42.0
+  },
+  {
+   "beat": "result",
+   "t0": 42.0,
+   "t1": 60.0
+  },
+  {
+   "beat": "payoff",
+   "t0": 60.0,
+   "t1": 70.0
+  },
+  {
+   "beat": "CTA",
+   "t0": 70.0,
+   "t1": 72.5
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 2.5,
+   "beat": "hook / title",
+   "screen": "title card over jungle: partner logos and big serif product title with a purple tag, then the title blurs to fly through",
+   "technique": "title-zoom-through",
+   "text_anim": "title blur-zooms out",
+   "camera": "push-through",
+   "transition_in": "from first frame",
+   "transition_out": "zoom-through",
+   "colour": "jungle green + white title",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.325,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.406,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.569,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.673,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 2.5,
+   "t1": 11.5,
+   "beat": "story setup",
+   "screen": "filmed man in a blue jacket climbs past a waterfall, phone shows a chat bubble overlay",
+   "technique": "live-action + ui-overlay",
+   "text_anim": "small chat bubble pops",
+   "camera": "handheld",
+   "transition_in": "zoom-through",
+   "transition_out": "cut",
+   "colour": "green, teal water, blue jacket",
+   "dur_ms": 9000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 2.775,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.879,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.995,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.077,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 13.0,
+   "t1": 16.5,
+   "beat": "mascot + prompt",
+   "screen": "yellow cartoon cat mascot appears in the footage; simple shapes (cube, triangle) appear in the air with labels",
+   "technique": "mascot-in-footage",
+   "text_anim": "speech labels type",
+   "camera": "handheld",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "jungle + yellow",
+   "dur_ms": 3500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 13.584,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.735,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.862,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.594,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 16.8,
+   "t1": 18.0,
+   "beat": "mascot + prompt",
+   "screen": "campfire flash with an expression code line floating (a stylised figure: excluded)",
+   "technique": "code-in-world",
+   "text_anim": "mono code pops",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm fire",
+   "dur_ms": 1200,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 17.241,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 17.403,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 18.0,
+   "t1": 22.0,
+   "beat": "mascot + prompt",
+   "screen": "mascot explains; prompt bar overlay at the bottom",
+   "technique": "prompt-bar overlay",
+   "text_anim": "type-on",
+   "camera": "handheld",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "jungle + dark bar",
+   "dur_ms": 4000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 18.204,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.634,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.739,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.889,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 22.0,
+   "t1": 23.5,
+   "beat": "AI working",
+   "screen": "white card: 'Promo brief received. Starting with the reserve logo.'",
+   "technique": "agent-status-card",
+   "text_anim": "line types",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white + coral asterisk",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 22.256,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.709,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.779,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 23.464,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 23.5,
+   "t1": 28.5,
+   "beat": "AI working",
+   "screen": "dark editor UI: a logo badge builds with glowing rings, mascot badge with speech bubble, timeline",
+   "technique": "editor-window ui",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark UI + jungle",
+   "dur_ms": 5000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 24.265,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 24.741,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 24.938,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 25.496,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 31.0,
+   "t1": 32.5,
+   "beat": "AI working",
+   "screen": "white card: 'Creating photos, pins, and badges...'",
+   "technique": "agent-status-card",
+   "text_anim": "type-on",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 31.231,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 31.405,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 31.568,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 31.916,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 32.5,
+   "t1": 36.5,
+   "beat": "AI working",
+   "screen": "green map/board UI assembling, timeline lanes of colour bars",
+   "technique": "timeline-bars-slide",
+   "text_anim": "-",
+   "camera": "pan",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "green + colour bars",
+   "dur_ms": 4000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 32.949,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 33.297,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 33.75,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 33.82,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 36.5,
+   "t1": 42.0,
+   "beat": "story 2",
+   "screen": "man crosses a rope bridge over rapids, line chat overlay",
+   "technique": "live-action + ui-overlay",
+   "text_anim": "-",
+   "camera": "handheld",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "green/white water",
+   "dur_ms": 5500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 36.571,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 36.746,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 36.85,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 36.966,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 42.0,
+   "t1": 43.0,
+   "beat": "result",
+   "screen": "white card 'Mapped. Five stops. One route.'",
+   "technique": "agent-status-card",
+   "text_anim": "type-on",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 42.086,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 42.26,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 42.446,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 42.609,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 43.0,
+   "t1": 49.3,
+   "beat": "result",
+   "screen": "cartoon trail map on green; pins, photo cards and route animate in",
+   "technique": "map-build",
+   "text_anim": "labels pop",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "bright green map",
+   "dur_ms": 6300,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 43.386,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 43.468,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 43.561,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 43.642,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 49.5,
+   "t1": 55.0,
+   "beat": "result",
+   "screen": "man falls into a temple, opens laptop, prompt overlay",
+   "technique": "live-action + ui-overlay",
+   "text_anim": "-",
+   "camera": "handheld",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "stone grey",
+   "dur_ms": 5500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 50.051,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 50.364,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 51.746,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 51.92,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 55.0,
+   "t1": 60.0,
+   "beat": "result",
+   "screen": "generated page: temple photo in a green frame, 'THE SUN GATE' title, badges",
+   "technique": "result-card build",
+   "text_anim": "title stamps in",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "green + gold",
+   "dur_ms": 5000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 55.008,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 55.368,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 55.542,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 55.716,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 60.0,
+   "t1": 63.5,
+   "beat": "payoff",
+   "screen": "man with laptop in a glowing stone room, render prompt",
+   "technique": "live-action",
+   "text_anim": "-",
+   "camera": "slow push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm stone",
+   "dur_ms": 3500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 60.198,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 60.349,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 60.651,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 61.394,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 63.5,
+   "t1": 64.5,
+   "beat": "payoff",
+   "screen": "file-download card for the finished project",
+   "technique": "agent-status-card",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 63.646,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 63.82,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 63.901,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 63.983,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 64.5,
+   "t1": 70.0,
+   "beat": "payoff",
+   "screen": "man reads a reply on phone, mascot reappears",
+   "technique": "live-action + mascot",
+   "text_anim": "chat bubble",
+   "camera": "handheld",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "jungle",
+   "dur_ms": 5500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 64.505,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 64.598,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 64.679,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 64.853,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 70.0,
+   "t1": 72.5,
+   "beat": "CTA",
+   "screen": "small CTA line over walking shot",
+   "technique": "end line",
+   "text_anim": "-",
+   "camera": "handheld",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "jungle",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 70.879,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 70.96,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 71.146,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 71.843,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "title zoom-through",
+   "t0": 1.5,
+   "t1": 2.5,
+   "active_ms": 2708,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 1.875 s: ease-out (fast start, long settle), peak 61.5"
+  },
+  {
+   "name": "agent status card",
+   "t0": 22.0,
+   "t1": 23.5,
+   "active_ms": 42,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 22.042 s: ease-out (fast start, long settle), peak 195.6"
+  },
+  {
+   "name": "map build",
+   "t0": 46.5,
+   "t1": 49.0,
+   "active_ms": 42,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 46.667 s: ease-out (fast start, long settle), peak 168.6"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "agent-status-card",
+   "name": "Agent status title cards",
+   "description": "Plain white cards with one line in the agent's voice ('Brief received. Starting with...', 'Mapped. Five stops.') separate the chapters. Tells the AI-working story in plain words.",
+   "numbers": "one line, ~3% frame height text, card ~1 s",
+   "sfx": "soft tick"
+  },
+  {
+   "id": "live-action-ui-overlay",
+   "name": "Live action with UI overlays",
+   "description": "Filmed story footage carries the piece; small chat bubbles, prompt bars and a mascot sit inside the footage. Only when the client supplies footage.",
+   "numbers": "overlays < 25% frame",
+   "sfx": "UI pops over location sound"
+  },
+  {
+   "id": "title-zoom-through",
+   "name": "Title zoom-through",
+   "description": "The title card blur-zooms toward camera and the next scene appears through it.",
+   "numbers": "~300 ms, scale 1 -> 3 with blur",
+   "sfx": "whoosh"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 238,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pills, type",
+   "type": "click / tick / pop",
+   "count": 10,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 208,
+  "still_ratio": 0.123,
+  "shots": 18,
+  "hits_per_s": 3.42,
+  "notes": "16 detected cuts; 34.2 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 238, 'click / tick / pop': 10}); music likely masks SFX; shot times read from 2-4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "Agent status cards are a clear, copyable way to show AI progress.",
+  "Live action needs real footage; for code-only videos keep the status-card + UI idea.",
+  "A mascot can carry continuity across chapters.",
+  "72 s is long; the UI story fits in 20 s.",
+  "Never copy the partner logos or product names shown."
+ ]
+}

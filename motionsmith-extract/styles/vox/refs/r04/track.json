@@ -1,0 +1,335 @@
+[
+ {
+  "name": "cloud-part",
+  "mode": "wipe",
+  "t": [
+   0.05,
+   0.7
+  ],
+  "fps": 30.0,
+  "frames": 20,
+  "duration_ms": 667,
+  "channels": {
+   "reveal_area": [
+    0.0,
+    0.88
+   ]
+  },
+  "dominant": "reveal_area",
+  "curve": [
+   0.0,
+   0.11,
+   0.19,
+   0.36,
+   0.51,
+   0.64,
+   0.78,
+   0.87,
+   0.93,
+   0.97,
+   1.0
+  ],
+  "bezier": [
+   0.4,
+   0.33,
+   0.48,
+   0.91
+  ],
+  "fit_rmse": 0.014,
+  "shape": "near-linear"
+ },
+ {
+  "name": "year-rack",
+  "mode": "blur",
+  "t": [
+   2.48,
+   3.0
+  ],
+  "fps": 30.0,
+  "frames": 17,
+  "duration_ms": 567,
+  "channels": {
+   "blur_px": [
+    85.5,
+    0.0
+   ]
+  },
+  "dominant": "blur_px",
+  "curve": [
+   -0.0,
+   0.17,
+   0.36,
+   0.48,
+   0.56,
+   0.63,
+   0.7,
+   0.79,
+   0.88,
+   0.98,
+   1.0
+  ],
+  "bezier": [
+   0.25,
+   0.35,
+   0.0,
+   0.32
+  ],
+  "fit_rmse": 0.019,
+  "shape": "near-linear"
+ },
+ {
+  "name": "collage-slide",
+  "mode": "enter",
+  "t": [
+   4.3,
+   5.1
+  ],
+  "fps": 30.0,
+  "frames": 25,
+  "duration_ms": 833,
+  "channels": {
+   "x_pct": [
+    41.78,
+    46.61
+   ],
+   "y_pct": [
+    77.6,
+    53.87
+   ],
+   "size_pct": [
+    37.38,
+    53.76
+   ],
+   "height_pct": [
+    79.13,
+    74.62
+   ],
+   "width_pct": [
+    95.0,
+    97.08
+   ],
+   "angle_deg": [
+    -61.26,
+    -63.19
+   ],
+   "area_pct": [
+    14.04,
+    28.9
+   ]
+  },
+  "dominant": "y_pct",
+  "curve": [
+   -0.0,
+   -0.04,
+   0.2,
+   0.4,
+   0.5,
+   0.56,
+   0.61,
+   0.7,
+   0.81,
+   0.93,
+   1.0
+  ],
+  "bezier": [
+   0.15,
+   -0.17,
+   0.0,
+   0.26
+  ],
+  "fit_rmse": 0.042,
+  "shape": "ease-in-out"
+ },
+ {
+  "name": "painting-swing",
+  "mode": "enter",
+  "t": [
+   6.33,
+   7.0
+  ],
+  "fps": 30.0,
+  "frames": 21,
+  "duration_ms": 700,
+  "channels": {
+   "x_pct": [
+    14.75,
+    53.85
+   ],
+   "y_pct": [
+    70.6,
+    57.49
+   ],
+   "size_pct": [
+    22.35,
+    78.57
+   ],
+   "height_pct": [
+    60.56,
+    90.61
+   ],
+   "width_pct": [
+    65.33,
+    89.43
+   ],
+   "angle_deg": [
+    58.22,
+    -86.27
+   ],
+   "area_pct": [
+    5.02,
+    61.74
+   ]
+  },
+  "dominant": "angle_deg",
+  "curve": [
+   -0.0,
+   0.03,
+   0.15,
+   0.23,
+   0.13,
+   0.03,
+   0.79,
+   0.96,
+   0.99,
+   1.0,
+   1.0
+  ],
+  "bezier": [
+   1.0,
+   0.03,
+   0.18,
+   1.07
+  ],
+  "fit_rmse": 0.104,
+  "shape": "ease-in (slow start, fast end)"
+ },
+ {
+  "name": "scream-type",
+  "mode": "wipe",
+  "t": [
+   6.5,
+   7.4
+  ],
+  "fps": 30.0,
+  "frames": 28,
+  "duration_ms": 933,
+  "channels": {
+   "reveal_area": [
+    0.04,
+    0.11
+   ]
+  },
+  "dominant": "reveal_area",
+  "curve": [
+   0.0,
+   0.58,
+   0.76,
+   0.92,
+   0.89,
+   0.87,
+   0.89,
+   0.94,
+   1.07,
+   1.06,
+   1.0
+  ],
+  "bezier": [
+   0.0,
+   0.62,
+   0.1,
+   0.95
+  ],
+  "fit_rmse": 0.057,
+  "shape": "overshoot (goes past, settles back)"
+ },
+ {
+  "name": "photo-iris",
+  "mode": "iris",
+  "t": [
+   9.2,
+   9.9
+  ],
+  "fps": 30.0,
+  "frames": 22,
+  "duration_ms": 733,
+  "channels": {
+   "reveal_radius": [
+    0.08,
+    0.63
+   ]
+  },
+  "dominant": "reveal_radius",
+  "curve": [
+   0.0,
+   0.3,
+   0.42,
+   0.5,
+   0.56,
+   0.65,
+   0.76,
+   0.83,
+   0.89,
+   0.94,
+   1.0
+  ],
+  "bezier": [
+   0.0,
+   0.45,
+   1.0,
+   1.01
+  ],
+  "fit_rmse": 0.018,
+  "shape": "near-linear"
+ },
+ {
+  "name": "tilt-settle",
+  "mode": "camera",
+  "t": [
+   12.65,
+   13.8
+  ],
+  "fps": 30.0,
+  "frames": 36,
+  "duration_ms": 1200,
+  "channels": {
+   "zoom": [
+    1.0,
+    0.69
+   ],
+   "rotate_deg": [
+    0.0,
+    -44.59
+   ],
+   "pan_x_pct": [
+    0.0,
+    -35.7
+   ],
+   "pan_y_pct": [
+    0.0,
+    52.29
+   ]
+  },
+  "dominant": "rotate_deg",
+  "curve": [
+   -0.0,
+   0.52,
+   1.05,
+   1.39,
+   1.52,
+   1.47,
+   1.31,
+   1.12,
+   0.98,
+   0.94,
+   1.0
+  ],
+  "bezier": [
+   0.45,
+   2.83,
+   0.58,
+   0.59
+  ],
+  "fit_rmse": 0.041,
+  "shape": "overshoot (goes past, settles back)"
+ }
+]

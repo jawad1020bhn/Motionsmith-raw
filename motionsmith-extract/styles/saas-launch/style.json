@@ -1,0 +1,1260 @@
+{
+  "id": "saas-launch",
+  "sfx": {
+    "files": "Sound files are not part of this style. They come from a separate SFX resource pack (get_assets); pick the pack sound whose kind matches each event id below (see sound.md \"How to pick\"). Without a pack, use any sound of that kind.",
+    "mixer": "lib/sfx_mix.mjs (cue peak lands on t)",
+    "music": "forbidden",
+    "events": [
+      {
+        "id": "ui_click",
+        "sync": "attack",
+        "when": "cursor click, send button press; on the frame",
+        "lead_s": 0,
+        "gain_db": -10
+      },
+      {
+        "id": "toggle",
+        "sync": "attack",
+        "when": "switch/toggle flips, checkbox ticks; peak on the frame the knob lands",
+        "lead_s": 0,
+        "gain_db": -10
+      },
+      {
+        "id": "ui_pop",
+        "sync": "attack",
+        "when": "pill/card/chip/icon/bubble appears with a scale pop; stagger pops 55 ms apart (r08)",
+        "lead_s": 0.03,
+        "gain_db": -10
+      },
+      {
+        "id": "pop_big",
+        "sync": "attack",
+        "when": "one playful spring (pill split, bubbly pop)",
+        "lead_s": 0.03,
+        "gain_db": -8
+      },
+      {
+        "id": "text_tick",
+        "sync": "attack",
+        "when": "word-by-word text reveal (blur-in, rise): one tick per word or every other word",
+        "lead_s": 0,
+        "gain_db": -16
+      },
+      {
+        "id": "type_run",
+        "sync": "first key/count",
+        "when": "a typing burst in a prompt bar: ONE real keyboard take per burst, first key on the first letter, trimmed (cue \"trim\") to the typing length; type_run_01 = 12.7 keys/s (fast), type_run_02 = 9.3 keys/s (slow)",
+        "lead_s": 0,
+        "gain_db": -11
+      },
+      {
+        "id": "type_key",
+        "sync": "attack",
+        "when": "single keystrokes when typing is slow (< 6 chars/s) or for Enter-like accents; real keys, rotate files",
+        "lead_s": 0,
+        "gain_db": -15
+      },
+      {
+        "id": "whoosh_mini",
+        "when": "short moves: card slides, whips, camera nudges, small pull-backs",
+        "lead_s": 0.13,
+        "gain_db": -12
+      },
+      {
+        "id": "whoosh_deep",
+        "when": "scale cuts between chapters, big zoom-throughs, giant-word entrances (pre-lap)",
+        "lead_s": 0.13,
+        "gain_db": -10
+      },
+      {
+        "id": "whoosh_bright",
+        "when": "colour floods, full-frame wipes, object wipes, phone whip-ins (rising, airy; peak at frame fill)",
+        "lead_s": 0.13,
+        "gain_db": -10
+      },
+      {
+        "id": "sparkle",
+        "when": "magic/AI moments and logo settle tails; let the tail ring after the event",
+        "lead_s": 0,
+        "gain_db": -12
+      },
+      {
+        "id": "granular",
+        "when": "AI/data building: pixel or dot-grid resolve, scan, generated card assembling (texture under the build)",
+        "lead_s": 0,
+        "gain_db": -12
+      },
+      {
+        "id": "glitch",
+        "when": "glitch/flicker burst, text scramble",
+        "lead_s": 0,
+        "gain_db": -12
+      },
+      {
+        "id": "impact",
+        "sync": "attack",
+        "when": "colour slam, hero word landing, card snapping into place",
+        "lead_s": 0.045,
+        "gain_db": -8
+      },
+      {
+        "id": "impact_low",
+        "sync": "attack",
+        "when": "chapter landing, giant word settling, weight under a reveal (sub drop)",
+        "lead_s": 0.045,
+        "gain_db": -9
+      },
+      {
+        "id": "climax_hit",
+        "sync": "attack",
+        "when": "the ONE loudest event per video (final logo lock-up); built-in rise then bang; ~150 ms silence after",
+        "lead_s": 0.045,
+        "gain_db": -3
+      },
+      {
+        "id": "riser",
+        "when": "build into a reveal; peak just before the bloom",
+        "lead_s": 0.06,
+        "gain_db": -12
+      },
+      {
+        "id": "shimmer",
+        "when": "logo resolves from blur, glow/gleam on a logo or success state",
+        "lead_s": 0,
+        "gain_db": -12
+      },
+      {
+        "id": "transform",
+        "when": "something GROWS or opens: dot -> bar, pill -> card, card blooms into a window (rising tone)",
+        "lead_s": 0,
+        "gain_db": -12
+      },
+      {
+        "id": "collapse",
+        "when": "something SHRINKS or closes: iris to a dot, bar -> dot, ring -> logo dot, card -> pill (falling tone)",
+        "lead_s": 0,
+        "gain_db": -12
+      },
+      {
+        "id": "power_down",
+        "when": "only a literal off/mute/sleep state (screen turns off, mic muted) - not for shapes shrinking",
+        "lead_s": 0,
+        "gain_db": -14
+      },
+      {
+        "id": "power_up",
+        "when": "only a literal on/boot/charge moment, or a bloom flash opening a filter (r08)",
+        "lead_s": 0,
+        "gain_db": -10
+      },
+      {
+        "id": "list_tick",
+        "sync": "attack",
+        "when": "list rows, checklist items, slot swaps, funnel nodes (rising ticks)",
+        "lead_s": 0,
+        "gain_db": -12
+      },
+      {
+        "id": "count_bed",
+        "sync": "first key/count",
+        "when": "under a number counting UP: one count-up take trimmed to the count length, not one tick per digit",
+        "lead_s": 0,
+        "gain_db": -15
+      },
+      {
+        "id": "approve",
+        "sync": "attack",
+        "when": "success: check mark, task done, item dropped into the right place",
+        "lead_s": 0,
+        "gain_db": -10
+      }
+    ],
+    "gain_note": "relative gains before loudnorm (pop -10, click -10, typing -14/-15, texter -16, whoosh -10..-12, count -14, climax -3)",
+    "lead_rule": "a cue's peak lands lead_s BEFORE the visual event: clicks/typing on the frame, pops 30 ms early, impacts 45 ms (r04), whooshes 130 ms (r13 measured 132 ms; r04 30-130 ms)",
+    "true_peak_db": -1.5,
+    "loudness_lufs": -16
+  },
+  "name": "SaaS Launch",
+  "tags": [
+    "saas",
+    "ai",
+    "product-launch",
+    "app-promo",
+    "ui-motion",
+    "kinetic-type",
+    "no-music",
+    "sfx-only"
+  ],
+  "type": {
+    "case": "sentence case (all refs)",
+    "accent_word": "one word per line in the accent colour or in a pill (r14, r15, r17)",
+    "body_weight": "regular",
+    "family_look": "neutral grotesk (Inter/Geist-like) in 15 of 16 refs with readable type; optional editorial serif for secondary words (r05, r08)",
+    "tracking_em": {
+      "body": 0,
+      "note": "choice; refs described as 'tight tracking' (r09, r14), not measured",
+      "headline": -0.02
+    },
+    "headline_weight": "medium-semibold"
+  },
+  "files": {
+    "sound.md": "SFX-only sound system: event map, density, leads, levels",
+    "recipe.md": "short summary for the website and where to start",
+    "review.md": "self-review checklist, target stats, anti-slop list, scoring rubric",
+    "frames.jpg": "contact sheet: 20 settled frames from the reference reels, labelled reel / time / technique family (the quality bar, not content to copy)",
+    "prompts.md": "image prompts for devices, room plates, 3D objects, gradient plates",
+    "lib/core.js": "runtime: lib/core.js",
+    "lib/draw.js": "runtime: lib/draw.js",
+    "DIRECTION.md": "the brain: genre fit, principles, beat guide with frequencies, twist menu, never-list, planning steps",
+    "cases/r04.md": "reference breakdown r04.md",
+    "cases/r06.md": "reference breakdown r06.md",
+    "cases/r08.md": "reference breakdown r08.md",
+    "cases/r16.md": "reference breakdown r16.md",
+    "fonts/OFL.txt": "SIL Open Font License for Inter and Inter Tight",
+    "cases/r01.json": "reference breakdown r01.json",
+    "cases/r02.json": "reference breakdown r02.json",
+    "cases/r03.json": "reference breakdown r03.json",
+    "cases/r04.json": "reference breakdown r04.json",
+    "cases/r05.json": "reference breakdown r05.json",
+    "cases/r06.json": "reference breakdown r06.json",
+    "cases/r07.json": "reference breakdown r07.json",
+    "cases/r08.json": "reference breakdown r08.json",
+    "cases/r09.json": "reference breakdown r09.json",
+    "cases/r10.json": "reference breakdown r10.json",
+    "cases/r11.json": "reference breakdown r11.json",
+    "cases/r12.json": "reference breakdown r12.json",
+    "cases/r13.json": "reference breakdown r13.json",
+    "cases/r14.json": "reference breakdown r14.json",
+    "cases/r15.json": "reference breakdown r15.json",
+    "cases/r16.json": "reference breakdown r16.json",
+    "cases/r17.json": "reference breakdown r17.json",
+    "cases/r18.json": "r18 case breakdown (shots, beats, techniques, lessons)",
+    "cases/r19.json": "r19 case breakdown (shots, beats, techniques, lessons)",
+    "cases/r20.json": "r20 case breakdown (shots, beats, techniques, lessons)",
+    "cases/r21.json": "r21 case breakdown (shots, beats, techniques, lessons)",
+    "cases/r22.json": "r22 case breakdown (shots, beats, techniques, lessons)",
+    "cases/r23.json": "r23 case breakdown (shots, beats, techniques, lessons)",
+    "cases/r24.json": "r24 case breakdown (shots, beats, techniques, lessons)",
+    "cases/r25.json": "r25 case breakdown (shots, beats, techniques, lessons)",
+    "cases/r26.json": "r26 case breakdown (shots, beats, techniques, lessons)",
+    "cases/r27.json": "r27 case breakdown (shots, beats, techniques, lessons)",
+    "cases/r28.json": "r28 case breakdown (shots, beats, techniques, lessons)",
+    "lib/render.mjs": "runtime: lib/render.mjs",
+    "lib/review.mjs": "runtime: lib/review.mjs",
+    "lib/sfx_mix.mjs": "runtime: lib/sfx_mix.mjs",
+    "lib/package.json": "runtime: lib/package.json",
+    "refs/r01/cuts.txt": "r01 cut times (s)",
+    "refs/r02/cuts.txt": "r02 cut times (s)",
+    "refs/r03/cuts.txt": "r03 cut times (s)",
+    "refs/r04/cuts.txt": "r04 cut times (s)",
+    "refs/r05/cuts.txt": "r05 cut times (s)",
+    "refs/r06/cuts.txt": "r06 cut times (s)",
+    "refs/r07/cuts.txt": "r07 cut times (s)",
+    "refs/r08/cuts.txt": "r08 cut times (s)",
+    "refs/r09/cuts.txt": "r09 cut times (s)",
+    "refs/r10/cuts.txt": "r10 cut times (s)",
+    "refs/r11/cuts.txt": "r11 cut times (s)",
+    "refs/r12/cuts.txt": "r12 cut times (s)",
+    "refs/r13/cuts.txt": "r13 cut times (s)",
+    "refs/r14/cuts.txt": "r14 cut times (s)",
+    "refs/r15/cuts.txt": "r15 cut times (s)",
+    "refs/r16/cuts.txt": "r16 cut times (s)",
+    "refs/r17/cuts.txt": "r17 cut times (s)",
+    "refs/r18/cuts.txt": "r18 cut times (s)",
+    "refs/r19/cuts.txt": "r19 cut times (s)",
+    "refs/r20/cuts.txt": "r20 cut times (s)",
+    "refs/r21/cuts.txt": "r21 cut times (s)",
+    "refs/r22/cuts.txt": "r22 cut times (s)",
+    "refs/r23/cuts.txt": "r23 cut times (s)",
+    "refs/r24/cuts.txt": "r24 cut times (s)",
+    "refs/r25/cuts.txt": "r25 cut times (s)",
+    "refs/r26/cuts.txt": "r26 cut times (s)",
+    "refs/r27/cuts.txt": "r27 cut times (s)",
+    "refs/r28/cuts.txt": "r28 cut times (s)",
+    "refs/r01/info.json": "r01 format, fps, length",
+    "refs/r01/sheet.jpg": "r01 contact sheet, 4 frames per second (read with cases/r01.json)",
+    "refs/r02/info.json": "r02 format, fps, length",
+    "refs/r02/sheet.jpg": "r02 contact sheet, 4 frames per second (read with cases/r02.json)",
+    "refs/r03/info.json": "r03 format, fps, length",
+    "refs/r03/sheet.jpg": "r03 contact sheet, 4 frames per second (read with cases/r03.json)",
+    "refs/r04/info.json": "r04 format, fps, length",
+    "refs/r04/sheet.jpg": "r04 contact sheet, 4 frames per second (read with cases/r04.json)",
+    "refs/r05/info.json": "r05 format, fps, length",
+    "refs/r05/sheet.jpg": "r05 contact sheet, 4 frames per second (read with cases/r05.json)",
+    "refs/r06/info.json": "r06 format, fps, length",
+    "refs/r06/sheet.jpg": "r06 contact sheet, 4 frames per second (read with cases/r06.json)",
+    "refs/r07/info.json": "r07 format, fps, length",
+    "refs/r07/sheet.jpg": "r07 contact sheet, 4 frames per second (read with cases/r07.json)",
+    "refs/r08/info.json": "r08 format, fps, length",
+    "refs/r08/sheet.jpg": "r08 contact sheet, 4 frames per second (read with cases/r08.json)",
+    "refs/r09/info.json": "r09 format, fps, length",
+    "refs/r09/sheet.jpg": "r09 contact sheet, 4 frames per second (read with cases/r09.json)",
+    "refs/r10/info.json": "r10 format, fps, length",
+    "refs/r10/sheet.jpg": "r10 contact sheet, 4 frames per second (read with cases/r10.json)",
+    "refs/r11/info.json": "r11 format, fps, length",
+    "refs/r11/sheet.jpg": "r11 contact sheet, 4 frames per second (read with cases/r11.json)",
+    "refs/r12/info.json": "r12 format, fps, length",
+    "refs/r12/sheet.jpg": "r12 contact sheet, 4 frames per second (read with cases/r12.json)",
+    "refs/r13/info.json": "r13 format, fps, length",
+    "refs/r13/sheet.jpg": "r13 contact sheet, 4 frames per second (read with cases/r13.json)",
+    "refs/r14/info.json": "r14 format, fps, length",
+    "refs/r14/sheet.jpg": "r14 contact sheet, 4 frames per second (read with cases/r14.json)",
+    "refs/r15/info.json": "r15 format, fps, length",
+    "refs/r15/sheet.jpg": "r15 contact sheet, 4 frames per second (read with cases/r15.json)",
+    "refs/r16/info.json": "r16 format, fps, length",
+    "refs/r16/sheet.jpg": "r16 contact sheet, 4 frames per second (read with cases/r16.json)",
+    "refs/r17/info.json": "r17 format, fps, length",
+    "refs/r17/sheet.jpg": "r17 contact sheet, 4 frames per second (read with cases/r17.json)",
+    "refs/r18/info.json": "r18 format, fps, length",
+    "refs/r18/sheet.jpg": "r18 contact sheet, 4 frames per second (read with cases/r18.json; grey tiles are hidden on purpose)",
+    "refs/r19/info.json": "r19 format, fps, length",
+    "refs/r19/sheet.jpg": "r19 contact sheet, 4 frames per second (read with cases/r19.json; grey tiles are hidden on purpose)",
+    "refs/r20/info.json": "r20 format, fps, length",
+    "refs/r20/sheet.jpg": "r20 contact sheet, 4 frames per second (read with cases/r20.json; grey tiles are hidden on purpose)",
+    "refs/r21/info.json": "r21 format, fps, length",
+    "refs/r21/sheet.jpg": "r21 contact sheet, 4 frames per second (read with cases/r21.json; grey tiles are hidden on purpose)",
+    "refs/r22/info.json": "r22 format, fps, length",
+    "refs/r22/sheet.jpg": "r22 contact sheet, 4 frames per second (read with cases/r22.json; grey tiles are hidden on purpose)",
+    "refs/r23/info.json": "r23 format, fps, length",
+    "refs/r23/sheet.jpg": "r23 contact sheet, 4 frames per second (read with cases/r23.json; grey tiles are hidden on purpose)",
+    "refs/r24/info.json": "r24 format, fps, length",
+    "refs/r24/sheet.jpg": "r24 contact sheet, 4 frames per second (read with cases/r24.json; grey tiles are hidden on purpose)",
+    "refs/r25/info.json": "r25 format, fps, length",
+    "refs/r25/sheet.jpg": "r25 contact sheet, 4 frames per second (read with cases/r25.json; grey tiles are hidden on purpose)",
+    "refs/r26/info.json": "r26 format, fps, length",
+    "refs/r26/sheet.jpg": "r26 contact sheet, 4 frames per second (read with cases/r26.json; grey tiles are hidden on purpose)",
+    "refs/r27/info.json": "r27 format, fps, length",
+    "refs/r27/sheet.jpg": "r27 contact sheet, 4 frames per second (read with cases/r27.json; grey tiles are hidden on purpose)",
+    "refs/r28/info.json": "r28 format, fps, length",
+    "refs/r28/sheet.jpg": "r28 contact sheet, 4 frames per second (read with cases/r28.json; grey tiles are hidden on purpose)",
+    "refs/r01/strips.jpg": "r01 motion strip / tracked curve for a signature move (image)",
+    "refs/r02/strips.jpg": "r02 motion strip / tracked curve for a signature move (image)",
+    "refs/r02/track.json": "r02 motion strip / tracked curve for a signature move (data)",
+    "refs/r03/strips.jpg": "r03 motion strip / tracked curve for a signature move (image)",
+    "refs/r04/strips.jpg": "r04 motion strip / tracked curve for a signature move (image)",
+    "refs/r05/strips.jpg": "r05 motion strip / tracked curve for a signature move (image)",
+    "refs/r06/strips.jpg": "r06 motion strip / tracked curve for a signature move (image)",
+    "refs/r07/strips.jpg": "r07 motion strip / tracked curve for a signature move (image)",
+    "refs/r08/strips.jpg": "r08 motion strip / tracked curve for a signature move (image)",
+    "refs/r10/strips.jpg": "r10 motion strip / tracked curve for a signature move (image)",
+    "refs/r10/track.json": "r10 motion strip / tracked curve for a signature move (data)",
+    "refs/r11/strips.jpg": "r11 motion strip / tracked curve for a signature move (image)",
+    "refs/r11/track.json": "r11 motion strip / tracked curve for a signature move (data)",
+    "refs/r12/strips.jpg": "r12 motion strip / tracked curve for a signature move (image)",
+    "refs/r12/track.json": "r12 motion strip / tracked curve for a signature move (data)",
+    "refs/r13/strips.jpg": "r13 motion strip / tracked curve for a signature move (image)",
+    "refs/r14/strips.jpg": "r14 motion strip / tracked curve for a signature move (image)",
+    "refs/r15/strips.jpg": "r15 motion strip / tracked curve for a signature move (image)",
+    "refs/r15/track.json": "r15 motion strip / tracked curve for a signature move (data)",
+    "refs/r16/strips.jpg": "r16 motion strip / tracked curve for a signature move (image)",
+    "refs/r17/strips.jpg": "r17 motion strip / tracked curve for a signature move (image)",
+    "refs/r18/strips.jpg": "r18 motion strip / tracked curve for a signature move (image)",
+    "refs/r19/strips.jpg": "r19 motion strip / tracked curve for a signature move (image)",
+    "refs/r20/strips.jpg": "r20 motion strip / tracked curve for a signature move (image)",
+    "refs/r21/strips.jpg": "r21 motion strip / tracked curve for a signature move (image)",
+    "refs/r22/strips.jpg": "r22 motion strip / tracked curve for a signature move (image)",
+    "refs/r23/strips.jpg": "r23 motion strip / tracked curve for a signature move (image)",
+    "refs/r24/strips.jpg": "r24 motion strip / tracked curve for a signature move (image)",
+    "refs/r25/strips.jpg": "r25 motion strip / tracked curve for a signature move (image)",
+    "refs/r26/strips.jpg": "r26 motion strip / tracked curve for a signature move (image)",
+    "refs/r27/strips.jpg": "r27 motion strip / tracked curve for a signature move (image)",
+    "refs/r28/strips.jpg": "r28 motion strip / tracked curve for a signature move (image)",
+    "techniques/INDEX.md": "technique families table",
+    "cases/aggregate.json": "cross-reference statistics from all 28 cases (timings, beats, palettes, techniques)",
+    "refs/r01/motion.json": "r01 measured motion per frame (moves, stills)",
+    "refs/r01/strips.json": "r01 motion strip / tracked curve for a signature move (data)",
+    "refs/r02/motion.json": "r02 measured motion per frame (moves, stills)",
+    "refs/r02/strips.json": "r02 motion strip / tracked curve for a signature move (data)",
+    "refs/r02/track2.json": "r02 motion strip / tracked curve for a signature move (data)",
+    "refs/r03/motion.json": "r03 measured motion per frame (moves, stills)",
+    "refs/r03/strips.json": "r03 motion strip / tracked curve for a signature move (data)",
+    "refs/r04/motion.json": "r04 measured motion per frame (moves, stills)",
+    "refs/r04/strips.json": "r04 motion strip / tracked curve for a signature move (data)",
+    "refs/r05/motion.json": "r05 measured motion per frame (moves, stills)",
+    "refs/r05/strips.json": "r05 motion strip / tracked curve for a signature move (data)",
+    "refs/r06/motion.json": "r06 measured motion per frame (moves, stills)",
+    "refs/r06/strips.json": "r06 motion strip / tracked curve for a signature move (data)",
+    "refs/r07/motion.json": "r07 measured motion per frame (moves, stills)",
+    "refs/r07/strips.json": "r07 motion strip / tracked curve for a signature move (data)",
+    "refs/r08/motion.json": "r08 measured motion per frame (moves, stills)",
+    "refs/r08/strips.json": "r08 motion strip / tracked curve for a signature move (data)",
+    "refs/r09/motion.json": "r09 measured motion per frame (moves, stills)",
+    "refs/r09/strips.json": "r09 motion strip / tracked curve for a signature move (data)",
+    "refs/r09/track1.json": "r09 motion strip / tracked curve for a signature move (data)",
+    "refs/r10/motion.json": "r10 measured motion per frame (moves, stills)",
+    "refs/r10/strips.json": "r10 motion strip / tracked curve for a signature move (data)",
+    "refs/r10/track2.json": "r10 motion strip / tracked curve for a signature move (data)",
+    "refs/r11/motion.json": "r11 measured motion per frame (moves, stills)",
+    "refs/r11/strips.json": "r11 motion strip / tracked curve for a signature move (data)",
+    "refs/r11/track2.json": "r11 motion strip / tracked curve for a signature move (data)",
+    "refs/r12/motion.json": "r12 measured motion per frame (moves, stills)",
+    "refs/r12/strips.json": "r12 motion strip / tracked curve for a signature move (data)",
+    "refs/r12/track2.json": "r12 motion strip / tracked curve for a signature move (data)",
+    "refs/r13/motion.json": "r13 measured motion per frame (moves, stills)",
+    "refs/r13/strips.json": "r13 motion strip / tracked curve for a signature move (data)",
+    "refs/r14/motion.json": "r14 measured motion per frame (moves, stills)",
+    "refs/r14/strips.json": "r14 motion strip / tracked curve for a signature move (data)",
+    "refs/r15/motion.json": "r15 measured motion per frame (moves, stills)",
+    "refs/r15/strips.json": "r15 motion strip / tracked curve for a signature move (data)",
+    "refs/r16/motion.json": "r16 measured motion per frame (moves, stills)",
+    "refs/r16/strips.json": "r16 motion strip / tracked curve for a signature move (data)",
+    "refs/r17/motion.json": "r17 measured motion per frame (moves, stills)",
+    "refs/r17/strips.json": "r17 motion strip / tracked curve for a signature move (data)",
+    "refs/r18/motion.json": "r18 measured motion per frame (moves, stills)",
+    "refs/r18/strips.json": "r18 motion strip / tracked curve for a signature move (data)",
+    "refs/r19/motion.json": "r19 measured motion per frame (moves, stills)",
+    "refs/r19/strips.json": "r19 motion strip / tracked curve for a signature move (data)",
+    "refs/r20/motion.json": "r20 measured motion per frame (moves, stills)",
+    "refs/r20/strips.json": "r20 motion strip / tracked curve for a signature move (data)",
+    "refs/r21/motion.json": "r21 measured motion per frame (moves, stills)",
+    "refs/r21/strips.json": "r21 motion strip / tracked curve for a signature move (data)",
+    "refs/r22/motion.json": "r22 measured motion per frame (moves, stills)",
+    "refs/r22/strips.json": "r22 motion strip / tracked curve for a signature move (data)",
+    "refs/r23/motion.json": "r23 measured motion per frame (moves, stills)",
+    "refs/r23/strips.json": "r23 motion strip / tracked curve for a signature move (data)",
+    "refs/r24/motion.json": "r24 measured motion per frame (moves, stills)",
+    "refs/r24/strips.json": "r24 motion strip / tracked curve for a signature move (data)",
+    "refs/r25/motion.json": "r25 measured motion per frame (moves, stills)",
+    "refs/r25/strips.json": "r25 motion strip / tracked curve for a signature move (data)",
+    "refs/r26/motion.json": "r26 measured motion per frame (moves, stills)",
+    "refs/r26/strips.json": "r26 motion strip / tracked curve for a signature move (data)",
+    "refs/r27/motion.json": "r27 measured motion per frame (moves, stills)",
+    "refs/r27/strips.json": "r27 motion strip / tracked curve for a signature move (data)",
+    "refs/r28/motion.json": "r28 measured motion per frame (moves, stills)",
+    "refs/r28/strips.json": "r28 motion strip / tracked curve for a signature move (data)",
+    "refs/r02/strips_a.jpg": "r02 motion strip / tracked curve for a signature move (image)",
+    "refs/r02/strips_b.jpg": "r02 motion strip / tracked curve for a signature move (image)",
+    "techniques/type-on.md": "technique: type-on",
+    "lib/techniques/INDEX.md": "exports of every technique module",
+    "techniques/iris-mask.md": "technique: iris-mask",
+    "lib/techniques/check.mjs": "self-check: modules load, easing tokens match style.json",
+    "lib/techniques/tokens.js": "easing tokens (mirror of easing), colour mix, font loader",
+    "refs/r01/strips_only.jpg": "r01 motion strip / tracked curve for a signature move (image)",
+    "refs/r02/strips_only.jpg": "r02 motion strip / tracked curve for a signature move (image)",
+    "refs/r03/strips_only.jpg": "r03 motion strip / tracked curve for a signature move (image)",
+    "refs/r04/strips_only.jpg": "r04 motion strip / tracked curve for a signature move (image)",
+    "refs/r05/strips_only.jpg": "r05 motion strip / tracked curve for a signature move (image)",
+    "refs/r06/strips_only.jpg": "r06 motion strip / tracked curve for a signature move (image)",
+    "refs/r07/strips_only.jpg": "r07 motion strip / tracked curve for a signature move (image)",
+    "refs/r09/strips_full.jpg": "r09 motion strip / tracked curve for a signature move (image)",
+    "refs/r09/strips_only.jpg": "r09 motion strip / tracked curve for a signature move (image)",
+    "refs/r10/strips_only.jpg": "r10 motion strip / tracked curve for a signature move (image)",
+    "refs/r12/strips_only.jpg": "r12 motion strip / tracked curve for a signature move (image)",
+    "refs/r13/strips_only.jpg": "r13 motion strip / tracked curve for a signature move (image)",
+    "refs/r14/strips_only.jpg": "r14 motion strip / tracked curve for a signature move (image)",
+    "refs/r15/strips_only.jpg": "r15 motion strip / tracked curve for a signature move (image)",
+    "refs/r16/strips_only.jpg": "r16 motion strip / tracked curve for a signature move (image)",
+    "refs/r17/strips_only.jpg": "r17 motion strip / tracked curve for a signature move (image)",
+    "refs/r18/strips_only.jpg": "r18 motion strip / tracked curve for a signature move (image)",
+    "refs/r19/strips_only.jpg": "r19 motion strip / tracked curve for a signature move (image)",
+    "refs/r20/strips_only.jpg": "r20 motion strip / tracked curve for a signature move (image)",
+    "refs/r21/strips_only.jpg": "r21 motion strip / tracked curve for a signature move (image)",
+    "refs/r22/strips_only.jpg": "r22 motion strip / tracked curve for a signature move (image)",
+    "refs/r23/strips_only.jpg": "r23 motion strip / tracked curve for a signature move (image)",
+    "refs/r24/strips_only.jpg": "r24 motion strip / tracked curve for a signature move (image)",
+    "refs/r25/strips_only.jpg": "r25 motion strip / tracked curve for a signature move (image)",
+    "refs/r26/strips_only.jpg": "r26 motion strip / tracked curve for a signature move (image)",
+    "refs/r27/strips_only.jpg": "r27 motion strip / tracked curve for a signature move (image)",
+    "refs/r28/strips_only.jpg": "r28 motion strip / tracked curve for a signature move (image)",
+    "lib/techniques/type-on.js": "code: type-on",
+    "techniques/camera-ride.md": "technique: camera-ride",
+    "techniques/pill-toggle.md": "technique: pill-toggle",
+    "fonts/Inter-Variable.woff2": "body font (OFL)",
+    "techniques/accent-flood.md": "technique: accent-flood",
+    "techniques/counter-data.md": "technique: counter-data",
+    "techniques/logo-resolve.md": "technique: logo-resolve",
+    "techniques/word-blur-in.md": "technique: word-blur-in",
+    "lib/techniques/iris-mask.js": "code: iris-mask",
+    "techniques/card-stack-fan.md": "technique: card-stack-fan",
+    "techniques/colour-develop.md": "technique: colour-develop",
+    "techniques/giant-word-pan.md": "technique: giant-word-pan",
+    "techniques/glitch-flicker.md": "technique: glitch-flicker",
+    "techniques/hero-word-rise.md": "technique: hero-word-rise",
+    "techniques/hud-data-storm.md": "technique family: hud-data-storm",
+    "techniques/object-journey.md": "technique: object-journey",
+    "techniques/orb-ring-bloom.md": "technique: orb-ring-bloom",
+    "lib/techniques/camera-ride.js": "code: camera-ride",
+    "lib/techniques/pill-toggle.js": "code: pill-toggle",
+    "techniques/checklist-agent.md": "technique: checklist-agent",
+    "lib/techniques/accent-flood.js": "code: accent-flood",
+    "lib/techniques/counter-data.js": "code: counter-data",
+    "lib/techniques/logo-resolve.js": "code: logo-resolve",
+    "lib/techniques/word-blur-in.js": "code: word-blur-in",
+    "fonts/InterTight-Variable.woff2": "display font (OFL)",
+    "techniques/accent-word-marks.md": "technique: accent-word-marks",
+    "techniques/agent-status-card.md": "technique family: agent-status-card",
+    "techniques/living-background.md": "technique: living-background",
+    "techniques/match-morph-chain.md": "technique: match-morph-chain",
+    "techniques/pixel-dot-resolve.md": "technique: pixel-dot-resolve",
+    "techniques/prompt-macro-type.md": "technique: prompt-macro-type",
+    "lib/techniques/giant-word-pan.js": "code: giant-word-pan",
+    "lib/techniques/hero-word-rise.js": "code: hero-word-rise",
+    "techniques/screen-pov-wrapper.md": "technique: screen-pov-wrapper",
+    "techniques/conveyor-frame-swap.md": "technique family: conveyor-frame-swap",
+    "techniques/light-streak-reveal.md": "technique family: light-streak-reveal",
+    "techniques/pull-back-to-device.md": "technique: pull-back-to-device",
+    "techniques/device-card-entrance.md": "technique: device-card-entrance",
+    "lib/techniques/living-background.js": "code: living-background",
+    "lib/techniques/match-morph-chain.js": "code: match-morph-chain",
+    "lib/techniques/pixel-dot-resolve.js": "code: pixel-dot-resolve",
+    "lib/techniques/prompt-macro-type.js": "code: prompt-macro-type",
+    "techniques/mixed-font-word-build.md": "technique family: mixed-font-word-build",
+    "lib/techniques/pull-back-to-device.js": "code: pull-back-to-device",
+    "techniques/presenter-cutout-kinetic.md": "technique family: presenter-cutout-kinetic"
+  },
+  "fonts": [
+    {
+      "use": "headlines, hero and giant words, wordmarks (variable 100-900, Latin subset)",
+      "file": "fonts/InterTight-Variable.woff2",
+      "role": "display",
+      "family": "Inter Tight",
+      "licence": "fonts/OFL.txt",
+      "weights": [
+        500,
+        600,
+        700
+      ],
+      "tracking": -0.02
+    },
+    {
+      "use": "body copy, UI labels, prompt text, numbers (variable wght 400-700 + opsz, Latin subset)",
+      "file": "fonts/Inter-Variable.woff2",
+      "role": "body",
+      "family": "Inter",
+      "licence": "fonts/OFL.txt",
+      "weights": [
+        400,
+        500,
+        600
+      ],
+      "tracking": 0
+    }
+  ],
+  "camera": {
+    "rules": [
+      "one continuous space per chapter: pan/push/pull between subjects instead of cutting (r03, r04, r08, r17)",
+      "hard cuts only between chapters, with a whoosh pre-lapped 130-190 ms (r13, r09)",
+      "slow push-in during reading holds: 1.00 -> 1.21 over 2.5 s (r10)",
+      "whips finish ~92% in 130 ms, then stop dead (r11)",
+      "pull back from a full-frame graphic to reveal it on a card or device (r05, r06, r09, r16)",
+      "motion blur on every fast move (render --blur 6 --shutter 0.5)",
+      "small roll allowed on big moves: 0.6-3.5 deg (r02, r04); a carousel up to 10.8 deg (r01)"
+    ],
+    "push_zoom": {
+      "refs": "r10 list push 1.21, r16 1.66, r04 1.78, r13 ~2x, r10 2.5x punch-in",
+      "range": [
+        1.2,
+        2.5
+      ]
+    },
+    "pullback_zoom": {
+      "refs": "r09 0.99->0.24, r05 0.98->0.30, r06 1.0->0.39, r16 0.96->0.57",
+      "range": [
+        0.24,
+        0.6
+      ]
+    }
+  },
+  "easing": {
+    "iris": {
+      "use": "circle mask open/close, 70% done by 35% of the time",
+      "from": "r16 iris-to-dot (map -> bullet)",
+      "bezier": [
+        0.27,
+        0.47,
+        0.06,
+        1.12
+      ],
+      "samples": [
+        0,
+        0.25,
+        0.58,
+        0.82,
+        0.92,
+        0.98,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "measured_ms": 620
+    },
+    "whip": {
+      "use": "whip pan: ~92% done by 130 ms, then dead stop",
+      "from": "r11 whip-to-send",
+      "bezier": [
+        0.45,
+        0.99,
+        0,
+        1.07
+      ],
+      "samples": [
+        0,
+        0.19,
+        0.56,
+        0.92,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "measured_ms": 433
+    },
+    "flood": {
+      "use": "accent colour flood: 67% in the first tenth",
+      "from": "r13 colour-flood",
+      "bezier": [
+        0.21,
+        1.43,
+        0,
+        0.78
+      ],
+      "samples": [
+        0,
+        0.67,
+        0.95,
+        0.95,
+        0.95,
+        0.95,
+        0.96,
+        0.96,
+        0.97,
+        0.98,
+        1
+      ],
+      "measured_ms": 400
+    },
+    "morph": {
+      "use": "shape-to-shape match morph (card -> dot)",
+      "from": "r09 card-to-dot",
+      "bezier": [
+        0.73,
+        0.6,
+        0.11,
+        1.03
+      ],
+      "samples": [
+        0,
+        0.07,
+        0.18,
+        0.35,
+        0.59,
+        0.89,
+        0.97,
+        0.96,
+        0.97,
+        1,
+        1
+      ],
+      "measured_ms": 633
+    },
+    "toggle": {
+      "use": "toggle thumb / small UI control, 4% overshoot",
+      "from": "r08 toggle-liquid-slide",
+      "bezier": [
+        0.64,
+        1.54,
+        0.2,
+        0.87
+      ],
+      "samples": [
+        0,
+        0.28,
+        0.47,
+        0.76,
+        0.98,
+        1.04,
+        1,
+        0.98,
+        0.98,
+        1,
+        1
+      ],
+      "measured_ms": 267
+    },
+    "blur_in": {
+      "use": "blur-to-sharp title rise",
+      "from": "r11 title-blur-rise",
+      "bezier": [
+        0.6,
+        0.01,
+        0.26,
+        0.85
+      ],
+      "samples": [
+        0,
+        0,
+        0.05,
+        0.15,
+        0.33,
+        0.57,
+        0.75,
+        0.87,
+        0.93,
+        0.97,
+        1
+      ],
+      "measured_ms": 400
+    },
+    "slam_in": {
+      "use": "pure ease-in squash into the logo / exits",
+      "from": "r12 cards-squash",
+      "bezier": [
+        0.95,
+        0.11,
+        0.61,
+        0.73
+      ],
+      "samples": [
+        0,
+        0.01,
+        0.03,
+        0.07,
+        0.11,
+        0.16,
+        0.26,
+        0.45,
+        0.68,
+        0.9,
+        1
+      ],
+      "measured_ms": 300
+    },
+    "camera_s": {
+      "use": "camera pans between held subjects (symmetric S, rests on exit)",
+      "from": "r04 carousel-pan",
+      "bezier": [
+        0.52,
+        0.15,
+        0.31,
+        0.93
+      ],
+      "samples": [
+        0,
+        0.04,
+        0.12,
+        0.25,
+        0.45,
+        0.66,
+        0.81,
+        0.9,
+        0.95,
+        0.98,
+        1
+      ],
+      "measured_ms": 900
+    },
+    "out_snap": {
+      "use": "camera settle right after a hard zoom cut",
+      "from": "r10 punch-in-settle",
+      "bezier": [
+        0.08,
+        0,
+        0.04,
+        0.91
+      ],
+      "samples": [
+        0,
+        0.29,
+        0.52,
+        0.66,
+        0.76,
+        0.84,
+        0.89,
+        0.94,
+        0.97,
+        0.99,
+        1
+      ],
+      "measured_ms": 500
+    },
+    "pop_soft": {
+      "use": "text/card pop with 7% overshoot",
+      "from": "r05 go-anywhere",
+      "bezier": [
+        0.24,
+        1.17,
+        0.07,
+        1.09
+      ],
+      "samples": [
+        0,
+        0.52,
+        0.89,
+        1,
+        1.05,
+        1.07,
+        1.05,
+        1.02,
+        1.01,
+        1,
+        1
+      ],
+      "measured_ms": 433
+    },
+    "out_front": {
+      "use": "very front-loaded shrink / pull-back: half the move in the first 10%",
+      "from": "r07 sorted-shrink",
+      "bezier": [
+        0.1,
+        0.6,
+        0.08,
+        0.91
+      ],
+      "samples": [
+        0,
+        0.51,
+        0.7,
+        0.8,
+        0.86,
+        0.9,
+        0.93,
+        0.95,
+        0.98,
+        0.99,
+        1
+      ],
+      "measured_ms": 1000
+    },
+    "pan_giant": {
+      "use": "pan across a giant word after a scale cut",
+      "from": "r13 anything-push",
+      "bezier": [
+        0.13,
+        0.12,
+        0.38,
+        1
+      ],
+      "samples": [
+        0,
+        0.16,
+        0.35,
+        0.52,
+        0.66,
+        0.78,
+        0.86,
+        0.93,
+        0.97,
+        0.99,
+        1
+      ],
+      "measured_ms": 700
+    },
+    "out_settle": {
+      "use": "default entrance and object growth: quick start, long calm settle",
+      "from": "r10 orb-rise",
+      "bezier": [
+        0.18,
+        0.18,
+        0.25,
+        0.88
+      ],
+      "samples": [
+        0,
+        0.16,
+        0.37,
+        0.54,
+        0.67,
+        0.77,
+        0.85,
+        0.91,
+        0.95,
+        0.98,
+        1
+      ],
+      "measured_ms": 667
+    },
+    "pan_linear": {
+      "use": "long near-linear giant-word drift with eased ends",
+      "from": "r15 automate-pan",
+      "bezier": [
+        0.29,
+        0.7,
+        0.32,
+        0.04
+      ],
+      "samples": [
+        0,
+        0.21,
+        0.32,
+        0.38,
+        0.43,
+        0.47,
+        0.53,
+        0.62,
+        0.74,
+        0.9,
+        1
+      ],
+      "measured_ms": 2542
+    },
+    "spring_big": {
+      "use": "playful pill split/pop, 46% overshoot; one or two per video",
+      "from": "r16 pill-split (snacks -> Drinks)",
+      "bezier": [
+        0.3,
+        2.04,
+        0.54,
+        1.38
+      ],
+      "samples": [
+        0,
+        0.64,
+        0.98,
+        1.26,
+        1.46,
+        1.42,
+        1.34,
+        1.3,
+        1.18,
+        1.08,
+        1
+      ],
+      "measured_ms": 640
+    },
+    "logo_resolve": {
+      "use": "logo blur resolve, slight dip then 6% overshoot",
+      "from": "r08 logo-blur-resolve",
+      "bezier": [
+        0.22,
+        -0.05,
+        0.19,
+        1.06
+      ],
+      "samples": [
+        0,
+        0.07,
+        0.32,
+        0.54,
+        0.71,
+        0.87,
+        0.92,
+        0.95,
+        0.97,
+        0.99,
+        1
+      ],
+      "measured_ms": 367
+    }
+  },
+  "format": {
+    "fps": 30,
+    "sizes": {
+      "vertical": [
+        1080,
+        1920
+      ],
+      "landscape": [
+        1920,
+        1080
+      ]
+    },
+    "default": "landscape",
+    "fps_note": "30 fps in 10 of 17 refs; 24/25 in 4, 50/60 in 3; choice: 30",
+    "duration_s": {
+      "note": "all 5 refs over 40 s were flagged as dragging in their cases; choice: 12-25 s",
+      "target": [
+        12,
+        25
+      ],
+      "refs_p25": 12.27,
+      "refs_p75": 40.12,
+      "refs_median": 17.78
+    },
+    "aspect_counts": {
+      "16:9": 11,
+      "9:16": 6
+    }
+  },
+  "rhythm": {
+    "shot_ms": {
+      "max": 3500,
+      "p25": 780,
+      "p75": 2000,
+      "refs": "n=272 shots; ref max 10800 = dead hold; our max 3500 is a choice",
+      "median": 1200
+    },
+    "hard_cuts": "few: refs chain scenes by morph or camera; r06 and r08 have 0 cuts, r04 cuts only between chapters",
+    "hits_per_s": {
+      "refs": "median 1.1, p75 1.5, n=6 (the other 11 were masked by music); choice: slightly above median because with no music the effects carry all the energy",
+      "target": 1.4,
+      "tolerance": [
+        1,
+        2
+      ]
+    },
+    "shots_per_s": {
+      "refs": "median 0.77, p25 0.49, p75 0.90",
+      "target": 0.75,
+      "tolerance": [
+        0.5,
+        0.95
+      ]
+    },
+    "still_ratio": {
+      "refs": "median 0.38, p25 0.27, p75 0.55 (n=16); r13 at 0.125 flagged tiring; r06/r10 at 0.56-0.6 contain dead holds",
+      "target": 0.35,
+      "tolerance": [
+        0.25,
+        0.5
+      ]
+    },
+    "move_median_ms": {
+      "refs": "median 250, p25 200, p75 396 (n=17)",
+      "target": 250,
+      "tolerance": [
+        200,
+        400
+      ]
+    }
+  },
+  "palette": {
+    "two-world": {
+      "dark": "#080f0c",
+      "refs": [
+        "r11",
+        "r12",
+        "r13"
+      ],
+      "rule": "copy lives in the light world, product in the dark world (or dark question -> light answer); switch worlds with an accent flood or a whip-to-white",
+      "light": "#efeff0",
+      "text_on_dark": "#f4f0f5",
+      "text_on_light": "#151719",
+      "accent_options": {
+        "blue": "#4a7be0",
+        "lime": "#a6e50f",
+        "mint": "#42c5b3"
+      }
+    },
+    "bright-flat": {
+      "bg": "#f5f7fb",
+      "refs": [
+        "r01",
+        "r05",
+        "r10",
+        "r14",
+        "r15",
+        "r16"
+      ],
+      "rule": "white/cream stage, black type, ONE saturated brand colour; full-frame accent fields only as resets",
+      "text": "#151719",
+      "bg_warm": "#f1efed",
+      "bg_cream": "#fbf8f2",
+      "bg_paper": "#fbfbf9",
+      "tint_step": "accent at 40-60% over bg for 40-250 ms before a full accent field (r16)",
+      "text_muted": "#5e6463",
+      "accent_options": {
+        "sky": "#4594ca",
+        "blue": "#0b57fa",
+        "orange": "#ea3f05",
+        "blurple": "#4111e3",
+        "acid_lime": "#c5f623",
+        "red_orange": "#eb4124"
+      }
+    },
+    "dark-keynote": {
+      "bg": "#0c122a",
+      "line": "#392e43",
+      "refs": [
+        "r04",
+        "r06",
+        "r07",
+        "r08",
+        "r12",
+        "r17"
+      ],
+      "rule": "one accent per video, used only for activity / the payoff word; alert colour at most once (r04 lock, r08 end-call)",
+      "text": "#f4f0f5",
+      "bg_alt": "#060307",
+      "surface": "#262423",
+      "alert_once": "#e24a29",
+      "text_muted": "#5e5a5f",
+      "accent_options": {
+        "blue": "#015bf2",
+        "cyan": "#4fcde3",
+        "lime": "#cbe86c",
+        "green": "#1fb44d",
+        "violet": "#802cec"
+      }
+    },
+    "gradient-blob": {
+      "refs": [
+        "r02",
+        "r03",
+        "r09",
+        "r13",
+        "r14"
+      ],
+      "rule": "soft blurred blobs drift behind small type; the blob set IS the brand texture, reuse it for fills and glows",
+      "text": "#151215",
+      "bg_dark": "#0c0107",
+      "bg_light": "#e5e2e6",
+      "blob_sets": {
+        "hot_pink": [
+          "#e6276c",
+          "#eb5b91",
+          "#361022"
+        ],
+        "iridescent": [
+          "#e15e48",
+          "#d951ae",
+          "#8f91e6"
+        ],
+        "lime_paint": [
+          "#c5f623",
+          "#d9f589",
+          "#fbfbf9"
+        ],
+        "lavender_coral": [
+          "#a387e7",
+          "#e9968a",
+          "#f9b492"
+        ]
+      }
+    }
+  },
+  "version": "2.2.0",
+  "sub_looks": [
+    "dark-keynote",
+    "bright-flat",
+    "gradient-blob",
+    "two-world"
+  ],
+  "timing_ms": {
+    "base": 400,
+    "fast": 250,
+    "slow": 620,
+    "micro": 100,
+    "camera": 720,
+    "source": "fast = move median 250 (17 refs); base = move p75 396; slow = signature-move active median 620 (n=101); hold_* = shot length p25/median/p75 780/1200/2000 (n=272); stagger_word 100 (r06, r16); letter 50-100 (r16 50, r06 82, r09 100); type 60 ms/char (r16; r03 67, r17 70); fast 18 (r08)",
+    "hold_max": 2000,
+    "hold_min": 780,
+    "hold_base": 1200,
+    "type_char": 60,
+    "whip_done": 130,
+    "camera_long": 1000,
+    "stagger_word": 100,
+    "stagger_letter": 60,
+    "type_char_fast": 18
+  },
+  "techniques": [
+    "match-morph-chain",
+    "word-blur-in",
+    "type-on",
+    "prompt-macro-type",
+    "giant-word-pan",
+    "hero-word-rise",
+    "accent-flood",
+    "iris-mask",
+    "pixel-dot-resolve",
+    "pull-back-to-device",
+    "camera-ride",
+    "pill-toggle",
+    "device-card-entrance",
+    "card-stack-fan",
+    "logo-resolve",
+    "orb-ring-bloom",
+    "counter-data",
+    "checklist-agent",
+    "accent-word-marks",
+    "living-background",
+    "glitch-flicker",
+    "object-journey",
+    "colour-develop",
+    "screen-pov-wrapper"
+  ],
+  "type_scale": {
+    "note": "refs measured body copy at 2.5-4% of frame height and 6 cases flag it as too small for phones; our minimums are a deliberate choice above that. Hero word widths measured: r09 65%, r06 ~80-85%; giant pan words 60-70% of height (r15).",
+    "unit": "fraction of frame height",
+    "vertical": {
+      "body": 0.038,
+      "caption": 0.032,
+      "display": 0.11,
+      "headline": 0.055,
+      "hero_word_width_frac": [
+        0.6,
+        0.85
+      ]
+    },
+    "landscape": {
+      "body": 0.055,
+      "caption": 0.045,
+      "display": 0.16,
+      "headline": 0.08,
+      "hero_word_width_frac": [
+        0.45,
+        0.65
+      ],
+      "giant_word_height_frac": [
+        0.6,
+        0.7
+      ]
+    }
+  },
+  "description": "Launch reels for software and AI products: one accent colour, neutral grotesk type, UI pieces that morph into each other, a camera that rides one continuous space, and sound effects only (no music). Built from 28 analysed reference reels.",
+  "transitions": {
+    "iris": {
+      "ms": 620,
+      "how": "circle mask open/close, 70% by 220 ms (r16 iris-to-dot); 733 ms check-iris (r07)"
+    },
+    "whip": {
+      "ms": 433,
+      "how": "92% done by 130 ms, motion blur (r11)"
+    },
+    "hard-cut": {
+      "ms": 0,
+      "how": "chapter changes only; whoosh peak 130 ms before the cut"
+    },
+    "pull-back": {
+      "ms": [
+        280,
+        1000
+      ],
+      "how": "zoom out until the scene is a card/screen inside the next scene (r05, r09, r16)"
+    },
+    "pixel-wipe": {
+      "ms": 567,
+      "how": "stair-step square blocks ~2.5% of frame (r10)"
+    },
+    "match-morph": {
+      "ms": [
+        250,
+        480
+      ],
+      "how": "previous element morphs into the next scene's hero element; blur peak at ~1/3 (r08)"
+    },
+    "accent-flood": {
+      "ms": 400,
+      "how": "accent fills the frame 67% in 40 ms, settles by 400 ms (r13); on bright looks pass a 40-60% tint step for 40-250 ms (r16)"
+    },
+    "zoom-through": {
+      "ms": 340,
+      "how": "glyph/shape grows past the frame while the bg changes colour (r16 x-glyph)"
+    },
+    "collapse-to-dot": {
+      "ms": 433,
+      "how": "UI collapses to an accent dot; hold 400, dot grid 600, resolve 433 (r10)"
+    }
+  },
+  "techniques_planned_code": [
+    "match-morph-chain",
+    "word-blur-in",
+    "type-on",
+    "prompt-macro-type",
+    "giant-word-pan",
+    "hero-word-rise",
+    "accent-flood",
+    "iris-mask",
+    "pixel-dot-resolve",
+    "pull-back-to-device",
+    "camera-ride",
+    "pill-toggle",
+    "logo-resolve",
+    "counter-data",
+    "living-background"
+  ]
+}

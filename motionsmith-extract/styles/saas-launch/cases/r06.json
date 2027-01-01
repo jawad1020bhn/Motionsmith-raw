@@ -1,0 +1,777 @@
+{
+ "reel": "r06",
+ "format": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 59.98,
+  "duration_s": 17.74,
+  "audio": true,
+  "hard_cuts": 0
+ },
+ "type": "filmed-screen",
+ "sub_look": "apple-keynote-dark: navy canvas, blue planet-rim arcs + aurora wave, white SF-style type, one coral wallpaper demo world, teal logo payoff; filmed laptop in a cyan-lit room under a static TikTok caption",
+ "palette": [
+  "#0c122a",
+  "#0e1b4c",
+  "#015bf2",
+  "#008dd6",
+  "#36314a",
+  "#f7b2af",
+  "#f65035",
+  "#00bbdc",
+  "#fefafd",
+  "#11a6cd"
+ ],
+ "fonts": [
+  {
+   "role": "on-screen display (What, Meet, headline, Video Production)",
+   "look": "SF Pro Display-like neo-grotesk, medium/semibold, title case, default tracking",
+   "lookalike_ofl": "Inter"
+  },
+  {
+   "role": "overlay caption",
+   "look": "TikTok default caption: condensed semibold sans, black on white rounded box",
+   "lookalike_ofl": "Roboto Condensed SemiBold (approximate, not verified)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "A-setup",
+   "t0": 0.0,
+   "t1": 2.0
+  },
+  {
+   "beat": "B-title-word",
+   "t0": 2.0,
+   "t1": 2.95
+  },
+  {
+   "beat": "C-prompt",
+   "t0": 2.95,
+   "t1": 4.4
+  },
+  {
+   "beat": "D-magic-transition",
+   "t0": 4.4,
+   "t1": 5.9
+  },
+  {
+   "beat": "E-product-hub-demo",
+   "t0": 5.9,
+   "t1": 12.2
+  },
+  {
+   "beat": "F-promise-headline",
+   "t0": 12.2,
+   "t1": 14.1
+  },
+  {
+   "beat": "G-name-reveal",
+   "t0": 14.1,
+   "t1": 15.7
+  },
+  {
+   "beat": "H-logo",
+   "t0": 15.7,
+   "t1": 17.74
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 1.97,
+   "beat": "A-setup",
+   "screen": "close on keyboard/dock pulling back to full laptop; static caption 'What if your product could sell in 30 seconds'",
+   "technique": "handheld-reveal",
+   "text_anim": "caption static",
+   "camera": "handheld pull-back zoom 1.0->0.39 + tilt up, overshoot",
+   "transition_in": "open",
+   "transition_out": "hand presses trackpad",
+   "colour": "dark keys, cyan wall #11a6cd",
+   "dur_ms": 1967,
+   "easing": "cubic-bezier(0.43,0.8,0.16,1.16)",
+   "sfx": [
+    {
+     "t": 1.65,
+     "type": "trackpad-click-diegetic",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 2.0,
+   "t1": 2.95,
+   "beat": "B-title-word",
+   "screen": "'What' between top/bottom blue rim arcs on navy",
+   "technique": "letter-type-glow",
+   "text_anim": "4 letters pop on at ~82 ms stagger, cyan glow cools to white ~500 ms",
+   "camera": "static (handheld drift ~2 px/s)",
+   "transition_in": "playback start",
+   "transition_out": "crossfade+blur ~150 ms",
+   "colour": "#0c122a bg, arcs #015bf2, text cyan->#fefafd",
+   "dur_ms": 950,
+   "easing": "stepped letters; glow ease-in settle",
+   "sfx": [
+    {
+     "t": 2.35,
+     "type": "tonal-shimmer",
+     "lead_ms": -70
+    }
+   ]
+  },
+  {
+   "t0": 2.95,
+   "t1": 3.95,
+   "beat": "C-prompt",
+   "screen": "dark glass AI prompt box with Attach/Tools pills, blue aurora wave rising",
+   "technique": "ui-prompt-type",
+   "text_anim": "caret typing ~10 chars/s",
+   "camera": "static",
+   "transition_in": "crossfade+blur ~150 ms",
+   "transition_out": "box scale-down",
+   "colour": "#36314a box on #0e122a, wave #008dd6",
+   "dur_ms": 1000,
+   "easing": "linear typing",
+   "sfx": [
+    {
+     "t": 3.04,
+     "type": "typing",
+     "lead_ms": 0
+    },
+    {
+     "t": 3.3,
+     "type": "typing",
+     "lead_ms": 0
+    },
+    {
+     "t": 3.52,
+     "type": "typing",
+     "lead_ms": 0
+    },
+    {
+     "t": 3.67,
+     "type": "typing",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 3.95,
+   "t1": 4.4,
+   "beat": "C-prompt",
+   "screen": "box shrinks to one-line pill, pixel-glitch thumb, cursor clicks send",
+   "technique": "cursor-click",
+   "text_anim": "scales with box",
+   "camera": "static",
+   "transition_in": "scale-down ~150 ms",
+   "transition_out": "sparkle spawn",
+   "colour": "same + cyan glitch tile",
+   "dur_ms": 450,
+   "easing": "ease-out",
+   "sfx": [
+    {
+     "t": 4.08,
+     "type": "click",
+     "lead_ms": 0
+    },
+    {
+     "t": 4.2,
+     "type": "click",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 4.4,
+   "t1": 5.95,
+   "beat": "D-magic-transition",
+   "screen": "sparkle dots multiply into full-screen LED dot grid, resolve to coral mountain wallpaper",
+   "technique": "led-dot-dissolve",
+   "text_anim": "none",
+   "camera": "static",
+   "transition_in": "sparkle spawn",
+   "transition_out": "mosaic -> sharp",
+   "colour": "blue dots #0341fa/#086ce9 -> coral",
+   "dur_ms": 1567,
+   "easing": "back-loaded: 90% of resolve in last 20%",
+   "sfx": [
+    {
+     "t": 4.57,
+     "type": "granular-sparkle",
+     "lead_ms": 0
+    },
+    {
+     "t": 4.97,
+     "type": "granular-sparkle",
+     "lead_ms": 0
+    },
+    {
+     "t": 5.31,
+     "type": "granular-sparkle",
+     "lead_ms": 0
+    },
+    {
+     "t": 5.49,
+     "type": "granular-sparkle",
+     "lead_ms": 0
+    },
+    {
+     "t": 6.04,
+     "type": "soft-tick",
+     "lead_ms": -200
+    }
+   ]
+  },
+  {
+   "t0": 5.95,
+   "t1": 6.5,
+   "beat": "E-product-hub-demo",
+   "screen": "glass pill of 5 app icons (Gmail, Instagram, WhatsApp, Upwork, Fiverr) on wallpaper, cursor",
+   "technique": "icon-hub-pill",
+   "text_anim": "none",
+   "camera": "static",
+   "transition_in": "dissolve resolve",
+   "transition_out": "click",
+   "colour": "#f7b2af / #f65035 wallpaper, full-colour icons",
+   "dur_ms": 550,
+   "easing": "hold",
+   "sfx": []
+  },
+  {
+   "t0": 6.45,
+   "t1": 7.65,
+   "beat": "E-product-hub-demo",
+   "screen": "click Gmail -> email window blooms in from lower right, blurred and tilted, settles",
+   "technique": "app-window-bloom",
+   "text_anim": "body text as texture",
+   "camera": "inner zoom-through",
+   "transition_in": "click + zoom-blur ~250 ms",
+   "transition_out": "blur dissolve to hub ~120 ms",
+   "colour": "white window on navy, blue corner blob",
+   "dur_ms": 1200,
+   "easing": "overshoot settle (~640 ms active)",
+   "sfx": [
+    {
+     "t": 6.73,
+     "type": "mid-hit-music",
+     "lead_ms": 0
+    },
+    {
+     "t": 7.15,
+     "type": "whoosh-tail",
+     "lead_ms": -100
+    }
+   ]
+  },
+  {
+   "t0": 7.69,
+   "t1": 8.55,
+   "beat": "E-product-hub-demo",
+   "screen": "back at hub, cursor glides across icons, hovered icon magnifies",
+   "technique": "icon-hover-magnify",
+   "text_anim": "none",
+   "camera": "static",
+   "transition_in": "blur dissolve",
+   "transition_out": "click",
+   "colour": "coral",
+   "dur_ms": 860,
+   "easing": "ease-out 267 ms burst",
+   "sfx": [
+    {
+     "t": 8.0,
+     "type": "tick",
+     "lead_ms": 0
+    },
+    {
+     "t": 8.15,
+     "type": "tick",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 8.55,
+   "t1": 9.6,
+   "beat": "E-product-hub-demo",
+   "screen": "click -> icons blur up, dark Fiverr-style chat with blue bubble, reply card pops ~9.2",
+   "technique": "app-window-bloom",
+   "text_anim": "bubble pop-in",
+   "camera": "inner zoom",
+   "transition_in": "183 ms ease-in blur",
+   "transition_out": "blur snap",
+   "colour": "navy window, blue bubble",
+   "dur_ms": 1050,
+   "easing": "ease-in then hold",
+   "sfx": [
+    {
+     "t": 8.66,
+     "type": "click",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 9.62,
+   "t1": 10.75,
+   "beat": "E-product-hub-demo",
+   "screen": "hub again, cursor to Upwork, click ~10.5",
+   "technique": "hub-return",
+   "text_anim": "none",
+   "camera": "static",
+   "transition_in": "fast blur 133 ms",
+   "transition_out": "pill drops",
+   "colour": "coral",
+   "dur_ms": 1130,
+   "easing": "ease-out",
+   "sfx": [
+    {
+     "t": 9.67,
+     "type": "short-whoosh",
+     "lead_ms": -50
+    },
+    {
+     "t": 10.49,
+     "type": "click",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 10.78,
+   "t1": 12.19,
+   "beat": "E-product-hub-demo",
+   "screen": "pill drops/shrinks, dark code window swings up in 3D from behind, two more windows fan out behind",
+   "technique": "window-fan-3d",
+   "text_anim": "none",
+   "camera": "inner 3D tilt-up",
+   "transition_in": "367 ms ease-out",
+   "transition_out": "zoom-out",
+   "colour": "dark window with lime highlights over pink sky",
+   "dur_ms": 1410,
+   "easing": "ease-out (667 ms active, y 55->36%)",
+   "sfx": [
+    {
+     "t": 10.74,
+     "type": "whoosh",
+     "lead_ms": 45
+    },
+    {
+     "t": 11.36,
+     "type": "tick",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 12.19,
+   "t1": 14.1,
+   "beat": "F-promise-headline",
+   "screen": "demo shrinks into laptop mockup on glowing planet rim; headline above",
+   "technique": "zoom-out-to-device",
+   "text_anim": "word blur-in, blue tint -> white ~100 ms each; words at 12.35, 12.47, 12.55, 13.15, 13.40, 13.65; small (~30% video width)",
+   "camera": "inner pull-back ~150 ms with motion blur",
+   "transition_in": "zoom-out",
+   "transition_out": "whip",
+   "colour": "navy, arc #0155f2, white text",
+   "dur_ms": 1910,
+   "easing": "ease-out 267 ms",
+   "sfx": [
+    {
+     "t": 12.03,
+     "type": "riser",
+     "lead_ms": 160
+    },
+    {
+     "t": 12.55,
+     "type": "texter",
+     "lead_ms": 0
+    },
+    {
+     "t": 12.79,
+     "type": "texter",
+     "lead_ms": 0
+    },
+    {
+     "t": 13.03,
+     "type": "texter",
+     "lead_ms": 120
+    },
+    {
+     "t": 13.25,
+     "type": "texter",
+     "lead_ms": 150
+    },
+    {
+     "t": 13.6,
+     "type": "texter",
+     "lead_ms": 50
+    }
+   ]
+  },
+  {
+   "t0": 14.12,
+   "t1": 14.9,
+   "beat": "G-name-reveal",
+   "screen": "giant 'Meet' (~80% video width) whips in with horizontal motion blur over blue gradient sweep, slow drift",
+   "technique": "word-whip-in",
+   "text_anim": "whole word, ~50 ms arrival, motion blur",
+   "camera": "inner whip then drift",
+   "transition_in": "whip 1-3 frames",
+   "transition_out": "blur dissolve ~170 ms",
+   "colour": "white on #0138f7 -> #0f1732",
+   "dur_ms": 780,
+   "easing": "cubic-bezier(0.07,1.56,0,0.85)",
+   "sfx": [
+    {
+     "t": 14.16,
+     "type": "bright-tick",
+     "lead_ms": -40
+    },
+    {
+     "t": 14.37,
+     "type": "low-whoosh",
+     "lead_ms": -250
+    }
+   ]
+  },
+  {
+   "t0": 14.87,
+   "t1": 15.7,
+   "beat": "G-name-reveal",
+   "screen": "'Video' then 'Production' blur in small at center, aurora wave brightens",
+   "technique": "blur-dissolve",
+   "text_anim": "word blur-in ~120 ms each",
+   "camera": "static",
+   "transition_in": "cross-blur ~170 ms",
+   "transition_out": "bloom",
+   "colour": "white, wave #008dd1 -> teal",
+   "dur_ms": 830,
+   "easing": "ease-out",
+   "sfx": [
+    {
+     "t": 15.02,
+     "type": "whoosh",
+     "lead_ms": 0
+    },
+    {
+     "t": 15.18,
+     "type": "tick",
+     "lead_ms": 0
+    },
+    {
+     "t": 15.28,
+     "type": "tick",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 15.7,
+   "t1": 16.4,
+   "beat": "H-logo",
+   "screen": "text over-exposes to white glow, collapses into teal X mark that spins ~90 deg into +/play glyph",
+   "technique": "text-bloom-to-logo",
+   "text_anim": "bloom then collapse",
+   "camera": "static",
+   "transition_in": "bloom",
+   "transition_out": "hold",
+   "colour": "#00bbdc teal on navy",
+   "dur_ms": 817,
+   "easing": "cubic-bezier(0.29,-0.22,0.13,1.07)",
+   "sfx": [
+    {
+     "t": 15.73,
+     "type": "riser-shimmer",
+     "lead_ms": 50
+    },
+    {
+     "t": 16.16,
+     "type": "sparkle-ping",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 16.4,
+   "t1": 17.74,
+   "beat": "H-logo",
+   "screen": "logo hold over blue aurora wave",
+   "technique": "hold",
+   "text_anim": "none",
+   "camera": "handheld drift",
+   "transition_in": "settle",
+   "transition_out": "end",
+   "colour": "#11152d, #008dd1",
+   "dur_ms": 1340,
+   "easing": "none",
+   "sfx": []
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "handheld-pullback-reveal",
+   "t0": 0.0,
+   "t1": 1.95,
+   "active_ms": 1967,
+   "curve": [
+    0.0,
+    0.19,
+    0.47,
+    0.75,
+    0.93,
+    1.03,
+    1.05,
+    1.03,
+    1.02,
+    1.01,
+    1.0
+   ],
+   "bezier": [
+    0.43,
+    0.8,
+    0.16,
+    1.16
+   ],
+   "from_to": "zoom 1.0->0.39, pan_x 0->82.7%, pan_y 0->68%, rot <1 deg",
+   "notes": "camera mode, fit_rmse 0.012 accepted; ~5% overshoot at 60% time"
+  },
+  {
+   "name": "letter-type-glow",
+   "t0": 2.0,
+   "t1": 2.9,
+   "active_ms": 327,
+   "curve": null,
+   "bezier": null,
+   "from_to": "0->4 letters at ~82 ms stagger; glow cyan->white by ~+650 ms",
+   "notes": "wipe fit rmse 0.036, glow fit 0.043: rejected, described from strips; raw reveal samples [0,0.11,0.55,0.76,0.88,0.91,0.93,0.97,0.95,0.96,1.0]; letters pop with no slide/scale/blur"
+  },
+  {
+   "name": "led-dot-dissolve",
+   "t0": 4.4,
+   "t1": 5.95,
+   "active_ms": 1567,
+   "curve": null,
+   "bezier": null,
+   "from_to": "prompt scene -> sparkle dots -> full LED grid (~55 cols, estimate) -> mosaic -> sharp wallpaper",
+   "notes": "settle fit rmse 0.047 rejected; raw closeness [0,0.01,0.02,0.04,0.09,0.23,0.26,0.28,0.39,0.88,1.0]; strips: dots +0-280, half +420, full grid +560-990, mosaic +1270, sharp +1410 ms"
+  },
+  {
+   "name": "app-window-bloom",
+   "t0": 6.45,
+   "t1": 7.15,
+   "active_ms": 640,
+   "curve": null,
+   "bezier": null,
+   "from_to": "size 31->68% of screen, from lower right, blurred + tilted -> sharp",
+   "notes": "enter fit rmse 0.085 rejected; raw samples [0,0.44,0.58,0.71,1.13,1.12,1.11,1.08,1.05,1.01,1.0] (overshoot); variant window-fan-3d 10.75-11.40, 667 ms, y 55->36%, rmse 0.066"
+  },
+  {
+   "name": "word-whip-in",
+   "t0": 14.08,
+   "t1": 14.6,
+   "active_ms": 50,
+   "curve": [
+    0.0,
+    1.02,
+    1.01,
+    1.0,
+    0.99,
+    0.99,
+    0.99,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.07,
+    1.56,
+    0.0,
+    0.85
+   ],
+   "from_to": "width 57->85% (blur-smeared), angle -4->0 deg",
+   "notes": "enter fit rmse 0.022 accepted; reads as a blurred cut, then ~700 ms slow drift"
+  },
+  {
+   "name": "text-bloom-logo-spin",
+   "t0": 15.8,
+   "t1": 16.6,
+   "active_ms": 817,
+   "curve": [
+    0.0,
+    -0.01,
+    0.21,
+    0.49,
+    0.67,
+    0.85,
+    0.93,
+    0.96,
+    0.97,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.29,
+    -0.22,
+    0.13,
+    1.07
+   ],
+   "from_to": "white-bloomed text -> teal X mark rotating ~90 deg into + glyph, glow decays",
+   "notes": "settle fit rmse 0.016 accepted; mostly settled by +490 ms"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "handheld-reveal",
+   "name": "Filmed-screen handheld reveal",
+   "description": "Phone pulls back from the keyboard to frame the laptop under a static caption; a hand presses play",
+   "numbers": "1967 ms, zoom 1.0->0.39, overshoot ~5%, bezier (0.43,0.8,0.16,1.16)",
+   "sfx": "room tone + real trackpad click"
+  },
+  {
+   "id": "letter-type-glow",
+   "name": "Letter type-on with cooling glow",
+   "description": "Letters pop on one by one in saturated accent with glow, the word cools to white",
+   "numbers": "~82 ms stagger, glow decay ~500-650 ms, word ~37% of video width",
+   "sfx": "soft tonal shimmer peaking ~70 ms after the last letter"
+  },
+  {
+   "id": "ui-prompt-type",
+   "name": "AI prompt box typing + send",
+   "description": "Dark glass prompt box types the problem; box shrinks to a pill and cursor clicks send",
+   "numbers": "~10 chars/s, shrink ~150 ms",
+   "sfx": "per-key typing clicks, click on send"
+  },
+  {
+   "id": "led-dot-dissolve",
+   "name": "LED dot-matrix dissolve",
+   "description": "Sparkle dots spawn and multiply into a full-screen dot grid that takes on the next image, then resolves sharp",
+   "numbers": "1567 ms, back-loaded (90% resolve in last 20%), ~55 cols (estimate)",
+   "sfx": "granular sparkles every ~350 ms through the build"
+  },
+  {
+   "id": "icon-hub-pill",
+   "name": "App icon hub pill",
+   "description": "Glass pill of app icons as a home frame; cursor hovers (magnify) and clicks; snap back after each visit",
+   "numbers": "return blur 120-270 ms; 3 visits in 6.3 s",
+   "sfx": "hover ticks, click on frame"
+  },
+  {
+   "id": "app-window-bloom",
+   "name": "App window bloom from icon",
+   "description": "Clicked icon zoom-blurs, the app window blooms in blurred and tilted from a corner, settles with overshoot",
+   "numbers": "~640 ms, size 31->68%, overshoot ~13%",
+   "sfx": "whoosh tail as it settles"
+  },
+  {
+   "id": "window-fan-3d",
+   "name": "3D window fan-out",
+   "description": "Hub pill drops and shrinks, a window swings up from behind it tilted back, then more windows fan out behind",
+   "numbers": "667 ms, y 55->36%, windows staggered ~120 ms",
+   "sfx": "whoosh centered on the move (-45/+43 ms), tick on landing"
+  },
+  {
+   "id": "zoom-out-to-device",
+   "name": "Zoom-out to device mockup",
+   "description": "The whole demo shrinks into a laptop mockup standing on a glowing planet rim (screen-in-screen)",
+   "numbers": "~150-270 ms with motion blur",
+   "sfx": "short riser peaking ~160 ms before"
+  },
+  {
+   "id": "word-blur-in",
+   "name": "Word-by-word blur-in headline",
+   "description": "Small headline words blur in tinted blue and resolve white",
+   "numbers": "~100 ms per word, irregular spacing 80-600 ms",
+   "sfx": "texter tick per word, -120..0 ms"
+  },
+  {
+   "id": "word-whip-in",
+   "name": "Giant one-word whip-in",
+   "description": "Huge single word arrives in ~50 ms with horizontal motion blur over a gradient sweep, then drifts",
+   "numbers": "~80% video width, bezier (0.07,1.56,0,0.85)",
+   "sfx": "small bright tick + low whoosh"
+  },
+  {
+   "id": "text-bloom-to-logo",
+   "name": "Text bloom collapsing to spinning logo",
+   "description": "Name over-exposes to white glow and collapses into the logomark, which spins ~90 deg and settles",
+   "numbers": "817 ms, bezier (0.29,-0.22,0.13,1.07), then 1.3 s hold",
+   "sfx": "bright riser into bloom, sparkle ping on settle, then silence"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "cursor click",
+   "type": "click",
+   "gain_db": -8,
+   "lead_s": 0.016
+  },
+  {
+   "event": "icon hover magnify",
+   "type": "tick",
+   "gain_db": -14,
+   "lead_s": 0.035
+  },
+  {
+   "event": "prompt typing",
+   "type": "typing",
+   "gain_db": -12,
+   "lead_s": 0.012
+  },
+  {
+   "event": "letter type-on glow",
+   "type": "tonal-shimmer",
+   "gain_db": -10,
+   "lead_s": 0.03
+  },
+  {
+   "event": "headline word",
+   "type": "texter",
+   "gain_db": -10,
+   "lead_s": 0.005
+  },
+  {
+   "event": "LED dot dissolve",
+   "type": "granular-sparkle",
+   "gain_db": -12,
+   "lead_s": 0.029
+  },
+  {
+   "event": "window bloom / hub snap back",
+   "type": "whoosh",
+   "gain_db": -10,
+   "lead_s": 0.144
+  },
+  {
+   "event": "zoom-out to device / text bloom",
+   "type": "riser",
+   "gain_db": -12,
+   "lead_s": 0.788
+  },
+  {
+   "event": "giant word whip-in",
+   "type": "whoosh+low-hit",
+   "gain_db": -8,
+   "lead_s": 0.525
+  },
+  {
+   "event": "logo settle",
+   "type": "sparkle-ping",
+   "gain_db": -8,
+   "lead_s": 0.062
+  }
+ ],
+ "stats": {
+  "move_median_ms": 183,
+  "still_ratio": 0.595,
+  "shots": 16,
+  "hits_per_s": 1.5
+ },
+ "notes": {
+  "music_present": true,
+  "music_evidence": "sustained harmonic lines <2.4 kHz 2.0-16.5 s; mid hits ~1 kHz at 6.73, 7.93, 8.31, 12.46 s",
+  "audio_source": "2.0-16.55 s is the launch video's own track (16 kHz low-pass) laid over phone footage; 0-2 s and 16.6 s+ are phone room tone",
+  "lead_s_in_sfx_map": "for the first file listed; other files' peak times are in the case .md",
+  "cropped_measurement_roi": "screen region x0.03 y0.31 w0.92 h0.34 of the frame"
+ }
+}

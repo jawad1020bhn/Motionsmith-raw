@@ -1,0 +1,468 @@
+{
+ "reel": "r08",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16",
+  "fps": 30.0,
+  "duration_s": 33.32,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "studio talking head with neon props and graphic inserts (9:16)",
+ "sub_look": "dark studio: slatted wood wall, plant, mic with glowing 3D icons perched on it (key, brain, mic); purple/yellow neon accents",
+ "palette": [
+  {
+   "hex": "#090609",
+   "share": 0.473
+  },
+  {
+   "hex": "#1d191e",
+   "share": 0.208
+  },
+  {
+   "hex": "#2a2f48",
+   "share": 0.088
+  },
+  {
+   "hex": "#4f2a1d",
+   "share": 0.067
+  },
+  {
+   "hex": "#c8c7c7",
+   "share": 0.061
+  },
+  {
+   "hex": "#725742",
+   "share": 0.05
+  },
+  {
+   "hex": "#938684",
+   "share": 0.031
+  },
+  {
+   "hex": "#d8b075",
+   "share": 0.022
+  }
+ ],
+ "fonts": [
+  {
+   "role": "captions",
+   "look": "white grotesk bold, keyword in purple/yellow, centred chest height",
+   "lookalike": "Inter Bold (OFL)"
+  },
+  {
+   "role": "insert titles",
+   "look": "small grotesk on dark",
+   "lookalike": "Inter (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 6.25
+  },
+  {
+   "beat": "authority",
+   "t0": 6.25,
+   "t1": 10.5
+  },
+  {
+   "beat": "point 1",
+   "t0": 10.5,
+   "t1": 14.0
+  },
+  {
+   "beat": "example",
+   "t0": 14.0,
+   "t1": 19.0
+  },
+  {
+   "beat": "point 2",
+   "t0": 19.0,
+   "t1": 22.0
+  },
+  {
+   "beat": "example 2",
+   "t0": 22.0,
+   "t1": 29.0
+  },
+  {
+   "beat": "close",
+   "t0": 29.0,
+   "t1": 33.3
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 6.25,
+   "beat": "hook",
+   "screen": "talker at the mic, medium; 3D neon mic icon glows on the mic; captions word by word with coloured keyword",
+   "technique": "prop-icon-on-mic + captions",
+   "text_anim": "2-3 words per card, keyword colour",
+   "camera": "slow push-in",
+   "transition_in": "from first frame",
+   "transition_out": "cut",
+   "colour": "dark wood + purple",
+   "dur_ms": 6250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.093,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.138,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.347,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.66,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 6.25,
+   "t1": 10.5,
+   "beat": "authority",
+   "screen": "grey paper card with a b/w portrait cut-out in front of a red circle, a name in yellow serif + small subtitle",
+   "technique": "portrait-circle-card",
+   "text_anim": "name types on",
+   "camera": "slow push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "grey + deep red + yellow",
+   "dur_ms": 4250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 6.316,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.711,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.827,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.931,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 10.5,
+   "t1": 14.0,
+   "beat": "point 1",
+   "screen": "3D golden key glows on the mic; caption 'The secrets'",
+   "technique": "prop-icon-on-mic",
+   "text_anim": "keyword yellow",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark + yellow glow",
+   "dur_ms": 3500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 10.542,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.762,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.053,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.505,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 14.0,
+   "t1": 19.0,
+   "beat": "example",
+   "screen": "dark luxury product insert: thin orbit arc with a glowing dot, small title text",
+   "technique": "orbit-arc insert",
+   "text_anim": "title fades",
+   "camera": "slow rotate",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "near-black + copper",
+   "dur_ms": 5000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 14.675,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.464,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.697,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.533,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 19.0,
+   "t1": 22.0,
+   "beat": "point 2",
+   "screen": "3D glowing brain on the mic; \"The Execution\"",
+   "technique": "prop-icon-on-mic",
+   "text_anim": "keyword",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark + yellow",
+   "dur_ms": 3000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 19.017,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.261,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.54,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 20.062,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 22.0,
+   "t1": 29.0,
+   "beat": "example 2",
+   "screen": "editing-app icon on dark satin, light swoosh, \"Advanced Visuals\" type builds",
+   "technique": "3d-icon on fabric",
+   "text_anim": "two-line type fades",
+   "camera": "slow push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "navy satin + blue",
+   "dur_ms": 7000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 22.291,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.581,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.86,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 23.115,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 29.0,
+   "t1": 33.3,
+   "beat": "close",
+   "screen": "talker at mic, green neon mic icon",
+   "technique": "captions",
+   "text_anim": "word by word",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "dark + green",
+   "dur_ms": 4300,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 29.141,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 29.524,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 29.663,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.325,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "key icon glow on",
+   "t0": 10.5,
+   "t1": 11.3,
+   "mode": "settle",
+   "active_ms": 833,
+   "curve": [
+    0.0,
+    0.7,
+    0.84,
+    0.86,
+    0.87,
+    0.88,
+    0.9,
+    0.92,
+    0.94,
+    0.96,
+    1.0
+   ],
+   "bezier": [
+    0.19,
+    1.32,
+    0.0,
+    0.64
+   ],
+   "from_to": "closeness_to_end: [0.0, 0.99]",
+   "notes": "fit rmse 0.023"
+  },
+  {
+   "name": "icon slides in",
+   "t0": 22.0,
+   "t1": 23.5,
+   "mode": "enter",
+   "active_ms": 1533,
+   "curve": [
+    0.0,
+    1.04,
+    1.03,
+    1.03,
+    1.02,
+    1.02,
+    1.01,
+    1.01,
+    1.01,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.02,
+    1.56,
+    0.0,
+    0.91
+   ],
+   "from_to": "angle_deg: [17.5, 76.35]",
+   "notes": "fit rmse 0.026"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "prop-icon-on-mic",
+   "name": "Glowing prop on the mic",
+   "description": "A 3D icon that stands for the current point (key, brain, mic) sits on top of the microphone and glows; it swaps each chapter. Turns a static talking head into chapters without leaving the shot.",
+   "numbers": "icon ~12% of frame width, glow pulse ~1 s",
+   "sfx": "shimmer on swap"
+  },
+  {
+   "id": "portrait-circle-card",
+   "name": "Portrait on a red circle",
+   "description": "Authority beat: a b/w cut-out portrait stands in front of a deep red circle on grey paper, name in yellow above.",
+   "numbers": "circle ~60% width; name ~5% height",
+   "sfx": "paper slide"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 88,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 3,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 300,
+  "still_ratio": 0.584,
+  "shots": 7,
+  "hits_per_s": 2.73,
+  "cuts_per_s": 0.12,
+  "notes": "4 detected cuts; 27.4 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 88, 'click / tick / pop': 3}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "Props on the mic give chapters without cutting away.",
+  "Inserts in the same dark palette keep it premium.",
+  "Do not use real people portraits; make an anonymous authority card.",
+  "Captions sit over the mic: keep them clear of the props."
+ ],
+ "edit": {
+  "captions": {
+   "words_per_card": "2-3",
+   "highlight": "keyword purple or yellow",
+   "position": "centre, chest height over the mic",
+   "entrance": "pop"
+  },
+  "cuts_per_s": 0.25,
+  "punch_in_pct": "~8% on emphasis",
+  "broll_share": "~40%",
+  "framing": "medium, mic in front",
+  "sound_on_cuts": "soft whoosh"
+ }
+}

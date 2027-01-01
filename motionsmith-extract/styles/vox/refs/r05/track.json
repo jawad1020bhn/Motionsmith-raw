@@ -1,0 +1,371 @@
+[
+ {
+  "name": "twenty-blur",
+  "mode": "blur",
+  "t": [
+   0.05,
+   0.4
+  ],
+  "fps": 30.0,
+  "frames": 11,
+  "duration_ms": 367,
+  "channels": {
+   "blur_px": [
+    90.0,
+    16.31
+   ]
+  },
+  "dominant": "blur_px",
+  "curve": [
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   0.2,
+   0.56,
+   0.7,
+   0.67,
+   0.79,
+   1.0
+  ],
+  "bezier": [
+   0.99,
+   -0.0,
+   0.0,
+   0.01
+  ],
+  "fit_rmse": 0.051,
+  "shape": "ease-in (slow start, fast end)"
+ },
+ {
+  "name": "bag-drop",
+  "mode": "enter",
+  "t": [
+   0.55,
+   1.2
+  ],
+  "fps": 30.0,
+  "frames": 20,
+  "duration_ms": 667,
+  "channels": {
+   "x_pct": [
+    46.45,
+    49.37
+   ],
+   "y_pct": [
+    45.9,
+    48.78
+   ],
+   "size_pct": [
+    19.54,
+    93.76
+   ],
+   "height_pct": [
+    8.44,
+    96.48
+   ],
+   "width_pct": [
+    70.94,
+    96.46
+   ],
+   "angle_deg": [
+    3.41,
+    -89.06
+   ],
+   "area_pct": [
+    3.82,
+    87.91
+   ]
+  },
+  "dominant": "height_pct",
+  "curve": [
+   0.0,
+   0.12,
+   0.53,
+   0.63,
+   0.71,
+   0.94,
+   0.99,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "bezier": [
+   0.02,
+   -0.83,
+   0.0,
+   1.23
+  ],
+  "fit_rmse": 0.043,
+  "shape": "ease-out (fast start, long settle)"
+ },
+ {
+  "name": "colour-drain",
+  "mode": "settle",
+  "t": [
+   1.9,
+   2.7
+  ],
+  "fps": 30.0,
+  "frames": 25,
+  "duration_ms": 833,
+  "channels": {
+   "closeness_to_end": [
+    -0.0,
+    0.95
+   ]
+  },
+  "dominant": "closeness_to_end",
+  "curve": [
+   0.0,
+   0.06,
+   0.16,
+   0.16,
+   0.18,
+   0.21,
+   0.26,
+   0.34,
+   0.42,
+   0.72,
+   1.0
+  ],
+  "bezier": [
+   0.52,
+   0.43,
+   0.67,
+   -0.13
+  ],
+  "fit_rmse": 0.026,
+  "shape": "ease-in (slow start, fast end)"
+ },
+ {
+  "name": "no-pop",
+  "mode": "enter",
+  "t": [
+   2.3,
+   2.8
+  ],
+  "fps": 30.0,
+  "frames": 16,
+  "duration_ms": 533,
+  "channels": {
+   "x_pct": [
+    83.01,
+    49.24
+   ],
+   "y_pct": [
+    70.24,
+    50.97
+   ],
+   "size_pct": [
+    23.6,
+    79.05
+   ],
+   "height_pct": [
+    58.31,
+    95.31
+   ],
+   "width_pct": [
+    40.4,
+    77.47
+   ],
+   "angle_deg": [
+    -3.0,
+    -3.52
+   ],
+   "area_pct": [
+    5.57,
+    62.49
+   ]
+  },
+  "dominant": "area_pct",
+  "curve": [
+   0.0,
+   0.31,
+   0.59,
+   0.31,
+   0.2,
+   0.67,
+   0.91,
+   0.96,
+   0.99,
+   1.0,
+   1.0
+  ],
+  "bezier": [
+   1.0,
+   0.95,
+   0.15,
+   0.88
+  ],
+  "fit_rmse": 0.171,
+  "shape": "near-linear"
+ },
+ {
+  "name": "year-roll",
+  "mode": "wipe",
+  "t": [
+   4.7,
+   5.4
+  ],
+  "fps": 30.0,
+  "frames": 22,
+  "duration_ms": 733,
+  "channels": {
+   "reveal_area": [
+    0.0,
+    0.16
+   ]
+  },
+  "dominant": "reveal_area",
+  "curve": [
+   0.0,
+   0.44,
+   0.68,
+   0.75,
+   0.83,
+   0.91,
+   1.02,
+   1.02,
+   1.02,
+   1.02,
+   1.0
+  ],
+  "bezier": [
+   0.11,
+   0.18,
+   0.0,
+   1.07
+  ],
+  "fit_rmse": 0.036,
+  "shape": "ease-out (fast start, long settle)"
+ },
+ {
+  "name": "jensen-rise",
+  "mode": "enter",
+  "t": [
+   5.6,
+   6.5
+  ],
+  "fps": 30.0,
+  "frames": 28,
+  "duration_ms": 933,
+  "channels": {
+   "x_pct": [
+    45.41,
+    47.02
+   ],
+   "y_pct": [
+    25.82,
+    46.97
+   ],
+   "size_pct": [
+    1.64,
+    45.32
+   ],
+   "height_pct": [
+    1.5,
+    77.02
+   ],
+   "width_pct": [
+    15.59,
+    88.23
+   ],
+   "angle_deg": [
+    -4.83,
+    0.14
+   ],
+   "area_pct": [
+    0.03,
+    20.54
+   ]
+  },
+  "dominant": "height_pct",
+  "curve": [
+   0.0,
+   0.63,
+   1.02,
+   1.05,
+   1.04,
+   0.95,
+   0.88,
+   0.85,
+   1.03,
+   1.03,
+   1.0
+  ],
+  "bezier": [
+   0.29,
+   1.92,
+   0.17,
+   0.6
+  ],
+  "fit_rmse": 0.052,
+  "shape": "overshoot (goes past, settles back)"
+ },
+ {
+  "name": "subscribe-grow",
+  "mode": "enter",
+  "t": [
+   7.2,
+   7.7
+  ],
+  "fps": 30.0,
+  "frames": 16,
+  "duration_ms": 533,
+  "channels": {
+   "x_pct": [
+    54.6,
+    54.13
+   ],
+   "y_pct": [
+    54.86,
+    81.41
+   ],
+   "size_pct": [
+    31.12,
+    38.43
+   ],
+   "height_pct": [
+    96.08,
+    96.08
+   ],
+   "width_pct": [
+    70.83,
+    82.0
+   ],
+   "angle_deg": [
+    7.2,
+    4.01
+   ],
+   "area_pct": [
+    9.68,
+    14.78
+   ]
+  },
+  "dominant": "y_pct",
+  "curve": [
+   0.0,
+   -0.05,
+   0.04,
+   0.55,
+   0.86,
+   1.04,
+   1.22,
+   1.27,
+   1.2,
+   1.09,
+   1.0
+  ],
+  "bezier": [
+   0.34,
+   -0.62,
+   0.21,
+   1.98
+  ],
+  "fit_rmse": 0.04,
+  "shape": "overshoot (goes past, settles back)"
+ }
+]

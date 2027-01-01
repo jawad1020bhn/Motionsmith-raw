@@ -1,0 +1,6 @@
+[{"label":"anything-push 3.13-3.90","video":"D:/Motion-Graphics/References/saas-launch/r13.mp4","t0":3.10,"t1":3.90,"n":12},
+ {"label":"squiggle-draw + iris 5.10-5.65","video":"D:/Motion-Graphics/References/saas-launch/r13.mp4","t0":5.10,"t1":5.65,"n":12},
+ {"label":"send-ripple 9.75-10.30","video":"D:/Motion-Graphics/References/saas-launch/r13.mp4","t0":9.75,"t1":10.30,"n":12,"crop":[0.2,0.2,0.6,0.8]},
+ {"label":"words-blur-in 0.17-0.85","video":"D:/Motion-Graphics/References/saas-launch/r13.mp4","t0":0.17,"t1":0.85,"n":12,"crop":[0.1,0.3,0.8,0.3]},
+ {"label":"generate-rise 23.67-24.20","video":"D:/Motion-Graphics/References/saas-launch/r13.mp4","t0":23.67,"t1":24.20,"n":12},
+ {"label":"spokesperson-type-delete 11.85-12.95","video":"D:/Motion-Graphics/References/saas-launch/r13.mp4","t0":11.85,"t1":12.95,"n":12,"crop":[0.15,0.3,0.7,0.35]}]

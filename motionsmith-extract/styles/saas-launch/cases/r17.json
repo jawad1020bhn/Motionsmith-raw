@@ -1,0 +1,567 @@
+{
+ "reel": "r17",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16",
+  "fps": 30,
+  "duration_s": 53.98,
+  "audio": true,
+  "music": true
+ },
+ "type": "filmed-screen POV (a 16:9 product promo for 'Pulse' played on a laptop and filmed by phone; only 2 real cuts)",
+ "sub_look": "inner promo: near-black stage with single neon-green (#1fb44d) accent pills and orb, then light-grey dashboard UI with green highlights; outer layer: dark-room phone footage, white TikTok caption box",
+ "palette": [
+  "#0b060d",
+  "#1d1c21",
+  "#4b4046",
+  "#78666a",
+  "#9f9a98",
+  "#b8b2af",
+  "#f7f6f5",
+  "#1fb44d"
+ ],
+ "fonts": [
+  {
+   "role": "promo lines",
+   "look": "neutral grotesk medium, white on black / black on light grey, sentence case, small (~4% of the laptop screen height)",
+   "lookalike": "Inter Medium (OFL)"
+  },
+  {
+   "role": "highlight pill",
+   "look": "same grotesk inside a green rounded pill, white",
+   "lookalike": "Inter SemiBold (OFL)"
+  },
+  {
+   "role": "caption",
+   "look": "TikTok default caption box, bold condensed sans",
+   "lookalike": "TikTok Sans / unclear"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook (caption + type-on)",
+   "t0": 0.0,
+   "t1": 6.0
+  },
+  {
+   "beat": "problem",
+   "t0": 6.0,
+   "t1": 10.25
+  },
+  {
+   "beat": "brand reveal",
+   "t0": 10.25,
+   "t1": 12.5
+  },
+  {
+   "beat": "dashboard features",
+   "t0": 12.5,
+   "t1": 31.8
+  },
+  {
+   "beat": "proof / funnel",
+   "t0": 31.8,
+   "t1": 48.37
+  },
+  {
+   "beat": "logo + CTA",
+   "t0": 48.37,
+   "t1": 53.98
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 1.5,
+   "beat": "hook",
+   "screen": "handheld phone filming a MacBook screen in a dark room (keyboard + dock visible), TikTok caption box fixed on top; laptop shows AE, phone drifts in toward screen",
+   "technique": "pov-push",
+   "text_anim": "caption static",
+   "camera": "handheld push-in, screen grows ~20%",
+   "transition_in": "from first frame",
+   "transition_out": "continuous",
+   "colour": "dark room, laptop glow",
+   "dur_ms": 1500,
+   "easing": "handheld",
+   "sfx": [
+    {
+     "t": 0.952,
+     "type": "click (keyboard/trackpad, real)",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.173,
+     "type": "click",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 1.5,
+   "t1": 6.0,
+   "beat": "hook",
+   "screen": "promo plays: 'You just got [green pill]' then 'Organic Content' with thumbnails, 'But...'",
+   "technique": "word-blur-in + pill-word",
+   "text_anim": "words blur-in one by one with scale settle (word-blur-in 733 ms); line then shrinks and a green pill with the key word pops at the end",
+   "camera": "handheld drift",
+   "transition_in": "-",
+   "transition_out": "continuous",
+   "colour": "white type on #0b060d, green pill",
+   "dur_ms": 4500,
+   "easing": "word-blur-in bezier(0.12,1.64,0.01,0.64) (overshoot)",
+   "sfx": []
+  },
+  {
+   "t0": 6.0,
+   "t1": 8.0,
+   "beat": "problem",
+   "screen": "'But which video actually [sent them?]' typed with caret, then letters scramble/double before the pill lands",
+   "technique": "type-on + text-break-scramble",
+   "text_anim": "char type-on with caret ~70 ms/char, then ~130 ms glitch where letters double/overlap, green pill grows from caret",
+   "camera": "drift",
+   "transition_in": "-",
+   "transition_out": "line collapses to a dash",
+   "colour": "white + green",
+   "dur_ms": 2000,
+   "easing": "steps",
+   "sfx": []
+  },
+  {
+   "t0": 8.0,
+   "t1": 10.25,
+   "beat": "problem",
+   "screen": "green vertical card grows from a dash, becomes TikTok-style creator video, then green glow swipe",
+   "technique": "dash-to-card + glow-swipe",
+   "text_anim": "small green label on video",
+   "camera": "drift",
+   "transition_in": "dash grows into card",
+   "transition_out": "green light swipe",
+   "colour": "green #1fb44d glow, warm video",
+   "dur_ms": 2250,
+   "easing": "unclear",
+   "sfx": []
+  },
+  {
+   "t0": 10.25,
+   "t1": 11.75,
+   "beat": "brand reveal",
+   "screen": "giant 'Meet' with green radial glow; collapses into green orb with spinning ring",
+   "technique": "word-to-orb",
+   "text_anim": "'Meet' blurs and dissolves into glow",
+   "camera": "inner push-in 767 ms (meet-zoom)",
+   "transition_in": "blur",
+   "transition_out": "orb ring spins then contracts",
+   "colour": "green glow on black",
+   "dur_ms": 1500,
+   "easing": "meet-zoom bezier(0.35,0.29,0,1.02)",
+   "sfx": []
+  },
+  {
+   "t0": 11.75,
+   "t1": 12.5,
+   "beat": "brand reveal",
+   "screen": "orb dot + 'Pulse' wordmark types out letter by letter",
+   "technique": "orb-logo-type",
+   "text_anim": "letters P-u-l-s-e appear ~100 ms each as dot slides left",
+   "camera": "static",
+   "transition_in": "orb ring overshoot (900 ms)",
+   "transition_out": "hard cut 12.5",
+   "colour": "white type, green dot",
+   "dur_ms": 750,
+   "easing": "logo-type near-linear 600 ms",
+   "sfx": []
+  },
+  {
+   "t0": 12.5,
+   "t1": 18.0,
+   "beat": "dashboard features",
+   "screen": "light-grey dashboard: 'It lets you [track conversions]', Overview stat bar $30,797, chart; 'from your organic content'; 'Everything is in [dot] Pulse'",
+   "technique": "ui-pullback + split text/ui",
+   "text_anim": "headline with green pill above UI; text left, UI right",
+   "camera": "dash-pushin 700 ms then slow drifts",
+   "transition_in": "hard cut",
+   "transition_out": "continuous",
+   "colour": "#f7f6f5-#b8b2af UI, black type, green pills",
+   "dur_ms": 5500,
+   "easing": "dash-pushin bezier(0.23,0.68,0.3,0.89)",
+   "sfx": []
+  },
+  {
+   "t0": 18.0,
+   "t1": 21.0,
+   "beat": "dashboard features",
+   "screen": "source icons (YouTube, X, Instagram, Meta) flow along lines with cursor into a node",
+   "technique": "icon-flow-diagram",
+   "text_anim": "none",
+   "camera": "slight push",
+   "transition_in": "-",
+   "transition_out": "-",
+   "colour": "light grey, coloured brand icons",
+   "dur_ms": 3000,
+   "easing": "unclear",
+   "sfx": []
+  },
+  {
+   "t0": 21.0,
+   "t1": 31.8,
+   "beat": "dashboard features",
+   "screen": "'And that's it!', 'You're ready to go.', 'Stop making content for [views]', 'Double down on the content', '$29,897' cards, 'that actually [made you money]' with green-highlighted row",
+   "technique": "kinetic-line + ui-callout",
+   "text_anim": "word type-on, green pill on the payoff word; dark revenue card slides over UI",
+   "camera": "push-ins/pans on UI regions",
+   "transition_in": "-",
+   "transition_out": "-",
+   "colour": "light UI, dark card #1d1c21, green",
+   "dur_ms": 10800,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 30.244,
+     "type": "click",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.372,
+     "type": "click",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 31.8,
+   "t1": 40.3,
+   "beat": "proof / funnel",
+   "screen": "green gradient floods UI corner; 'See every single step they took before deciding to reach out'; leads table",
+   "technique": "green-flood",
+   "text_anim": "lines type on",
+   "camera": "slow push",
+   "transition_in": "green flood wipe 833 ms",
+   "transition_out": "-",
+   "colour": "green bottom-right gradient on light UI",
+   "dur_ms": 8500,
+   "easing": "green-flood bezier(0.43,0.64,0,1.05)",
+   "sfx": []
+  },
+  {
+   "t0": 40.3,
+   "t1": 44.5,
+   "beat": "proof / funnel",
+   "screen": "funnel chain: '2.7K Clicks -> [4.5%] -> 24 Leads', '39 Calls -> 14 Customers', ends on Pulse dot",
+   "technique": "funnel-chain pan",
+   "text_anim": "numbers count/appear per node",
+   "camera": "pan_x 0 -> -91% in 1.33 s, ease-in",
+   "transition_in": "-",
+   "transition_out": "-",
+   "colour": "dark pills on light grey, green conversion badge",
+   "dur_ms": 4200,
+   "easing": "funnel-chain bezier(0.86,-0.02,0.44,0.81)",
+   "sfx": []
+  },
+  {
+   "t0": 44.5,
+   "t1": 48.37,
+   "beat": "proof / funnel",
+   "screen": "'Own a content [agency?]', Overview card, $ revenue chart with green flood, 'And yours too.' with payment notifications",
+   "technique": "echo-zoom + notification-stack",
+   "text_anim": "pill word",
+   "camera": "echo zoom 450 ms (trailing copies)",
+   "transition_in": "-",
+   "transition_out": "hard cut 48.37",
+   "colour": "light UI, green",
+   "dur_ms": 3870,
+   "easing": "unclear",
+   "sfx": []
+  },
+  {
+   "t0": 48.37,
+   "t1": 53.98,
+   "beat": "logo + CTA",
+   "screen": "green orb blur-in, ring spin, dot shoots left with light streak and 'Pulse' + 'intelligent tracking for content funnels.'; 'Start your [Free trial] today.'; fades out",
+   "technique": "orb-streak-logo + cta-pill",
+   "text_anim": "streak wipe reveals tagline; CTA words type on with green pill",
+   "camera": "static",
+   "transition_in": "hard cut",
+   "transition_out": "fade to black",
+   "colour": "green on black",
+   "dur_ms": 5610,
+   "easing": "end-streak overshoot (rmse 0.094, from strips)",
+   "sfx": [
+    {
+     "t": 52.547,
+     "type": "click",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "word-blur-in",
+   "t0": 2.4,
+   "t1": 3.1,
+   "active_ms": 733,
+   "curve": [
+    0.0,
+    0.96,
+    0.95,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.88,
+    1.0
+   ],
+   "bezier": [
+    0.12,
+    1.64,
+    0.01,
+    0.64
+   ],
+   "from_to": "word box size 28% -> 35% with blur off",
+   "notes": "words arrive almost instantly, slight overshoot, then settle; fit rmse 0.037"
+  },
+  {
+   "name": "dash-pushin",
+   "t0": 12.62,
+   "t1": 13.3,
+   "active_ms": 700,
+   "curve": [
+    -0.0,
+    0.29,
+    0.52,
+    0.67,
+    0.78,
+    0.86,
+    0.9,
+    0.93,
+    0.96,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.23,
+    0.68,
+    0.3,
+    0.89
+   ],
+   "from_to": "pan_x +0.7% -> +7.4%, pan_y +0.9% -> +9.7%",
+   "notes": "push into the dashboard after hard cut; fit rmse 0.004"
+  },
+  {
+   "name": "green-flood",
+   "t0": 31.8,
+   "t1": 32.6,
+   "active_ms": 833,
+   "curve": [
+    0.0,
+    0.18,
+    0.43,
+    0.83,
+    0.92,
+    0.94,
+    0.97,
+    1.0,
+    1.01,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.43,
+    0.64,
+    0.0,
+    1.05
+   ],
+   "from_to": "green gradient wipe area 0 -> 1",
+   "notes": "fast start, tiny overshoot 1.01; fit rmse 0.021"
+  },
+  {
+   "name": "funnel-chain",
+   "t0": 40.3,
+   "t1": 41.6,
+   "active_ms": 1333,
+   "curve": [
+    -0.0,
+    -0.0,
+    0.01,
+    0.04,
+    0.09,
+    0.18,
+    0.38,
+    0.69,
+    0.87,
+    0.95,
+    1.0
+   ],
+   "bezier": [
+    0.86,
+    -0.02,
+    0.44,
+    0.81
+   ],
+   "from_to": "pan_x 0 -> -91%",
+   "notes": "slow start then fast: camera rides the funnel to the logo; fit rmse 0.003"
+  },
+  {
+   "name": "logo-type",
+   "t0": 11.75,
+   "t1": 12.3,
+   "active_ms": 600,
+   "curve": [
+    0.0,
+    0.29,
+    0.47,
+    0.55,
+    0.55,
+    0.53,
+    0.52,
+    0.51,
+    0.51,
+    0.62,
+    1.0
+   ],
+   "bezier": [
+    0.32,
+    1.27,
+    0.83,
+    -0.19
+   ],
+   "from_to": "wordmark width 35% -> 47%, angle 2deg -> -1deg",
+   "notes": "letters type out from the orb; fit rmse 0.013"
+  },
+  {
+   "name": "meet-zoom",
+   "t0": 10.25,
+   "t1": 10.95,
+   "active_ms": 767,
+   "curve": [
+    -0.0,
+    0.07,
+    0.43,
+    0.78,
+    0.88,
+    0.87,
+    0.86,
+    0.98,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.35,
+    0.29,
+    0.0,
+    1.02
+   ],
+   "from_to": "pan 0 -> +7%/+4%",
+   "notes": "push into 'Meet' before it collapses to orb; fit rmse 0.043"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "pov-screen-film",
+   "name": "Filmed-screen POV wrapper",
+   "description": "The polished promo is not posted directly: it is played on a laptop and filmed handheld in a dark room with a TikTok hook caption on top, so it reads as organic content, not an ad.",
+   "numbers": "laptop screen ~55% of frame width area after push-in; caption box fixed for 54 s",
+   "sfx": "real keyboard/trackpad clicks at 0.95 and 1.17 s"
+  },
+  {
+   "id": "pill-word",
+   "name": "Green pill on the payoff word",
+   "description": "Every line ends with one key phrase inside a green rounded pill ('sent them?', 'views', 'made you money', 'agency?', 'Free trial').",
+   "numbers": "pill appears ~130-200 ms after the line settles",
+   "sfx": "UI pop per pill"
+  },
+  {
+   "id": "word-to-orb",
+   "name": "Word collapses to brand orb",
+   "description": "'Meet' blurs into a green glow, which condenses into an orb with a spinning ring, then the dot becomes the logo's dot and the wordmark types out.",
+   "numbers": "ring spin 900 ms with overshoot; letters ~100 ms each",
+   "sfx": "whoosh into orb, sparkle/texter on letters"
+  },
+  {
+   "id": "text-break-scramble",
+   "name": "Typed line glitches before payoff",
+   "description": "Typed line briefly doubles/overlaps letters (~130 ms) as the pill grows from the caret.",
+   "numbers": "type ~70 ms/char; glitch 2-3 frames",
+   "sfx": "glitch flicker"
+  },
+  {
+   "id": "funnel-chain",
+   "name": "Camera rides a metric chain",
+   "description": "Clicks -> % -> Leads -> Calls -> Customers nodes in a line; camera pans with ease-in to the brand dot.",
+   "numbers": "91% pan in 1.33 s",
+   "sfx": "tick per node"
+  },
+  {
+   "id": "green-flood",
+   "name": "Accent gradient flood",
+   "description": "A soft green gradient sweeps in from a corner over the light UI to mark a key moment.",
+   "numbers": "833 ms, bezier(0.43,0.64,0,1.05)",
+   "sfx": "granular swell"
+  },
+  {
+   "id": "orb-streak-logo",
+   "name": "Orb dot shoots into lockup",
+   "description": "End: orb contracts, dot shoots left with a light streak that wipes in the tagline.",
+   "numbers": "467 ms, overshoot",
+   "sfx": "sparkle whoosh"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "word blur-in / type-on",
+   "type": "type tick",
+   "gain_db": -14,
+   "lead_s": 0.007
+  },
+  {
+   "event": "green pill lands",
+   "type": "UI pop",
+   "gain_db": -8,
+   "lead_s": 0.04
+  },
+  {
+   "event": "text scramble",
+   "type": "glitch flicker",
+   "gain_db": -12,
+   "lead_s": 0.087
+  },
+  {
+   "event": "orb / logo reveal / end streak",
+   "type": "sparkle whoosh",
+   "gain_db": -12,
+   "lead_s": 0.312
+  },
+  {
+   "event": "UI push-ins / funnel pan / green flood",
+   "type": "soft deep whoosh",
+   "gain_db": -10,
+   "lead_s": 0.119
+  },
+  {
+   "event": "funnel nodes / notification stack",
+   "type": "list tick",
+   "gain_db": -12,
+   "lead_s": 0.015
+  }
+ ],
+ "stats": {
+  "move_median_ms": 367,
+  "still_ratio": 0.515,
+  "shots": 13,
+  "hits_per_s": null,
+  "notes": "music present (33.6 onsets/10s, 176 swell-class) masks SFX; 5 click onsets (0.95, 1.17, 30.24, 30.37, 52.55); only 2 hard cuts (12.5, 48.37); shot times 12.5-48 from 1 fps sampling, +-0.5 s"
+ },
+ "lessons": [
+  "Wrap the polished promo in a filmed-laptop POV with a hook caption; it reads as organic content on TikTok/Reels.",
+  "One accent colour, one pill per line, always on the payoff word.",
+  "Let the brand mark grow out of the story: word -> glow -> orb -> logo dot.",
+  "Camera that rides a metrics chain (clicks -> leads -> customers) sells ROI faster than a static chart.",
+  "Keep inner text tiny but high contrast; the POV crop makes it ~4% of the laptop screen, so few words per line.",
+  "Avoid: 54 s is long; the 18-31 s dashboard section repeats the same push-in pattern and loses energy.",
+  "Don't copy the POV moire/dock clutter into a native render; it only works as a deliberate wrapper."
+ ]
+}

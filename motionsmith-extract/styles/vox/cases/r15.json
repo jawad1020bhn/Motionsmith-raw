@@ -1,0 +1,276 @@
+{
+ "reel": "r15",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16",
+  "fps": 30.0,
+  "duration_s": 13.95,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "editorial data triptych (9:16, three stacked 16:9 panels)",
+ "sub_look": "red and black: three stacked rounded panels with news photos, flags, network maps and giant white numbers (60, 70%)",
+ "palette": [
+  {
+   "hex": "#050001",
+   "share": 0.327
+  },
+  {
+   "hex": "#fdfdfd",
+   "share": 0.308
+  },
+  {
+   "hex": "#38080c",
+   "share": 0.1
+  },
+  {
+   "hex": "#dbd7d8",
+   "share": 0.074
+  },
+  {
+   "hex": "#7e030b",
+   "share": 0.054
+  },
+  {
+   "hex": "#cc050d",
+   "share": 0.054
+  },
+  {
+   "hex": "#6c454c",
+   "share": 0.046
+  },
+  {
+   "hex": "#b17f85",
+   "share": 0.037
+  }
+ ],
+ "fonts": [
+  {
+   "role": "numbers",
+   "look": "big white grotesk numerals",
+   "lookalike": "Inter Bold (OFL)"
+  },
+  {
+   "role": "small",
+   "look": "tiny white grotesk lines",
+   "lookalike": "Inter (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 1.0
+  },
+  {
+   "beat": "data",
+   "t0": 1.0,
+   "t1": 13.75
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 1.0,
+   "beat": "hook",
+   "screen": "three red panels: news page, money, market value text",
+   "technique": "triptych-panels",
+   "text_anim": "small lines",
+   "camera": "drift",
+   "transition_in": "from first frame",
+   "transition_out": "cut",
+   "colour": "red + black",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.07,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.43,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.801,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 1.0,
+   "t1": 4.5,
+   "beat": "data",
+   "screen": "panels swap independently: leader portrait with '4 months', flag, network map with 'DOWN', '50', '60' counting",
+   "technique": "triptych-panels + counter",
+   "text_anim": "numbers roll",
+   "camera": "drift",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "red + white",
+   "dur_ms": 3500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 1.01,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.219,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.614,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.218,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 4.5,
+   "t1": 6.0,
+   "beat": "data",
+   "screen": "bottom panel: '7' -> '70' -> '70%' counter",
+   "technique": "counter-digit-roll",
+   "text_anim": "digits roll",
+   "camera": "static",
+   "transition_in": "-",
+   "transition_out": "cut",
+   "colour": "black + white",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 4.632,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.76,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.143,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.306,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 6.0,
+   "t1": 13.75,
+   "beat": "data",
+   "screen": "panels keep cycling the same set in new orders (loop)",
+   "technique": "triptych-panels",
+   "text_anim": "-",
+   "camera": "drift",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "red",
+   "dur_ms": 7750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 6.049,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.153,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.513,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.745,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "percent roll",
+   "t0": 4.5,
+   "t1": 5.5,
+   "mode": "settle",
+   "active_ms": 1033,
+   "curve": [
+    0.0,
+    0.0,
+    -0.05,
+    -0.2,
+    -0.2,
+    -0.2,
+    -0.2,
+    -0.2,
+    -0.2,
+    0.1,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "closeness_to_end: [-0.0, 1.0]",
+   "notes": "fit rmse 0.081; curve shape only, read the strip"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "triptych-panels",
+   "name": "Three stacked data panels",
+   "description": "Three rounded panels stack vertically; each swaps on its own beat (photo, flag, network map, number), so the frame is always changing but each panel is simple.",
+   "numbers": "panels ~30% height each, swap every ~0.75 s, offset",
+   "sfx": "ticks per swap"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 45,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 3,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 33,
+  "still_ratio": 0.239,
+  "shots": 4,
+  "hits_per_s": 3.44,
+  "cuts_per_s": 0.0,
+  "notes": "0 detected cuts; 34.7 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 45, 'click / tick / pop': 3}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "Triptych panels turn a few data points into a dense loop.",
+  "Red monochrome holds all the different sources together.",
+  "Too fast to read the small lines; numbers carry it."
+ ]
+}

@@ -1,0 +1,16 @@
+[
+{
+"label": "title rise 0.5-1.5",
+"video": "D:/Motion-Graphics/References/vox/r17.mp4",
+"t0": 0.5,
+"t1": 1.5,
+"n": 10
+},
+{
+"label": "polaroid drop 9.0-10.0",
+"video": "D:/Motion-Graphics/References/vox/r17.mp4",
+"t0": 9.0,
+"t1": 10.0,
+"n": 10
+}
+]

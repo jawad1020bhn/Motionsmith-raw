@@ -1,0 +1,2347 @@
+{
+ "file": "D:\\Motion-Graphics\\References\\vox\\r07.mp4",
+ "fps": 30.0,
+ "frames": 1545,
+ "duration": 51.5,
+ "mean_energy": 4.25,
+ "still_ratio": 0.722,
+ "bursts": [
+  {
+   "t": 0.1,
+   "frames": 1,
+   "ms": 33,
+   "peak": 27.7,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 0.167,
+   "frames": 1,
+   "ms": 33,
+   "peak": 19.7,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 0.267,
+   "frames": 1,
+   "ms": 33,
+   "peak": 13.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 0.333,
+   "frames": 1,
+   "ms": 33,
+   "peak": 9.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 0.433,
+   "frames": 1,
+   "ms": 33,
+   "peak": 6.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 0.5,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 0.933,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 1.0,
+   "frames": 1,
+   "ms": 33,
+   "peak": 16.8,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 1.1,
+   "frames": 1,
+   "ms": 33,
+   "peak": 41.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 1.167,
+   "frames": 1,
+   "ms": 33,
+   "peak": 23.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 1.267,
+   "frames": 1,
+   "ms": 33,
+   "peak": 8.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 1.333,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 1.433,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 1.5,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 2.3,
+   "frames": 10,
+   "ms": 333,
+   "peak": 97.5,
+   "rise_frames": 4,
+   "decay_frames": 5,
+   "shape": "ease-in-out"
+  },
+  {
+   "t": 2.667,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 2.767,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.5,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 2.833,
+   "frames": 1,
+   "ms": 33,
+   "peak": 6.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 3.0,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 3.1,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 3.167,
+   "frames": 1,
+   "ms": 33,
+   "peak": 7.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 3.267,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 3.333,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 3.433,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 3.767,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.7,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 3.833,
+   "frames": 7,
+   "ms": 233,
+   "peak": 84.1,
+   "rise_frames": 0,
+   "decay_frames": 6,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 5.433,
+   "frames": 7,
+   "ms": 233,
+   "peak": 84.0,
+   "rise_frames": 1,
+   "decay_frames": 5,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 5.7,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 5.8,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 5.967,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.4,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 6.033,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.5,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 6.533,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.4,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 7.033,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 7.133,
+   "frames": 1,
+   "ms": 33,
+   "peak": 10.4,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 7.2,
+   "frames": 1,
+   "ms": 33,
+   "peak": 10.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 7.3,
+   "frames": 1,
+   "ms": 33,
+   "peak": 7.5,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 7.367,
+   "frames": 1,
+   "ms": 33,
+   "peak": 5.4,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 7.467,
+   "frames": 1,
+   "ms": 33,
+   "peak": 6.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 7.533,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.8,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 7.633,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 7.7,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 8.167,
+   "frames": 7,
+   "ms": 233,
+   "peak": 219.8,
+   "rise_frames": 0,
+   "decay_frames": 6,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 8.433,
+   "frames": 1,
+   "ms": 33,
+   "peak": 12.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 8.5,
+   "frames": 1,
+   "ms": 33,
+   "peak": 10.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 8.6,
+   "frames": 1,
+   "ms": 33,
+   "peak": 8.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 8.667,
+   "frames": 1,
+   "ms": 33,
+   "peak": 6.7,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 8.767,
+   "frames": 1,
+   "ms": 33,
+   "peak": 5.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 8.833,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 8.933,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 9.0,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 9.833,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 9.933,
+   "frames": 1,
+   "ms": 33,
+   "peak": 5.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 10.0,
+   "frames": 1,
+   "ms": 33,
+   "peak": 161.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 10.1,
+   "frames": 1,
+   "ms": 33,
+   "peak": 94.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 10.167,
+   "frames": 1,
+   "ms": 33,
+   "peak": 92.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 10.267,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.4,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 10.333,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.5,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 10.433,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.8,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 10.5,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 12.033,
+   "frames": 3,
+   "ms": 100,
+   "peak": 113.6,
+   "rise_frames": 2,
+   "decay_frames": 0,
+   "shape": "ease-in (slow start, hard end)"
+  },
+  {
+   "t": 12.167,
+   "frames": 1,
+   "ms": 33,
+   "peak": 11.7,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 12.267,
+   "frames": 1,
+   "ms": 33,
+   "peak": 6.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 12.333,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 13.433,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.5,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 13.5,
+   "frames": 1,
+   "ms": 33,
+   "peak": 60.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 13.6,
+   "frames": 1,
+   "ms": 33,
+   "peak": 34.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 13.667,
+   "frames": 1,
+   "ms": 33,
+   "peak": 27.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 13.767,
+   "frames": 1,
+   "ms": 33,
+   "peak": 10.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 13.833,
+   "frames": 1,
+   "ms": 33,
+   "peak": 8.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 13.933,
+   "frames": 1,
+   "ms": 33,
+   "peak": 13.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 14.0,
+   "frames": 1,
+   "ms": 33,
+   "peak": 11.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 14.1,
+   "frames": 1,
+   "ms": 33,
+   "peak": 6.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 14.167,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 14.267,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 14.333,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 14.433,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 14.5,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 14.6,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 14.667,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.5,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 14.767,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 14.833,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 14.933,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 15.0,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.7,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 15.1,
+   "frames": 9,
+   "ms": 300,
+   "peak": 92.1,
+   "rise_frames": 1,
+   "decay_frames": 7,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 15.467,
+   "frames": 1,
+   "ms": 33,
+   "peak": 7.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 15.533,
+   "frames": 1,
+   "ms": 33,
+   "peak": 27.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 15.633,
+   "frames": 1,
+   "ms": 33,
+   "peak": 27.7,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 15.7,
+   "frames": 1,
+   "ms": 33,
+   "peak": 27.8,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 15.8,
+   "frames": 1,
+   "ms": 33,
+   "peak": 25.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 15.867,
+   "frames": 1,
+   "ms": 33,
+   "peak": 29.5,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 15.967,
+   "frames": 1,
+   "ms": 33,
+   "peak": 28.7,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 16.033,
+   "frames": 1,
+   "ms": 33,
+   "peak": 27.8,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 16.133,
+   "frames": 1,
+   "ms": 33,
+   "peak": 23.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 16.2,
+   "frames": 1,
+   "ms": 33,
+   "peak": 19.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 16.267,
+   "frames": 5,
+   "ms": 167,
+   "peak": 32.3,
+   "rise_frames": 2,
+   "decay_frames": 2,
+   "shape": "ease-in-out"
+  },
+  {
+   "t": 17.567,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 17.733,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 18.567,
+   "frames": 1,
+   "ms": 33,
+   "peak": 210.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 18.667,
+   "frames": 1,
+   "ms": 33,
+   "peak": 14.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 18.733,
+   "frames": 1,
+   "ms": 33,
+   "peak": 17.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 18.833,
+   "frames": 1,
+   "ms": 33,
+   "peak": 15.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 18.9,
+   "frames": 1,
+   "ms": 33,
+   "peak": 12.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 19.0,
+   "frames": 1,
+   "ms": 33,
+   "peak": 8.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 19.067,
+   "frames": 1,
+   "ms": 33,
+   "peak": 6.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 19.167,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 19.233,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.5,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 19.833,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 19.9,
+   "frames": 1,
+   "ms": 33,
+   "peak": 5.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 20.0,
+   "frames": 1,
+   "ms": 33,
+   "peak": 10.8,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 20.067,
+   "frames": 1,
+   "ms": 33,
+   "peak": 210.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 21.367,
+   "frames": 8,
+   "ms": 267,
+   "peak": 59.4,
+   "rise_frames": 0,
+   "decay_frames": 7,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 22.1,
+   "frames": 7,
+   "ms": 233,
+   "peak": 101.0,
+   "rise_frames": 1,
+   "decay_frames": 5,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 22.367,
+   "frames": 1,
+   "ms": 33,
+   "peak": 9.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 22.467,
+   "frames": 1,
+   "ms": 33,
+   "peak": 12.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 22.533,
+   "frames": 1,
+   "ms": 33,
+   "peak": 40.7,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 22.633,
+   "frames": 1,
+   "ms": 33,
+   "peak": 12.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 22.7,
+   "frames": 1,
+   "ms": 33,
+   "peak": 9.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 22.8,
+   "frames": 1,
+   "ms": 33,
+   "peak": 7.4,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 22.867,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 23.033,
+   "frames": 1,
+   "ms": 33,
+   "peak": 5.8,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 23.133,
+   "frames": 1,
+   "ms": 33,
+   "peak": 59.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 23.2,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 23.3,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 23.367,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 23.467,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.7,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 23.533,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 23.633,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 23.7,
+   "frames": 1,
+   "ms": 33,
+   "peak": 7.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 23.8,
+   "frames": 1,
+   "ms": 33,
+   "peak": 51.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 25.2,
+   "frames": 7,
+   "ms": 233,
+   "peak": 158.3,
+   "rise_frames": 1,
+   "decay_frames": 5,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 25.567,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.5,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 25.633,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 25.733,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 25.9,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 26.733,
+   "frames": 1,
+   "ms": 33,
+   "peak": 69.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 26.8,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 26.9,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 26.967,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 27.067,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.8,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 27.133,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 27.233,
+   "frames": 1,
+   "ms": 33,
+   "peak": 6.5,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 27.3,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 27.4,
+   "frames": 1,
+   "ms": 33,
+   "peak": 7.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 27.467,
+   "frames": 1,
+   "ms": 33,
+   "peak": 5.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 27.567,
+   "frames": 1,
+   "ms": 33,
+   "peak": 7.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 27.633,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.7,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 27.733,
+   "frames": 1,
+   "ms": 33,
+   "peak": 61.7,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 27.8,
+   "frames": 1,
+   "ms": 33,
+   "peak": 11.7,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 27.9,
+   "frames": 1,
+   "ms": 33,
+   "peak": 7.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 27.967,
+   "frames": 1,
+   "ms": 33,
+   "peak": 6.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 28.067,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 28.133,
+   "frames": 1,
+   "ms": 33,
+   "peak": 8.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 28.233,
+   "frames": 1,
+   "ms": 33,
+   "peak": 6.5,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 28.3,
+   "frames": 1,
+   "ms": 33,
+   "peak": 11.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 28.4,
+   "frames": 1,
+   "ms": 33,
+   "peak": 6.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 28.467,
+   "frames": 1,
+   "ms": 33,
+   "peak": 11.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 28.567,
+   "frames": 1,
+   "ms": 33,
+   "peak": 6.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 28.633,
+   "frames": 1,
+   "ms": 33,
+   "peak": 7.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 28.733,
+   "frames": 1,
+   "ms": 33,
+   "peak": 5.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 28.8,
+   "frames": 1,
+   "ms": 33,
+   "peak": 10.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 28.9,
+   "frames": 1,
+   "ms": 33,
+   "peak": 6.7,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 28.967,
+   "frames": 1,
+   "ms": 33,
+   "peak": 9.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 29.067,
+   "frames": 1,
+   "ms": 33,
+   "peak": 7.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 29.133,
+   "frames": 1,
+   "ms": 33,
+   "peak": 13.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 29.233,
+   "frames": 1,
+   "ms": 33,
+   "peak": 9.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 29.3,
+   "frames": 1,
+   "ms": 33,
+   "peak": 63.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 29.4,
+   "frames": 1,
+   "ms": 33,
+   "peak": 29.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 29.467,
+   "frames": 1,
+   "ms": 33,
+   "peak": 16.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 29.567,
+   "frames": 1,
+   "ms": 33,
+   "peak": 7.8,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 29.633,
+   "frames": 1,
+   "ms": 33,
+   "peak": 5.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 29.733,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.4,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 29.8,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 30.133,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 30.233,
+   "frames": 1,
+   "ms": 33,
+   "peak": 5.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 30.3,
+   "frames": 1,
+   "ms": 33,
+   "peak": 22.8,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 30.4,
+   "frames": 1,
+   "ms": 33,
+   "peak": 17.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 30.467,
+   "frames": 1,
+   "ms": 33,
+   "peak": 14.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 30.567,
+   "frames": 1,
+   "ms": 33,
+   "peak": 11.5,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 30.633,
+   "frames": 1,
+   "ms": 33,
+   "peak": 9.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 30.733,
+   "frames": 1,
+   "ms": 33,
+   "peak": 7.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 30.8,
+   "frames": 1,
+   "ms": 33,
+   "peak": 5.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 30.9,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 30.967,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 31.067,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 32.4,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.4,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 32.467,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.7,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 32.567,
+   "frames": 1,
+   "ms": 33,
+   "peak": 5.5,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 32.633,
+   "frames": 1,
+   "ms": 33,
+   "peak": 7.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 32.7,
+   "frames": 7,
+   "ms": 233,
+   "peak": 133.7,
+   "rise_frames": 1,
+   "decay_frames": 5,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 32.967,
+   "frames": 1,
+   "ms": 33,
+   "peak": 5.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 33.067,
+   "frames": 1,
+   "ms": 33,
+   "peak": 5.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 33.133,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 33.233,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 33.3,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 33.4,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.7,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 33.467,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 34.3,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 34.4,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 35.9,
+   "frames": 1,
+   "ms": 33,
+   "peak": 166.8,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 35.967,
+   "frames": 1,
+   "ms": 33,
+   "peak": 166.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 36.067,
+   "frames": 1,
+   "ms": 33,
+   "peak": 81.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 36.133,
+   "frames": 1,
+   "ms": 33,
+   "peak": 241.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 40.967,
+   "frames": 7,
+   "ms": 233,
+   "peak": 161.8,
+   "rise_frames": 1,
+   "decay_frames": 5,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 41.233,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 41.333,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.4,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 42.5,
+   "frames": 1,
+   "ms": 33,
+   "peak": 104.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 42.567,
+   "frames": 1,
+   "ms": 33,
+   "peak": 106.4,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 42.667,
+   "frames": 1,
+   "ms": 33,
+   "peak": 7.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 42.733,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.4,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 42.833,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 42.9,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 43.167,
+   "frames": 1,
+   "ms": 33,
+   "peak": 40.8,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 43.233,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 43.333,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 43.4,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 43.5,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 43.567,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 43.667,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.5,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 43.733,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 43.833,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.8,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 43.9,
+   "frames": 1,
+   "ms": 33,
+   "peak": 5.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 44.0,
+   "frames": 1,
+   "ms": 33,
+   "peak": 5.5,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 44.067,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.5,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 44.167,
+   "frames": 1,
+   "ms": 33,
+   "peak": 5.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 44.233,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 44.333,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 44.4,
+   "frames": 1,
+   "ms": 33,
+   "peak": 4.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 44.5,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.5,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 44.567,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 44.667,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 44.733,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.5,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 44.833,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 44.9,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.5,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 45.0,
+   "frames": 1,
+   "ms": 33,
+   "peak": 26.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 45.067,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 45.167,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 45.233,
+   "frames": 1,
+   "ms": 33,
+   "peak": 3.5,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 45.333,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 45.4,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 45.5,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 45.567,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.7,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 45.667,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.4,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 45.733,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 45.833,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 45.9,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 46.067,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.5,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 46.233,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.4,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 46.333,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.3,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 46.4,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 46.567,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.4,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 46.733,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 46.9,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 47.067,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 47.5,
+   "frames": 1,
+   "ms": 33,
+   "peak": 15.0,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 50.0,
+   "frames": 1,
+   "ms": 33,
+   "peak": 2.1,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  }
+ ],
+ "burst_count": 255,
+ "bursts_per_10s": 49.51,
+ "median_burst_ms": 33,
+ "hard_cuts": 32,
+ "drift_px_per_s_while_calm": {
+  "x": 1.2,
+  "y": 15.1
+ },
+ "palette": [
+  {
+   "hex": "#09090a",
+   "share": 0.449
+  },
+  {
+   "hex": "#1b1b1d",
+   "share": 0.141
+  },
+  {
+   "hex": "#f1f0f0",
+   "share": 0.087
+  },
+  {
+   "hex": "#383133",
+   "share": 0.083
+  },
+  {
+   "hex": "#574a4b",
+   "share": 0.065
+  },
+  {
+   "hex": "#a28d80",
+   "share": 0.064
+  },
+  {
+   "hex": "#756c6f",
+   "share": 0.057
+  },
+  {
+   "hex": "#c1b9b6",
+   "share": 0.054
+  }
+ ]
+}

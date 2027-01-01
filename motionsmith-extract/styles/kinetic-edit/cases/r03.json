@@ -1,0 +1,620 @@
+{
+ "reel": "r03",
+ "format": {
+  "w": 960,
+  "h": 720,
+  "aspect": "4:3",
+  "fps": 30.0,
+  "duration_s": 52.87,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "creator kinetic edit with comic-panel graphics + screen demo (9:16 composed as 16:9)",
+ "sub_look": "orange studio with white radial sunburst behind the creator; yellow/black comic panels, gold-star grid transitions; dark UI demo with yellow keyword captions",
+ "palette": [
+  {
+   "hex": "#131211",
+   "share": 0.35
+  },
+  {
+   "hex": "#2b2622",
+   "share": 0.267
+  },
+  {
+   "hex": "#4f4136",
+   "share": 0.133
+  },
+  {
+   "hex": "#8b4d1a",
+   "share": 0.084
+  },
+  {
+   "hex": "#806c5d",
+   "share": 0.074
+  },
+  {
+   "hex": "#ad9e90",
+   "share": 0.045
+  },
+  {
+   "hex": "#eae3db",
+   "share": 0.034
+  },
+  {
+   "hex": "#dabe2f",
+   "share": 0.014
+  }
+ ],
+ "fonts": [
+  {
+   "role": "captions",
+   "look": "heavy rounded sans white with yellow keyword, slight tilt",
+   "lookalike": "Poppins Black (OFL)"
+  },
+  {
+   "role": "labels",
+   "look": "small black caps on yellow tags (RULE 1...)",
+   "lookalike": "Archivo Black (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 4.5
+  },
+  {
+   "beat": "rule 1",
+   "t0": 4.5,
+   "t1": 10.0
+  },
+  {
+   "beat": "rules",
+   "t0": 10.0,
+   "t1": 13.6
+  },
+  {
+   "beat": "examples",
+   "t0": 13.6,
+   "t1": 29.0
+  },
+  {
+   "beat": "demo",
+   "t0": 29.0,
+   "t1": 49.5
+  },
+  {
+   "beat": "CTA",
+   "t0": 49.5,
+   "t1": 52.6
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 1.5,
+   "beat": "hook",
+   "screen": "creator in front of a white radial sunburst on orange; yellow caption words",
+   "technique": "sunburst-backdrop",
+   "text_anim": "words pop with tilt",
+   "camera": "static",
+   "transition_in": "from first frame",
+   "transition_out": "cut",
+   "colour": "orange + white",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.255,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.406,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.743,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.882,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 1.5,
+   "t1": 4.5,
+   "beat": "hook",
+   "screen": "comic layout: yellow-outlined panels of the creator and a wall of video thumbnails, yellow 3D question marks",
+   "technique": "comic-panels",
+   "text_anim": "title in yellow block",
+   "camera": "push",
+   "transition_in": "flash",
+   "transition_out": "flash",
+   "colour": "black + yellow #f5d400",
+   "dur_ms": 3000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 1.625,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.776,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.846,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.183,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 4.5,
+   "t1": 10.0,
+   "beat": "rule 1",
+   "screen": "footage inside a tilted rounded card on blurred bg; caption with a hand-drawn arrow; yellow marker swipe",
+   "technique": "tilted-card footage + arrow",
+   "text_anim": "words + arrow draw",
+   "camera": "card drift",
+   "transition_in": "flash",
+   "transition_out": "cut",
+   "colour": "warm + yellow",
+   "dur_ms": 5500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 4.609,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.841,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.085,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.387,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 10.0,
+   "t1": 13.6,
+   "beat": "rules",
+   "screen": "creator in a yellow-outlined octagon panel with 'RULE 1..4' tags around",
+   "technique": "comic-panels",
+   "text_anim": "tags pop",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "grid wipe",
+   "colour": "black + yellow",
+   "dur_ms": 3600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 10.298,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.623,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.041,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.854,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 13.6,
+   "t1": 14.2,
+   "beat": "examples",
+   "screen": "yellow grid with a gold 3D star sweeping across (transition)",
+   "technique": "grid-star-wipe",
+   "text_anim": "-",
+   "camera": "pan",
+   "transition_in": "wipe",
+   "transition_out": "wipe",
+   "colour": "mustard + gold",
+   "dur_ms": 600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 13.688,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.839,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.048,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 14.2,
+   "t1": 16.75,
+   "beat": "examples",
+   "screen": "tilted card with b-roll, caption 'Show a glimpse, build anticipation'",
+   "technique": "tilted-card footage",
+   "text_anim": "word by word yellow",
+   "camera": "drift",
+   "transition_in": "wipe",
+   "transition_out": "wipe",
+   "colour": "warm",
+   "dur_ms": 2550,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 14.454,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.536,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.884,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.383,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 17.5,
+   "t1": 19.0,
+   "beat": "examples",
+   "screen": "'Reveal the full picture' card",
+   "technique": "tilted-card footage",
+   "text_anim": "-",
+   "camera": "drift",
+   "transition_in": "wipe",
+   "transition_out": "wipe",
+   "colour": "warm",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 17.717,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 17.821,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 17.949,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.239,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 21.25,
+   "t1": 23.8,
+   "beat": "examples",
+   "screen": "dark b-roll, curved white caption 'answer a question you've created'",
+   "technique": "curved-caption",
+   "text_anim": "arc",
+   "camera": "drift",
+   "transition_in": "wipe",
+   "transition_out": "wipe",
+   "colour": "dark",
+   "dur_ms": 2550,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 21.386,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 21.548,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 21.908,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.036,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 25.0,
+   "t1": 29.0,
+   "beat": "examples",
+   "screen": "card with a glitch box, 'Change how fast the bars move'",
+   "technique": "tilted-card footage",
+   "text_anim": "-",
+   "camera": "drift",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark",
+   "dur_ms": 4000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 25.24,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 25.391,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 25.704,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 25.913,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 29.0,
+   "t1": 49.5,
+   "beat": "demo",
+   "screen": "dark rounded UI windows (search, connectors, chat), one yellow keyword per beat centre-low",
+   "technique": "screen-demo-dark + keyword",
+   "text_anim": "1 yellow word per beat",
+   "camera": "slow zoom on UI",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "near-black + yellow",
+   "dur_ms": 20500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 29.919,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.035,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.453,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.848,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 49.5,
+   "t1": 52.6,
+   "beat": "CTA",
+   "screen": "creator back on the sunburst, \"Comment …\" CTA",
+   "technique": "sunburst-backdrop",
+   "text_anim": "pop",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "orange",
+   "dur_ms": 3100,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 49.575,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 49.714,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 49.969,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 50.318,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "grid star wipe",
+   "t0": 13.6,
+   "t1": 14.2,
+   "mode": "wipe",
+   "active_ms": 633,
+   "curve": [
+    0.0,
+    0.0,
+    0.18,
+    0.91,
+    0.99,
+    0.98,
+    0.99,
+    0.99,
+    0.99,
+    1.0,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "reveal_area: [0.0, 0.62]",
+   "notes": "fit rmse 0.087; curve shape only, read the strip"
+  },
+  {
+   "name": "panel tags pop",
+   "t0": 12.0,
+   "t1": 13.0,
+   "mode": "enter",
+   "active_ms": 1033,
+   "curve": [
+    0.0,
+    0.39,
+    0.66,
+    0.89,
+    0.92,
+    0.96,
+    0.94,
+    0.92,
+    0.97,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.36,
+    1.34,
+    0.27,
+    0.79
+   ],
+   "from_to": "width_pct: [68.44, 91.46]",
+   "notes": "fit rmse 0.017"
+  },
+  {
+   "name": "keyword swap",
+   "t0": 31.0,
+   "t1": 32.5,
+   "mode": "settle",
+   "active_ms": 1533,
+   "curve": [
+    0.0,
+    -0.6,
+    -0.61,
+    -0.65,
+    -0.7,
+    -0.73,
+    -0.6,
+    -0.16,
+    -0.15,
+    0.04,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "closeness_to_end: [-0.0, 0.74]",
+   "notes": "fit rmse 0.063; curve shape only, read the strip"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "comic-panels",
+   "name": "Comic panel layout",
+   "description": "Yellow-outlined comic panels split the frame (creator, thumbnails, tags); labels like RULE 1-4 pop on yellow tags.",
+   "numbers": "2-5 panels, 6 px yellow strokes, slight perspective",
+   "sfx": "pop per tag"
+  },
+  {
+   "id": "sunburst-backdrop",
+   "name": "Sunburst behind the talker",
+   "description": "A white radial sunburst rotates slowly behind the creator on a saturated wall: instant energy and brand colour.",
+   "numbers": "rays 12-16, rotation ~10 deg/s",
+   "sfx": "none"
+  },
+  {
+   "id": "grid-star-wipe",
+   "name": "Branded grid wipe",
+   "description": "A mustard grid with a gold 3D star sweeps across as the chapter transition; reused every time.",
+   "numbers": "~0.5 s",
+   "sfx": "whoosh + sparkle"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 174,
+   "gain_db": -12,
+   "lead_s": 0.13
+  }
+ ],
+ "stats": {
+  "move_median_ms": 433,
+  "still_ratio": 0.148,
+  "shots": 11,
+  "hits_per_s": 3.29,
+  "cuts_per_s": 0.51,
+  "notes": "27 detected cuts; 32.9 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 174, 'click / tick / pop': 0}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "A reusable branded wipe (grid + star) makes a long edit feel designed.",
+  "Footage inside tilted cards adds depth to flat b-roll.",
+  "The 20 s screen demo drags; cut it to 5-8 s.",
+  "One yellow keyword per beat keeps captions scannable."
+ ],
+ "edit": {
+  "captions": {
+   "words_per_card": "1-4",
+   "highlight": "yellow keyword",
+   "position": "lower centre, slight tilt",
+   "entrance": "pop"
+  },
+  "cuts_per_s": 0.55,
+  "punch_in_pct": "cards drift instead",
+  "broll_share": "~70%",
+  "framing": "medium on sunburst",
+  "sound_on_cuts": "whoosh + sparkle on wipes"
+ }
+}

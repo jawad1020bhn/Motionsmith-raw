@@ -1,0 +1,69 @@
+{
+ "reel": "r05",
+ "link": "https://youtube.com/shorts/Ld5LkPkQodQ (links.txt line 5)",
+ "format": {"w": 1080, "h": 1920, "aspect": "9:16 full frame", "fps": 30, "duration_s": 23.29, "audio": true, "voice": "voice likely but music-heavy (syllabic share 0.31); numbers marked unclear where music masks them", "music": "loud bed, no silent second", "loop": "the file holds the same 11.63 s piece twice: every picture event and cut repeats at +11.633 s (cuts 0.400/12.033, 3.067/14.700, 8.967/20.600) and audio transients repeat at +11.6 s"},
+ "type": "finished piece, looped twice (business-story hook: 'twenty billion... he said no', Nvidia/Jensen Huang 2008, ending in a subscribe button)",
+ "sub_look": "meme-edit explainer more than Vox: flat seamless studio backdrops (grey, black, lime green, white sky, deep red), one AI-photo prop per screen (a green quilted envelope stuffed with dollar bills on a wooden stool), cut-out hands holding a logo and a cash stack with white scribble outlines, a real stage photo of the CEO, colour-invert flash frames and glowing red eyes",
+ "palette": ["#c8c9c8", "#73b700", "#699810", "#100404", "#430102", "#680206", "#850000", "#c2a400", "#3a392e", "#86a0a0"],
+ "fonts": [
+  {"role": "'TWENTY' / 'BILLION'", "look": "wide very heavy grotesk caps; TWENTY in lime green, BILLION green on black then black on green with a slight 3D skew", "lookalike": "Archivo Black / Montserrat Black (OFL)"},
+  {"role": "'HE SAID / NO'", "look": "heavy grotesk caps in deep red; 'NO' ~2x the size of 'HE SAID'", "lookalike": "Archivo Black (OFL)"},
+  {"role": "'2008'", "look": "white medium rounded sans numerals, slightly transparent, top of frame", "lookalike": "Montserrat SemiBold (OFL)"},
+  {"role": "'subscribe & like' button", "look": "small white sans on a yellow rounded rectangle; turns grey when 'pressed'", "lookalike": "Inter Medium (OFL)"}
+ ],
+ "beats": [
+  {"beat": "hook number (twenty billion)", "t0": 0.0, "t1": 1.2},
+  {"beat": "offer (money bag on a stool)", "t0": 1.2, "t1": 2.0},
+  {"beat": "twist (he said no)", "t0": 2.0, "t1": 3.07},
+  {"beat": "who (Nvidia, 2008)", "t0": 3.07, "t1": 5.75},
+  {"beat": "face (Jensen Huang) + subscribe ask", "t0": 5.75, "t1": 8.97},
+  {"beat": "menace beat (red eyes, button pressed)", "t0": 8.97, "t1": 11.63},
+  {"beat": "loop: same 11.63 s again", "t0": 11.63, "t1": 23.29}
+ ],
+ "shots": [
+  {"t0": 0.0, "t1": 0.4, "beat": "hook number", "screen": "light grey vignetted backdrop; 'TWENTY' in lime heavy caps", "technique": "drop-blur-word", "text_anim": "word drops from ~24% to centre with heavy vertical motion blur and a small overshoot, then keeps sliding down blurred", "camera": "none", "transition_in": "cold open on empty grey (frame 0-2 empty)", "transition_out": "cut to black as 'TWENTY' shrinks next to 'BILLION'", "colour": "#c8c9c8 + #73b700", "dur_ms": 400, "easing": "y 24%->50%, bezier 0.24,-0.02,0.26,1.38 (rmse 0.017), 400 ms", "sfx": [{"t": 0.07, "type": "whoosh onset with the drop", "lead_ms": 0}]},
+  {"t0": 0.4, "t1": 0.47, "beat": "hook number", "screen": "black; small 'TWENTY' + big 'BILLION' in green, slight 3D perspective", "technique": "two-frame-word-flash", "text_anim": "both words held for 2 frames", "camera": "none", "transition_in": "hard cut", "transition_out": "hard cut", "colour": "#100404 + #73b700", "dur_ms": 67, "easing": "none", "sfx": [{"t": 0.4, "type": "level drop (-3.2 dB): no hit", "lead_ms": 0}]},
+  {"t0": 0.47, "t1": 1.2, "beat": "hook number", "screen": "lime green backdrop; 'BILLION' in black caps; a green quilted envelope full of dollar bills flies in from bottom left, huge and blurred, and lands centre", "technique": "prop-fly-in-blur", "text_anim": "'BILLION' snaps from a skewed blur into place (~130 ms)", "camera": "none", "transition_in": "hard cut", "transition_out": "background swaps to white sky while the bag shrinks (pull-back)", "colour": "#73b700 / #699810 green, black type", "dur_ms": 730, "easing": "bag lands in ~250 ms then small drift (enter fit rejected, rmse 0.043)", "sfx": [{"t": 0.72, "type": "whoosh onset as the bag lands", "lead_ms": 0}]},
+  {"t0": 1.2, "t1": 3.07, "beat": "offer + twist", "screen": "white sky with grey clouds; the bag sits on a wooden stool over grass; 'BILLION' peels away up-left with blur; then 'HE SAID' (red) and a huge red 'NO'", "technique": "pull-back-backdrop-swap + colour-drain + word-pop", "text_anim": "'HE' 2.0, 'SAID' 2.25, 'NO' fades in from ~30% opacity to solid red in ~250 ms at 2.4-2.6; each word pops whole", "camera": "pull-back from the bag 1.2-1.6 as the stool rises into frame; then static", "transition_in": "pull-back with backdrop change", "transition_out": "invert flash frame (cyan) -> red", "colour": "white sky, green bag drains to greyscale 1.9-2.7 (the world loses colour on 'he said no'), red type", "dur_ms": 1870, "easing": "colour drain settle bezier 0.52,0.43,0.67,-0.13 (rmse 0.026), 833 ms, slow start", "sfx": [{"t": 2.05, "type": "hit after a dip to -27 dB (+11.6 dB, bright 4.8 kHz) on 'HE SAID' and the colour drain start", "lead_ms": 50}, {"t": 2.85, "type": "transient before the flash", "lead_ms": 220}]},
+  {"t0": 3.07, "t1": 5.75, "beat": "who", "screen": "deep red backdrop with faint building-like stripes; a hand holding a green Nvidia logo enters from the left, another hand holding a cash stack enters from the right, both with wobbly white scribble outlines; '2008' rolls in at the top", "technique": "invert-flash-cut + scribble-outline-cutouts + digit-roll", "text_anim": "'2008' digits arrive one at a time left to right, each rolling up from blur (~150 ms per digit, 4.75-5.3)", "camera": "static; cut-outs drift slightly; scribble outlines boil", "transition_in": "1-frame colour-invert flash (cyan) then red", "transition_out": "Jensen photo rises from the bottom over the hands", "colour": "#680206 / #430102 red, lime logo, white scribbles", "dur_ms": 2680, "easing": "digit roll wipe ~733 ms, fast start (fit rmse 0.036, rejected; described from frames)", "sfx": [{"t": 3.07, "type": "low hit on the invert flash (low share 0.53)", "lead_ms": 0}, {"t": 4.61, "type": "mid transient (2.5 kHz) as the digits start", "lead_ms": 140}]},
+  {"t0": 5.75, "t1": 8.97, "beat": "face + ask", "screen": "the CEO in a leather jacket rises from the bottom, cut out over the red set with '2008' behind his head; a yellow 'subscribe & like' button grows at his chest", "technique": "portrait-rise + subscribe-button-pop", "text_anim": "button grows from a narrow sliver to full width with an overshoot (~27% past, ~400 ms), 7.25-7.65", "camera": "the portrait overshoots up and settles; slight drift", "transition_in": "rise from bottom, ~930 ms with overshoot (fit rmse 0.040, rejected)", "transition_out": "invert flash frame", "colour": "#100404 dark red, black leather, #c2a400 yellow button", "dur_ms": 3220, "easing": "overshoot rise; button overshoot", "sfx": [{"t": 5.67, "type": "low whoosh onset just before the rise", "lead_ms": 80}, {"t": 7.41, "type": "click/pop mid-grow, ~160 ms after the button starts (+9.8 dB after a dip)", "lead_ms": -160}]},
+  {"t0": 8.97, "t1": 11.63, "beat": "menace", "screen": "1 frame invert (cyan negative), then a dark red-tinted, softened portrait with glowing red eyes; the button is now grey ('pressed')", "technique": "invert-flash-red-eyes", "text_anim": "button changes yellow -> grey", "camera": "slight push", "transition_in": "1-frame colour-invert flash", "transition_out": "hard cut back to the opening (loop)", "colour": "#180000 dark red, red eye glow, grey button", "dur_ms": 2660, "easing": "hard", "sfx": [{"t": 8.97, "type": "low boom on the invert flash (low share 0.85), level then dips -4.2 dB", "lead_ms": 0}]},
+  {"t0": 11.63, "t1": 23.29, "beat": "loop", "screen": "the whole 0-11.63 s piece again, identical", "technique": "double-play-loop", "text_anim": "same", "camera": "same", "transition_in": "hard cut (+7.3 dB lift)", "transition_out": "end", "colour": "same", "dur_ms": 11660, "easing": "same", "sfx": [{"t": 11.63, "type": "same sounds as at 0.0", "lead_ms": 0}]}
+ ],
+ "signature_moves": [
+  {"name": "drop-blur-word", "t0": 0.05, "t1": 0.45, "active_ms": 400, "curve": [0.0, 0.08, 0.34, 0.61, 0.78, 0.95, 1.05, 1.06, 1.04, 1.01, 1.0], "bezier": [0.24, -0.02, 0.26, 1.38], "from_to": "y 24% -> 50% of frame, 6% overshoot", "notes": "enter mode (y_pct forced), rmse 0.017; strong vertical motion blur on the word"},
+  {"name": "colour-drain", "t0": 1.9, "t1": 2.73, "active_ms": 833, "curve": [0.0, 0.06, 0.16, 0.16, 0.18, 0.21, 0.26, 0.34, 0.42, 0.72, 1.0], "bezier": [0.52, 0.43, 0.67, -0.13], "from_to": "full colour (green bag, green grass) -> greyscale except the red words", "notes": "settle mode, rmse 0.026; slow start, the last 30% happens in the final ~170 ms as 'NO' lands"},
+  {"name": "digit-roll", "t0": 4.7, "t1": 5.43, "active_ms": 733, "curve": [0.0, 0.44, 0.68, 0.75, 0.83, 0.91, 1.02, 1.02, 1.02, 1.02, 1.0], "bezier": null, "from_to": "'2008' revealed digit by digit L->R", "notes": "wipe fit rmse 0.036 (just over the limit, rejected); from frames each digit rolls up from blur ~150 ms after the previous"},
+  {"name": "subscribe-button-pop", "t0": 7.25, "t1": 7.65, "active_ms": 400, "curve": null, "bezier": null, "from_to": "button width sliver -> full, ~27% overshoot", "notes": "enter fits rejected (0.040-0.068); from frames: grows centre-out, overshoots, settles in ~400 ms"}
+ ],
+ "techniques": [
+  {"id": "drop-blur-word", "name": "Word drops in with motion blur", "description": "A single heavy number word falls from the upper third to centre with strong vertical blur and a small overshoot, on a plain backdrop.", "numbers": "400 ms, 6% overshoot, bezier 0.24,-0.02,0.26,1.38", "sfx": "whoosh"},
+  {"id": "two-frame-word-flash", "name": "Two-frame word flash", "description": "The full phrase is shown for only 2 frames on black between two scenes, like a subliminal title card.", "numbers": "67 ms", "sfx": "none (level drops)"},
+  {"id": "prop-fly-in-blur", "name": "Hero prop flies in over a flat colour", "description": "One AI-photo prop (money envelope) flies in huge and blurred from a corner over a flat matching-colour backdrop and lands centre.", "numbers": "~250 ms to land", "sfx": "whoosh"},
+  {"id": "pull-back-backdrop-swap", "name": "Pull-back that swaps the backdrop", "description": "The camera pulls back from the prop and the flat colour becomes a sky-and-grass set with the prop sitting on a stool.", "numbers": "~400 ms", "sfx": "none clear"},
+  {"id": "colour-drain", "name": "World drains to grey on the twist", "description": "On 'he said no' the whole scene desaturates to greyscale while the red words stay in colour.", "numbers": "833 ms, slow start, bezier 0.52,0.43,0.67,-0.13", "sfx": "hit after a dip"},
+  {"id": "invert-flash-cut", "name": "One-frame colour-invert flash", "description": "A single negative (cyan) frame marks each mood change before the new scene.", "numbers": "1 frame (33 ms)", "sfx": "low boom"},
+  {"id": "scribble-outline-cutouts", "name": "Cut-out hands with boiling scribble outlines", "description": "Hands holding a logo and a cash stack come in from both sides; each has 2-3 loose white hand-drawn outlines that redraw every few frames.", "numbers": "outline boil ~every 2-3 frames (from frames)", "sfx": "none clear"},
+  {"id": "digit-roll", "name": "Year rolls in digit by digit", "description": "A year appears one digit at a time, each rolling up from blur.", "numbers": "~150 ms per digit, ~733 ms total", "sfx": "mid transient ~140 ms early"},
+  {"id": "portrait-rise", "name": "Portrait rises from the bottom with overshoot", "description": "A cut-out photo of the subject rises from below over the set, overshoots and settles, with the year behind his head.", "numbers": "~930 ms", "sfx": "low whoosh ~80 ms early"},
+  {"id": "subscribe-button-pop", "name": "Subscribe button pop + press", "description": "A yellow pill grows at chest height with overshoot; later it turns grey as if pressed.", "numbers": "~400 ms, ~27% overshoot", "sfx": "click/pop"},
+  {"id": "red-eye-glow", "name": "Red glowing eyes", "description": "After an invert flash the portrait goes dark red and soft with glowing red eyes, for a menace/power beat.", "numbers": "held 2.66 s", "sfx": "low boom"}
+ ],
+ "sfx_map": [
+  {"event": "invert flash / mood change", "type": "low boom", "gain_db": -6, "lead_s": 0.0},
+  {"event": "word or prop drop", "type": "whoosh", "gain_db": -12, "lead_s": 0.0},
+  {"event": "twist word after a dip", "type": "bright hit", "gain_db": -8, "lead_s": 0.05},
+  {"event": "number reveal", "type": "mid transient/tick", "gain_db": -14, "lead_s": 0.14},
+  {"event": "portrait rise", "type": "low whoosh", "gain_db": -12, "lead_s": 0.08},
+  {"event": "UI button", "type": "click/pop", "gain_db": -14, "lead_s": -0.16}
+ ],
+ "stats": {"move_median_ms": 567, "still_ratio": 0.398, "shots": 8, "hits_per_s": 0.69, "anim_fps": "30 with many holds (probe ~23 effective); scribble outlines boil on 2s/3s", "notes": "counted on the first 11.63 s; 2 of the cuts are 1-frame invert flashes and 1 is a 2-frame word card; shots 67 ms-3.2 s; ~8 picture-linked sounds in 11.63 s; the file plays the piece twice"},
+ "lessons": [
+  "Drain the colour on the twist word and keep only the red type: instant 'bad news'.",
+  "Use a 1-frame invert flash plus a low boom to change mood without a transition.",
+  "Scribble outlines that redraw every few frames make photo cut-outs feel hand-made.",
+  "Roll a year in digit by digit instead of fading it.",
+  "Avoid: subscribe buttons and red-eye meme effects; they break the editorial look.",
+  "Avoid: shipping a reference file that contains the piece twice; measure on one copy."
+ ]
+}

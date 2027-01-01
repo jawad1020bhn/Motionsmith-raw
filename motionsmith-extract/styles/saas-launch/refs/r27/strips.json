@@ -1,0 +1,23 @@
+[
+{
+"label": "carousel select ripple 3.0-4.5",
+"video": "D:/Motion-Graphics/References/saas-launch/r27.mp4",
+"t0": 3.0,
+"t1": 4.5,
+"n": 10
+},
+{
+"label": "ball -> logo 10.0-11.5",
+"video": "D:/Motion-Graphics/References/saas-launch/r27.mp4",
+"t0": 10.0,
+"t1": 11.5,
+"n": 10
+},
+{
+"label": "orbit light ring 14.5-16.0",
+"video": "D:/Motion-Graphics/References/saas-launch/r27.mp4",
+"t0": 14.5,
+"t1": 16.0,
+"n": 10
+}
+]

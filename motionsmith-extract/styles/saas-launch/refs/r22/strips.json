@@ -1,0 +1,23 @@
+[
+{
+"label": "dots gather into word 0-1.5",
+"video": "D:/Motion-Graphics/References/saas-launch/r22.mp4",
+"t0": 0,
+"t1": 1.5,
+"n": 10
+},
+{
+"label": "word swap with typing dots 6.5-10.0",
+"video": "D:/Motion-Graphics/References/saas-launch/r22.mp4",
+"t0": 6.5,
+"t1": 10.0,
+"n": 10
+},
+{
+"label": "purple light sweep CTA 31.0-33.0",
+"video": "D:/Motion-Graphics/References/saas-launch/r22.mp4",
+"t0": 31.0,
+"t1": 33.0,
+"n": 10
+}
+]

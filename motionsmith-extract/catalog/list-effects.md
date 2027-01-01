@@ -1,0 +1,49 @@
+Effect recipes:
+- text-minimal · Text effects: Clean Minimal. One to three small white words at chest height. Quiet, expensive, never in the way. Tags: talking-head
+- text-serif-accent · Text effects: Serif Accent. A small bold line, then one glowing red italic serif word. Tags: talking-head
+- text-name-tag · Text effects: Name Tag. A thin red bar with the speaker's name typed in mono caps and a small title under it. Tags: talking-head
+- text-scale-jump · Text effects: Scale Jump. A tiny lead-in, then one huge word placed beside or behind the speaker. Tags: talking-head
+- text-italic-lead · Text effects: Italic Lead-in. A light italic lead-in stacked over a bold italic word that sits behind the head. Tags: talking-head
+- text-red-strike · Text effects: Red Strike. A phrase gets a red line drawn through it, then the real line answers below. Tags: talking-head
+- text-caps-stack · Text effects: Caps Stack. A thin lowercase lead-in over one word in heavy capitals. Tags: talking-head
+- text-glow-key · Text effects: Glow Keyword. The keyword lands on a soft frosted pill with a faint green glow. Tags: talking-head
+- text-gold-editorial · Text effects: Gold Editorial. Stacked condensed capitals: a white line, then a gold one. Tags: talking-head
+- text-gold-number · Text effects: Gold Number. A tiny two-line lead-in over a huge gold number. Tags: talking-head
+- text-bold-story · Text effects: Bold Story. Heavy yellow capitals with a hard drop shadow for story beats. Tags: talking-head
+- text-script-overlap · Text effects: Script Overlap. Bold italic sans words build a stack, and a thin script word is laid over them like a signature. Tags: talking-head
+- text-pointer-italic · Text effects: Pointer Italic. One light italic serif word blurs in beside the subject and a dotted line curves to it. Tags: talking-head
+- text-archive-serif · Text effects: Archive Serif. One elegant black italic serif word, slightly tilted, on paper. Tags: vox
+- text-year-stamp · Text effects: Year Stamp. A bold serif year pressed into the paper like an ink stamp. Tags: vox
+- text-highlighter · Text effects: Highlighter News. A yellow marker sweeps across a newspaper headline. Tags: vox
+- text-rubber-stamp · Text effects: Rubber Stamp. Two lines of distressed capitals, black then red, stamped on paper. Tags: vox
+- text-label-number · Text effects: Label + Number. A small yellow label over a big black serif number. Tags: vox
+- text-redacted-slam · Text effects: Redacted Slam. A huge red word slams down from full screen with motion blur, one letter censored. Tags: vox
+- text-scatter-serif · Text effects: Scattered Serif. Tiny italic serif words appear one by one at scattered spots until the sentence fills the dark frame. Tags: vox
+- text-brush-title · Text effects: Brush Title. A two-size yellow hand-brushed title with one red word, over a story scene. Tags: vox
+- text-giant-serif · Text effects: Giant Serif. Single italic serif words in voice timing, and the key word fills the whole frame, cropped at the edges. Tags: vox
+- text-gradient-bar · Text effects: Gradient Bar. Small orange serif words; names sit on a magenta-to-purple bar that wipes in. Tags: vox
+- ink-portal-reveal · Transitions: Ink Portal Reveal. A small wobbly ink blob opens in the middle of the shot and grows into a round window onto the next scene, then swallows the frame. Tags: transition, story, documentary
+- grade-strobe-flicker · Colour & look: Grade Strobe Flicker. Two versions of the same shot (summer and winter, before and after) strobe back and forth one frame at a time, with wrong-colour frames in between, then settle on the new one. Tags: transition, look, story
+- light-flash-cut · Transitions: Light Flash Cut. A warm orange light sweeps across the shot from one side, blows out to white for two frames, and cuts hard into a cold dark scene. Tags: transition, cinematic, hook
+- negative-flash-cut · Transitions: Negative Flash Cut. Two inverted (negative) frames flash on the cut, then the next shot lands in hard black and white with a giant word sliding past. Tags: transition, documentary, hook
+- portrait-wall-zoom · Transitions: Portrait Wall Zoom. The screen fills with a wall of small black and white portraits that pans fast, then zoom-blurs through the wall into the next scene. Tags: transition, documentary, data
+- odometer-number · Numbers, charts & data: Odometer number roll. Each digit rolls up on its own wheel like a mileage counter and the right-most digits spin fastest. Tags: numbers, saas, stats, kinetic-typography
+- tier-list-build · Numbers, charts & data: Tier list that fills itself. An S/A/B/C/D tier list builds below the face; items drop into rows one at a time and a status pill flips from ranking to ranked. Tags: list, ranking, talking-head, engagement
+- digital-punch-in · Camera moves: Slow creep then snap zoom. A slow push onto the face over a few seconds, then a hard snap zoom on the key word. Tags: talking-head, emphasis, zoom, editing
+- spotlight-dim · Colour & look: Spotlight: room goes dark. The background darkens and the person stays lit while the key words land big. Tags: talking-head, emphasis, mask, dramatic
+- zoom-through-cut · Transitions: Zoom-through transition. The camera dives into a point in the shot and comes out in the next scene. Tags: transition, camera, energetic, reel
+- headline-wall · Text effects: Wall of headlines. Headlines and article snippets fill the space behind the speaker, one after another, to show something is real and widespread. Tags: news, proof, explainer, vox
+- paper-cut-collage · Transitions: Paper collage tear-away. The scene tears away like paper to reveal a cut-out collage with textured edges. Tags: vox, collage, paper, editorial, transition
+- comment-bubble-reply · UI & app screens: Comment types itself and gets a reply. A social comment types itself and posts, then the creator's reply with a link lands below it. Tags: engagement, social, cta, ui
+- crt-graph · Numbers, charts & data: CRT bar graph under the chin. A small CRT tube under the speaker's chin where three green columns climb to real numbers on a live trace. Tags: crt, numbers, talking-head, saas, reel
+- screen-push · UI & app screens: Particles pour into a timeline (split screen). Split frame: coral particles stream into a timeline box on a CRT screen above the speaker until it's nearly full. Tags: crt, split-screen, particles, editing, software
+- quote-panes-zoom · Subject cut-out (behind / around the person): Quote panes land beside the head. During a slow push on the head, two see-through CRT panes land beside it carrying a real quote. Tags: crt, quote, talking-head, glass, proof
+- led-word-push · Text effects: Words push through an LED wall. The spoken words push through a dark LED dot-matrix wall one at a time, each new word replacing the last in depth. Tags: crt, kinetic-typography, led, captions, no-footage
+- shutter-strike · Colour & look: Photo prints fan in and get graded. Split frame: photo prints fan in on a CRT screen, then one coral strike runs across them and grades each from grey to colour. Tags: crt, split-screen, photos, color, features
+- ticker-tape · Text effects: Quote ticker tape under the chin. A real quote scrolls on a CRT strip under the chin, fast-forwards, and punches the fragments that match what's being said. Tags: crt, quote, ticker, talking-head, proof
+- logo-bridge · Subject cut-out (behind / around the person): Two logos bridged over the head. Two logos orbit the head on small CRT discs, a trace arcs between them and packets cross on key words. Tags: crt, logos, integration, talking-head, partnership
+- word-scope · Text effects: Words type into a pane beside the head. Each spoken word leaves the trace as a green packet, climbs beside the head and types itself into a see-through pane. Tags: crt, captions, talking-head, typing
+- timeline-scrub · UI & app screens: Timeline cuts a clip per word (split screen). Split frame: a playhead on a CRT timeline drops a clip of the speaker onto the track for every word they say. Tags: crt, split-screen, editing, timeline, captions
+- page-flip-counter · Numbers, charts & data: Document pages flip while a counter climbs. A tall CRT tube beside the head flips through a real document's pages while a counter climbs to its real count. Tags: crt, numbers, documents, proof, talking-head
+
+Call get_effect with an id to read one.

@@ -1,0 +1,63 @@
+{
+ "reel": "r06",
+ "link": "https://youtube.com/shorts/ISV9R4fYWik (links.txt line 6)",
+ "format": {"w": 1080, "h": 1920, "aspect": "9:16 full frame", "fps": 16, "duration_s": 10.01, "audio": true, "voice": "voice-over likely throughout (syllabic share 0.41)", "music": "bed present, never silent; event lengths unclear (levels stay within 10 dB for >1 s almost everywhere)"},
+ "type": "finished piece (money explainer fragment about Warren Buffett's fortune vs a country's economy; ends mid-sentence on a captioned photo)",
+ "sub_look": "Vox-like paper desk collage at 16 fps: grid cutting mat with a map, banknotes, a passport and a tablet; a red-and-white paper-cut op-art tunnel behind a caricature cut-out; a rotating fan of $100 bills; a Greek flag on a desk with pens framing a type block, coins, stamp and an olive bowl; then a real photo with a gold caption. The whole reel runs at 16 fps, so every move looks slightly stepped (stop-motion feel)",
+ "palette": ["#e0e1df", "#b3b0aa", "#848a8b", "#700a11", "#560000", "#3371bb", "#133b6b", "#00264d", "#af7c00", "#161717"],
+ "fonts": [
+  {"role": "counter '300' -> '381'", "look": "black very heavy geometric grotesk numerals on a white paper label; '81' white on a red paper tag slapped over the last two digits", "lookalike": "Archivo Black (OFL)"},
+  {"role": "'Billion Dollars'", "look": "yellow brush script, handwritten, thin to thick strokes", "lookalike": "Kaushan Script / Yellowtail (OFL)"},
+  {"role": "'THEN THE / WHOLE / COUNTRY / OF / GREECE'", "look": "white heavy condensed caps with a grunge/print-wear texture, centred stack, tight leading", "lookalike": "Anton + paper grain overlay (OFL)"},
+  {"role": "caption 'BUT HE IS NOT / SPENDING IT'", "look": "gold heavy caps with a dark soft shadow, two lines, lower third", "lookalike": "Archivo Black / Montserrat ExtraBold in #c99a1e (OFL)"},
+  {"role": "speech bubble on the tablet", "look": "tiny black text in a white bubble (not readable at this size)", "lookalike": "unclear"}
+ ],
+ "beats": [
+  {"beat": "who (caricature on a tablet on a desk)", "t0": 0.0, "t1": 1.125},
+  {"beat": "how much (381 billion dollars)", "t0": 1.125, "t1": 3.94},
+  {"beat": "scale picture (money fan)", "t0": 3.94, "t1": 5.2},
+  {"beat": "comparison (the whole country of Greece)", "t0": 5.2, "t1": 8.56},
+  {"beat": "turn (but he is not spending it)", "t0": 8.56, "t1": 10.01}
+ ],
+ "shots": [
+  {"t0": 0.0, "t1": 1.125, "beat": "who", "screen": "top-down grid cutting mat; a corner of a map, red notebook, banknotes, receipts, a passport; a black tablet shows a caricature of Buffett on a blue sky + grass with a speech bubble", "technique": "desk-tablet-push", "text_anim": "speech bubble present from frame 1 (tiny, unreadable)", "camera": "steady push-in, zoom 1.04 -> 1.40 with a ~17% pan toward the lower right over 1188 ms", "transition_in": "cold open", "transition_out": "hard cut to white with the cut-out isolated", "colour": "#b3b0aa grid paper, #3371bb sky on the tablet", "dur_ms": 1125, "easing": "camera bezier 0.28,0.71,0.51,0.43 (rmse 0.010), near-linear push", "sfx": [{"t": 0.27, "type": "soft onset early in the push (unclear)", "lead_ms": 0}, {"t": 0.86, "type": "low-mid transient before the cut", "lead_ms": 265}]},
+  {"t0": 1.125, "t1": 3.94, "beat": "how much", "screen": "caricature cut-out with a red sticker border stands on white; a white paper label '300' under him; red-and-white paper-cut rings bloom outward behind him into a wobbly op-art tunnel; a red tag '81' slaps over '00' to make '381'; yellow script 'Billion Dollars' writes on above his head", "technique": "paper-cut-tunnel-bloom + tag-slap-counter + script-write-on", "text_anim": "'81' red tag lands at ~2.0 with a small settle; 'Billion Dollars' writes on left to right 2.9-3.9, brush-script stroke reveal", "camera": "static; the rings keep wobbling/boiling slightly", "transition_in": "hard cut to white, rings bloom in over ~690 ms", "transition_out": "spin wipe: the frame whips around into the bill fan", "colour": "#e0e1df white, #700a11 / #560000 paper red, black numerals, yellow script", "dur_ms": 2815, "easing": "tunnel bloom settle bezier 0.61,-0.51,0.18,0.61 (rmse 0.013); tag slap bezier 0.34,0.94,0.23,1.04 (rmse 0.001); script write-on bezier 0.32,1.16,0.83,0.86 (rmse 0.012)", "sfx": [{"t": 1.28, "type": "swell lift on the cut (+6 dB, bright 3.3 kHz)", "lead_ms": -155}, {"t": 2.13, "type": "onset as the tag lands (unclear)", "lead_ms": -130}, {"t": 2.9, "type": "onset as the script starts (unclear)", "lead_ms": -50}]},
+  {"t0": 3.94, "t1": 5.2, "beat": "scale picture", "screen": "close-up of $100 bills fanned out like a hand of cards, rotating", "technique": "spin-wipe + bill-fan-rotate", "text_anim": "none", "camera": "the fan rotates ~50 deg (plus drift) over 1.25 s, near-linear, with motion blur", "transition_in": "spin wipe from the tunnel (the red '81' tag whips past at the edge, ~1 frame)", "transition_out": "hard cut", "colour": "#848a8b grey-green banknotes", "dur_ms": 1260, "easing": "near-linear rotation (camera fit rmse 0.052, rejected)", "sfx": [{"t": 3.8, "type": "whoosh onset ~140 ms before the spin (low share 0.64)", "lead_ms": 140}, {"t": 4.18, "type": "transient during the spin (paper flutter, unclear)", "lead_ms": 0}]},
+  {"t0": 5.2, "t1": 8.56, "beat": "comparison", "screen": "top-down desk: Greek flag as a tablecloth, a bowl of olives top left, gold coins, a blue Greek stamp and a $100 bill corner; two pens and two pencils lie as a rectangle framing a central type block", "technique": "pen-frame-type-stack", "text_anim": "white grunge heavy caps stack word by word, centred: 'THEN THE' 5.2, 'WHOLE' ~5.65, 'COUNTRY' ~6.1, 'OF' ~6.5, 'GREECE' ~7.0 (~450 ms per word, on the voice); each word appears whole", "camera": "slow push/drift", "transition_in": "hard cut", "transition_out": "hard cut", "colour": "#133b6b / #00264d flag blue, white, gold coins", "dur_ms": 3360, "easing": "word steps (wipe fit rmse 0.056, rejected)", "sfx": [{"t": 5.81, "type": "low-mid onset near 'WHOLE' (unclear)", "lead_ms": 0}, {"t": 6.11, "type": "onset near 'COUNTRY' (unclear)", "lead_ms": 0}, {"t": 7.38, "type": "bright transient (4.4 kHz) after 'GREECE' lands (unclear)", "lead_ms": -380}]},
+  {"t0": 8.56, "t1": 10.01, "beat": "turn", "screen": "real photo of Buffett in a dark suit and red tie, smiling, holding a single dollar bill, against a dark brick wall; gold caption lower third", "technique": "photo-gold-caption", "text_anim": "words fade/blur up in pairs: 'BUT HE' 8.75, 'IS NOT' 9.0, 'SPENDING IT' 9.25 (~250 ms per pair)", "camera": "slow push", "transition_in": "hard cut (+4 dB)", "transition_out": "end (mid-sentence)", "colour": "#161717 dark, #af7c00 gold caption, red tie", "dur_ms": 1450, "easing": "caption wipe bezier 0.00,0.69,1.00,1.05 (rmse 0.019)", "sfx": [{"t": 8.94, "type": "short transient on the caption (~610 ms, unclear vs voice)", "lead_ms": 0}]}
+ ],
+ "signature_moves": [
+  {"name": "desk-tablet-push", "t0": 0.0, "t1": 1.1, "active_ms": 1188, "curve": [0.0, 0.22, 0.36, 0.46, 0.54, 0.6, 0.66, 0.71, 0.79, 0.91, 1.0], "bezier": [0.28, 0.71, 0.51, 0.43], "from_to": "zoom 1.04 -> 1.40, pan ~-17% x / -17% y", "notes": "camera mode, rmse 0.010; at 16 fps the push reads slightly stepped"},
+  {"name": "paper-cut-tunnel-bloom", "t0": 1.125, "t1": 1.81, "active_ms": 688, "curve": [0.0, -0.08, -0.12, -0.11, 0.09, 0.41, 0.66, 0.79, 0.85, 0.92, 1.0], "bezier": [0.61, -0.51, 0.18, 0.61], "from_to": "plain white -> full red/white ring tunnel behind the cut-out", "notes": "settle mode, rmse 0.013; first ~200 ms the cut-out and '300' are alone on white, then the rings bloom outward"},
+  {"name": "tag-slap-counter", "t0": 1.85, "t1": 2.41, "active_ms": 562, "curve": [0.0, 0.29, 0.57, 0.8, 0.91, 0.97, 1.0, 1.0, 1.0, 1.0, 1.0], "bezier": [0.34, 0.94, 0.23, 1.04], "from_to": "changed area 37% -> 75% (red '81' tag lands over '00')", "notes": "enter mode, rmse 0.001; done in ~340 ms"},
+  {"name": "script-write-on", "t0": 2.85, "t1": 3.91, "active_ms": 1062, "curve": [0.0, 0.29, 0.53, 0.68, 0.77, 0.84, 0.91, 0.94, 0.94, 0.96, 1.0], "bezier": [0.32, 1.16, 0.83, 0.86], "from_to": "'Billion Dollars' 0% -> 100% written left to right", "notes": "wipe mode, rmse 0.012; 'Billion' fast, 'Dollars' slower"},
+  {"name": "photo-gold-caption", "t0": 8.6, "t1": 9.54, "active_ms": 938, "curve": [0.0, 0.38, 0.52, 0.59, 0.68, 0.77, 0.85, 0.91, 0.95, 0.98, 1.0], "bezier": [0.0, 0.69, 1.0, 1.05], "from_to": "caption area 0% -> 100% in word pairs", "notes": "wipe mode, rmse 0.019"}
+ ],
+ "techniques": [
+  {"id": "desk-tablet-push", "name": "Push into a device on a paper desk", "description": "Top-down grid cutting mat with paper props; a tablet shows the subject as a caricature; the camera pushes in toward it.", "numbers": "zoom 1.04->1.40 in 1188 ms, near-linear", "sfx": "low-mid transient ~265 ms before the cut"},
+  {"id": "paper-cut-tunnel-bloom", "name": "Red-white paper-cut tunnel behind a cut-out", "description": "Concentric wobbly red and white paper rings bloom outward behind a sticker-bordered caricature cut-out; the rings keep boiling slightly.", "numbers": "688 ms bloom after a ~200 ms hold on white", "sfx": "swell lift on the cut"},
+  {"id": "tag-slap-counter", "name": "Counter changed by a slapped paper tag", "description": "A number on a white paper label ('300') is updated by slapping a red paper tag ('81') over its last digits.", "numbers": "lands in ~340 ms, bezier 0.34,0.94,0.23,1.04", "sfx": "onset as it lands (unclear)"},
+  {"id": "script-write-on", "name": "Brush-script write-on", "description": "Yellow handwritten script writes itself left to right above the subject.", "numbers": "1062 ms, fast start", "sfx": "onset at the start (unclear)"},
+  {"id": "spin-wipe", "name": "Spin wipe into a rotating prop", "description": "The scene whips around and the next scene (fanned banknotes) is already rotating, so the rotation carries over the cut.", "numbers": "~1 frame of the old scene at the edge; rotation ~50 deg over 1.25 s", "sfx": "whoosh ~140 ms early"},
+  {"id": "bill-fan-rotate", "name": "Rotating fan of banknotes", "description": "Full-frame close-up of $100 bills fanned like cards, turning slowly as a 'lots of money' picture.", "numbers": "~40 deg/s", "sfx": "paper flutter (unclear)"},
+  {"id": "pen-frame-type-stack", "name": "Type block framed by pens on a flag desk", "description": "A country flag is the tablecloth; pens and pencils lie as a rectangle and the sentence stacks word by word inside it in white grunge caps; themed props (olives, coins, stamp) sit at the corners.", "numbers": "~450 ms per word, 5 lines, block ~45% of frame width", "sfx": "soft onsets on some words (unclear)"},
+  {"id": "photo-gold-caption", "name": "Real photo with gold two-line caption", "description": "The 'turn' line sits on a real photo of the subject in gold heavy caps with a soft shadow, words arriving in pairs.", "numbers": "~250 ms per pair, 938 ms total", "sfx": "short transient"},
+  {"id": "sixteen-fps-texture", "name": "Whole reel at 16 fps", "description": "Everything (camera pushes, wipes, rotation) is rendered at 16 fps, giving a stepped stop-motion paper feel.", "numbers": "16 fps = 62.5 ms per frame", "sfx": "n/a"}
+ ],
+ "sfx_map": [
+  {"event": "cut to a new collage world", "type": "swell/lift", "gain_db": -10, "lead_s": -0.15},
+  {"event": "end of a camera push (before the cut)", "type": "low-mid transient", "gain_db": -14, "lead_s": 0.26},
+  {"event": "spin wipe", "type": "whoosh", "gain_db": -10, "lead_s": 0.14},
+  {"event": "paper tag / script / word appears", "type": "soft onset (unclear under voice)", "gain_db": -18, "lead_s": 0.0},
+  {"event": "caption on photo", "type": "short transient", "gain_db": -16, "lead_s": 0.0}
+ ],
+ "stats": {"move_median_ms": 1000, "still_ratio": 0.006, "shots": 5, "hits_per_s": 0.8, "anim_fps": "16 (native; every frame unique, no 2s holds)", "notes": "5 shots, 0 hard cuts by the motion detector at 16 fps (cuts.txt finds 1.125, 1.25, 8.563); shots 1.1-3.4 s; nearly always moving (still ratio 0.006); ~8 picture-linked sounds in 10 s; ends mid-sentence (clipped Short)"},
+ "lessons": [
+  "Build the 'how much' beat from paper objects: a white label number corrected by a slapped red tag.",
+  "A wobbly red-white paper tunnel behind a cut-out turns a static caricature into a focal point.",
+  "Frame a sentence with real desk objects (pens) on a themed surface (the country's flag).",
+  "Carry rotation across a cut (spin wipe into a rotating fan).",
+  "Rendering at 16 fps is a cheap way to get the stop-motion paper feel.",
+  "Avoid: the caricature-on-a-tablet opener reads like clip art; and ending mid-sentence."
+ ]
+}

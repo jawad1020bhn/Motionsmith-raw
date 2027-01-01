@@ -1,0 +1,178 @@
+{
+ "file": "D:\\Motion-Graphics\\References\\talking-head\\r04.mp4",
+ "fps": 30.0,
+ "frames": 404,
+ "duration": 13.47,
+ "mean_energy": 6.06,
+ "still_ratio": 0.062,
+ "bursts": [
+  {
+   "t": 0.033,
+   "frames": 24,
+   "ms": 800,
+   "peak": 27.9,
+   "rise_frames": 2,
+   "decay_frames": 21,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 1.967,
+   "frames": 8,
+   "ms": 267,
+   "peak": 13.1,
+   "rise_frames": 0,
+   "decay_frames": 7,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 2.567,
+   "frames": 4,
+   "ms": 133,
+   "peak": 62.5,
+   "rise_frames": 0,
+   "decay_frames": 3,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 2.967,
+   "frames": 10,
+   "ms": 333,
+   "peak": 24.6,
+   "rise_frames": 0,
+   "decay_frames": 9,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 3.767,
+   "frames": 10,
+   "ms": 333,
+   "peak": 50.2,
+   "rise_frames": 0,
+   "decay_frames": 9,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 5.067,
+   "frames": 6,
+   "ms": 200,
+   "peak": 66.4,
+   "rise_frames": 3,
+   "decay_frames": 2,
+   "shape": "ease-in-out"
+  },
+  {
+   "t": 5.567,
+   "frames": 11,
+   "ms": 367,
+   "peak": 9.1,
+   "rise_frames": 6,
+   "decay_frames": 4,
+   "shape": "ease-in-out"
+  },
+  {
+   "t": 6.167,
+   "frames": 3,
+   "ms": 100,
+   "peak": 10.4,
+   "rise_frames": 1,
+   "decay_frames": 1,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 7.5,
+   "frames": 1,
+   "ms": 33,
+   "peak": 40.2,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 8.733,
+   "frames": 16,
+   "ms": 533,
+   "peak": 11.7,
+   "rise_frames": 5,
+   "decay_frames": 10,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 10.167,
+   "frames": 8,
+   "ms": 267,
+   "peak": 72.0,
+   "rise_frames": 2,
+   "decay_frames": 5,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 11.467,
+   "frames": 5,
+   "ms": 167,
+   "peak": 27.1,
+   "rise_frames": 1,
+   "decay_frames": 3,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 11.733,
+   "frames": 3,
+   "ms": 100,
+   "peak": 9.7,
+   "rise_frames": 0,
+   "decay_frames": 2,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 12.5,
+   "frames": 4,
+   "ms": 133,
+   "peak": 27.3,
+   "rise_frames": 1,
+   "decay_frames": 2,
+   "shape": "ease-out (fast start, long settle)"
+  }
+ ],
+ "burst_count": 14,
+ "bursts_per_10s": 10.4,
+ "median_burst_ms": 233,
+ "hard_cuts": 1,
+ "drift_px_per_s_while_calm": {
+  "x": 3.0,
+  "y": 3.3
+ },
+ "palette": [
+  {
+   "hex": "#080808",
+   "share": 0.207
+  },
+  {
+   "hex": "#524c3b",
+   "share": 0.158
+  },
+  {
+   "hex": "#262a22",
+   "share": 0.146
+  },
+  {
+   "hex": "#7c7151",
+   "share": 0.14
+  },
+  {
+   "hex": "#431011",
+   "share": 0.135
+  },
+  {
+   "hex": "#af9866",
+   "share": 0.107
+  },
+  {
+   "hex": "#82271d",
+   "share": 0.056
+  },
+  {
+   "hex": "#e2ce9a",
+   "share": 0.052
+  }
+ ]
+}

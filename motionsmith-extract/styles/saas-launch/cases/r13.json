@@ -1,0 +1,760 @@
+{
+ "reel": "r13",
+ "format": {
+  "w": 1276,
+  "h": 720,
+  "aspect": "16:9",
+  "fps": 30,
+  "duration_s": 26.14,
+  "audio": true,
+  "music": "likely (continuous bed, never quiet; 65 onsets all classed whoosh/swell; beat periodicity weak, so unclear)"
+ },
+ "type": "finished",
+ "sub_look": "acid-lime two-world: bright white stage with drifting soft lime liquid blobs for the copy lines, dark near-black UI world with lime glow and dot-matrix/LED texture for the product; lime #a6e50f is the only accent and also floods the frame as a transition; frosted-glass panels; big bold grotesk hero words (Higgsfield AI video ad)",
+ "palette": [
+  "#efeff0",
+  "#dce0d1",
+  "#a6e50f",
+  "#5e870b",
+  "#b0cd81",
+  "#2a3c26",
+  "#080f0c",
+  "#737260"
+ ],
+ "fonts": [
+  {
+   "role": "copy lines",
+   "look": "bold grotesk, black + grey/lime word pairs, sentence case, ~3-5% frame height",
+   "lookalike": "Plus Jakarta Sans Bold (OFL)"
+  },
+  {
+   "role": "hero words (Anything / Generate)",
+   "look": "same family heavy, giant (Anything overflows frame), dark green or black",
+   "lookalike": "Plus Jakarta Sans ExtraBold or Bricolage Grotesque Bold (OFL)"
+  },
+  {
+   "role": "UI prompt",
+   "look": "light neo-grotesk in glass field, white; panel title in bold condensed caps",
+   "lookalike": "Inter Light + Inter Bold caps (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0.0,
+   "t1": 4.4
+  },
+  {
+   "beat": "brand",
+   "t0": 4.4,
+   "t1": 6.7
+  },
+  {
+   "beat": "prompt-to-video",
+   "t0": 6.7,
+   "t1": 11.75
+  },
+  {
+   "beat": "character",
+   "t0": 11.75,
+   "t1": 19.33
+  },
+  {
+   "beat": "transform-images",
+   "t0": 19.33,
+   "t1": 23.65
+  },
+  {
+   "beat": "cta",
+   "t0": 23.65,
+   "t1": 26.14
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 1.27,
+   "beat": "hook",
+   "screen": "white stage with drifting lime liquid blobs; 'What if you could create'",
+   "technique": "words-blur-in + words-collapse",
+   "text_anim": "word by word, blur 32px->0, ~60-120 ms stagger, alternating black/grey words; then words squeeze together (gaps close) 267 ms ease-in before leaving",
+   "camera": "none",
+   "transition_in": "from white",
+   "transition_out": "words collapse",
+   "colour": "black/grey on #efeff0, lime blobs",
+   "dur_ms": 1270,
+   "easing": "blur near-linear (rmse 0.043); collapse cubic-bezier(1.00,0.13,0.78,0.67)",
+   "sfx": [
+    {
+     "t": 0.26,
+     "type": "swell (bed)",
+     "lead_ms": -80
+    }
+   ]
+  },
+  {
+   "t0": 1.27,
+   "t1": 2.45,
+   "beat": "hook",
+   "screen": "'An entire ad' left + white rounded card with film stills fanning out, entering from right",
+   "technique": "card-in-overshoot",
+   "text_anim": "words blur in",
+   "camera": "none",
+   "transition_in": "card slides/grows in, 2% overshoot",
+   "transition_out": "blur out",
+   "colour": "white card, photo colour",
+   "dur_ms": 1180,
+   "easing": "width 60%->96%, cubic-bezier(0.12,1.29,0.69,1.00), 467 ms, rmse 0.017",
+   "sfx": [
+    {
+     "t": 1.18,
+     "type": "whoosh",
+     "lead_ms": 90
+    }
+   ]
+  },
+  {
+   "t0": 2.45,
+   "t1": 3.2,
+   "beat": "hook",
+   "screen": "'Without Filming' (Filming lime-tinted)",
+   "technique": "words-blur-in",
+   "text_anim": "blur-in word by word",
+   "camera": "none",
+   "transition_in": "blur",
+   "transition_out": "scale-cut into giant word",
+   "colour": "black + lime-grey",
+   "dur_ms": 750,
+   "easing": "-",
+   "sfx": [
+    {
+     "t": 2.46,
+     "type": "swell",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 3.2,
+   "t1": 3.87,
+   "beat": "hook",
+   "screen": "'Anything' giant dark-green word overflowing frame, camera pans across it",
+   "technique": "scale-cut-pan",
+   "text_anim": "word letters enter as the camera passes; lime highlight on leading letters",
+   "camera": "pan_x -2.6%->-57.9% in 700 ms",
+   "transition_in": "hard scale cut (word at ~5x)",
+   "transition_out": "cut back to normal scale 'Filming Anything'",
+   "colour": "#2a3c26 / #5e870b on white",
+   "dur_ms": 700,
+   "easing": "cubic-bezier(0.13,0.12,0.38,1.00), rmse 0.001",
+   "sfx": [
+    {
+     "t": 3.01,
+     "type": "whoosh (pre-lap)",
+     "lead_ms": 190
+    }
+   ]
+  },
+  {
+   "t0": 3.87,
+   "t1": 4.4,
+   "beat": "hook",
+   "screen": "'Filming Anything' normal size, lime 'Anything'",
+   "technique": "hold",
+   "text_anim": "-",
+   "camera": "none",
+   "transition_in": "scale cut",
+   "transition_out": "lime flood",
+   "colour": "black + lime",
+   "dur_ms": 530,
+   "easing": "-",
+   "sfx": [
+    {
+     "t": 4.0,
+     "type": "swell",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 4.4,
+   "t1": 5.1,
+   "beat": "brand",
+   "screen": "full lime screen; 'One of the things' small",
+   "technique": "colour-flood",
+   "text_anim": "word blur-in",
+   "camera": "none",
+   "transition_in": "lime floods whole frame in ~100 ms then settles 400 ms",
+   "transition_out": "squiggle draw",
+   "colour": "#a6e50f full frame, black text",
+   "dur_ms": 700,
+   "easing": "cubic-bezier(0.21,1.43,0.00,0.78) (67% in first 40 ms), rmse 0.006",
+   "sfx": []
+  },
+  {
+   "t0": 5.1,
+   "t1": 5.6,
+   "beat": "brand",
+   "screen": "black dot grows into a thick squiggle stroke (logo glyph); lime circle iris with LED dot-matrix halo",
+   "technique": "squiggle-draw + led-iris",
+   "text_anim": "-",
+   "camera": "none",
+   "transition_in": "stroke draw-on from a dot",
+   "transition_out": "hard cuts 5.533/5.600 into dark",
+   "colour": "black stroke on lime; outer ring of lime LED dots on black",
+   "dur_ms": 500,
+   "easing": "stroke area cubic-bezier(0.43,0.08,0.57,0.10) ease-in 433 ms, rmse 0.003",
+   "sfx": [
+    {
+     "t": 5.36,
+     "type": "whoosh/swell",
+     "lead_ms": 170
+    }
+   ]
+  },
+  {
+   "t0": 5.6,
+   "t1": 6.7,
+   "beat": "brand",
+   "screen": "lime logo badge on dark with faint green matrix grid; 'Higgsfield' wordmark slides out from badge",
+   "technique": "logo-pullback + wordmark-wipe",
+   "text_anim": "wordmark wipes out to the right of badge",
+   "camera": "zoom 1.00->0.71 in 600 ms",
+   "transition_in": "double hard cut",
+   "transition_out": "fade to dark",
+   "colour": "#a6e50f on #080f0c",
+   "dur_ms": 1100,
+   "easing": "cubic-bezier(0.21,0.23,0.04,0.91), rmse 0.010",
+   "sfx": [
+    {
+     "t": 6.07,
+     "type": "swell",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 6.7,
+   "t1": 9.0,
+   "beat": "prompt-to-video",
+   "screen": "dark glass prompt panel 'CLIFFSY, WHAT ARE WE CREATING TODAY?'; cursor drags a product image chip into the field; 'Make a dynamic short ad for my product' types",
+   "technique": "glass-panel-assemble + drag-chip",
+   "text_anim": "title types L->R; prompt types",
+   "camera": "slow push and drift",
+   "transition_in": "grey glass bars blur in and stack",
+   "transition_out": "extreme close-up on send",
+   "colour": "dark glass, lime glow from below",
+   "dur_ms": 2300,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 8.08,
+     "type": "swell cluster (typing not separable)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 9.0,
+   "t1": 10.17,
+   "beat": "prompt-to-video",
+   "screen": "close-up send button with 'editor' tag and lime cursor; click sends concentric lime ripple",
+   "technique": "button-squash + send-ripple",
+   "text_anim": "-",
+   "camera": "close-up, then pull-back",
+   "transition_in": "cut-zoom",
+   "transition_out": "ripple fills frame",
+   "colour": "lime button + lime rings on dark",
+   "dur_ms": 1170,
+   "easing": "ripple radius overshoot 533 ms (fit rmse 0.093 rejected, from strips); button rotation overshoot (rmse 0.069 rejected)",
+   "sfx": [
+    {
+     "t": 10.51,
+     "type": "click (the only clear click)",
+     "lead_ms": -400
+    }
+   ]
+  },
+  {
+   "t0": 10.17,
+   "t1": 11.75,
+   "beat": "prompt-to-video",
+   "screen": "3D-tilted video editor with spinning soda can product shot (output)",
+   "technique": "editor-reveal",
+   "text_anim": "-",
+   "camera": "zoom 1.00->0.90 ease-in 433 ms, then slow orbit",
+   "transition_in": "ripple dissolve",
+   "transition_out": "white flash",
+   "colour": "dark UI, product colour",
+   "dur_ms": 1580,
+   "easing": "cubic-bezier(1.00,0.09,0.81,-0.42) (snap at end), rmse 0.011",
+   "sfx": [
+    {
+     "t": 11.46,
+     "type": "swell",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 11.75,
+   "t1": 13.0,
+   "beat": "character",
+   "screen": "white: 'Need a Spokesperson?' types then deletes; lime flood",
+   "technique": "type-delete + colour-flood",
+   "text_anim": "~100 ms/char type, faster delete, green caret",
+   "camera": "none",
+   "transition_in": "white flash",
+   "transition_out": "lime flood into dark glass bar",
+   "colour": "black text, lime caret",
+   "dur_ms": 1250,
+   "easing": "-",
+   "sfx": [
+    {
+     "t": 12.19,
+     "type": "swell (typing not separable)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 13.0,
+   "t1": 14.2,
+   "beat": "character",
+   "screen": "extreme close-up glass prompt bar: 'Create a Character for a Product Review' + green 'Generate' button with sparkles",
+   "technique": "macro-prompt-track",
+   "text_anim": "types with glowing green caret",
+   "camera": "tracks right along the text at ~2x zoom",
+   "transition_in": "lime flood",
+   "transition_out": "button press",
+   "colour": "white light type on grey glass, bright green #3cc31a-ish button (approx)",
+   "dur_ms": 1200,
+   "easing": "linear-ish track",
+   "sfx": [
+    {
+     "t": 13.07,
+     "type": "swell",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 14.2,
+   "t1": 16.0,
+   "beat": "character",
+   "screen": "3D grid of character cards (human, alien, crocodile...) tilts in; one 'Human' card isolated, rest fall away",
+   "technique": "grid-select-isolate",
+   "text_anim": "tiny labels on cards",
+   "camera": "push into grid",
+   "transition_in": "grid rises in 3D from dark",
+   "transition_out": "chosen card stays",
+   "colour": "dark cards, lime haze edges",
+   "dur_ms": 1800,
+   "easing": "isolate cubic-bezier(0.58,0.11,0.00,0.50) 467 ms, rmse 0.022",
+   "sfx": [
+    {
+     "t": 15.49,
+     "type": "swell",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 16.0,
+   "t1": 18.4,
+   "beat": "character",
+   "screen": "chosen card docks above a prompt bar; cursor drags a file chip in and presses send",
+   "technique": "drag-chip + send",
+   "text_anim": "-",
+   "camera": "slow drift",
+   "transition_in": "-",
+   "transition_out": "blur to generating",
+   "colour": "dark glass",
+   "dur_ms": 2400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 17.09,
+     "type": "swell",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 18.4,
+   "t1": 19.33,
+   "beat": "character",
+   "screen": "'Generating' on blurred frosted glass card",
+   "technique": "generating-blur",
+   "text_anim": "lime text, pulsing blur",
+   "camera": "none",
+   "transition_in": "blur",
+   "transition_out": "hard cut",
+   "colour": "lime text on dark glass",
+   "dur_ms": 930,
+   "easing": "-",
+   "sfx": [
+    {
+     "t": 18.98,
+     "type": "swell cluster",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 19.33,
+   "t1": 20.47,
+   "beat": "transform-images",
+   "screen": "white blobs; 'You can also transform'",
+   "technique": "words-blur-in + words-collapse",
+   "text_anim": "word by word blur-in then collapse together",
+   "camera": "none",
+   "transition_in": "hard cut 19.4",
+   "transition_out": "collage burst",
+   "colour": "black/grey on white",
+   "dur_ms": 1140,
+   "easing": "as 0.17 s",
+   "sfx": [
+    {
+     "t": 19.24,
+     "type": "swell (pre-lap)",
+     "lead_ms": 160
+    }
+   ]
+  },
+  {
+   "t0": 20.47,
+   "t1": 21.55,
+   "beat": "transform-images",
+   "screen": "'Images' lime word over a wall of photos; wall shrinks and rotates away",
+   "technique": "collage-burst + collage-shrink",
+   "text_anim": "word steady",
+   "camera": "rotate 1->21 deg while shrinking",
+   "transition_in": "photos burst out",
+   "transition_out": "collage shrink 367 ms",
+   "colour": "photos + lime type",
+   "dur_ms": 1080,
+   "easing": "cubic-bezier(0.95,0.92,0.08,0.91), rmse 0.018",
+   "sfx": [
+    {
+     "t": 20.46,
+     "type": "swell",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 21.55,
+   "t1": 23.65,
+   "beat": "transform-images",
+   "screen": "frosted lime-glass card; 'Visual Styles' pill types, list Retro / Cyberpunk / Brutalist / Anime / Hyper realism appears with lime bar",
+   "technique": "glass-card-list",
+   "text_anim": "pill title types ~100 ms/char; list items type in one after another",
+   "camera": "slight push",
+   "transition_in": "card fades up",
+   "transition_out": "fade",
+   "colour": "lime glass on white",
+   "dur_ms": 2100,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 22.27,
+     "type": "swell",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 23.65,
+   "t1": 26.14,
+   "beat": "cta",
+   "screen": "'Generate content for' + glowing YouTube/TikTok icons, line slides left",
+   "technique": "word-bounce-rise + logo-glow",
+   "text_anim": "'Generate' rises with bounce, then 'content', 'for' blur in; icons pop with red glow",
+   "camera": "pan left",
+   "transition_in": "white",
+   "transition_out": "end",
+   "colour": "black on white, red glow",
+   "dur_ms": 2490,
+   "easing": "rise overshoot 500 ms (fit rmse 0.071 rejected, from strips)",
+   "sfx": [
+    {
+     "t": 23.64,
+     "type": "swell",
+     "lead_ms": 30
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "anything-push",
+   "t0": 3.2,
+   "t1": 3.85,
+   "active_ms": 700,
+   "curve": [
+    0.0,
+    0.16,
+    0.35,
+    0.52,
+    0.66,
+    0.78,
+    0.86,
+    0.93,
+    0.97,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.13,
+    0.12,
+    0.38,
+    1.0
+   ],
+   "from_to": "pan_x -2.6% -> -57.9% across a word ~5x frame height",
+   "notes": "rmse 0.001; scale cut in and out"
+  },
+  {
+   "name": "card-in",
+   "t0": 1.27,
+   "t1": 1.7,
+   "active_ms": 467,
+   "curve": [
+    0.0,
+    0.53,
+    0.77,
+    0.87,
+    0.98,
+    1.02,
+    1.02,
+    1.02,
+    1.02,
+    1.01,
+    1.0
+   ],
+   "bezier": [
+    0.12,
+    1.29,
+    0.69,
+    1.0
+   ],
+   "from_to": "width 60% -> 96%",
+   "notes": "rmse 0.017; 2% overshoot"
+  },
+  {
+   "name": "colour-flood",
+   "t0": 4.4,
+   "t1": 4.75,
+   "active_ms": 400,
+   "curve": [
+    0.0,
+    0.67,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.96,
+    0.96,
+    0.97,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.21,
+    1.43,
+    0.0,
+    0.78
+   ],
+   "from_to": "frame -> full lime",
+   "notes": "rmse 0.006; almost instant then tiny settle"
+  },
+  {
+   "name": "squiggle-draw",
+   "t0": 5.1,
+   "t1": 5.5,
+   "active_ms": 433,
+   "curve": [
+    0.0,
+    0.02,
+    0.04,
+    0.07,
+    0.12,
+    0.19,
+    0.3,
+    0.44,
+    0.6,
+    0.8,
+    1.0
+   ],
+   "bezier": [
+    0.43,
+    0.08,
+    0.57,
+    0.1
+   ],
+   "from_to": "stroke area 1% -> 34% of frame",
+   "notes": "rmse 0.003; accelerating draw into the iris cut"
+  },
+  {
+   "name": "logo-pullback",
+   "t0": 5.6,
+   "t1": 6.15,
+   "active_ms": 600,
+   "curve": [
+    0.0,
+    0.22,
+    0.5,
+    0.68,
+    0.81,
+    0.86,
+    0.9,
+    0.94,
+    0.96,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.21,
+    0.23,
+    0.04,
+    0.91
+   ],
+   "from_to": "zoom 1.00 -> 0.71",
+   "notes": "rmse 0.010"
+  },
+  {
+   "name": "send-ripple",
+   "t0": 9.77,
+   "t1": 10.25,
+   "active_ms": 533,
+   "curve": null,
+   "bezier": null,
+   "from_to": "lime ring radius grows past frame then fades",
+   "notes": "fit rmse 0.093 rejected; strips: ring at +200-350 ms largest, gone by +500 ms"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "liquid-blob-stage",
+   "name": "Drifting lime blobs on white",
+   "description": "Copy scenes sit on white with large soft lime liquid shapes drifting at the edges, giving motion during reading holds.",
+   "numbers": "blobs cover ~25-40% of frame, slow drift",
+   "sfx": "none / room-tone bed"
+  },
+  {
+   "id": "words-blur-in",
+   "name": "Word blur-in then collapse",
+   "description": "Line builds word by word from heavy blur with black/grey alternation, then word gaps close and letters squeeze together as the exit.",
+   "numbers": "blur 32px->0 over ~700 ms line, ~60-120 ms per word; collapse 267 ms ease-in",
+   "sfx": "soft texter ticks; whoosh on collapse"
+  },
+  {
+   "id": "scale-cut-pan",
+   "name": "Giant word scale-cut",
+   "description": "Cut to the key word at ~5x so it overflows, pan across it, then cut back to the normal line with that word highlighted.",
+   "numbers": "700 ms, cubic-bezier(0.13,0.12,0.38,1.00), pan ~55% frame",
+   "sfx": "whoosh pre-lapped ~190 ms"
+  },
+  {
+   "id": "colour-flood",
+   "name": "Accent colour flood",
+   "description": "The accent colour floods the whole frame in ~1-2 frames as a scene divider; used 3 times.",
+   "numbers": "67% in 40 ms, settle 400 ms",
+   "sfx": "low thump / sub drop"
+  },
+  {
+   "id": "squiggle-draw",
+   "name": "Dot draws into logo + LED iris",
+   "description": "A black dot grows into the logo stroke, then a lime iris with an LED dot-matrix halo cuts to the dark brand world.",
+   "numbers": "433 ms ease-in draw; double cut at 5.533/5.600",
+   "sfx": "stretchy tonal swoosh into glitch/LED buzz"
+  },
+  {
+   "id": "macro-prompt-track",
+   "name": "Macro prompt typing",
+   "description": "Extreme close-up of a glass prompt bar; camera tracks with the caret as the prompt types; caret glows lime.",
+   "numbers": "~2x zoom, ~100 ms/char",
+   "sfx": "typing per char"
+  },
+  {
+   "id": "send-ripple",
+   "name": "Send ripple",
+   "description": "Pressing send emits concentric lime rings that fill the frame and dissolve into the result.",
+   "numbers": "~533 ms",
+   "sfx": "click + bright whoosh"
+  },
+  {
+   "id": "grid-select-isolate",
+   "name": "Pick one from a 3D grid",
+   "description": "3D tilted grid of options; one card stays while the rest drop away.",
+   "numbers": "isolate 467 ms",
+   "sfx": "select click + soft whoosh"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "words-blur-in",
+   "type": "texter ticks",
+   "gain_db": -16,
+   "lead_s": 0.03
+  },
+  {
+   "event": "scale-cut-pan / card-in",
+   "type": "whoosh",
+   "gain_db": -10,
+   "lead_s": 0.12
+  },
+  {
+   "event": "colour-flood",
+   "type": "low impact",
+   "gain_db": -6,
+   "lead_s": 0.06
+  },
+  {
+   "event": "squiggle-draw + led-iris",
+   "type": "tonal swoosh + glitch",
+   "gain_db": -10,
+   "lead_s": 0.19
+  },
+  {
+   "event": "macro-prompt-track / type-delete",
+   "type": "typing",
+   "gain_db": -16,
+   "lead_s": 0.01
+  },
+  {
+   "event": "send-ripple",
+   "type": "click + sparkle whoosh",
+   "gain_db": -8,
+   "lead_s": 0.05
+  },
+  {
+   "event": "grid-select-isolate / drag-chip",
+   "type": "select click / pop",
+   "gain_db": -10,
+   "lead_s": 0.04
+  },
+  {
+   "event": "word-bounce-rise (Generate)",
+   "type": "pop",
+   "gain_db": -8,
+   "lead_s": 0.06
+  }
+ ],
+ "stats": {
+  "move_median_ms": 250,
+  "still_ratio": 0.125,
+  "shots": 20,
+  "hits_per_s": null,
+  "notes": "bed never drops out and masks SFX (only 1 click detected); 3 cuts with sound ~132 ms before picture; 20 motion bursts in 26 s; still ratio only 12.5% = always moving"
+ },
+ "lessons": [
+  "Two worlds, one accent: white+lime for the copy, black+lime for the product. Switching worlds via a lime flood is the reel's rhythm.",
+  "Scale-cut onto one giant word and pan across it is the strongest emphasis move here: 700 ms, then cut back to the readable line.",
+  "Macro close-ups of the prompt bar (2x, caret glowing) make typing feel cinematic instead of a screen recording.",
+  "Words that collapse together (gaps closing) are a clean, cheap exit for copy lines.",
+  "Logo built from a drawn stroke + LED dot halo gives a tech brand moment in 0.5 s.",
+  "Avoid: 26 s with ~12% still time is tiring; some UI scenes (16-18.4 s) are too small and busy to read.",
+  "Pre-lap whooshes ~130-190 ms before cuts (measured) so the sound leads the picture."
+ ]
+}

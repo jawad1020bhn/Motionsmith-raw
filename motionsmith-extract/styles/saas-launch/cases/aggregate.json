@@ -1,0 +1,9629 @@
+{
+ "reels": [
+  {
+   "reel": "r01",
+   "type": "filmed-screen POV",
+   "sub_look": "phone filming an After Effects comp playing on a monitor ('Day 2 on after effects' caption sticker); Discord-blurple brand promo: white type card -> pixel-iris logo -> blurple hero -> dark menu list -> 3D card carousel -> iris-close to end title",
+   "palette": [
+    "#4111e3",
+    "#6a64f0",
+    "#e9e4e4",
+    "#afaeb0",
+    "#201c1d",
+    "#424149",
+    "#040305"
+   ],
+   "fonts": [
+    {
+     "role": "headline",
+     "look": "humanist sans semibold, sentence case, line 1 navy, line 2 blurple",
+     "lookalike": "Noto Sans / Open Sans SemiBold (OFL)"
+    },
+    {
+     "role": "wordmark",
+     "look": "heavy rounded geometric display",
+     "lookalike": "unclear (Discord Ginto); Unbounded Black as stand-in"
+    },
+    {
+     "role": "UI list",
+     "look": "neutral sans regular, white on dark, icons left",
+     "lookalike": "Noto Sans / Inter"
+    },
+    {
+     "role": "end title",
+     "look": "bold grotesk caps 'HAX', white on charcoal",
+     "lookalike": "Inter Bold"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30,
+    "duration_s": 11.72,
+    "audio": true,
+    "music": "likely (onsets every ~110-230 ms all reel, all classed whoosh/swell); unclear"
+   },
+   "lessons": [
+    "Steal: a highlight box jumping between words animates a static line cheaply and stays readable.",
+    "Steal: collapse a scene into a small blob, then iris it open as the next scene; same centre = continuity without a cut.",
+    "Steal: fixed selection pill + scrolling list sells 'lots of categories' in under half a second.",
+    "Steal: bookend with circular masks (pixel-iris open, iris close at the end).",
+    "Avoid: copying the capture; it is a phone filming a monitor (moire, glare, tilt) - study the comp only.",
+    "Avoid: the 1.4 s dead hold on the end title and the 1.8 s hero with tiny text; trim both.",
+    "Why it works: every move is ease-out 200-500 ms with motion blur, one accent colour throughout, and every hand-off happens at frame centre."
+   ]
+  },
+  {
+   "reel": "r02",
+   "type": "finished",
+   "sub_look": "hot-pink agency/studio sizzle: product phone on pink/black satin, then a constantly drifting blurred blob gradient (hot pink, near-black, pale pink) under thin grid lines; all copy sits in small rectangular label boxes typed letter by letter; portfolio-card vortex, blueprint logo construction, slot-roll CTA",
+   "palette": [
+    "#e6276c",
+    "#eb5b91",
+    "#e9d6e0",
+    "#d4a9bb",
+    "#811f44",
+    "#361022",
+    "#0c0107",
+    "#8b7e77",
+    "#c8f03c"
+   ],
+   "fonts": [
+    {
+     "role": "label copy (Selected / creatives / brands / aova.studio/)",
+     "look": "neutral grotesk, regular, sentence/lower case, small (~2.5-4% frame height), inside solid rectangles (white box + pink text, or dark box + white/pink text)",
+     "lookalike": "Inter or Manrope (OFL)"
+    },
+    {
+     "role": "UI in phone mock",
+     "look": "SF-like grotesk, tiny",
+     "lookalike": "Inter (OFL)"
+    }
+   ],
+   "format": {
+    "w": 1276,
+    "h": 718,
+    "aspect": "16:9",
+    "fps": 24,
+    "duration_s": 17.78,
+    "audio": true,
+    "music": true
+   },
+   "lessons": [
+    "Put every word in a small solid box and type it in: reads as 'studio' and stays legible on a busy gradient.",
+    "Keep the background moving (blob drift) so holds never feel dead; still ratio 0.08.",
+    "Chain words with a thin line and a travelling dot so a sentence feels like a connection, not a list.",
+    "Use one big proof moment (card vortex, 1.3 s) instead of a slow portfolio scroll.",
+    "Show the logo being drafted (blueprint lines) before revealing it filled: craft signal in under 1.2 s.",
+    "End on a slot-roll swap URL -> email with overshoot instead of a fade.",
+    "Avoid: copy is tiny (2.5-4% of height) and cuts are fast; risky on phones.",
+    "In an SFX-only build every box snap and transition needs its own sound; the ref leans on music for punch."
+   ]
+  },
+  {
+   "reel": "r03",
+   "type": "finished",
+   "sub_look": "AI-studio launch film: soft light-grey (#e5e2e6) canvas alternating with gradient-map blobs (lavender/coral/peach, later red/yellow/magenta); tiny centred copy in a light grotesk framed by curly braces and four black corner squares; 'imagine -> real' told through grade, pixel and dot-grid reveals; process shown as cards on a node path the camera pans along",
+   "palette": [
+    "#e5e2e6",
+    "#a387e7",
+    "#9d8bf3",
+    "#e9968a",
+    "#f9b492",
+    "#c4659b",
+    "#f94041",
+    "#f6cc3d",
+    "#83b8cf",
+    "#151215",
+    "#c96e81",
+    "#07b2f7",
+    "#faf706"
+   ],
+   "fonts": [
+    {
+     "role": "all copy (statements, prompt, checklist, wordmark)",
+     "look": "light/regular neutral grotesk, sentence/lower case, very small on canvas (~2-3% frame height) except the prompt close-up (~12%)",
+     "lookalike": "Inter Light/Regular or Geist (OFL)"
+    },
+    {
+     "role": "ghost wordmark on clouds",
+     "look": "same grotesk, huge, white at low opacity",
+     "lookalike": "Inter (OFL)"
+    }
+   ],
+   "format": {
+    "w": 1276,
+    "h": 718,
+    "aspect": "16:9",
+    "fps": 25,
+    "duration_s": 43.56,
+    "audio": true,
+    "music": true
+   },
+   "lessons": [
+    "Tell 'imagine -> real' with colour: gradient-map first, then wipe to the natural grade.",
+    "A tiny sentence in curly braces with jumping corner squares makes text feel like code/system UI without a UI mockup.",
+    "Zoom deep into the prompt bar and track the caret: typing becomes cinematic, not a small box.",
+    "Show the AI working with a short checklist plus one generative visual (dot grid -> image) rather than a spinner.",
+    "Flip-book cards every 2-4 frames give 'lots of output' in seconds; leave an edge stack so the volume reads.",
+    "Process = cards on a node path with camera pans (720 ms ease-out), not slides.",
+    "Bookend with the same gradient blobs + small wordmark.",
+    "Avoid: 43 s is long and copy is tiny (2-3% height); trim for social and enlarge text."
+   ]
+  },
+  {
+   "reel": "r04",
+   "type": "effect-breakdown",
+   "sub_look": "iOS dark-glass data: near-black plum canvas with lavender top vignette, white SF-style type and ring strokes, colour only from data (cyan/blue/amber) and one red-magenta lock glow at the climax",
+   "palette": [
+    "#080508",
+    "#19161b",
+    "#2b2532",
+    "#3b3544",
+    "#464449",
+    "#faf9fa",
+    "#4fcde3",
+    "#85f3fe",
+    "#2099fc",
+    "#fdaa11",
+    "#720f3a",
+    "#710f53",
+    "#242226",
+    "#fdfdfd"
+   ],
+   "fonts": [
+    {
+     "role": "UI labels + numerals",
+     "look": "SF Pro-like grotesk, bold numerals, fixed-width digits",
+     "lookalike": "Inter (OFL) with tabular nums"
+    },
+    {
+     "role": "wordmark",
+     "look": "rounded geometric, O-ring plus lowercase 'pal'",
+     "lookalike": "unclear"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30,
+    "duration_s": 12.27,
+    "audio": true,
+    "music": false,
+    "notes": "effect breakdown wrapper: white page, 'Video' card (490x605, ~68% width) over a static DAW screenshot; full frame never cuts, all cuts inside the card"
+   },
+   "lessons": [
+    "Let numbers tell the story: ring counters summed by a bracket into one score reads data -> insight with no copy.",
+    "Link scenes inside a chapter with camera moves only; save hard cuts for chapter changes.",
+    "Reserve one accent colour, the loudest sound and a silence gap for a single climax (the lock).",
+    "Use a steady ~77 ms tick bed under counters instead of one tick per digit.",
+    "Lead motion with sound by 30-130 ms (impact -45 ms, riser -60 ms, swell into cuts).",
+    "No hit on the logo: let a sparkle tail decay for a calm premium end.",
+    "Avoid: the breakdown wrapper (card uses ~32% of frame) and the blur-smear cut that doubles text."
+   ]
+  },
+  {
+   "reel": "r05",
+   "type": "filmed-screen POV hook + finished piece (creator showcase)",
+   "sub_look": "airy travel-app promo: soft blue sky and white canvas, rounded photo cards and a boarding-pass ticket, one strong brand blue (#4594ca / plane blue), black grotesk headline vs light serif secondary text; opened by a phone-filmed laptop running the project in a dark room",
+   "palette": [
+    "#f9f8fc",
+    "#ced9df",
+    "#a3b6c3",
+    "#4594ca",
+    "#2a8be6",
+    "#151719",
+    "#000002",
+    "#7a7c7b"
+   ],
+   "fonts": [
+    {
+     "role": "headline 'Go Anywhere'",
+     "look": "bold neutral grotesk, title case, ~6% of band height",
+     "lookalike": "Inter SemiBold/Bold (OFL)"
+    },
+    {
+     "role": "'to spain', 'Travel anywhere', logo 'g.motion.fx'",
+     "look": "light/regular transitional serif, lower/sentence case",
+     "lookalike": "Source Serif 4 or Newsreader (OFL)"
+    },
+    {
+     "role": "creator caption bar",
+     "look": "condensed serif in white rounded label",
+     "lookalike": "unclear"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16 (16:9 render letterboxed in a centre band)",
+    "fps": 30,
+    "duration_s": 12.95,
+    "audio": true,
+    "music": true
+   },
+   "lessons": [
+    "Make the scene become the UI: zoom the whole shot out until it is the image on a ticket card (800 ms ease-out).",
+    "Chain scenes through one object (frame -> ticket -> icon -> card fan) so there are almost no cuts.",
+    "Use a brand object (plane) as the final wipe and let the logo write in behind it.",
+    "Pair a bold grotesk headline with a light serif for places/logo: friendly and premium.",
+    "A 1-frame black flash plus a colour-negative settle gives a punchy reset in the middle.",
+    "Creator hook: filmed laptop POV first, clean render second. Optional for product launches.",
+    "Avoid: the 16:9 render sits small in a 9:16 frame; for vertical, design full-frame."
+   ]
+  },
+  {
+   "reel": "r06",
+   "type": "filmed-screen",
+   "sub_look": "apple-keynote-dark: navy canvas, blue planet-rim arcs + aurora wave, white SF-style type, one coral wallpaper demo world, teal logo payoff; filmed laptop in a cyan-lit room under a static TikTok caption",
+   "palette": [
+    "#0c122a",
+    "#0e1b4c",
+    "#015bf2",
+    "#008dd6",
+    "#36314a",
+    "#f7b2af",
+    "#f65035",
+    "#00bbdc",
+    "#fefafd",
+    "#11a6cd"
+   ],
+   "fonts": [
+    {
+     "role": "on-screen display (What, Meet, headline, Video Production)",
+     "look": "SF Pro Display-like neo-grotesk, medium/semibold, title case, default tracking",
+     "lookalike_ofl": "Inter"
+    },
+    {
+     "role": "overlay caption",
+     "look": "TikTok default caption: condensed semibold sans, black on white rounded box",
+     "lookalike_ofl": "Roboto Condensed SemiBold (approximate, not verified)"
+    }
+   ],
+   "format": {
+    "w": 1080,
+    "h": 1920,
+    "fps": 59.98,
+    "duration_s": 17.74,
+    "audio": true,
+    "hard_cuts": 0
+   },
+   "lessons": []
+  },
+  {
+   "reel": "r07",
+   "type": "finished",
+   "sub_look": "dark messaging-app launch: near-black stage with a faint grid, one electric purple-violet gradient accent, white neutral grotesk; kinetic single words (reimagined / smart / fast / yours / more) that jump to huge crops, turn into dashed 'selection' outlines and purple gradient fills; dark chat UI cards, emoji tray, radial purple iris; closes on typed tagline and a light-drawn logo",
+   "palette": [
+    "#060307",
+    "#1b1625",
+    "#392e43",
+    "#4d1fd6",
+    "#802cec",
+    "#b47dee",
+    "#efe8f0",
+    "#877073"
+   ],
+   "fonts": [
+    {
+     "role": "kinetic words and taglines",
+     "look": "neutral grotesk, regular (bold for 'more'), lower case, small (~4%) to frame-filling (~25%+) crops",
+     "lookalike": "Inter or Geist (OFL)"
+    },
+    {
+     "role": "chat UI",
+     "look": "SF-like grotesk, small, white on purple/dark bubbles",
+     "lookalike": "Inter (OFL)"
+    }
+   ],
+   "format": {
+    "w": 1276,
+    "h": 718,
+    "aspect": "16:9",
+    "fps": 30,
+    "duration_s": 42.91,
+    "audio": true,
+    "music": true
+   },
+   "lessons": [
+    "One value word per beat (smart / fast / yours / more), each with its own micro-treatment, keeps a 40 s piece moving with tiny copy.",
+    "Stutter a word through huge-crop and dashed-outline states for 2-3 frames each: energy without camera moves.",
+    "Introduce UI by morphing from the previous element (word box -> bubble, pill -> card, check -> iris).",
+    "Use a single purple gradient accent on near-black; reserve full-frame colour for the payoff (check iris 'one tap').",
+    "Drop the music and let keystrokes carry the closing tagline; then a light-trace logo.",
+    "Measured feel: front-loaded ease-outs (bezier ~0.1,0.6,0.08,0.91) for shrinks; ease-in-out for camera pull-backs.",
+    "Avoid: the dark macro section (2.5-5.7 s) is slow and empty; long pieces need trimming for social."
+   ]
+  },
+  {
+   "reel": "r08",
+   "type": "finished",
+   "sub_look": "dark-glass UI chain: warm near-black UI on dark stage, lime accent only for product activity, red once for end-call, serif note titles, bloom on anything live; one hero shape morphs through every scene, no hard cuts until the credit",
+   "palette": [
+    "#151216",
+    "#070508",
+    "#262423",
+    "#272526",
+    "#444240",
+    "#5e5a5f",
+    "#f4f0f5",
+    "#a4b539",
+    "#cbe86c",
+    "#e24a29",
+    "#28321e"
+   ],
+   "fonts": [
+    {
+     "role": "note title",
+     "look": "transitional/editorial serif, regular, sentence case",
+     "lookalike": "Newsreader or Source Serif 4 (OFL)"
+    },
+    {
+     "role": "UI text",
+     "look": "SF Pro-like neutral grotesk, regular/medium, small",
+     "lookalike": "Inter (OFL)"
+    },
+    {
+     "role": "wordmark",
+     "look": "bold rounded geometric sans, lowercase",
+     "lookalike": "Manrope ExtraBold or Plus Jakarta Sans Bold (OFL)"
+    }
+   ],
+   "format": {
+    "w": 1916,
+    "h": 1078,
+    "aspect": "16:9",
+    "fps": 60,
+    "duration_s": 10.84,
+    "audio": true,
+    "music": true
+   },
+   "lessons": []
+  },
+  {
+   "reel": "r09",
+   "type": "finished",
+   "sub_look": "white-stage holographic: pure white background, one iridescent gradient (orange/pink/periwinkle) used as type fill, blurred blob behind reeded/fluted glass, glow border on UI cards and as bar-chart fill; black or white geometric sans; 3D mascot + real product photos as accents (brand 'holo')",
+   "palette": [
+    "#fefefe",
+    "#d7d3dc",
+    "#e15e48",
+    "#d951ae",
+    "#8f91e6",
+    "#b1a49c",
+    "#625a5e",
+    "#25181d"
+   ],
+   "fonts": [
+    {
+     "role": "headline / list",
+     "look": "geometric grotesk, medium, sentence case, tight tracking",
+     "lookalike": "Outfit Medium or Plus Jakarta Sans Medium (OFL)"
+    },
+    {
+     "role": "hero words (You / Now)",
+     "look": "same family, very large (~45-65% frame width), filled with holographic gradient, soft white rim",
+     "lookalike": "Outfit SemiBold (OFL)"
+    },
+    {
+     "role": "counter",
+     "look": "bold geometric sans, tabular digits, black",
+     "lookalike": "Outfit Bold (OFL)"
+    }
+   ],
+   "format": {
+    "w": 1276,
+    "h": 718,
+    "aspect": "16:9",
+    "fps": 30,
+    "duration_s": 44.72,
+    "audio": true,
+    "music": "likely (165 onsets, 3.7/s, mostly whoosh/swell at 50-250 ms spacing = rhythmic bed; ignored)"
+   },
+   "lessons": [
+    "One brand texture (iridescent gradient) reused everywhere: type fill, glass blob, card glow, chart bars. On a white stage that is the whole identity.",
+    "Hero single words at 50-65% frame width with letter-rise and 8% overshoot give the hook energy without any camera move.",
+    "Morph chains carry the story: pill -> dash -> pixels -> image, letter 'o' -> globe, monitor -> card -> dot -> list bullet.",
+    "Pull-back from a full-screen graphic to a real monitor in a room sells 'runs on its own' better than any caption.",
+    "Feature list on the left + live card on the right is a clean, readable pattern for 4 features in ~6 s.",
+    "Avoid: 44 s is long; the 35.2-37.7 s phone-on-table hold is dead air and the CTA is tiny (~10% width).",
+    "Real product photos bring colour; keep UI and type monochrome so the gradient stays the only accent."
+   ]
+  },
+  {
+   "reel": "r10",
+   "type": "finished",
+   "sub_look": "warm off-white minimal: #f1efed paper stage with soft peach haze, one red-orange accent (send button, dot, sun/orb, logo), small neutral grotesk type, thin corner-bracket 'selection' marks around text and UI; photo moments (sunset field, mountains) graded warm; prompt-to-app story for Base44",
+   "palette": [
+    "#f1efed",
+    "#e8dcd5",
+    "#eb4124",
+    "#e26b5c",
+    "#ecb299",
+    "#91a5b8",
+    "#5e6463",
+    "#060606"
+   ],
+   "fonts": [
+    {
+     "role": "headline / captions",
+     "look": "neutral grotesk, medium, sentence case, small (~4-8% frame height for hero lines, ~2% for captions)",
+     "lookalike": "Inter Medium or Geist (OFL)"
+    },
+    {
+     "role": "secondary words",
+     "look": "same family, regular, grey (#5e6463 / lighter) next to a black keyword ('Building' black + 'your app' grey)",
+     "lookalike": "Inter Regular (OFL)"
+    },
+    {
+     "role": "wordmark",
+     "look": "grotesk medium, black, orange half-sun mark at left",
+     "lookalike": "Inter SemiBold (OFL)"
+    }
+   ],
+   "format": {
+    "w": 1280,
+    "h": 720,
+    "aspect": "16:9",
+    "fps": 30,
+    "duration_s": 19.18,
+    "audio": true,
+    "music": "likely (59 onsets, all whoosh/swell, 3.1/s, no clicks detected; ignored)"
+   },
+   "lessons": [
+    "Calm, small type on a warm off-white stage with ONE hot accent (#eb4124) reads premium; the accent appears as button -> dot -> orb -> logo sun, so colour itself becomes the through-line.",
+    "Corner-bracket selection marks are a cheap, very 'tool-like' framing device; let them widen with the text.",
+    "Prompt -> punch-in on send -> agent checklist -> result is the clearest AI-builder story in under 10 s.",
+    "Collapse-to-dot then dot-grid-to-image is a strong 'magic happens' transition without any glow.",
+    "Pixel stair-step wipe ties the 8-bit block idea to the dot grid later; reuse one geometric motif for all transitions.",
+    "Steal the long ease-out settles (bezier ~0.18,0.18,0.25,0.88) and slow push-ins during reading holds.",
+    "Avoid: captions at ~2-3% frame height are too small for mobile; the 'anything' before 'Build' order reads odd."
+   ]
+  },
+  {
+   "reel": "r11",
+   "type": "finished",
+   "sub_look": "object-journey micro-story: black open with 3D flock of poster cards, then pale sage UI stage (#dee3df) with a dotted grid; one physical object (a poster card) is picked, carried and dropped into a review field; green 'success' accent; ends on a 3-dot logo over a darkening background",
+   "palette": [
+    "#030203",
+    "#dee3df",
+    "#c2cbc0",
+    "#f4f7fb",
+    "#5f5f60",
+    "#232329",
+    "#42c5b3",
+    "#b08d6b"
+   ],
+   "fonts": [
+    {
+     "role": "hook + field text",
+     "look": "neutral grotesk, regular/medium, sentence case, white on black then black on sage; field text ~5% frame height",
+     "lookalike": "Inter or Geist (OFL)"
+    },
+    {
+     "role": "credit",
+     "look": "tiny grey grotesk under logo",
+     "lookalike": "Inter Regular (OFL)"
+    }
+   ],
+   "format": {
+    "w": 1280,
+    "h": 720,
+    "aspect": "16:9",
+    "fps": 30,
+    "duration_s": 10.35,
+    "audio": true,
+    "music": "yes (47 onsets, many on a ~313 ms grid e.g. 2.043/2.357/2.670/2.995 = beat; ignored)"
+   },
+   "lessons": [
+    "Give the viewer ONE object to follow (the poster) across scenes; it explains the product flow without words.",
+    "Dark-to-light hook: black stage for the question, bright UI stage for the answer.",
+    "Small success feedback (mint flash, green-tinted thumbnail, stars) makes a plain input field feel alive.",
+    "Whip pans that finish in ~130 ms and stop dead feel snappy; avoid long eased pans between UI controls.",
+    "End by turning the people (avatars) into the logo dots: the brand literally is the community.",
+    "Avoid: the hook text is small and only on screen ~0.7 s; the 1-frame double cut at 1.13 s reads as a glitch."
+   ]
+  },
+  {
+   "reel": "r12",
+   "type": "effect breakdown (screen-recorded project playback of a Gemini-style ad recreation)",
+   "sub_look": "Gemini-ad dark-to-white: near-black navy stage with soft blue glow corner, white UI text + one blue accent word, a real photo card as hero object that travels through prompt UI, then flip to off-white 'results' scene and collapse into the 4-colour sparkle logo",
+   "palette": [
+    "#050409",
+    "#191927",
+    "#0f1a33",
+    "#395eb3",
+    "#4a7be0",
+    "#ececed",
+    "#f0f0f0",
+    "#58b6bc",
+    "#eaa655"
+   ],
+   "fonts": [
+    {
+     "role": "headline / UI",
+     "look": "Google Sans-like geometric grotesk, regular, sentence case, small (~4-5% canvas width cap height)",
+     "lookalike": "Google Sans is not OFL; use Plus Jakarta Sans or Inter (OFL)"
+    },
+    {
+     "role": "accent word",
+     "look": "same face, blue (#4a7be0-ish) on 'imagination' and 'results'",
+     "lookalike": "same"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30,
+    "duration_s": 9.12,
+    "audio": true,
+    "music": true,
+    "notes": "phone screen recording of a mobile motion app (Alight-Motion-like) playing a project: canvas is the top ~50% (approx y 165-795 px), layer timeline with named keyframe bars below (layer names visible: 'hand out', 'big press shrink', 'big rise back', 'Rectangle 3')"
+   },
+   "lessons": [
+    "Pick one real photo and make it the hero object through every scene; continuity replaces cuts.",
+    "Put a thumbnail inside the headline sentence: it's the cheapest way to tie copy to product.",
+    "Big overshoot springs (1.4x) on a tiny single word read as playful; keep them for the hook only.",
+    "Save the one dark-to-white flip for the payoff beat and sync it to the music drop.",
+    "Develop result images from an accent-colour duotone to full colour: it reads as 'AI generating'.",
+    "End by squashing the content (pure ease-in) into the logo, then hold ~1 s.",
+    "Avoid: source is a phone screen recording with the editor timeline visible; only the top canvas is reference material."
+   ]
+  },
+  {
+   "reel": "r13",
+   "type": "finished",
+   "sub_look": "acid-lime two-world: bright white stage with drifting soft lime liquid blobs for the copy lines, dark near-black UI world with lime glow and dot-matrix/LED texture for the product; lime #a6e50f is the only accent and also floods the frame as a transition; frosted-glass panels; big bold grotesk hero words (Higgsfield AI video ad)",
+   "palette": [
+    "#efeff0",
+    "#dce0d1",
+    "#a6e50f",
+    "#5e870b",
+    "#b0cd81",
+    "#2a3c26",
+    "#080f0c",
+    "#737260"
+   ],
+   "fonts": [
+    {
+     "role": "copy lines",
+     "look": "bold grotesk, black + grey/lime word pairs, sentence case, ~3-5% frame height",
+     "lookalike": "Plus Jakarta Sans Bold (OFL)"
+    },
+    {
+     "role": "hero words (Anything / Generate)",
+     "look": "same family heavy, giant (Anything overflows frame), dark green or black",
+     "lookalike": "Plus Jakarta Sans ExtraBold or Bricolage Grotesque Bold (OFL)"
+    },
+    {
+     "role": "UI prompt",
+     "look": "light neo-grotesk in glass field, white; panel title in bold condensed caps",
+     "lookalike": "Inter Light + Inter Bold caps (OFL)"
+    }
+   ],
+   "format": {
+    "w": 1276,
+    "h": 720,
+    "aspect": "16:9",
+    "fps": 30,
+    "duration_s": 26.14,
+    "audio": true,
+    "music": "likely (continuous bed, never quiet; 65 onsets all classed whoosh/swell; beat periodicity weak, so unclear)"
+   },
+   "lessons": [
+    "Two worlds, one accent: white+lime for the copy, black+lime for the product. Switching worlds via a lime flood is the reel's rhythm.",
+    "Scale-cut onto one giant word and pan across it is the strongest emphasis move here: 700 ms, then cut back to the readable line.",
+    "Macro close-ups of the prompt bar (2x, caret glowing) make typing feel cinematic instead of a screen recording.",
+    "Words that collapse together (gaps closing) are a clean, cheap exit for copy lines.",
+    "Logo built from a drawn stroke + LED dot halo gives a tech brand moment in 0.5 s.",
+    "Avoid: 26 s with ~12% still time is tiring; some UI scenes (16-18.4 s) are too small and busy to read.",
+    "Pre-lap whooshes ~130-190 ms before cuts (measured) so the sound leads the picture."
+   ]
+  },
+  {
+   "reel": "r14",
+   "type": "finished (promo for an AI-in-After-Effects workflow; motion graphics + AE screen recordings)",
+   "sub_look": "white-paper stage with acid-lime (#c5f623) paint-smear blobs; neutral grotesk type, one lime highlight word per line; multiplayer-style cursor with lime name pill; dark AE screen recordings framed on lime; grid-paper end card",
+   "palette": [
+    "#fbfbf9",
+    "#272528",
+    "#100f14",
+    "#c5f623",
+    "#d9f589",
+    "#64c20c",
+    "#b2b1b3",
+    "#6b696a"
+   ],
+   "fonts": [
+    {
+     "role": "headline/body",
+     "look": "neutral grotesk, medium, sentence case, tight tracking, small (~3-4% frame height) except one giant whip-pan line",
+     "lookalike": "Inter Medium / Inter Display (OFL)"
+    },
+    {
+     "role": "wordmark",
+     "look": "rounded geometric bold (Higgsfield)",
+     "lookalike": "Plus Jakarta Sans Bold (OFL)"
+    }
+   ],
+   "format": {
+    "w": 1276,
+    "h": 720,
+    "aspect": "16:9",
+    "fps": 30,
+    "duration_s": 40.12,
+    "audio": true,
+    "music": true
+   },
+   "lessons": [
+    "One acid accent on white carries the brand: blobs, one word per line, the cursor pill, nothing else.",
+    "Organic paint-smear blobs give soft transitions without cuts; keep them behind text.",
+    "Scale contrast sells the pain line: giant whip-panned type, then the same line small.",
+    "Make a UI primitive (toggle, cursor pill, phone) the reveal device so the motion itself says 'product'.",
+    "Out-of-order letters with tightening tracking make a logo feel assembled, not faded.",
+    "Frame screen recordings on the brand colour and punch into full-frame results; the raw AE stretch (19.5-32.7 s) drags.",
+    "Avoid: on-screen typos ('seperates', 'Striaght') and long low-energy demo stretches."
+   ]
+  },
+  {
+   "reel": "r15",
+   "type": "finished (Zapier-style brand promo, typographic, no UI mockup until a single prompt box)",
+   "sub_look": "cream paper stage with a blurred orange 'sunrise' horizon glow; tiny neutral grotesk type with orange accent words; brand orange #ea3f05 used as flat full-frame fields and as one bar/dash that becomes the logo; near-black aubergine #1d0f14 for the logo stage",
+   "palette": [
+    "#fbf8f2",
+    "#ea3f05",
+    "#1d0f14",
+    "#e3a387",
+    "#ebcec2",
+    "#a6979b",
+    "#dd7148",
+    "#843820"
+   ],
+   "fonts": [
+    {
+     "role": "body/lines",
+     "look": "neutral grotesk regular, sentence case, very small (~2.5% frame height)",
+     "lookalike": "Inter Regular (OFL)"
+    },
+    {
+     "role": "giant words",
+     "look": "same grotesk, ~60-70% frame height, white-to-peach gradient fill, motion-blurred",
+     "lookalike": "Inter Medium (OFL)"
+    },
+    {
+     "role": "wordmark",
+     "look": "bold grotesk with leading dash (Zapier)",
+     "lookalike": "Inter Bold / Degular-like (unclear)"
+    }
+   ],
+   "format": {
+    "w": 1280,
+    "h": 720,
+    "aspect": "16:9",
+    "fps": 24,
+    "duration_s": 23.4,
+    "audio": true,
+    "music": true
+   },
+   "lessons": [
+    "Reuse one shape through the story: the redaction bar becomes the logo dash, so the brand reveal feels earned.",
+    "A single 0.45 s burst of 1-frame light/dark flicker is enough chaos; the rest stays calm.",
+    "Giant word pans (60-70% frame height, near-linear, motion-blurred ends) give scale without any 3D.",
+    "Keep the eye fixed: slot-pill swaps with a grey history stack show a list without moving the anchor word.",
+    "Brand colour as a full flat field for 'And many more' / proof beats resets the eye between sections.",
+    "Tiny body type (~2.5% height) works only because everything else is empty; don't add UI clutter.",
+    "Avoid: the photo prompt shot breaks the flat palette; if used, keep it short (here 1.8 s)."
+   ]
+  },
+  {
+   "reel": "r16",
+   "type": "finished (portfolio showreel: three finished vertical app promos playing side by side)",
+   "sub_look": "bright flat app-launch: white/pale canvas + one saturated brand colour per panel (blue RideFlow, red redBus, blue Instamart), UI pills, phones, 3D renders",
+   "palette": [
+    "#f5f7fb",
+    "#ffffff",
+    "#0b57fa",
+    "#004efe",
+    "#9bbafc",
+    "#377aff",
+    "#e62020",
+    "#f38f91",
+    "#00c4fe",
+    "#f0eef0"
+   ],
+   "fonts": [
+    "geometric grotesk bold (Poppins SemiBold/Bold look-alike) for headlines and pills",
+    "light/regular geometric sans (Outfit / Urbanist Light look-alike) for numerals and 'SECONDS'",
+    "ultra-condensed tall caps (Big Shoulders Display / Six Caps look-alike) for 'DELIVER'",
+    "small regular sans with wide word spacing for 'all in one' captions"
+   ],
+   "format": {
+    "w": 1916,
+    "h": 1080,
+    "fps": 50,
+    "duration_s": 14.6,
+    "layout": "triptych: 3 vertical panels 636/645/634 x 1080 (aspect ~0.59)",
+    "audio_s": 13.03
+   },
+   "lessons": []
+  },
+  {
+   "reel": "r17",
+   "type": "filmed-screen POV (a 16:9 product promo for 'Pulse' played on a laptop and filmed by phone; only 2 real cuts)",
+   "sub_look": "inner promo: near-black stage with single neon-green (#1fb44d) accent pills and orb, then light-grey dashboard UI with green highlights; outer layer: dark-room phone footage, white TikTok caption box",
+   "palette": [
+    "#0b060d",
+    "#1d1c21",
+    "#4b4046",
+    "#78666a",
+    "#9f9a98",
+    "#b8b2af",
+    "#f7f6f5",
+    "#1fb44d"
+   ],
+   "fonts": [
+    {
+     "role": "promo lines",
+     "look": "neutral grotesk medium, white on black / black on light grey, sentence case, small (~4% of the laptop screen height)",
+     "lookalike": "Inter Medium (OFL)"
+    },
+    {
+     "role": "highlight pill",
+     "look": "same grotesk inside a green rounded pill, white",
+     "lookalike": "Inter SemiBold (OFL)"
+    },
+    {
+     "role": "caption",
+     "look": "TikTok default caption box, bold condensed sans",
+     "lookalike": "TikTok Sans / unclear"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30,
+    "duration_s": 53.98,
+    "audio": true,
+    "music": true
+   },
+   "lessons": [
+    "Wrap the polished promo in a filmed-laptop POV with a hook caption; it reads as organic content on TikTok/Reels.",
+    "One accent colour, one pill per line, always on the payoff word.",
+    "Let the brand mark grow out of the story: word -> glow -> orb -> logo dot.",
+    "Camera that rides a metrics chain (clicks -> leads -> customers) sells ROI faster than a static chart.",
+    "Keep inner text tiny but high contrast; the POV crop makes it ~4% of the laptop screen, so few words per line.",
+    "Avoid: 54 s is long; the 18-31 s dashboard section repeats the same push-in pattern and loses energy.",
+    "Don't copy the POV moire/dock clutter into a native render; it only works as a deliberate wrapper."
+   ]
+  },
+  {
+   "reel": "r18",
+   "type": "finished piece (AI security agent launch, 16:9, long)",
+   "sub_look": "dark-keynote: near-black stage, white mono/grotesk UI, one red alert accent in the hook only",
+   "palette": [
+    {
+     "hex": "#0e0b0f",
+     "share": 0.426
+    },
+    {
+     "hex": "#020002",
+     "share": 0.369
+    },
+    {
+     "hex": "#1b181c",
+     "share": 0.123
+    },
+    {
+     "hex": "#2a272a",
+     "share": 0.044
+    },
+    {
+     "hex": "#3f3c40",
+     "share": 0.021
+    },
+    {
+     "hex": "#5b565b",
+     "share": 0.011
+    },
+    {
+     "hex": "#827e82",
+     "share": 0.005
+    },
+    {
+     "hex": "#c2bfc2",
+     "share": 0.002
+    }
+   ],
+   "fonts": [
+    {
+     "role": "HUD + terminal",
+     "look": "small monospace, white/grey on black",
+     "lookalike": "JetBrains Mono / IBM Plex Mono (OFL)"
+    },
+    {
+     "role": "prompt + tagline",
+     "look": "neutral grotesk regular, sentence case",
+     "lookalike": "Inter (OFL)"
+    },
+    {
+     "role": "wordmark",
+     "look": "wide geometric caps, letter-spaced",
+     "lookalike": "Michroma (OFL)"
+    }
+   ],
+   "format": {
+    "w": 1276,
+    "h": 718,
+    "aspect": "16:9",
+    "fps": 30.0,
+    "duration_s": 46.77,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "A dense HUD hook earns attention, then one dot resets the eye before the prompt.",
+    "Keep the alert colour (red) for the hook only; the rest stays monochrome.",
+    "Long AI-working stretches (15 s) drag; cut them to 3-5 s for social.",
+    "Light streak + riding card is a strong dark-keynote feature transition.",
+    "The end tagline is tiny; type should be bigger for phones.",
+    "Wordmark wipes on from the left; logo icon resolves last from a dot."
+   ]
+  },
+  {
+   "reel": "r19",
+   "type": "finished piece (concept feature promo for a social app, 16:9)",
+   "sub_look": "bright-flat with dark interludes: white UI stage, black type, saturated app gradient as accent; dark dotted stage for the turn",
+   "palette": [
+    {
+     "hex": "#010101",
+     "share": 0.332
+    },
+    {
+     "hex": "#ecebeb",
+     "share": 0.267
+    },
+    {
+     "hex": "#5b4324",
+     "share": 0.14
+    },
+    {
+     "hex": "#29211a",
+     "share": 0.128
+    },
+    {
+     "hex": "#c0b2ac",
+     "share": 0.046
+    },
+    {
+     "hex": "#767979",
+     "share": 0.045
+    },
+    {
+     "hex": "#b67d3b",
+     "share": 0.024
+    },
+    {
+     "hex": "#35a6ee",
+     "share": 0.018
+    }
+   ],
+   "fonts": [
+    {
+     "role": "big words",
+     "look": "heavy grotesk caps, wide",
+     "lookalike": "Archivo Black (OFL)"
+    },
+    {
+     "role": "lines",
+     "look": "grotesk medium sentence case, keyword bold",
+     "lookalike": "Inter (OFL)"
+    }
+   ],
+   "format": {
+    "w": 960,
+    "h": 720,
+    "aspect": "16:9",
+    "fps": 30.0,
+    "duration_s": 38.97,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "Problem -> 'But what if' turn on a different stage is a clear story hinge.",
+    "Make feature panels grow from the icon that was tapped.",
+    "Giant blurred caps words make the problem feel fast; keep them to 1-2 s.",
+    "The 7 s credit hold at the end is dead time.",
+    "Example content (photos of people) should be your own neutral material; never reuse reference people."
+   ]
+  },
+  {
+   "reel": "r20",
+   "type": "finished piece (creator-made AI search promo, 1:1)",
+   "sub_look": "two-world: dark teal-glow hook, warm off-white product world, black type, one blue accent for the CTA",
+   "palette": [
+    {
+     "hex": "#fbfaf8",
+     "share": 0.616
+    },
+    {
+     "hex": "#cac9c6",
+     "share": 0.134
+    },
+    {
+     "hex": "#121418",
+     "share": 0.125
+    },
+    {
+     "hex": "#e6e4e1",
+     "share": 0.051
+    },
+    {
+     "hex": "#29383c",
+     "share": 0.033
+    },
+    {
+     "hex": "#9fa1a1",
+     "share": 0.024
+    },
+    {
+     "hex": "#446b6f",
+     "share": 0.014
+    },
+    {
+     "hex": "#2d5cf1",
+     "share": 0.003
+    }
+   ],
+   "fonts": [
+    {
+     "role": "hook collage",
+     "look": "ransom-note cut-paper letters, mixed serif/sans",
+     "lookalike": "mix of Inter + DM Serif (OFL)"
+    },
+    {
+     "role": "UI + lines",
+     "look": "neutral grotesk",
+     "lookalike": "Inter (OFL)"
+    },
+    {
+     "role": "mixed-font word build",
+     "look": "one word written with letters from 3-4 different fonts incl. script, then normalised",
+     "lookalike": "Inter + Caveat + DM Serif (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 720,
+    "aspect": "1:1",
+    "fps": 30.0,
+    "duration_s": 20.52,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "A paper-collage hook then a clean product world is a strong contrast.",
+    "Follow the caret with the camera while typing the prompt.",
+    "Mixed-font word build gives one plain line personality; use it once.",
+    "Square format: keep UI big; small answer text was unreadable.",
+    "End on a direct CTA with one accent box."
+   ]
+  },
+  {
+   "reel": "r21",
+   "type": "finished piece (presenter cut-out explainer, 9:16, short teaser)",
+   "sub_look": "bright-flat alternating with deep red/navy studio stages; filmed presenter cut out and placed into designed stages",
+   "palette": [
+    {
+     "hex": "#180409",
+     "share": 0.241
+    },
+    {
+     "hex": "#fcfcfc",
+     "share": 0.231
+    },
+    {
+     "hex": "#eceaed",
+     "share": 0.222
+    },
+    {
+     "hex": "#0f1e38",
+     "share": 0.109
+    },
+    {
+     "hex": "#674b3d",
+     "share": 0.067
+    },
+    {
+     "hex": "#9da460",
+     "share": 0.058
+    },
+    {
+     "hex": "#c3c1af",
+     "share": 0.05
+    },
+    {
+     "hex": "#346baf",
+     "share": 0.022
+    }
+   ],
+   "fonts": [
+    {
+     "role": "kinetic words",
+     "look": "grotesk light/regular + heavy black weights mixed, lowercase",
+     "lookalike": "Inter Light + Inter Black (OFL)"
+    },
+    {
+     "role": "stickers",
+     "look": "small grotesk on neon-yellow labels",
+     "lookalike": "Inter SemiBold (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30.0,
+    "duration_s": 6.89,
+    "audio": true,
+    "music": "unclear"
+   },
+   "lessons": [
+    "Hard stage colour switches on every beat give talking content rhythm.",
+    "Neon-yellow sticker labels are a quick hierarchy tool.",
+    "Faces were blurred by the source; for your own work use the client presenter or no person.",
+    "7 s is a teaser; each word gets only ~0.3 s, readable only because words are huge."
+   ]
+  },
+  {
+   "reel": "r22",
+   "type": "finished piece (creative-studio AI platform launch, 16:9)",
+   "sub_look": "dark-keynote with blurred colour blobs: black/navy stage, white type, a single purple glow; bright gradient interludes",
+   "palette": [
+    {
+     "hex": "#010105",
+     "share": 0.557
+    },
+    {
+     "hex": "#efebec",
+     "share": 0.116
+    },
+    {
+     "hex": "#0b133b",
+     "share": 0.116
+    },
+    {
+     "hex": "#313228",
+     "share": 0.076
+    },
+    {
+     "hex": "#707658",
+     "share": 0.052
+    },
+    {
+     "hex": "#a4b3a6",
+     "share": 0.051
+    },
+    {
+     "hex": "#ddd45a",
+     "share": 0.016
+    },
+    {
+     "hex": "#513ee3",
+     "share": 0.016
+    }
+   ],
+   "fonts": [
+    {
+     "role": "wordmark + big words",
+     "look": "neutral grotesk bold",
+     "lookalike": "Inter Bold (OFL)"
+    },
+    {
+     "role": "UI",
+     "look": "small grotesk",
+     "lookalike": "Inter (OFL)"
+    }
+   ],
+   "format": {
+    "w": 1276,
+    "h": 720,
+    "aspect": "16:9",
+    "fps": 30.0,
+    "duration_s": 34.64,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "Dots-to-word is a good opener for creative/AI products.",
+    "The typing-dots word swap lists services quickly and clearly.",
+    "Mascot reveal needs one hero tile, not a crowded row.",
+    "Mixing filmed people with UI weakens the look; keep it optional.",
+    "Purple light sweep is a clean final CTA background."
+   ]
+  },
+  {
+   "reel": "r23",
+   "type": "agency showreel (AI-built websites/products, 16:9, long)",
+   "sub_look": "mixed: misty white paper world with script logo, dark editor/code world, many client looks; fast portfolio cutting",
+   "palette": [
+    {
+     "hex": "#212222",
+     "share": 0.319
+    },
+    {
+     "hex": "#f5f6f6",
+     "share": 0.184
+    },
+    {
+     "hex": "#0b0c0d",
+     "share": 0.153
+    },
+    {
+     "hex": "#dfe0e0",
+     "share": 0.113
+    },
+    {
+     "hex": "#c3c0c2",
+     "share": 0.078
+    },
+    {
+     "hex": "#93919a",
+     "share": 0.064
+    },
+    {
+     "hex": "#4d545b",
+     "share": 0.061
+    },
+    {
+     "hex": "#ab643c",
+     "share": 0.029
+    }
+   ],
+   "fonts": [
+    {
+     "role": "logo",
+     "look": "grotesk + italic script combo",
+     "lookalike": "Inter + Caveat (OFL)"
+    },
+    {
+     "role": "lists",
+     "look": "monospace caps in a vertical scrolling list",
+     "lookalike": "IBM Plex Mono (OFL)"
+    },
+    {
+     "role": "prompt",
+     "look": "large grotesk with caret",
+     "lookalike": "Inter (OFL)"
+    }
+   ],
+   "format": {
+    "w": 1280,
+    "h": 720,
+    "aspect": "16:9",
+    "fps": 25.0,
+    "duration_s": 86.31,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "Showreels are too long (86 s) for a launch; take single moves, not the structure.",
+    "Drum-roll list is a strong way to show many features in 2 s.",
+    "Giant typed prompt that shrinks into the box is a great turn.",
+    "Avoid people-heavy portfolio shots; show product UI.",
+    "A single script logo stroke gives the brand a signature."
+   ]
+  },
+  {
+   "reel": "r24",
+   "type": "finished piece (presenter cut-out explainer, 9:16, short)",
+   "sub_look": "deep navy studio with a cut-out seated presenter; red alert stage and green organic stage for contrast",
+   "palette": [
+    {
+     "hex": "#0a1b38",
+     "share": 0.372
+    },
+    {
+     "hex": "#150a0d",
+     "share": 0.17
+    },
+    {
+     "hex": "#a4bc60",
+     "share": 0.104
+    },
+    {
+     "hex": "#535a38",
+     "share": 0.103
+    },
+    {
+     "hex": "#7d894b",
+     "share": 0.078
+    },
+    {
+     "hex": "#dae0b5",
+     "share": 0.074
+    },
+    {
+     "hex": "#306ab2",
+     "share": 0.062
+    },
+    {
+     "hex": "#9e9ea5",
+     "share": 0.037
+    }
+   ],
+   "fonts": [
+    {
+     "role": "lines",
+     "look": "grotesk light lowercase with one heavy black keyword",
+     "lookalike": "Inter Light + Inter Black (OFL)"
+    },
+    {
+     "role": "accent word",
+     "look": "neon-yellow italic script",
+     "lookalike": "Caveat (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30.0,
+    "duration_s": 8.22,
+    "audio": true,
+    "music": "unclear"
+   },
+   "lessons": [
+    "A cut-out presenter on a deep colour stage reads premium.",
+    "One heavy keyword per line in black weight; rest light.",
+    "The arrow-turning-red icon is a clear 1-s problem beat.",
+    "Short pieces still need a clear end; this one stops mid-thought."
+   ]
+  },
+  {
+   "reel": "r25",
+   "type": "finished piece (AI fintech/mortgage launch, 16:9, long)",
+   "sub_look": "dark-keynote: black stage, white/grey type, one green accent (#3dbb6a), faint dot grid and glass panels",
+   "palette": [
+    {
+     "hex": "#000000",
+     "share": 0.742
+    },
+    {
+     "hex": "#100e11",
+     "share": 0.145
+    },
+    {
+     "hex": "#272628",
+     "share": 0.046
+    },
+    {
+     "hex": "#444545",
+     "share": 0.03
+    },
+    {
+     "hex": "#737374",
+     "share": 0.012
+    },
+    {
+     "hex": "#3aa759",
+     "share": 0.01
+    },
+    {
+     "hex": "#a3aaa5",
+     "share": 0.01
+    },
+    {
+     "hex": "#dfdfe0",
+     "share": 0.005
+    }
+   ],
+   "fonts": [
+    {
+     "role": "lines",
+     "look": "neutral grotesk regular, sentence case, small",
+     "lookalike": "Inter (OFL)"
+    },
+    {
+     "role": "kicker",
+     "look": "tiny spaced mono caps",
+     "lookalike": "IBM Plex Mono (OFL)"
+    },
+    {
+     "role": "numbers",
+     "look": "big light grotesk digits",
+     "lookalike": "Inter Light (OFL)"
+    }
+   ],
+   "format": {
+    "w": 1276,
+    "h": 718,
+    "aspect": "16:9",
+    "fps": 30.0,
+    "duration_s": 74.53,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "A long dark-keynote piece stays clear with one green accent.",
+    "Conveyor + fixed frame is a great \"repetitive pain\" device.",
+    "Connector lines say \"one platform\" visually.",
+    "74 s is too long; the strong moves fit in 20 s.",
+    "Small type is hard to read on phones."
+   ]
+  },
+  {
+   "reel": "r26",
+   "type": "concept piece (music-recognition app concept, 1:1)",
+   "sub_look": "light silky blue-white background -> deep blue app world -> dark textured stage for big kinetic lyric type",
+   "palette": [
+    {
+     "hex": "#040409",
+     "share": 0.257
+    },
+    {
+     "hex": "#dbe1f2",
+     "share": 0.216
+    },
+    {
+     "hex": "#272522",
+     "share": 0.214
+    },
+    {
+     "hex": "#3b3a37",
+     "share": 0.179
+    },
+    {
+     "hex": "#06278e",
+     "share": 0.042
+    },
+    {
+     "hex": "#626468",
+     "share": 0.037
+    },
+    {
+     "hex": "#9ba1ac",
+     "share": 0.029
+    },
+    {
+     "hex": "#0c46d5",
+     "share": 0.026
+    }
+   ],
+   "fonts": [
+    {
+     "role": "question",
+     "look": "grotesk regular, keyword in blue",
+     "lookalike": "Inter (OFL)"
+    },
+    {
+     "role": "kinetic text",
+     "look": "heavy grotesk, sentence case, 3D tilted",
+     "lookalike": "Inter Bold (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 720,
+    "aspect": "1:1",
+    "fps": 30.0,
+    "duration_s": 25.88,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "The question -> dots -> icons match cut is a clean bridge from copy to UI.",
+    "Ring pulse is the right \"listening/working\" visual; no spinner.",
+    "Kinetic text over a textured background carries the payoff.",
+    "Never reuse source lyrics or copy; write your own lines."
+   ]
+  },
+  {
+   "reel": "r27",
+   "type": "concept piece (fitness-tracking app concept, 1:1)",
+   "sub_look": "warm white + brand orange-red (#fc4c02-like) accent; dark map world in the middle",
+   "palette": [
+    {
+     "hex": "#1f2023",
+     "share": 0.296
+    },
+    {
+     "hex": "#fdfbfb",
+     "share": 0.222
+    },
+    {
+     "hex": "#eed9d2",
+     "share": 0.195
+    },
+    {
+     "hex": "#2b3646",
+     "share": 0.155
+    },
+    {
+     "hex": "#3f526d",
+     "share": 0.056
+    },
+    {
+     "hex": "#a3533b",
+     "share": 0.03
+    },
+    {
+     "hex": "#83190d",
+     "share": 0.023
+    },
+    {
+     "hex": "#bf968a",
+     "share": 0.022
+    }
+   ],
+   "fonts": [
+    {
+     "role": "lines",
+     "look": "grotesk bold, letter-spaced kicker",
+     "lookalike": "Inter Bold (OFL)"
+    },
+    {
+     "role": "kicker",
+     "look": "very wide-tracked lowercase",
+     "lookalike": "Inter (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 720,
+    "aspect": "1:1",
+    "fps": 30.0,
+    "duration_s": 20.29,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "A falling accent ball that becomes the logo tile is a clean earned logo.",
+    "Light ring orbit keeps a phone shot alive.",
+    "Map + timer + route draw tells a fitness story without copy.",
+    "Keep the brand accent for active states only."
+   ]
+  },
+  {
+   "reel": "r28",
+   "type": "hybrid live-action + UI piece (AI motion-design tool promo, 16:9, long)",
+   "sub_look": "filmed jungle adventure footage with flat UI cards, a yellow cartoon mascot, and white \"agent status\" title cards",
+   "palette": [
+    {
+     "hex": "#0c1110",
+     "share": 0.279
+    },
+    {
+     "hex": "#212621",
+     "share": 0.224
+    },
+    {
+     "hex": "#274f30",
+     "share": 0.163
+    },
+    {
+     "hex": "#6b6a50",
+     "share": 0.104
+    },
+    {
+     "hex": "#f6f3f5",
+     "share": 0.102
+    },
+    {
+     "hex": "#a9aaa5",
+     "share": 0.053
+    },
+    {
+     "hex": "#a3bf5f",
+     "share": 0.038
+    },
+    {
+     "hex": "#1f5c84",
+     "share": 0.036
+    }
+   ],
+   "fonts": [
+    {
+     "role": "title",
+     "look": "condensed serif display with tight tracking",
+     "lookalike": "DM Serif Display (OFL)"
+    },
+    {
+     "role": "agent status",
+     "look": "grotesk regular with a small coloured asterisk icon",
+     "lookalike": "Inter (OFL)"
+    },
+    {
+     "role": "code",
+     "look": "pixel/mono",
+     "lookalike": "Space Mono (OFL)"
+    }
+   ],
+   "format": {
+    "w": 1276,
+    "h": 718,
+    "aspect": "16:9",
+    "fps": 24.0,
+    "duration_s": 72.58,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "Agent status cards are a clear, copyable way to show AI progress.",
+    "Live action needs real footage; for code-only videos keep the status-card + UI idea.",
+    "A mascot can carry continuity across chapters.",
+    "72 s is long; the UI story fits in 20 s.",
+    "Never copy the partner logos or product names shown."
+   ]
+  }
+ ],
+ "stats": {
+  "move_median_ms": {
+   "n": 28,
+   "p25": 200.0,
+   "median": 266.5,
+   "p75": 400.0,
+   "min": 33.0,
+   "max": 1100.0
+  },
+  "still_ratio": {
+   "n": 27,
+   "p25": 0.194,
+   "median": 0.37,
+   "p75": 0.528,
+   "min": 0.025,
+   "max": 0.595
+  },
+  "hits_per_s": {
+   "n": 17,
+   "p25": 1.5,
+   "median": 2.9,
+   "p75": 3.75,
+   "min": 0.3,
+   "max": 4.24
+  },
+  "duration_s": {
+   "n": 28,
+   "p25": 12.95,
+   "median": 21.95,
+   "p75": 43.56,
+   "min": 6.9,
+   "max": 86.3
+  },
+  "shot_ms": {
+   "n": 406,
+   "p25": 1000.0,
+   "median": 1573.5,
+   "p75": 2500.0,
+   "min": 100.0,
+   "max": 12800.0
+  },
+  "shots_per_s": {
+   "n": 28,
+   "p25": 0.372873456070846,
+   "median": 0.4898773943016711,
+   "p75": 0.8436445444319459,
+   "min": 0.20408163265306123,
+   "max": 2.8846153846153846
+  },
+  "sig_active_ms": {
+   "n": 132,
+   "p25": 400.0,
+   "median": 600.0,
+   "p75": 900.0,
+   "min": 33.0,
+   "max": 7767.0
+  }
+ },
+ "beats": [
+  [
+   "hook",
+   16
+  ],
+  [
+   "cta",
+   7
+  ],
+  [
+   "result",
+   7
+  ],
+  [
+   "brand reveal",
+   7
+  ],
+  [
+   "promise",
+   6
+  ],
+  [
+   "prompt",
+   6
+  ],
+  [
+   "brand",
+   6
+  ],
+  [
+   "problem",
+   6
+  ],
+  [
+   "logo",
+   5
+  ],
+  [
+   "features",
+   5
+  ],
+  [
+   "ai working",
+   4
+  ],
+  [
+   "feature",
+   3
+  ],
+  [
+   "credit",
+   3
+  ],
+  [
+   "hook-question",
+   2
+  ],
+  [
+   "tagline",
+   2
+  ],
+  [
+   "action",
+   2
+  ],
+  [
+   "proof",
+   2
+  ],
+  [
+   "logo + cta",
+   2
+  ],
+  [
+   "logo-reveal",
+   1
+  ],
+  [
+   "hero",
+   1
+  ],
+  [
+   "categories",
+   1
+  ],
+  [
+   "communities-carousel",
+   1
+  ],
+  [
+   "end-title",
+   1
+  ],
+  [
+   "hook-product",
+   1
+  ],
+  [
+   "brand-mark",
+   1
+  ],
+  [
+   "proof-portfolio",
+   1
+  ],
+  [
+   "logo-build",
+   1
+  ],
+  [
+   "social",
+   1
+  ],
+  [
+   "hook-statement",
+   1
+  ],
+  [
+   "imagine-to-real",
+   1
+  ],
+  [
+   "ai-working",
+   1
+  ],
+  [
+   "output-proof",
+   1
+  ],
+  [
+   "process",
+   1
+  ],
+  [
+   "proof-montage",
+   1
+  ],
+  [
+   "data-hook",
+   1
+  ],
+  [
+   "metrics",
+   1
+  ],
+  [
+   "feature-block",
+   1
+  ],
+  [
+   "pov-hook",
+   1
+  ],
+  [
+   "destination",
+   1
+  ],
+  [
+   "ticket",
+   1
+  ],
+  [
+   "options",
+   1
+  ],
+  [
+   "world",
+   1
+  ],
+  [
+   "setup",
+   1
+  ],
+  [
+   "title-word",
+   1
+  ],
+  [
+   "magic-transition",
+   1
+  ],
+  [
+   "product-hub-demo",
+   1
+  ],
+  [
+   "promise-headline",
+   1
+  ],
+  [
+   "name-reveal",
+   1
+  ],
+  [
+   "hook-title",
+   1
+  ],
+  [
+   "product-reveal",
+   1
+  ],
+  [
+   "values",
+   1
+  ],
+  [
+   "use-case-chat",
+   1
+  ],
+  [
+   "claim",
+   1
+  ],
+  [
+   "actions",
+   1
+  ],
+  [
+   "reactions",
+   1
+  ],
+  [
+   "overview",
+   1
+  ],
+  [
+   "tagline-logo",
+   1
+  ],
+  [
+   "trigger",
+   1
+  ],
+  [
+   "capture",
+   1
+  ],
+  [
+   "ai-magic",
+   1
+  ],
+  [
+   "record",
+   1
+  ],
+  [
+   "meeting",
+   1
+  ],
+  [
+   "now-reveal",
+   1
+  ],
+  [
+   "onboard",
+   1
+  ],
+  [
+   "autopilot",
+   1
+  ],
+  [
+   "work-log",
+   1
+  ],
+  [
+   "output",
+   1
+  ],
+  [
+   "build",
+   1
+  ],
+  [
+   "range",
+   1
+  ],
+  [
+   "brand-cta",
+   1
+  ],
+  [
+   "choose",
+   1
+  ],
+  [
+   "review",
+   1
+  ],
+  [
+   "share",
+   1
+  ],
+  [
+   "idea-photo",
+   1
+  ],
+  [
+   "asset-handle",
+   1
+  ],
+  [
+   "send",
+   1
+  ],
+  [
+   "results",
+   1
+  ],
+  [
+   "prompt-to-video",
+   1
+  ],
+  [
+   "character",
+   1
+  ],
+  [
+   "transform-images",
+   1
+  ],
+  [
+   "what-designers-know",
+   1
+  ],
+  [
+   "product-taste",
+   1
+  ],
+  [
+   "pain (it took hours)",
+   1
+  ],
+  [
+   "reveal",
+   1
+  ],
+  [
+   "demo (ae + claude)",
+   1
+  ],
+  [
+   "result on phone",
+   1
+  ],
+  [
+   "glitch-turn",
+   1
+  ],
+  [
+   "use cases",
+   1
+  ],
+  [
+   "proof (9000+)",
+   1
+  ],
+  [
+   "ai prompt",
+   1
+  ],
+  [
+   "logo + creator",
+   1
+  ],
+  [
+   "speed-benefit",
+   1
+  ],
+  [
+   "logo-end",
+   1
+  ],
+  [
+   "hook (caption + type-on)",
+   1
+  ],
+  [
+   "dashboard features",
+   1
+  ],
+  [
+   "proof / funnel",
+   1
+  ],
+  [
+   "tagline + logo",
+   1
+  ],
+  [
+   "turn",
+   1
+  ],
+  [
+   "proof / example",
+   1
+  ],
+  [
+   "credit end",
+   1
+  ],
+  [
+   "brand / cta",
+   1
+  ],
+  [
+   "problem/promise",
+   1
+  ],
+  [
+   "mascot reveal",
+   1
+  ],
+  [
+   "hook / logo",
+   1
+  ],
+  [
+   "portfolio 1",
+   1
+  ],
+  [
+   "build process",
+   1
+  ],
+  [
+   "portfolio 2",
+   1
+  ],
+  [
+   "prompt -> result",
+   1
+  ],
+  [
+   "portfolio 3",
+   1
+  ],
+  [
+   "problem 2",
+   1
+  ],
+  [
+   "app open",
+   1
+  ],
+  [
+   "kinetic text payoff",
+   1
+  ],
+  [
+   "end",
+   1
+  ],
+  [
+   "hook / title",
+   1
+  ],
+  [
+   "story setup",
+   1
+  ],
+  [
+   "mascot + prompt",
+   1
+  ],
+  [
+   "story 2",
+   1
+  ],
+  [
+   "payoff",
+   1
+  ]
+ ],
+ "techniques": [
+  {
+   "id": "word-blur-in",
+   "reels": [
+    "r01",
+    "r06",
+    "r16"
+   ],
+   "names": [
+    "Per-word blur-in second line",
+    "Word blur-in with stagger",
+    "Word-by-word blur-in headline"
+   ],
+   "numbers": [
+    "blur 13px->0 over ~800 ms; word stagger unclear (~100-150 ms by eye)",
+    "~100 ms per word, irregular spacing 80-600 ms",
+    {
+     "blur_px_from": 16.5,
+     "blur_px_to": 0,
+     "scale_from": 1.08,
+     "stagger_ms": 100,
+     "dur_ms": 400
+    }
+   ],
+   "sfx": [
+    "granular swell",
+    "texter tick per word, -120..0 ms",
+    "texter tick on each word, -16 dB"
+   ]
+  },
+  {
+   "id": "highlight-jump",
+   "reels": [
+    "r01"
+   ],
+   "names": [
+    "Word highlight box jump"
+   ],
+   "numbers": [
+    "200 ms, size +35%, bezier(0.5,1.16,0.11,0.98)"
+   ],
+   "sfx": [
+    "soft pop (unclear in source)"
+   ]
+  },
+  {
+   "id": "pixel-iris",
+   "reels": [
+    "r01"
+   ],
+   "names": [
+    "Pixel-mosaic iris reveal"
+   ],
+   "numbers": [
+    "467 ms, radius 0.10->0.97, ease-out"
+   ],
+   "sfx": [
+    "glitch/granular whoosh"
+   ]
+  },
+  {
+   "id": "slot-scroll",
+   "reels": [
+    "r01"
+   ],
+   "names": [
+    "Menu scroll under fixed selection pill"
+   ],
+   "numbers": [
+    "467 ms, 55% frame travel, zoom +11%"
+   ],
+   "sfx": [
+    "short whoosh + tick on stop"
+   ]
+  },
+  {
+   "id": "carousel-spin",
+   "reels": [
+    "r01"
+   ],
+   "names": [
+    "3D card cylinder spin"
+   ],
+   "numbers": [
+    "1233 ms, ~1.1 frame-widths travel, roll -10.8 deg"
+   ],
+   "sfx": [
+    "long whoosh, tick on settle"
+   ]
+  },
+  {
+   "id": "iris-close",
+   "reels": [
+    "r01"
+   ],
+   "names": [
+    "Iris close to end title"
+   ],
+   "numbers": [
+    "500 ms close + ~350 ms blur resolve, then 1.4 s hold"
+   ],
+   "sfx": [
+    "whoosh + soft hit"
+   ]
+  },
+  {
+   "id": "label-type-in",
+   "reels": [
+    "r02"
+   ],
+   "names": [
+    "Boxed label type-in"
+   ],
+   "numbers": [
+    "text ~2.5-4% of frame height; ~0.3-0.5 s per word; box snap 1-2 frames"
+   ],
+   "sfx": [
+    "unclear in ref (music); texter ticks fit"
+   ]
+  },
+  {
+   "id": "blob-gradient-bg",
+   "reels": [
+    "r02"
+   ],
+   "names": [
+    "Drifting blurred blob background"
+   ],
+   "numbers": [
+    "still ratio 0.08; calm drift ~6 px/s"
+   ],
+   "sfx": [
+    "none"
+   ]
+  },
+  {
+   "id": "glass-grid-shatter",
+   "reels": [
+    "r02"
+   ],
+   "names": [
+    "Glass tile shatter"
+   ],
+   "numbers": [
+    "~170 ms break, ~630 ms total"
+   ],
+   "sfx": [
+    "whoosh/impact lift +11 dB at 4.30"
+   ]
+  },
+  {
+   "id": "card-vortex",
+   "reels": [
+    "r02"
+   ],
+   "names": [
+    "Portfolio card vortex"
+   ],
+   "numbers": [
+    "1.3 s, 2%->59% frame coverage, bezier 0.39,0.25,0,1.09"
+   ],
+   "sfx": [
+    "whoosh/swell at 9.15"
+   ]
+  },
+  {
+   "id": "blueprint-construct",
+   "reels": [
+    "r02"
+   ],
+   "names": [
+    "Blueprint logo construction"
+   ],
+   "numbers": [
+    "0.7 s construct + 0.46 s fill/flash"
+   ],
+   "sfx": [
+    "lift +9.6 dB at 11.40, low hit 12.53"
+   ]
+  },
+  {
+   "id": "slot-roll",
+   "reels": [
+    "r02"
+   ],
+   "names": [
+    "Slot-roll CTA swap"
+   ],
+   "numbers": [
+    "292 ms, 15% overshoot"
+   ],
+   "sfx": [
+    "soft swell, lead ~40 ms"
+   ]
+  },
+  {
+   "id": "phone-rise-flip",
+   "reels": [
+    "r02"
+   ],
+   "names": [
+    "Phone rise and flip"
+   ],
+   "numbers": [
+    "1.33 s, -50deg->0, 13%->92%"
+   ],
+   "sfx": [
+    "unclear"
+   ]
+  },
+  {
+   "id": "bracket-sentence",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Bracketed word-append sentence"
+   ],
+   "numbers": [
+    "~330-500 ms per word; corner squares jump in 1 frame"
+   ],
+   "sfx": [
+    "texter tick per word (ref unclear under music)"
+   ]
+  },
+  {
+   "id": "grade-reveal",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Gradient-map to real grade reveal"
+   ],
+   "numbers": [
+    "~1.4 s grade change inside a 2.2 s shot"
+   ],
+   "sfx": [
+    "swell"
+   ]
+  },
+  {
+   "id": "pixel-dissolve",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Stair-step pixel dissolve"
+   ],
+   "numbers": [
+    "1.04 s, ease-out, 2%->96% reveal"
+   ],
+   "sfx": [
+    "glitch/shimmer"
+   ]
+  },
+  {
+   "id": "caret-follow-type",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Caret-following prompt type"
+   ],
+   "numbers": [
+    "~67 ms per character; type ~12% frame height"
+   ],
+   "sfx": [
+    "typing"
+   ]
+  },
+  {
+   "id": "dot-grid-resolve",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Dot grid to image"
+   ],
+   "numbers": [
+    "1.04 s, ease-in"
+   ],
+   "sfx": [
+    "granular spawn"
+   ]
+  },
+  {
+   "id": "card-flipbook-stack",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Flip-book card swap with edge stack"
+   ],
+   "numbers": [
+    "67-130 ms per card, ~5.6 s run"
+   ],
+   "sfx": [
+    "card tick per swap"
+   ]
+  },
+  {
+   "id": "node-path-cards",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Process cards on a node path"
+   ],
+   "numbers": [
+    "pan 720 ms ease-out over 58%x/84%y; unfold 800 ms"
+   ],
+   "sfx": [
+    "transform swoosh per pan"
+   ]
+  },
+  {
+   "id": "ring-stroke-count",
+   "reels": [
+    "r04"
+   ],
+   "names": [
+    "Ring pill stroke + counter"
+   ],
+   "numbers": [
+    "stroke ~500 ms ease-out to ~70-75%; counter ~70 numbers/s; label +120 ms, 120 ms fade"
+   ],
+   "sfx": [
+    "steady tick bed 77 ms interval (13/s), 7-10 kHz, not 1 tick per number"
+   ]
+  },
+  {
+   "id": "connector-bracket-merge",
+   "reels": [
+    "r04"
+   ],
+   "names": [
+    "Bracket merge into parent score"
+   ],
+   "numbers": [
+    "bracket ~450 ms; score 64->69 in 400 ms, opacity 0.2->1"
+   ],
+   "sfx": [
+    "granular tonal sweep peaking on the join"
+   ]
+  },
+  {
+   "id": "camera-continuity",
+   "reels": [
+    "r04"
+   ],
+   "names": [
+    "Camera-only continuity inside a chapter"
+   ],
+   "numbers": [
+    "pan 900 ms (0.52,0.15,0.31,0.93); pull-back 600 ms (0.37,0.2,0.44,0.82); zoom-out 800 ms (0.58,0.23,0.18,0.84)"
+   ],
+   "sfx": [
+    "whoosh on zooms only, none on the pan"
+   ]
+  },
+  {
+   "id": "lock-bloom-shockwave",
+   "reels": [
+    "r04"
+   ],
+   "names": [
+    "Lock bloom + shockwave climax"
+   ],
+   "numbers": [
+    "ring ~400 ms; only red in the piece; 0.9 s hold after"
+   ],
+   "sfx": [
+    "loudest event: hit impact leading pulse by ~45 ms, tail cut hard, ~150 ms silence"
+   ]
+  },
+  {
+   "id": "card-to-button-morph",
+   "reels": [
+    "r04"
+   ],
+   "names": [
+    "Card to CTA button morph"
+   ],
+   "numbers": [
+    "467 ms, (0.66,0.01,0.52,0.21); press shrink ~20% over ~500 ms"
+   ],
+   "sfx": [
+    "sparkle whoosh peaking on settle"
+   ]
+  },
+  {
+   "id": "3d-tilt-dashboard",
+   "reels": [
+    "r04"
+   ],
+   "names": [
+    "3D-tilted dashboard push and whip"
+   ],
+   "numbers": [
+    "1733 ms; zoom 1.0->1.78, roll 3.5deg; bar steps ~157 ms"
+   ],
+   "sfx": [
+    "low whoosh on entrance, swell peaking +30 ms after the cut"
+   ]
+  },
+  {
+   "id": "icon-drop-trace",
+   "reels": [
+    "r04"
+   ],
+   "names": [
+    "Icon drop + border trace"
+   ],
+   "numbers": [
+    "467 ms drop, y 18%->30.5%"
+   ],
+   "sfx": [
+    "bright sparkle tick on trace start"
+   ]
+  },
+  {
+   "id": "screen-pov-hook",
+   "reels": [
+    "r05"
+   ],
+   "names": [
+    "Filmed laptop POV hook"
+   ],
+   "numbers": [
+    "3.83 s POV, then 9.1 s render"
+   ],
+   "sfx": [
+    "click before the cut (unclear)"
+   ]
+  },
+  {
+   "id": "frame-to-ticket",
+   "reels": [
+    "r05"
+   ],
+   "names": [
+    "Shot shrinks into a UI card"
+   ],
+   "numbers": [
+    "zoom 0.98->0.30 in 800 ms ease-out"
+   ],
+   "sfx": [
+    "low hit / transform"
+   ]
+  },
+  {
+   "id": "card-bloom-fan",
+   "reels": [
+    "r05"
+   ],
+   "names": [
+    "Icon blooms into fanned card stack"
+   ],
+   "numbers": [
+    "bloom ~600 ms; text 433 ms, 7% overshoot"
+   ],
+   "sfx": [
+    "bright pop/whoosh +21.8 dB"
+   ]
+  },
+  {
+   "id": "invert-flash-settle",
+   "reels": [
+    "r05"
+   ],
+   "names": [
+    "Black flash into colour-negative settle"
+   ],
+   "numbers": [
+    "invert settle 967 ms; dolly 1.83 s with 9% overshoot"
+   ],
+   "sfx": [
+    "low hit just before the flash"
+   ]
+  },
+  {
+   "id": "object-wipe",
+   "reels": [
+    "r05"
+   ],
+   "names": [
+    "Brand-object wipe"
+   ],
+   "numbers": [
+    "467 ms ease-in-out"
+   ],
+   "sfx": [
+    "bright whoosh ~1.2 s"
+   ]
+  },
+  {
+   "id": "blur-type",
+   "reels": [
+    "r05"
+   ],
+   "names": [
+    "Blur-in serif type"
+   ],
+   "numbers": [
+    "~0.7-0.9 s per word"
+   ],
+   "sfx": [
+    "swell"
+   ]
+  },
+  {
+   "id": "handheld-reveal",
+   "reels": [
+    "r06"
+   ],
+   "names": [
+    "Filmed-screen handheld reveal"
+   ],
+   "numbers": [
+    "1967 ms, zoom 1.0->0.39, overshoot ~5%, bezier (0.43,0.8,0.16,1.16)"
+   ],
+   "sfx": [
+    "room tone + real trackpad click"
+   ]
+  },
+  {
+   "id": "letter-type-glow",
+   "reels": [
+    "r06"
+   ],
+   "names": [
+    "Letter type-on with cooling glow"
+   ],
+   "numbers": [
+    "~82 ms stagger, glow decay ~500-650 ms, word ~37% of video width"
+   ],
+   "sfx": [
+    "soft tonal shimmer peaking ~70 ms after the last letter"
+   ]
+  },
+  {
+   "id": "ui-prompt-type",
+   "reels": [
+    "r06"
+   ],
+   "names": [
+    "AI prompt box typing + send"
+   ],
+   "numbers": [
+    "~10 chars/s, shrink ~150 ms"
+   ],
+   "sfx": [
+    "per-key typing clicks, click on send"
+   ]
+  },
+  {
+   "id": "led-dot-dissolve",
+   "reels": [
+    "r06"
+   ],
+   "names": [
+    "LED dot-matrix dissolve"
+   ],
+   "numbers": [
+    "1567 ms, back-loaded (90% resolve in last 20%), ~55 cols (estimate)"
+   ],
+   "sfx": [
+    "granular sparkles every ~350 ms through the build"
+   ]
+  },
+  {
+   "id": "icon-hub-pill",
+   "reels": [
+    "r06"
+   ],
+   "names": [
+    "App icon hub pill"
+   ],
+   "numbers": [
+    "return blur 120-270 ms; 3 visits in 6.3 s"
+   ],
+   "sfx": [
+    "hover ticks, click on frame"
+   ]
+  },
+  {
+   "id": "app-window-bloom",
+   "reels": [
+    "r06"
+   ],
+   "names": [
+    "App window bloom from icon"
+   ],
+   "numbers": [
+    "~640 ms, size 31->68%, overshoot ~13%"
+   ],
+   "sfx": [
+    "whoosh tail as it settles"
+   ]
+  },
+  {
+   "id": "window-fan-3d",
+   "reels": [
+    "r06"
+   ],
+   "names": [
+    "3D window fan-out"
+   ],
+   "numbers": [
+    "667 ms, y 55->36%, windows staggered ~120 ms"
+   ],
+   "sfx": [
+    "whoosh centered on the move (-45/+43 ms), tick on landing"
+   ]
+  },
+  {
+   "id": "zoom-out-to-device",
+   "reels": [
+    "r06"
+   ],
+   "names": [
+    "Zoom-out to device mockup"
+   ],
+   "numbers": [
+    "~150-270 ms with motion blur"
+   ],
+   "sfx": [
+    "short riser peaking ~160 ms before"
+   ]
+  },
+  {
+   "id": "word-whip-in",
+   "reels": [
+    "r06"
+   ],
+   "names": [
+    "Giant one-word whip-in"
+   ],
+   "numbers": [
+    "~80% video width, bezier (0.07,1.56,0,0.85)"
+   ],
+   "sfx": [
+    "small bright tick + low whoosh"
+   ]
+  },
+  {
+   "id": "text-bloom-to-logo",
+   "reels": [
+    "r06"
+   ],
+   "names": [
+    "Text bloom collapsing to spinning logo"
+   ],
+   "numbers": [
+    "817 ms, bezier (0.29,-0.22,0.13,1.07), then 1.3 s hold"
+   ],
+   "sfx": [
+    "bright riser into bloom, sparkle ping on settle, then silence"
+   ]
+  },
+  {
+   "id": "word-scale-stutter",
+   "reels": [
+    "r07"
+   ],
+   "names": [
+    "Single-word scale stutter"
+   ],
+   "numbers": [
+    "each state 2-5 frames at 30 fps; full cycle ~400 ms"
+   ],
+   "sfx": [
+    "low hit on the jump"
+   ]
+  },
+  {
+   "id": "selection-outline-fill",
+   "reels": [
+    "r07"
+   ],
+   "names": [
+    "Marching-ants outline + purple gradient fill"
+   ],
+   "numbers": [
+    "scroll 22.5% of width in 1.27 s ease-in-out"
+   ],
+   "sfx": [
+    "none clear"
+   ]
+  },
+  {
+   "id": "word-to-bubble",
+   "reels": [
+    "r07"
+   ],
+   "names": [
+    "Word morphs into UI"
+   ],
+   "numbers": [
+    "unclear"
+   ],
+   "sfx": [
+    "pop/hit at morph"
+   ]
+  },
+  {
+   "id": "chip-to-check",
+   "reels": [
+    "r07"
+   ],
+   "names": [
+    "Chip -> progress -> check -> iris"
+   ],
+   "numbers": [
+    "chip-to-check ~1.2 s; iris 733 ms ease-out"
+   ],
+   "sfx": [
+    "low hits at check and iris"
+   ]
+  },
+  {
+   "id": "emoji-tray-pop",
+   "reels": [
+    "r07"
+   ],
+   "names": [
+    "Emoji reaction tray pop"
+   ],
+   "numbers": [
+    "~80 ms stagger, ~0.9 s total"
+   ],
+   "sfx": [
+    "small pops per emoji (ref unclear)"
+   ]
+  },
+  {
+   "id": "invert-flash-word",
+   "reels": [
+    "r07"
+   ],
+   "names": [
+    "Inverted flash on the key word"
+   ],
+   "numbers": [
+    "2 frames at 30 fps"
+   ],
+   "sfx": [
+    "bright hit +19 dB"
+   ]
+  },
+  {
+   "id": "logo-light-draw",
+   "reels": [
+    "r07"
+   ],
+   "names": [
+    "Light-trace logo"
+   ],
+   "numbers": [
+    "1.13 s, 11% overshoot"
+   ],
+   "sfx": [
+    "soft tonal swell from silence"
+   ]
+  },
+  {
+   "id": "match-morph-chain",
+   "reels": [
+    "r08"
+   ],
+   "names": [
+    "Hero shape morph chain"
+   ],
+   "numbers": [
+    "8 scene changes, 0 hard cuts in 9.25 s; morphs 250-480 ms with blur peak at ~1/3"
+   ],
+   "sfx": [
+    "soft whoosh/transform per morph, peak at the shape's widest/brightest frame"
+   ]
+  },
+  {
+   "id": "icon-to-pill",
+   "reels": [
+    "r08"
+   ],
+   "names": [
+    "Icon snaps open into a pill"
+   ],
+   "numbers": [
+    "467 ms; ~87% area within 90 ms; labels +133..+356 ms"
+   ],
+   "sfx": [
+    "pop at full width (+90 ms) over a short swell"
+   ]
+  },
+  {
+   "id": "type-on-serif",
+   "reels": [
+    "r08"
+   ],
+   "names": [
+    "Serif title type-on"
+   ],
+   "numbers": [
+    "~18 ms/char, per-char fade ~50 ms, line ~8% frame height"
+   ],
+   "sfx": [
+    "light typing ticks every 2-3 chars, -16 dB"
+   ]
+  },
+  {
+   "id": "type-on-glow",
+   "reels": [
+    "r08"
+   ],
+   "names": [
+    "Fresh line glows then cools"
+   ],
+   "numbers": [
+    "glow ~150 ms per line, ~1 line per 80-100 ms"
+   ],
+   "sfx": [
+    "none needed (music hats carry it)"
+   ]
+  },
+  {
+   "id": "toggle-liquid-slide",
+   "reels": [
+    "r08"
+   ],
+   "names": [
+    "Liquid toggle thumb"
+   ],
+   "numbers": [
+    "267 ms, cubic-bezier(0.64,1.54,0.20,0.87), overshoot 4%"
+   ],
+   "sfx": [
+    "click, peak 50 ms after start"
+   ]
+  },
+  {
+   "id": "enhance-scan",
+   "reels": [
+    "r08"
+   ],
+   "names": [
+    "AI scanner pill rewrites content"
+   ],
+   "numbers": [
+    "~900 ms; reveal 270 ms"
+   ],
+   "sfx": [
+    "granular shimmer during scan, low impact on reveal"
+   ]
+  },
+  {
+   "id": "scroll-whip",
+   "reels": [
+    "r08"
+   ],
+   "names": [
+    "Motion-blur scroll"
+   ],
+   "numbers": [
+    "~100 ms"
+   ],
+   "sfx": [
+    "short whoosh"
+   ]
+  },
+  {
+   "id": "card-to-pill",
+   "reels": [
+    "r08"
+   ],
+   "names": [
+    "Card collapses into floating capsule"
+   ],
+   "numbers": [
+    "~480 ms, blur peak +160 ms"
+   ],
+   "sfx": [
+    "transform/power-down, peak at blur peak; low-pass the bed 200 ms"
+   ]
+  },
+  {
+   "id": "bloom-flash",
+   "reels": [
+    "r08"
+   ],
+   "names": [
+    "Overexposed bloom morph"
+   ],
+   "numbers": [
+    "~110 ms to white, 317 ms total"
+   ],
+   "sfx": [
+    "power-up / filter opening sweep"
+   ]
+  },
+  {
+   "id": "stagger-pop",
+   "reels": [
+    "r08"
+   ],
+   "names": [
+    "Staggered button push-in"
+   ],
+   "numbers": [
+    "stagger ~55 ms, settle by +390 ms"
+   ],
+   "sfx": [
+    "3 pops at 0/55/110 ms"
+   ]
+  },
+  {
+   "id": "blur-pull-reveal",
+   "reels": [
+    "r08"
+   ],
+   "names": [
+    "Blur pull-back reveal"
+   ],
+   "numbers": [
+    "blur 35 px -> 1 px, 367 ms"
+   ],
+   "sfx": [
+    "soft whoosh"
+   ]
+  },
+  {
+   "id": "filter-state-sweep",
+   "reels": [
+    "r08"
+   ],
+   "names": [
+    "Low-pass to mark a state"
+   ],
+   "numbers": [
+    "close 200 ms (5.50-5.70), open 250 ms (6.15-6.40), close at 8.55"
+   ],
+   "sfx": [
+    "apply to an SFX ambience/room-tone bed since we use no music"
+   ]
+  },
+  {
+   "id": "logo-blur-resolve",
+   "reels": [
+    "r08"
+   ],
+   "names": [
+    "Wordmark blooms out of icon"
+   ],
+   "numbers": [
+    "367 ms, blur 90 px -> 0, cubic-bezier(0.22,-0.05,0.19,1.06), wordmark ~25% frame width, hold 500 ms"
+   ],
+   "sfx": [
+    "bright hit on bloom start + gleam"
+   ]
+  },
+  {
+   "id": "letter-rise-grow",
+   "reels": [
+    "r09"
+   ],
+   "names": [
+    "Hero word rises and grows"
+   ],
+   "numbers": [
+    "733 ms, ~100 ms letter stagger, 8% overshoot, word ~65% frame width"
+   ],
+   "sfx": [
+    "soft swell into a low hit on settle"
+   ]
+  },
+  {
+   "id": "reeded-glass-blob",
+   "reels": [
+    "r09"
+   ],
+   "names": [
+    "Gradient blob behind fluted glass"
+   ],
+   "numbers": [
+    "~5 ribs across blob, blob ~35% frame width"
+   ],
+   "sfx": [
+    "airy whoosh / shimmer pad"
+   ]
+  },
+  {
+   "id": "pixel-assemble",
+   "reels": [
+    "r09"
+   ],
+   "names": [
+    "Dot-matrix assemble"
+   ],
+   "numbers": [
+    "~500 ms build, dots ~1% frame"
+   ],
+   "sfx": [
+    "granular glitch/scan under a low hit"
+   ]
+  },
+  {
+   "id": "letter-to-globe",
+   "reels": [
+    "r09"
+   ],
+   "names": [
+    "Letter becomes a 3D object"
+   ],
+   "numbers": [
+    "morph ~200-300 ms, hold ~2 s"
+   ],
+   "sfx": [
+    "transform swell"
+   ]
+  },
+  {
+   "id": "list-highlight-swap",
+   "reels": [
+    "r09"
+   ],
+   "names": [
+    "Feature list with live card"
+   ],
+   "numbers": [
+    "~1.5 s per item, card swap 400-700 ms"
+   ],
+   "sfx": [
+    "click per item change"
+   ]
+  },
+  {
+   "id": "screen-pullback",
+   "reels": [
+    "r09"
+   ],
+   "names": [
+    "Full-screen to monitor pull-back"
+   ],
+   "numbers": [
+    "zoom 0.99->0.24 in 1000 ms, day->night linear 1033 ms"
+   ],
+   "sfx": [
+    "low impact on snap"
+   ]
+  },
+  {
+   "id": "task-wheel",
+   "reels": [
+    "r09"
+   ],
+   "names": [
+    "Picker-wheel task log"
+   ],
+   "numbers": [
+    "steps 100-200 ms"
+   ],
+   "sfx": [
+    "tick per step"
+   ]
+  },
+  {
+   "id": "counter-roll",
+   "reels": [
+    "r09"
+   ],
+   "names": [
+    "Counter with rising bars"
+   ],
+   "numbers": [
+    "800 ms, cubic-bezier(0.21,0.65,0.24,0.90), digits ~12% frame height"
+   ],
+   "sfx": [
+    "fast ticks then one pop on final value"
+   ]
+  },
+  {
+   "id": "pixel-wipe",
+   "reels": [
+    "r10"
+   ],
+   "names": [
+    "8-bit stair-step wipe"
+   ],
+   "numbers": [
+    "567 ms, blocks ~2.5% frame, cubic-bezier(0.59,-0.01,0.35,1.00)"
+   ],
+   "sfx": [
+    "granular/glitch flicker during the wipe"
+   ]
+  },
+  {
+   "id": "corner-brackets",
+   "reels": [
+    "r10"
+   ],
+   "names": [
+    "Selection-corner brackets"
+   ],
+   "numbers": [
+    "marks ~0.6% frame; widen per word ~100-130 ms"
+   ],
+   "sfx": [
+    "tiny tick per word"
+   ]
+  },
+  {
+   "id": "type-on-prompt",
+   "reels": [
+    "r10"
+   ],
+   "names": [
+    "Fast prompt typing"
+   ],
+   "numbers": [
+    "~15 ms/char; punch-in ~2.5x; pan settle 500 ms"
+   ],
+   "sfx": [
+    "typing burst + click on press"
+   ]
+  },
+  {
+   "id": "collapse-to-dot",
+   "reels": [
+    "r10"
+   ],
+   "names": [
+    "UI collapses to accent dot then explodes to dot grid"
+   ],
+   "numbers": [
+    "433 ms collapse, 400 ms hold, 600 ms fill (ease-in), 433 ms resolve"
+   ],
+   "sfx": [
+    "pop on dot, granular sparkle on grid, soft hit on resolve"
+   ]
+  },
+  {
+   "id": "card-ribbon-flow",
+   "reels": [
+    "r10"
+   ],
+   "names": [
+    "3D ribbon of photo cards"
+   ],
+   "numbers": [
+    "~2.5 s, near cards heavily blurred"
+   ],
+   "sfx": [
+    "long airy whoosh"
+   ]
+  },
+  {
+   "id": "orb-rise",
+   "reels": [
+    "r10"
+   ],
+   "names": [
+    "Sun-orb rise"
+   ],
+   "numbers": [
+    "orb 667 ms ease-out to 54% of frame; logo sun 400 ms"
+   ],
+   "sfx": [
+    "low swell/riser into soft impact"
+   ]
+  },
+  {
+   "id": "checklist-stagger",
+   "reels": [
+    "r10"
+   ],
+   "names": [
+    "Agent working checklist"
+   ],
+   "numbers": [
+    "4 rows ~450-500 ms apart; push 1.00->1.21 over 2.5 s"
+   ],
+   "sfx": [
+    "soft tick per row"
+   ]
+  },
+  {
+   "id": "card-flock-3d",
+   "reels": [
+    "r11"
+   ],
+   "names": [
+    "3D poster-card flock"
+   ],
+   "numbers": [
+    "500 ms arrival, cubic-bezier(0.34,0.82,0.00,0.92), ~6 cards"
+   ],
+   "sfx": [
+    "flutter / card whoosh with soft pops"
+   ]
+  },
+  {
+   "id": "carry-object",
+   "reels": [
+    "r11"
+   ],
+   "names": [
+    "Carry one object through the story"
+   ],
+   "numbers": [
+    "rise 733 ms; drop ~100 ms"
+   ],
+   "sfx": [
+    "lift whoosh, drop thud/pop"
+   ]
+  },
+  {
+   "id": "drop-into-field",
+   "reels": [
+    "r11"
+   ],
+   "names": [
+    "Drop with success flash"
+   ],
+   "numbers": [
+    "flash/tint ~250 ms; stars fill L->R"
+   ],
+   "sfx": [
+    "soft pop + small sparkle"
+   ]
+  },
+  {
+   "id": "whip-pan",
+   "reels": [
+    "r11"
+   ],
+   "names": [
+    "Fast whip to the next control"
+   ],
+   "numbers": [
+    "433 ms, ~92% done by 130 ms"
+   ],
+   "sfx": [
+    "short whoosh"
+   ]
+  },
+  {
+   "id": "squash-to-avatars",
+   "reels": [
+    "r11"
+   ],
+   "names": [
+    "Button squash becomes recipients"
+   ],
+   "numbers": [
+    "squash 100 ms, spread 433 ms"
+   ],
+   "sfx": [
+    "squish + 3 staggered pops"
+   ]
+  },
+  {
+   "id": "avatars-to-logo-dots",
+   "reels": [
+    "r11"
+   ],
+   "names": [
+    "People become the logo"
+   ],
+   "numbers": [
+    "bg 1167 ms linear, merge 467 ms, logo zoom 1.00->0.76 667 ms"
+   ],
+   "sfx": [
+    "tonal shimmer resolving into a soft hit"
+   ]
+  },
+  {
+   "id": "pixel-orbit-ring",
+   "reels": [
+    "r12"
+   ],
+   "names": [
+    "Pixel blocks resolve into a glow ring"
+   ],
+   "numbers": [
+    "~630 ms; pixels ~2-3% canvas each; ring diameter ~55% canvas"
+   ],
+   "sfx": [
+    "music only in source; would take a granular/glitch shimmer"
+   ]
+  },
+  {
+   "id": "blur-in-accent-word",
+   "reels": [
+    "r12"
+   ],
+   "names": [
+    "Blue accent word blur-in"
+   ],
+   "numbers": [
+    "500 ms, blur 40->0, 48% resolved by 20% of time"
+   ],
+   "sfx": [
+    "none distinct"
+   ]
+  },
+  {
+   "id": "inline-image-in-text",
+   "reels": [
+    "r12"
+   ],
+   "names": [
+    "Photo inserted in the sentence"
+   ],
+   "numbers": [
+    "thumb ~cap-height x1.3; in at ~1.1 s, becomes hero at 2.0 s"
+   ],
+   "sfx": [
+    "unclear"
+   ]
+  },
+  {
+   "id": "hero-object-through-ui",
+   "reels": [
+    "r12"
+   ],
+   "names": [
+    "One photo travels through the product"
+   ],
+   "numbers": [
+    "5 states over 7.5 s, 0 hard cuts in canvas"
+   ],
+   "sfx": [
+    "-"
+   ]
+  },
+  {
+   "id": "punch-in-cursor-glide",
+   "reels": [
+    "r12"
+   ],
+   "names": [
+    "Punch-in + gradient cursor to send"
+   ],
+   "numbers": [
+    "zoom ~70 ms; glide 533 ms overshoot 4%"
+   ],
+   "sfx": [
+    "would take a click on press"
+   ]
+  },
+  {
+   "id": "whip-to-white-develop",
+   "reels": [
+    "r12"
+   ],
+   "names": [
+    "Whip to white + photo develops from duotone"
+   ],
+   "numbers": [
+    "whip ~200 ms (motion peak 86 vs median 12); develop ~400 ms"
+   ],
+   "sfx": [
+    "music drop lands here"
+   ]
+  },
+  {
+   "id": "card-fan-develop",
+   "reels": [
+    "r12"
+   ],
+   "names": [
+    "Result cards fan out"
+   ],
+   "numbers": [
+    "467 ms; spread 58%->87% width; tilt ~\u00b115 deg (approx)"
+   ],
+   "sfx": [
+    "-"
+   ]
+  },
+  {
+   "id": "squash-to-logo",
+   "reels": [
+    "r12"
+   ],
+   "names": [
+    "Squash collapse into logo"
+   ],
+   "numbers": [
+    "300 ms squash, 500 ms logo settle, ~1 s hold"
+   ],
+   "sfx": [
+    "-"
+   ]
+  },
+  {
+   "id": "liquid-blob-stage",
+   "reels": [
+    "r13"
+   ],
+   "names": [
+    "Drifting lime blobs on white"
+   ],
+   "numbers": [
+    "blobs cover ~25-40% of frame, slow drift"
+   ],
+   "sfx": [
+    "none / room-tone bed"
+   ]
+  },
+  {
+   "id": "words-blur-in",
+   "reels": [
+    "r13"
+   ],
+   "names": [
+    "Word blur-in then collapse"
+   ],
+   "numbers": [
+    "blur 32px->0 over ~700 ms line, ~60-120 ms per word; collapse 267 ms ease-in"
+   ],
+   "sfx": [
+    "soft texter ticks; whoosh on collapse"
+   ]
+  },
+  {
+   "id": "scale-cut-pan",
+   "reels": [
+    "r13"
+   ],
+   "names": [
+    "Giant word scale-cut"
+   ],
+   "numbers": [
+    "700 ms, cubic-bezier(0.13,0.12,0.38,1.00), pan ~55% frame"
+   ],
+   "sfx": [
+    "whoosh pre-lapped ~190 ms"
+   ]
+  },
+  {
+   "id": "colour-flood",
+   "reels": [
+    "r13"
+   ],
+   "names": [
+    "Accent colour flood"
+   ],
+   "numbers": [
+    "67% in 40 ms, settle 400 ms"
+   ],
+   "sfx": [
+    "low thump / sub drop"
+   ]
+  },
+  {
+   "id": "squiggle-draw",
+   "reels": [
+    "r13"
+   ],
+   "names": [
+    "Dot draws into logo + LED iris"
+   ],
+   "numbers": [
+    "433 ms ease-in draw; double cut at 5.533/5.600"
+   ],
+   "sfx": [
+    "stretchy tonal swoosh into glitch/LED buzz"
+   ]
+  },
+  {
+   "id": "macro-prompt-track",
+   "reels": [
+    "r13"
+   ],
+   "names": [
+    "Macro prompt typing"
+   ],
+   "numbers": [
+    "~2x zoom, ~100 ms/char"
+   ],
+   "sfx": [
+    "typing per char"
+   ]
+  },
+  {
+   "id": "send-ripple",
+   "reels": [
+    "r13"
+   ],
+   "names": [
+    "Send ripple"
+   ],
+   "numbers": [
+    "~533 ms"
+   ],
+   "sfx": [
+    "click + bright whoosh"
+   ]
+  },
+  {
+   "id": "grid-select-isolate",
+   "reels": [
+    "r13"
+   ],
+   "names": [
+    "Pick one from a 3D grid"
+   ],
+   "numbers": [
+    "isolate 467 ms"
+   ],
+   "sfx": [
+    "select click + soft whoosh"
+   ]
+  },
+  {
+   "id": "blob-melt",
+   "reels": [
+    "r14"
+   ],
+   "names": [
+    "Lime paint-smear blobs"
+   ],
+   "numbers": [
+    "0-4.4 s, 7.2-9.7 s, 18-19.5 s, 38-40 s; #c5f623 fading to white"
+   ],
+   "sfx": [
+    "soft whoosh/swell per wave"
+   ]
+  },
+  {
+   "id": "one-word-accent",
+   "reels": [
+    "r14"
+   ],
+   "names": [
+    "One lime word per line"
+   ],
+   "numbers": [
+    "type ~3-4% frame height; one accent per line"
+   ],
+   "sfx": [
+    "none"
+   ]
+  },
+  {
+   "id": "whip-type-pan",
+   "reels": [
+    "r14"
+   ],
+   "names": [
+    "Giant type whip-pan"
+   ],
+   "numbers": [
+    "pan 28% in 600 ms, ease-in-out"
+   ],
+   "sfx": [
+    "whoosh peak mid-pan"
+   ]
+  },
+  {
+   "id": "toggle-reveal",
+   "reels": [
+    "r14"
+   ],
+   "names": [
+    "Toggle as reveal device"
+   ],
+   "numbers": [
+    "toggle grow 833 ms; label pill-grow 433 ms bezier(0.8,0.36,0,1.16)"
+   ],
+   "sfx": [
+    "pop on toggle, click on knob"
+   ]
+  },
+  {
+   "id": "letter-scramble-in",
+   "reels": [
+    "r14"
+   ],
+   "names": [
+    "Out-of-order letter reveal"
+   ],
+   "numbers": [
+    "~10 letters over ~400 ms; lockup settles in ~900 ms"
+   ],
+   "sfx": [
+    "texter ticks per letter group"
+   ]
+  },
+  {
+   "id": "blob-iris-reveal",
+   "reels": [
+    "r14"
+   ],
+   "names": [
+    "Organic blob iris"
+   ],
+   "numbers": [
+    "~1.5 s, 18.0-19.5"
+   ],
+   "sfx": [
+    "granular swell"
+   ]
+  },
+  {
+   "id": "cursor-name-pill",
+   "reels": [
+    "r14"
+   ],
+   "names": [
+    "Multiplayer cursor with lime label"
+   ],
+   "numbers": [
+    "pill ~3% frame width"
+   ],
+   "sfx": [
+    "none observed"
+   ]
+  },
+  {
+   "id": "phone-rise",
+   "reels": [
+    "r14"
+   ],
+   "names": [
+    "Phone grows out of the line"
+   ],
+   "numbers": [
+    "767 ms, size 23%->80%, bezier(0.21,1.01,0,0.99)"
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "id": "frame-flip-glitch",
+   "reels": [
+    "r15"
+   ],
+   "names": [
+    "1-frame light/dark flicker"
+   ],
+   "numbers": [
+    "6 cuts x 42 ms at 24 fps, total ~0.45 s"
+   ],
+   "sfx": [
+    "glitch/flicker burst, click at 2.55 s"
+   ]
+  },
+  {
+   "id": "redact-bar",
+   "reels": [
+    "r15"
+   ],
+   "names": [
+    "Redaction bar becomes logo dash"
+   ],
+   "numbers": [
+    "458 ms bezier(0.15,0.69,1,1.05); later logo wipe 875 ms"
+   ],
+   "sfx": [
+    "swipe/whoosh on bar, texter on logo"
+   ]
+  },
+  {
+   "id": "giant-word-pan",
+   "reels": [
+    "r15"
+   ],
+   "names": [
+    "Giant word crosses frame"
+   ],
+   "numbers": [
+    "165% in 2.54 s; 70% in 1.83 s; near-linear"
+   ],
+   "sfx": [
+    "low swell / impact at entry (low impact at 15.0 s)"
+   ]
+  },
+  {
+   "id": "slot-list-swap",
+   "reels": [
+    "r15"
+   ],
+   "names": [
+    "Slot pill with history stack"
+   ],
+   "numbers": [
+    "5 items in ~4.2 s, ~0.8 s each"
+   ],
+   "sfx": [
+    "mini list tick per swap"
+   ]
+  },
+  {
+   "id": "horizon-glow",
+   "reels": [
+    "r15"
+   ],
+   "names": [
+    "Blurred brand-colour horizon"
+   ],
+   "numbers": [
+    "glow occupies bottom ~25% of frame"
+   ],
+   "sfx": [
+    "none"
+   ]
+  },
+  {
+   "id": "dashed-diagram",
+   "reels": [
+    "r15"
+   ],
+   "names": [
+    "Dashed integration diagram"
+   ],
+   "numbers": [
+    "4 app boxes, ~2.2 s hold"
+   ],
+   "sfx": [
+    "soft pops per box (not audible, music)"
+   ]
+  },
+  {
+   "id": "accent-word-type-on",
+   "reels": [
+    "r15"
+   ],
+   "names": [
+    "Orange newest word"
+   ],
+   "numbers": [
+    "~250 ms per word"
+   ],
+   "sfx": [
+    "type tick per word"
+   ]
+  },
+  {
+   "id": "triptych-showreel",
+   "reels": [
+    "r16"
+   ],
+   "names": [
+    "3-up vertical panel showreel"
+   ],
+   "numbers": [
+    {
+     "panel_w_px": [
+      636,
+      645,
+      634
+     ],
+     "panel_aspect": 0.59,
+     "shared_template": true
+    }
+   ],
+   "sfx": [
+    "one lead panel per moment; never sound all three"
+   ]
+  },
+  {
+   "id": "route-line-push",
+   "reels": [
+    "r16"
+   ],
+   "names": [
+    "Route line pushes headline out"
+   ],
+   "numbers": [
+    {
+     "scale_from": 1.0,
+     "scale_to": 0.53,
+     "overshoot": 0.06,
+     "dur_ms": 600,
+     "bezier": [
+      0.7,
+      1.49,
+      0.64,
+      0.97
+     ]
+    }
+   ],
+   "sfx": [
+    "short soft whoosh, peak at line top"
+   ]
+  },
+  {
+   "id": "colour-flash-dissolve",
+   "reels": [
+    "r16"
+   ],
+   "names": [
+    "Tint-step colour dissolve"
+   ],
+   "numbers": [
+    {
+     "dur_ms": [
+      40,
+      250
+     ],
+     "steps": "bg -> 40-60% tint -> full"
+    }
+   ],
+   "sfx": [
+    "mini whoosh, -14 dB"
+   ]
+  },
+  {
+   "id": "number-ticker",
+   "reels": [
+    "r16"
+   ],
+   "names": [
+    "Live number ticker"
+   ],
+   "numbers": [
+    {
+     "rate_per_s": 22,
+     "weight": "light/regular",
+     "size_pct_frame_h": 10
+    }
+   ],
+   "sfx": [
+    "count-up ticks under -18 dB"
+   ]
+  },
+  {
+   "id": "ring-loader",
+   "reels": [
+    "r16"
+   ],
+   "names": [
+    "Ring loader score"
+   ],
+   "numbers": [
+    {
+     "arc_ms": 500,
+     "ring_stroke_pct_of_diam": 10
+    }
+   ],
+   "sfx": [
+    "gratonal shimmer"
+   ]
+  },
+  {
+   "id": "pill-pop",
+   "reels": [
+    "r16"
+   ],
+   "names": [
+    "Pill pop with halo and swing trail"
+   ],
+   "numbers": [
+    {
+     "dur_ms": 440,
+     "peak_overshoot": 1.52,
+     "angle_from_deg": -30,
+     "angle_to_deg": -5
+    }
+   ],
+   "sfx": [
+    "UI pop, -10 dB"
+   ]
+  },
+  {
+   "id": "pill-split",
+   "reels": [
+    "r16"
+   ],
+   "names": [
+    "Pill budding split"
+   ],
+   "numbers": [
+    {
+     "dur_ms": 640,
+     "peak_overshoot": 1.46,
+     "bezier": [
+      0.3,
+      2.04,
+      0.54,
+      1.38
+     ]
+    }
+   ],
+   "sfx": [
+    "cartoon/granular pop at bud moment"
+   ]
+  },
+  {
+   "id": "bokeh-ui-shapes",
+   "reels": [
+    "r16"
+   ],
+   "names": [
+    "Defocused UI shapes for depth"
+   ],
+   "numbers": [
+    {
+     "blur_px": "~20-40 at 1080h",
+     "opacity": "0.2-0.5",
+     "drift_px_s": "~40"
+    }
+   ],
+   "sfx": [
+    "none"
+   ]
+  },
+  {
+   "id": "ring-ripple-reveal",
+   "reels": [
+    "r16"
+   ],
+   "names": [
+    "Ring ripple reveals text"
+   ],
+   "numbers": [
+    {
+     "dur_ms": 340,
+     "peak_overshoot": 1.57,
+     "fade_ms": 150
+    }
+   ],
+   "sfx": [
+    "gratonal shimmer, peak at ring max"
+   ]
+  },
+  {
+   "id": "letter-to-icon",
+   "reels": [
+    "r16"
+   ],
+   "names": [
+    "Letter becomes icon"
+   ],
+   "numbers": [
+    {
+     "grow_x": 3,
+     "grow_ms": 250
+    }
+   ],
+   "sfx": [
+    "spin tick riser"
+   ]
+  },
+  {
+   "id": "iris-to-dot",
+   "reels": [
+    "r16"
+   ],
+   "names": [
+    "Iris closes to a dot that becomes a bullet"
+   ],
+   "numbers": [
+    {
+     "dur_ms": 620,
+     "bezier": [
+      0.27,
+      0.47,
+      0.06,
+      1.12
+     ]
+    }
+   ],
+   "sfx": [
+    "short power-down / reverse whoosh"
+   ]
+  },
+  {
+   "id": "x-glyph-zoom-through",
+   "reels": [
+    "r16"
+   ],
+   "names": [
+    "Icon glyph grows into a transition"
+   ],
+   "numbers": [
+    {
+     "dur_ms": 340,
+     "rotation_deg": "~45 then ~90 on exit",
+     "exit_ms": 200
+    }
+   ],
+   "sfx": [
+    "whoosh into soft hit"
+   ]
+  },
+  {
+   "id": "card-to-device-pullback",
+   "reels": [
+    "r16"
+   ],
+   "names": [
+    "UI card pulls back into its phone"
+   ],
+   "numbers": [
+    {
+     "zoom_from": 0.96,
+     "zoom_to": 0.57,
+     "dur_ms": 280
+    }
+   ],
+   "sfx": [
+    "mini whoosh"
+   ]
+  },
+  {
+   "id": "phone-perspective-push",
+   "reels": [
+    "r16"
+   ],
+   "names": [
+    "Phone tilts back and pushes away"
+   ],
+   "numbers": [
+    {
+     "zoom_from": 1.0,
+     "zoom_to": 1.66,
+     "dur_ms": 920
+    }
+   ],
+   "sfx": [
+    "low swell"
+   ]
+  },
+  {
+   "id": "phone-whip-in",
+   "reels": [
+    "r16"
+   ],
+   "names": [
+    "Close-to-lens phone whip"
+   ],
+   "numbers": [
+    {
+     "dur_ms": 300
+    }
+   ],
+   "sfx": [
+    "bright whoosh, peak at frame fill"
+   ]
+  },
+  {
+   "id": "frame-shrink-to-card",
+   "reels": [
+    "r16"
+   ],
+   "names": [
+    "Full frame shrinks to a card"
+   ],
+   "numbers": [
+    {
+     "dur_ms": 280,
+     "area_from_pct": 76,
+     "area_to_pct": 8
+    }
+   ],
+   "sfx": [
+    "mini whoosh"
+   ]
+  },
+  {
+   "id": "typewriter-caret",
+   "reels": [
+    "r16"
+   ],
+   "names": [
+    "Typewriter with brand caret"
+   ],
+   "numbers": [
+    {
+     "ms_per_letter": 60
+    }
+   ],
+   "sfx": [
+    "single soft key per letter -18 dB"
+   ]
+  },
+  {
+   "id": "sparkle-burst",
+   "reels": [
+    "r16"
+   ],
+   "names": [
+    "x/+ glyph sparkle burst"
+   ],
+   "numbers": [
+    {
+     "count": "6-10",
+     "life_ms": 300
+    }
+   ],
+   "sfx": [
+    "sparkle whoosh"
+   ]
+  },
+  {
+   "id": "condensed-letter-drop",
+   "reels": [
+    "r16"
+   ],
+   "names": [
+    "Ultra-condensed letter drop"
+   ],
+   "numbers": [
+    {
+     "stagger_ms": 50,
+     "letter_ms": 300,
+     "cap_h_pct_frame": 25
+    }
+   ],
+   "sfx": [
+    "texter tick per letter"
+   ]
+  },
+  {
+   "id": "3d-object-burst",
+   "reels": [
+    "r16"
+   ],
+   "names": [
+    "3D product burst"
+   ],
+   "numbers": [
+    {
+     "dur_ms": 400
+    }
+   ],
+   "sfx": [
+    "granular splash"
+   ]
+  },
+  {
+   "id": "pov-screen-film",
+   "reels": [
+    "r17"
+   ],
+   "names": [
+    "Filmed-screen POV wrapper"
+   ],
+   "numbers": [
+    "laptop screen ~55% of frame width area after push-in; caption box fixed for 54 s"
+   ],
+   "sfx": [
+    "real keyboard/trackpad clicks at 0.95 and 1.17 s"
+   ]
+  },
+  {
+   "id": "pill-word",
+   "reels": [
+    "r17"
+   ],
+   "names": [
+    "Green pill on the payoff word"
+   ],
+   "numbers": [
+    "pill appears ~130-200 ms after the line settles"
+   ],
+   "sfx": [
+    "UI pop per pill"
+   ]
+  },
+  {
+   "id": "word-to-orb",
+   "reels": [
+    "r17"
+   ],
+   "names": [
+    "Word collapses to brand orb"
+   ],
+   "numbers": [
+    "ring spin 900 ms with overshoot; letters ~100 ms each"
+   ],
+   "sfx": [
+    "whoosh into orb, sparkle/texter on letters"
+   ]
+  },
+  {
+   "id": "text-break-scramble",
+   "reels": [
+    "r17"
+   ],
+   "names": [
+    "Typed line glitches before payoff"
+   ],
+   "numbers": [
+    "type ~70 ms/char; glitch 2-3 frames"
+   ],
+   "sfx": [
+    "glitch flicker"
+   ]
+  },
+  {
+   "id": "funnel-chain",
+   "reels": [
+    "r17"
+   ],
+   "names": [
+    "Camera rides a metric chain"
+   ],
+   "numbers": [
+    "91% pan in 1.33 s"
+   ],
+   "sfx": [
+    "tick per node"
+   ]
+  },
+  {
+   "id": "green-flood",
+   "reels": [
+    "r17"
+   ],
+   "names": [
+    "Accent gradient flood"
+   ],
+   "numbers": [
+    "833 ms, bezier(0.43,0.64,0,1.05)"
+   ],
+   "sfx": [
+    "granular swell"
+   ]
+  },
+  {
+   "id": "orb-streak-logo",
+   "reels": [
+    "r17"
+   ],
+   "names": [
+    "Orb dot shoots into lockup"
+   ],
+   "numbers": [
+    "467 ms, overshoot"
+   ],
+   "sfx": [
+    "sparkle whoosh"
+   ]
+  },
+  {
+   "id": "hud-data-storm",
+   "reels": [
+    "r18"
+   ],
+   "names": [
+    "HUD data storm hook"
+   ],
+   "numbers": [
+    "20-40 panels, each < 6% frame width; one red accent on 3-5 cells; 4 s push-in"
+   ],
+   "sfx": [
+    "soft data ticks, low hum"
+   ]
+  },
+  {
+   "id": "dot-to-prompt-bar",
+   "reels": [
+    "r18"
+   ],
+   "names": [
+    "Dot grows into the prompt bar"
+   ],
+   "numbers": [
+    "dot ~1.5% frame, grows to a bar ~60% width in ~0.6 s"
+   ],
+   "sfx": [
+    "soft swell into a click"
+   ]
+  },
+  {
+   "id": "light-streak-reveal",
+   "reels": [
+    "r18"
+   ],
+   "names": [
+    "Light streak carries the UI"
+   ],
+   "numbers": [
+    "line 2 px with a wide glow, full width; card unfolds over ~0.5 s"
+   ],
+   "sfx": [
+    "whoosh along the line"
+   ]
+  },
+  {
+   "id": "parallel-agent-columns",
+   "reels": [
+    "r18"
+   ],
+   "names": [
+    "Parallel agent columns"
+   ],
+   "numbers": [
+    "3 -> 4 columns in ~2.5 s"
+   ],
+   "sfx": [
+    "typing texture"
+   ]
+  },
+  {
+   "id": "morph-from-icon",
+   "reels": [
+    "r19"
+   ],
+   "names": [
+    "Sheet grows out of the tapped icon"
+   ],
+   "numbers": [
+    "icon 4% -> sheet 35% of frame in ~0.4 s, overshoot"
+   ],
+   "sfx": [
+    "click then soft pop"
+   ]
+  },
+  {
+   "id": "scribble-annotation",
+   "reels": [
+    "r19"
+   ],
+   "names": [
+    "Hand-drawn annotation"
+   ],
+   "numbers": [
+    "stroke draws in ~0.5 s"
+   ],
+   "sfx": [
+    "marker squeak or none"
+   ]
+  },
+  {
+   "id": "led-dot-stage",
+   "reels": [
+    "r19"
+   ],
+   "names": [
+    "LED dot-grid stage for the turn"
+   ],
+   "numbers": [
+    "dot grid ~2% spacing, magenta glow"
+   ],
+   "sfx": [
+    "low swell"
+   ]
+  },
+  {
+   "id": "cutout-type-collage",
+   "reels": [
+    "r20"
+   ],
+   "names": [
+    "Ransom-note paper type"
+   ],
+   "numbers": [
+    "2-3 strips, each 30-50% width, 5-10 deg rotation, snap in < 150 ms"
+   ],
+   "sfx": [
+    "paper slap / impact"
+   ]
+  },
+  {
+   "id": "mixed-font-word-build",
+   "reels": [
+    "r20"
+   ],
+   "names": [
+    "Mixed-font word build"
+   ],
+   "numbers": [
+    "~60 ms per letter, settle ~300 ms"
+   ],
+   "sfx": [
+    "small ticks per letter"
+   ]
+  },
+  {
+   "id": "presenter-cutout-kinetic",
+   "reels": [
+    "r21"
+   ],
+   "names": [
+    "Cut-out presenter in designed stages"
+   ],
+   "numbers": [
+    "stage switch every 0.3-0.6 s; words 8-15% frame height; presenter 50-70% height"
+   ],
+   "sfx": [
+    "pop per word, whoosh per stage switch"
+   ]
+  },
+  {
+   "id": "radial-line-burst",
+   "reels": [
+    "r21"
+   ],
+   "names": [
+    "Radial line burst"
+   ],
+   "numbers": [
+    "12-20 lines, ~300 ms"
+   ],
+   "sfx": [
+    "short burst/whoosh"
+   ]
+  },
+  {
+   "id": "dots-to-word",
+   "reels": [
+    "r22"
+   ],
+   "names": [
+    "Scattered dots gather into the word"
+   ],
+   "numbers": [
+    "letters converge in ~0.8 s, ease-out"
+   ],
+   "sfx": [
+    "sparkle ticks"
+   ]
+  },
+  {
+   "id": "word-swap-typing-dots",
+   "reels": [
+    "r22"
+   ],
+   "names": [
+    "Typing dots + swapping word"
+   ],
+   "numbers": [
+    "~1 s per word, blur swap 200 ms"
+   ],
+   "sfx": [
+    "soft tick per swap"
+   ]
+  },
+  {
+   "id": "timeline-bars-slide",
+   "reels": [
+    "r22"
+   ],
+   "names": [
+    "Editor-timeline bars"
+   ],
+   "numbers": [
+    "5-7 bars, 3 colours, ~1.5 s"
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "id": "scroll-list-highlight",
+   "reels": [
+    "r23"
+   ],
+   "names": [
+    "Drum-roll list"
+   ],
+   "numbers": [
+    "item height ~7% frame; ~250 ms per step; fade 30-100%"
+   ],
+   "sfx": [
+    "tick per step"
+   ]
+  },
+  {
+   "id": "bracket-frame",
+   "reels": [
+    "r23"
+   ],
+   "names": [
+    "Giant round brackets"
+   ],
+   "numbers": [
+    "brackets ~90% frame height"
+   ],
+   "sfx": [
+    "soft swap whoosh"
+   ]
+  },
+  {
+   "id": "giant-type-to-prompt",
+   "reels": [
+    "r23"
+   ],
+   "names": [
+    "Giant typed words shrink into the prompt"
+   ],
+   "numbers": [
+    "type ~25% frame height -> box text ~3%"
+   ],
+   "sfx": [
+    "keys then a swoosh"
+   ]
+  },
+  {
+   "id": "chip-burst",
+   "reels": [
+    "r24"
+   ],
+   "names": [
+    "Task chips burst around an object"
+   ],
+   "numbers": [
+    "8-12 chips, stagger ~40 ms"
+   ],
+   "sfx": [
+    "pop cluster"
+   ]
+  },
+  {
+   "id": "conveyor-frame-swap",
+   "reels": [
+    "r25"
+   ],
+   "names": [
+    "Conveyor with a fixed frame"
+   ],
+   "numbers": [
+    "belt speed ~15% frame/s; label swap every ~1 s"
+   ],
+   "sfx": [
+    "mechanical tick per step"
+   ]
+  },
+  {
+   "id": "connector-lines-merge",
+   "reels": [
+    "r25"
+   ],
+   "names": [
+    "Connector lines merge into one"
+   ],
+   "numbers": [
+    "4-6 lines draw in ~400 ms, ease-in-out"
+   ],
+   "sfx": [
+    "soft rising swell"
+   ]
+  },
+  {
+   "id": "stamp-slam",
+   "reels": [
+    "r25"
+   ],
+   "names": [
+    "Prohibition sign slams over the old way"
+   ],
+   "numbers": [
+    "scale 1.6 -> 1.0 in ~150 ms"
+   ],
+   "sfx": [
+    "impact"
+   ]
+  },
+  {
+   "id": "3d-text-scroll",
+   "reels": [
+    "r26"
+   ],
+   "names": [
+    "Perspective text scroll with live highlight"
+   ],
+   "numbers": [
+    "lines ~10% frame height, tilt ~15 deg, highlight +10% scale"
+   ],
+   "sfx": [
+    "none needed (sound follows voice)"
+   ]
+  },
+  {
+   "id": "dots-to-icons",
+   "reels": [
+    "r26"
+   ],
+   "names": [
+    "Dots morph into app icons"
+   ],
+   "numbers": [
+    "4 dots -> 4 icons in ~0.5 s"
+   ],
+   "sfx": [
+    "soft pops"
+   ]
+  },
+  {
+   "id": "orbit-light-ring",
+   "reels": [
+    "r27"
+   ],
+   "names": [
+    "Light ring orbits the device"
+   ],
+   "numbers": [
+    "ring ~1.4x phone width, one orbit ~1.2 s"
+   ],
+   "sfx": [
+    "whoosh per pass"
+   ]
+  },
+  {
+   "id": "carousel-select-ripple",
+   "reels": [
+    "r27"
+   ],
+   "names": [
+    "Carousel select with ripple"
+   ],
+   "numbers": [
+    "selected scale 1.0 -> 1.25, ripple ~400 ms"
+   ],
+   "sfx": [
+    "click + soft pop"
+   ]
+  },
+  {
+   "id": "agent-status-card",
+   "reels": [
+    "r28"
+   ],
+   "names": [
+    "Agent status title cards"
+   ],
+   "numbers": [
+    "one line, ~3% frame height text, card ~1 s"
+   ],
+   "sfx": [
+    "soft tick"
+   ]
+  },
+  {
+   "id": "live-action-ui-overlay",
+   "reels": [
+    "r28"
+   ],
+   "names": [
+    "Live action with UI overlays"
+   ],
+   "numbers": [
+    "overlays < 25% frame"
+   ],
+   "sfx": [
+    "UI pops over location sound"
+   ]
+  },
+  {
+   "id": "title-zoom-through",
+   "reels": [
+    "r28"
+   ],
+   "names": [
+    "Title zoom-through"
+   ],
+   "numbers": [
+    "~300 ms, scale 1 -> 3 with blur"
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  }
+ ],
+ "sfx": {
+  "pop": {
+   "top_files": [],
+   "lead_s": {
+    "n": 7,
+    "p25": 0.035,
+    "median": 0.06,
+    "p75": 0.19,
+    "min": 0.035,
+    "max": 0.19
+   },
+   "gain_db": {
+    "n": 7,
+    "p25": -12.0,
+    "median": -10.0,
+    "p75": -8.0,
+    "min": -12.0,
+    "max": -8.0
+   }
+  },
+  "granular swell": {
+   "top_files": [],
+   "lead_s": {
+    "n": 2,
+    "p25": 0.1,
+    "median": 0.275,
+    "p75": 0.45,
+    "min": 0.1,
+    "max": 0.45
+   },
+   "gain_db": {
+    "n": 2,
+    "p25": -14.0,
+    "median": -13.0,
+    "p75": -12.0,
+    "min": -14.0,
+    "max": -12.0
+   }
+  },
+  "glitch": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.02,
+    "median": 0.02,
+    "p75": 0.02,
+    "min": 0.02,
+    "max": 0.02
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "whoosh": {
+   "top_files": [],
+   "lead_s": {
+    "n": 4,
+    "p25": 0.12,
+    "median": 0.132,
+    "p75": 0.15,
+    "min": 0.12,
+    "max": 0.15
+   },
+   "gain_db": {
+    "n": 4,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -12.0,
+    "max": -10.0
+   }
+  },
+  "click": {
+   "top_files": [],
+   "lead_s": {
+    "n": 9,
+    "p25": 0.01,
+    "median": 0.01,
+    "p75": 0.05,
+    "min": -0.05,
+    "max": 0.05
+   },
+   "gain_db": {
+    "n": 9,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -8.0,
+    "min": -16.0,
+    "max": -8.0
+   }
+  },
+  "impact": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.06,
+    "median": 0.06,
+    "p75": 0.06,
+    "min": 0.06,
+    "max": 0.06
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "whoosh into soft impact": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.2,
+    "median": 0.2,
+    "p75": 0.2,
+    "min": 0.2,
+    "max": 0.2
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -8.0,
+    "median": -8.0,
+    "p75": -8.0,
+    "min": -8.0,
+    "max": -8.0
+   }
+  },
+  "soft deep whoosh": {
+   "top_files": [],
+   "lead_s": {
+    "n": 3,
+    "p25": 0.119,
+    "median": 0.13,
+    "p75": 0.2,
+    "min": 0.119,
+    "max": 0.2
+   },
+   "gain_db": {
+    "n": 3,
+    "p25": -12.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -12.0,
+    "max": -10.0
+   }
+  },
+  "texter tick (not clearly audible in ref)": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.025,
+    "median": 0.025,
+    "p75": 0.025,
+    "min": 0.025,
+    "max": 0.025
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -16.0,
+    "median": -16.0,
+    "p75": -16.0,
+    "min": -16.0,
+    "max": -16.0
+   }
+  },
+  "low hit": {
+   "top_files": [],
+   "lead_s": {
+    "n": 3,
+    "p25": 0.06,
+    "median": 0.38,
+    "p75": 0.38,
+    "min": 0.06,
+    "max": 0.38
+   },
+   "gain_db": {
+    "n": 3,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -8.0,
+    "min": -10.0,
+    "max": -8.0
+   }
+  },
+  "short texter move": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.04,
+    "median": 0.04,
+    "p75": 0.04,
+    "min": 0.04,
+    "max": 0.04
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "texter tick": {
+   "top_files": [],
+   "lead_s": {
+    "n": 2,
+    "p25": 0.005,
+    "median": 0.015000000000000001,
+    "p75": 0.025,
+    "min": 0.005,
+    "max": 0.025
+   },
+   "gain_db": {
+    "n": 2,
+    "p25": -16.0,
+    "median": -15.0,
+    "p75": -14.0,
+    "min": -16.0,
+    "max": -14.0
+   }
+  },
+  "glitch flicker": {
+   "top_files": [],
+   "lead_s": {
+    "n": 2,
+    "p25": 0.087,
+    "median": 0.0935,
+    "p75": 0.1,
+    "min": 0.087,
+    "max": 0.1
+   },
+   "gain_db": {
+    "n": 2,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "typing": {
+   "top_files": [],
+   "lead_s": {
+    "n": 6,
+    "p25": 0.01,
+    "median": 0.01,
+    "p75": 0.012,
+    "min": 0.0,
+    "max": 0.4
+   },
+   "gain_db": {
+    "n": 6,
+    "p25": -16.0,
+    "median": -15.0,
+    "p75": -14.0,
+    "min": -16.0,
+    "max": -12.0
+   }
+  },
+  "tonal shimmer": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.1,
+    "median": 0.1,
+    "p75": 0.1,
+    "min": 0.1,
+    "max": 0.1
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "granular splash": {
+   "top_files": [],
+   "lead_s": {
+    "n": 2,
+    "p25": 0.07,
+    "median": 0.07,
+    "p75": 0.07,
+    "min": 0.07,
+    "max": 0.07
+   },
+   "gain_db": {
+    "n": 2,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "short select tick": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.02,
+    "median": 0.02,
+    "p75": 0.02,
+    "min": 0.02,
+    "max": 0.02
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -16.0,
+    "median": -16.0,
+    "p75": -16.0,
+    "min": -16.0,
+    "max": -16.0
+   }
+  },
+  "transform swoosh": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.27,
+    "median": 0.27,
+    "p75": 0.27,
+    "min": 0.27,
+    "max": 0.27
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "riser/swell": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.6,
+    "median": 0.6,
+    "p75": 0.6,
+    "min": 0.6,
+    "max": 0.6
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "big low whoosh": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.14,
+    "median": 0.14,
+    "p75": 0.14,
+    "min": 0.14,
+    "max": 0.14
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -6.0,
+    "median": -6.0,
+    "p75": -6.0,
+    "min": -6.0,
+    "max": -6.0
+   }
+  },
+  "count-tick bed": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -18.0,
+    "median": -18.0,
+    "p75": -18.0,
+    "min": -18.0,
+    "max": -18.0
+   }
+  },
+  "swell": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.96,
+    "median": 0.96,
+    "p75": 0.96,
+    "min": 0.96,
+    "max": 0.96
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -8.0,
+    "median": -8.0,
+    "p75": -8.0,
+    "min": -8.0,
+    "max": -8.0
+   }
+  },
+  "mid whoosh": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.97,
+    "median": 0.97,
+    "p75": 0.97,
+    "min": 0.97,
+    "max": 0.97
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -8.0,
+    "median": -8.0,
+    "p75": -8.0,
+    "min": -8.0,
+    "max": -8.0
+   }
+  },
+  "granular tonal sweep": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.45,
+    "median": 0.45,
+    "p75": 0.45,
+    "min": 0.45,
+    "max": 0.45
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "short dark swell": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.12,
+    "median": 0.12,
+    "p75": 0.12,
+    "min": 0.12,
+    "max": 0.12
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -8.0,
+    "median": -8.0,
+    "p75": -8.0,
+    "min": -8.0,
+    "max": -8.0
+   }
+  },
+  "sparkle tick": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.08,
+    "median": 0.08,
+    "p75": 0.08,
+    "min": 0.08,
+    "max": 0.08
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -14.0,
+    "median": -14.0,
+    "p75": -14.0,
+    "min": -14.0,
+    "max": -14.0
+   }
+  },
+  "hit impact": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.06,
+    "median": 0.06,
+    "p75": 0.06,
+    "min": 0.06,
+    "max": 0.06
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -3.0,
+    "median": -3.0,
+    "p75": -3.0,
+    "min": -3.0,
+    "max": -3.0
+   }
+  },
+  "riser-whoosh": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.84,
+    "median": 0.84,
+    "p75": 0.84,
+    "min": 0.84,
+    "max": 0.84
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -6.0,
+    "median": -6.0,
+    "p75": -6.0,
+    "min": -6.0,
+    "max": -6.0
+   }
+  },
+  "glitch/granular ticks": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.06,
+    "median": 0.06,
+    "p75": 0.06,
+    "min": 0.06,
+    "max": 0.06
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -14.0,
+    "median": -14.0,
+    "p75": -14.0,
+    "min": -14.0,
+    "max": -14.0
+   }
+  },
+  "sparkle whoosh": {
+   "top_files": [],
+   "lead_s": {
+    "n": 3,
+    "p25": 0.31,
+    "median": 0.312,
+    "p75": 0.45,
+    "min": 0.31,
+    "max": 0.45
+   },
+   "gain_db": {
+    "n": 3,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -9.0,
+    "min": -12.0,
+    "max": -9.0
+   }
+  },
+  "bright whoosh": {
+   "top_files": [],
+   "lead_s": {
+    "n": 2,
+    "p25": 0.7,
+    "median": 0.825,
+    "p75": 0.95,
+    "min": 0.7,
+    "max": 0.95
+   },
+   "gain_db": {
+    "n": 2,
+    "p25": -11.0,
+    "median": -9.5,
+    "p75": -8.0,
+    "min": -11.0,
+    "max": -8.0
+   }
+  },
+  "pop + short transform": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.12,
+    "median": 0.12,
+    "p75": 0.12,
+    "min": 0.12,
+    "max": 0.12
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "airy swell / sparkle": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.35,
+    "median": 0.35,
+    "p75": 0.35,
+    "min": 0.35,
+    "max": 0.35
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -14.0,
+    "median": -14.0,
+    "p75": -14.0,
+    "min": -14.0,
+    "max": -14.0
+   }
+  },
+  "small pop": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.03,
+    "median": 0.03,
+    "p75": 0.03,
+    "min": 0.03,
+    "max": 0.03
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -14.0,
+    "median": -14.0,
+    "p75": -14.0,
+    "min": -14.0,
+    "max": -14.0
+   }
+  },
+  "tick": {
+   "top_files": [],
+   "lead_s": {
+    "n": 3,
+    "p25": 0.02,
+    "median": 0.035,
+    "p75": 0.05,
+    "min": 0.02,
+    "max": 0.05
+   },
+   "gain_db": {
+    "n": 3,
+    "p25": -16.0,
+    "median": -14.0,
+    "p75": -14.0,
+    "min": -16.0,
+    "max": -14.0
+   }
+  },
+  "tonal-shimmer": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.03,
+    "median": 0.03,
+    "p75": 0.03,
+    "min": 0.03,
+    "max": 0.03
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "texter": {
+   "top_files": [],
+   "lead_s": {
+    "n": 2,
+    "p25": 0.005,
+    "median": 0.005,
+    "p75": 0.005,
+    "min": 0.005,
+    "max": 0.005
+   },
+   "gain_db": {
+    "n": 2,
+    "p25": -12.0,
+    "median": -11.0,
+    "p75": -10.0,
+    "min": -12.0,
+    "max": -10.0
+   }
+  },
+  "granular-sparkle": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.029,
+    "median": 0.029,
+    "p75": 0.029,
+    "min": 0.029,
+    "max": 0.029
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "riser": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.788,
+    "median": 0.788,
+    "p75": 0.788,
+    "min": 0.788,
+    "max": 0.788
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "whoosh+low-hit": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.525,
+    "median": 0.525,
+    "p75": 0.525,
+    "min": 0.525,
+    "max": 0.525
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -8.0,
+    "median": -8.0,
+    "p75": -8.0,
+    "min": -8.0,
+    "max": -8.0
+   }
+  },
+  "sparkle-ping": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.062,
+    "median": 0.062,
+    "p75": 0.062,
+    "min": 0.062,
+    "max": 0.062
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -8.0,
+    "median": -8.0,
+    "p75": -8.0,
+    "min": -8.0,
+    "max": -8.0
+   }
+  },
+  "bright glitch hit": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.06,
+    "median": 0.06,
+    "p75": 0.06,
+    "min": 0.06,
+    "max": 0.06
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -8.0,
+    "median": -8.0,
+    "p75": -8.0,
+    "min": -8.0,
+    "max": -8.0
+   }
+  },
+  "bright swell/whoosh": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.8,
+    "median": 0.8,
+    "p75": 0.8,
+    "min": 0.8,
+    "max": 0.8
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "keyboard typing": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.01,
+    "median": 0.01,
+    "p75": 0.01,
+    "min": 0.01,
+    "max": 0.01
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -14.0,
+    "median": -14.0,
+    "p75": -14.0,
+    "min": -14.0,
+    "max": -14.0
+   }
+  },
+  "sparkle/tonal swell": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.3,
+    "median": 0.3,
+    "p75": 0.3,
+    "min": 0.3,
+    "max": 0.3
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "soft whoosh": {
+   "top_files": [],
+   "lead_s": {
+    "n": 2,
+    "p25": 0.1,
+    "median": 0.14500000000000002,
+    "p75": 0.19,
+    "min": 0.1,
+    "max": 0.19
+   },
+   "gain_db": {
+    "n": 2,
+    "p25": -14.0,
+    "median": -12.0,
+    "p75": -10.0,
+    "min": -14.0,
+    "max": -10.0
+   }
+  },
+  "pop over short swell": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.04,
+    "median": 0.04,
+    "p75": 0.04,
+    "min": 0.04,
+    "max": 0.04
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -6.0,
+    "median": -6.0,
+    "p75": -6.0,
+    "min": -6.0,
+    "max": -6.0
+   }
+  },
+  "granular/tonal shimmer": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -14.0,
+    "median": -14.0,
+    "p75": -14.0,
+    "min": -14.0,
+    "max": -14.0
+   }
+  },
+  "low impact + sparkle": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.38,
+    "median": 0.38,
+    "p75": 0.38,
+    "min": 0.38,
+    "max": 0.38
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -6.0,
+    "median": -6.0,
+    "p75": -6.0,
+    "min": -6.0,
+    "max": -6.0
+   }
+  },
+  "short whoosh": {
+   "top_files": [],
+   "lead_s": {
+    "n": 2,
+    "p25": 0.12,
+    "median": 0.12,
+    "p75": 0.12,
+    "min": 0.12,
+    "max": 0.12
+   },
+   "gain_db": {
+    "n": 2,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "transform / power-down + low-pass bed": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.26,
+    "median": 0.26,
+    "p75": 0.26,
+    "min": 0.26,
+    "max": 0.26
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -8.0,
+    "median": -8.0,
+    "p75": -8.0,
+    "min": -8.0,
+    "max": -8.0
+   }
+  },
+  "power-up sweep + 3 staggered pops": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.1,
+    "median": 0.1,
+    "p75": 0.1,
+    "min": 0.1,
+    "max": 0.1
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -9.0,
+    "median": -9.0,
+    "p75": -9.0,
+    "min": -9.0,
+    "max": -9.0
+   }
+  },
+  "bright hit + gleam": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.06,
+    "median": 0.06,
+    "p75": 0.06,
+    "min": 0.06,
+    "max": 0.06
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -6.0,
+    "median": -6.0,
+    "p75": -6.0,
+    "min": -6.0,
+    "max": -6.0
+   }
+  },
+  "swell into low hit": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.82,
+    "median": 0.82,
+    "p75": 0.82,
+    "min": 0.82,
+    "max": 0.82
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -8.0,
+    "median": -8.0,
+    "p75": -8.0,
+    "min": -8.0,
+    "max": -8.0
+   }
+  },
+  "granular glitch": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.07,
+    "median": 0.07,
+    "p75": 0.07,
+    "min": 0.07,
+    "max": 0.07
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "whoosh + low impact": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.12,
+    "median": 0.12,
+    "p75": 0.12,
+    "min": 0.12,
+    "max": 0.12
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "ticks": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.02,
+    "median": 0.02,
+    "p75": 0.02,
+    "min": 0.02,
+    "max": 0.02
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -14.0,
+    "median": -14.0,
+    "p75": -14.0,
+    "min": -14.0,
+    "max": -14.0
+   }
+  },
+  "tonal transform swell": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.19,
+    "median": 0.19,
+    "p75": 0.19,
+    "min": 0.19,
+    "max": 0.19
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "glitch / flicker": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.18,
+    "median": 0.18,
+    "p75": 0.18,
+    "min": 0.18,
+    "max": 0.18
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "typing burst": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.01,
+    "median": 0.01,
+    "p75": 0.01,
+    "min": 0.01,
+    "max": 0.01
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -16.0,
+    "median": -16.0,
+    "p75": -16.0,
+    "min": -16.0,
+    "max": -16.0
+   }
+  },
+  "granular sparkle": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.07,
+    "median": 0.07,
+    "p75": 0.07,
+    "min": 0.07,
+    "max": 0.07
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "riser into soft hit": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.82,
+    "median": 0.82,
+    "p75": 0.82,
+    "min": 0.82,
+    "max": 0.82
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -9.0,
+    "median": -9.0,
+    "p75": -9.0,
+    "min": -9.0,
+    "max": -9.0
+   }
+  },
+  "soft swell / texter": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.07,
+    "median": 0.07,
+    "p75": 0.07,
+    "min": 0.07,
+    "max": 0.07
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "whoosh + pops": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.12,
+    "median": 0.12,
+    "p75": 0.12,
+    "min": 0.12,
+    "max": 0.12
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "pop + sparkle": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.04,
+    "median": 0.04,
+    "p75": 0.04,
+    "min": 0.04,
+    "max": 0.04
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -8.0,
+    "median": -8.0,
+    "p75": -8.0,
+    "min": -8.0,
+    "max": -8.0
+   }
+  },
+  "staggered pops": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.05,
+    "median": 0.05,
+    "p75": 0.05,
+    "min": 0.05,
+    "max": 0.05
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "tonal shimmer into soft hit": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.11,
+    "median": 0.11,
+    "p75": 0.11,
+    "min": 0.11,
+    "max": 0.11
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "granular/glitch shimmer": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.1,
+    "median": 0.1,
+    "p75": 0.1,
+    "min": 0.1,
+    "max": 0.1
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "soft texter whoosh": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.19,
+    "median": 0.19,
+    "p75": 0.19,
+    "min": 0.19,
+    "max": 0.19
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "whoosh + sparkle": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.22,
+    "median": 0.22,
+    "p75": 0.22,
+    "min": 0.22,
+    "max": 0.22
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -9.0,
+    "median": -9.0,
+    "p75": -9.0,
+    "min": -9.0,
+    "max": -9.0
+   }
+  },
+  "gleam": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.3,
+    "median": 0.3,
+    "p75": 0.3,
+    "min": 0.3,
+    "max": 0.3
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "texter ticks": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.03,
+    "median": 0.03,
+    "p75": 0.03,
+    "min": 0.03,
+    "max": 0.03
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -16.0,
+    "median": -16.0,
+    "p75": -16.0,
+    "min": -16.0,
+    "max": -16.0
+   }
+  },
+  "low impact": {
+   "top_files": [],
+   "lead_s": {
+    "n": 2,
+    "p25": 0.058,
+    "median": 0.059,
+    "p75": 0.06,
+    "min": 0.058,
+    "max": 0.06
+   },
+   "gain_db": {
+    "n": 2,
+    "p25": -12.0,
+    "median": -9.0,
+    "p75": -6.0,
+    "min": -12.0,
+    "max": -6.0
+   }
+  },
+  "tonal swoosh + glitch": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.19,
+    "median": 0.19,
+    "p75": 0.19,
+    "min": 0.19,
+    "max": 0.19
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "click + sparkle whoosh": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.05,
+    "median": 0.05,
+    "p75": 0.05,
+    "min": 0.05,
+    "max": 0.05
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -8.0,
+    "median": -8.0,
+    "p75": -8.0,
+    "min": -8.0,
+    "max": -8.0
+   }
+  },
+  "select click / pop": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.04,
+    "median": 0.04,
+    "p75": 0.04,
+    "min": 0.04,
+    "max": 0.04
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "ui pop": {
+   "top_files": [],
+   "lead_s": {
+    "n": 3,
+    "p25": 0.03,
+    "median": 0.04,
+    "p75": 0.04,
+    "min": 0.03,
+    "max": 0.04
+   },
+   "gain_db": {
+    "n": 3,
+    "p25": -10.0,
+    "median": -8.0,
+    "p75": -8.0,
+    "min": -10.0,
+    "max": -8.0
+   }
+  },
+  "type tick": {
+   "top_files": [],
+   "lead_s": {
+    "n": 2,
+    "p25": 0.007,
+    "median": 0.007,
+    "p75": 0.007,
+    "min": 0.007,
+    "max": 0.007
+   },
+   "gain_db": {
+    "n": 2,
+    "p25": -14.0,
+    "median": -14.0,
+    "p75": -14.0,
+    "min": -14.0,
+    "max": -14.0
+   }
+  },
+  "glitch/flicker": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.087,
+    "median": 0.087,
+    "p75": 0.087,
+    "min": 0.087,
+    "max": 0.087
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "short deep whoosh": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.119,
+    "median": 0.119,
+    "p75": 0.119,
+    "min": 0.119,
+    "max": 0.119
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "list tick": {
+   "top_files": [],
+   "lead_s": {
+    "n": 2,
+    "p25": 0.015,
+    "median": 0.015,
+    "p75": 0.015,
+    "min": 0.015,
+    "max": 0.015
+   },
+   "gain_db": {
+    "n": 2,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "gratonal text move": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.188,
+    "median": 0.188,
+    "p75": 0.188,
+    "min": 0.188,
+    "max": 0.188
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "mini whoosh": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.12,
+    "median": 0.12,
+    "p75": 0.12,
+    "min": 0.12,
+    "max": 0.12
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -14.0,
+    "median": -14.0,
+    "p75": -14.0,
+    "min": -14.0,
+    "max": -14.0
+   }
+  },
+  "bubbly pop": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.1,
+    "median": 0.1,
+    "p75": 0.1,
+    "min": 0.1,
+    "max": 0.1
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "count-up ticks": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -18.0,
+    "median": -18.0,
+    "p75": -18.0,
+    "min": -18.0,
+    "max": -18.0
+   }
+  },
+  "typing (one key per letter)": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.01,
+    "median": 0.01,
+    "p75": 0.01,
+    "min": 0.01,
+    "max": 0.01
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -18.0,
+    "median": -18.0,
+    "p75": -18.0,
+    "min": -18.0,
+    "max": -18.0
+   }
+  },
+  "sparkle": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.3,
+    "median": 0.3,
+    "p75": 0.3,
+    "min": 0.3,
+    "max": 0.3
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -14.0,
+    "median": -14.0,
+    "p75": -14.0,
+    "min": -14.0,
+    "max": -14.0
+   }
+  },
+  "whoosh into soft hit": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.77,
+    "median": 0.77,
+    "p75": 0.77,
+    "min": 0.77,
+    "max": 0.77
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "power-down / reverse swell": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -14.0,
+    "median": -14.0,
+    "p75": -14.0,
+    "min": -14.0,
+    "max": -14.0
+   }
+  },
+  "gratonal shimmer": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.08,
+    "median": 0.08,
+    "p75": 0.08,
+    "min": 0.08,
+    "max": 0.08
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "spinner tick": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.3,
+    "median": 0.3,
+    "p75": 0.3,
+    "min": 0.3,
+    "max": 0.3
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -16.0,
+    "median": -16.0,
+    "p75": -16.0,
+    "min": -16.0,
+    "max": -16.0
+   }
+  },
+  "short glitch hit": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.06,
+    "median": 0.06,
+    "p75": 0.06,
+    "min": 0.06,
+    "max": 0.06
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "approve chime": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.09,
+    "median": 0.09,
+    "p75": 0.09,
+    "min": 0.09,
+    "max": 0.09
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "low impact / boom": {
+   "top_files": [],
+   "lead_s": {
+    "n": 6,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 6,
+    "p25": -6.0,
+    "median": -6.0,
+    "p75": -6.0,
+    "min": -6.0,
+    "max": -6.0
+   }
+  },
+  "whoosh / swell": {
+   "top_files": [],
+   "lead_s": {
+    "n": 11,
+    "p25": 0.13,
+    "median": 0.13,
+    "p75": 0.13,
+    "min": 0.13,
+    "max": 0.13
+   },
+   "gain_db": {
+    "n": 11,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "click / tick / pop": {
+   "top_files": [],
+   "lead_s": {
+    "n": 9,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 9,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  }
+ },
+ "signature_moves": [
+  {
+   "name": "highlight-jump",
+   "t0": 0.62,
+   "t1": 0.8,
+   "active_ms": 200,
+   "curve": [
+    0.0,
+    0.26,
+    0.53,
+    0.73,
+    0.86,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.5,
+    1.16,
+    0.11,
+    0.98
+   ],
+   "from_to": "box size 32.4%->43.9% (word 'Ready' -> 'to')",
+   "notes": "fit rmse 0.0; 6 frames",
+   "reel": "r01"
+  },
+  {
+   "name": "pixel-iris-logo",
+   "t0": 1.92,
+   "t1": 2.35,
+   "active_ms": 467,
+   "curve": [
+    0.0,
+    0.22,
+    0.5,
+    0.68,
+    0.78,
+    0.87,
+    0.93,
+    0.97,
+    0.99,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.16,
+    0.14,
+    0.11,
+    1.01
+   ],
+   "from_to": "reveal radius 0.10->0.97",
+   "notes": "rmse 0.007; mosaic-pixel soft edge with cyan/pink chroma",
+   "reel": "r01"
+  },
+  {
+   "name": "home-pill-slide",
+   "t0": 5.55,
+   "t1": 5.9,
+   "active_ms": 400,
+   "curve": [
+    0.0,
+    0.22,
+    0.66,
+    0.87,
+    0.9,
+    0.97,
+    1.01,
+    1.01,
+    1.01,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.29,
+    0.51,
+    0.0,
+    1.11
+   ],
+   "from_to": "x 60->49%, y 78->64%, rotation -6.2->-0.3 deg",
+   "notes": "rmse 0.014; 1% overshoot",
+   "reel": "r01"
+  },
+  {
+   "name": "menu-scroll",
+   "t0": 6.45,
+   "t1": 6.85,
+   "active_ms": 467,
+   "curve": [
+    0.0,
+    0.09,
+    0.26,
+    0.47,
+    0.63,
+    0.75,
+    0.83,
+    0.89,
+    0.94,
+    0.97,
+    1.0
+   ],
+   "bezier": [
+    0.31,
+    0.18,
+    0.18,
+    0.8
+   ],
+   "from_to": "pan_y -1.8%->-55.3%, zoom 1.00->1.11",
+   "notes": "rmse 0.001; heavy motion blur",
+   "reel": "r01"
+  },
+  {
+   "name": "carousel-spin",
+   "t0": 7.4,
+   "t1": 8.6,
+   "active_ms": 1233,
+   "curve": [
+    0.0,
+    0.0,
+    0.05,
+    0.16,
+    0.37,
+    0.57,
+    0.74,
+    0.84,
+    0.92,
+    0.96,
+    1.0
+   ],
+   "bezier": [
+    0.46,
+    -0.06,
+    0.35,
+    0.87
+   ],
+   "from_to": "pan_x 0->-109%, roll 0->-10.8 deg",
+   "notes": "rmse 0.012",
+   "reel": "r01"
+  },
+  {
+   "name": "iris-close-hax",
+   "t0": 9.5,
+   "t1": 9.95,
+   "active_ms": 500,
+   "curve": [
+    0.0,
+    0.11,
+    0.35,
+    0.56,
+    0.64,
+    0.67,
+    0.69,
+    0.78,
+    0.91,
+    0.97,
+    1.0
+   ],
+   "bezier": [
+    0.56,
+    0.93,
+    0.0,
+    0.29
+   ],
+   "from_to": "full frame -> end title",
+   "notes": "rmse 0.036 (borderline); two-stage: circle shrink, pause, resolve",
+   "reel": "r01"
+  },
+  {
+   "name": "phone-rise-flip",
+   "t0": 0.0,
+   "t1": 1.3,
+   "active_ms": 1333,
+   "curve": [
+    0.0,
+    0.19,
+    0.32,
+    0.4,
+    0.45,
+    0.48,
+    0.51,
+    0.54,
+    0.6,
+    0.82,
+    1.0
+   ],
+   "bezier": [
+    0.49,
+    0.93,
+    0.59,
+    0.03
+   ],
+   "from_to": "size 13%->92% of frame, angle -50deg->0deg",
+   "notes": "rmse 0.025; plateau mid-way then fast final push: a two-stage grow",
+   "reel": "r02"
+  },
+  {
+   "name": "phone-push",
+   "t0": 2.75,
+   "t1": 4.1,
+   "active_ms": 1375,
+   "curve": [
+    0.0,
+    0.29,
+    0.59,
+    0.77,
+    0.88,
+    0.94,
+    0.98,
+    1.01,
+    1.03,
+    1.03,
+    1.0
+   ],
+   "bezier": [
+    0.14,
+    0.2,
+    0.13,
+    1.18
+   ],
+   "from_to": "zoom 1.00->0.92, pan 5.6% x/y, rotate 0.6deg",
+   "notes": "camera mode, rmse 0.006; 3% overshoot",
+   "reel": "r02"
+  },
+  {
+   "name": "card-vortex",
+   "t0": 8.9,
+   "t1": 10.15,
+   "active_ms": 1292,
+   "curve": [
+    0.0,
+    0.1,
+    0.34,
+    0.72,
+    0.85,
+    0.91,
+    0.99,
+    1.01,
+    0.99,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.39,
+    0.25,
+    0.0,
+    1.09
+   ],
+   "from_to": "cards cover 2%->59% of frame",
+   "notes": "rmse 0.017; slow first 10% then whips out",
+   "reel": "r02"
+  },
+  {
+   "name": "slot-roll",
+   "t0": 15.4,
+   "t1": 15.65,
+   "active_ms": 292,
+   "curve": [
+    0.0,
+    0.27,
+    0.54,
+    0.79,
+    1.03,
+    1.09,
+    1.15,
+    1.11,
+    1.08,
+    1.04,
+    1.0
+   ],
+   "bezier": [
+    0.53,
+    1.41,
+    0.37,
+    1.22
+   ],
+   "from_to": "incoming line y 38%->55% of its crop",
+   "notes": "rmse 0.0; 15% overshoot, settles over the second half",
+   "reel": "r02"
+  },
+  {
+   "name": "logo-fill-flash",
+   "t0": 12.0,
+   "t1": 12.42,
+   "active_ms": 458,
+   "curve": [
+    0.0,
+    0.13,
+    0.21,
+    0.23,
+    0.23,
+    0.22,
+    0.2,
+    0.18,
+    0.2,
+    0.49,
+    1.0
+   ],
+   "bezier": [
+    0.57,
+    0.77,
+    0.76,
+    -0.64
+   ],
+   "from_to": "closeness to end frame 0.09->0.63",
+   "notes": "rmse 0.014; hold, then snap to white in the last 2 frames",
+   "reel": "r02"
+  },
+  {
+   "name": "pixel-dissolve",
+   "t0": 2.28,
+   "t1": 3.28,
+   "active_ms": 1040,
+   "curve": [
+    0.0,
+    0.1,
+    0.45,
+    0.77,
+    0.92,
+    0.95,
+    0.98,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.35,
+    0.27,
+    0.0,
+    1.15
+   ],
+   "from_to": "grey canvas revealed 2%->96%",
+   "notes": "rmse 0.014; blocky stair-step edge, not a soft dissolve",
+   "reel": "r03"
+  },
+  {
+   "name": "text-colour-sweep",
+   "t0": 0.24,
+   "t1": 1.2,
+   "active_ms": 1000,
+   "curve": [
+    0.0,
+    -0.07,
+    -0.09,
+    -0.16,
+    -0.23,
+    -0.2,
+    0.02,
+    0.37,
+    0.63,
+    0.79,
+    1.0
+   ],
+   "bezier": [
+    0.83,
+    -0.49,
+    0.32,
+    -0.15
+   ],
+   "from_to": "closeness to end frame -0.01->0.94",
+   "notes": "rmse 0.017; first half gets further from the end (colour sweep passes), then resolves",
+   "reel": "r03"
+  },
+  {
+   "name": "dot-grid-resolve",
+   "t0": 16.7,
+   "t1": 17.66,
+   "active_ms": 1040,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.02,
+    0.07,
+    0.17,
+    0.3,
+    0.41,
+    0.52,
+    1.0
+   ],
+   "bezier": [
+    0.4,
+    -0.13,
+    1.0,
+    0.36
+   ],
+   "from_to": "closeness to final image 0->0.73",
+   "notes": "rmse 0.025; one dot -> many -> photo",
+   "reel": "r03"
+  },
+  {
+   "name": "card-unfold",
+   "t0": 27.98,
+   "t1": 28.72,
+   "active_ms": 800,
+   "curve": [
+    0.0,
+    0.04,
+    0.37,
+    0.58,
+    0.65,
+    0.67,
+    0.65,
+    0.6,
+    0.75,
+    1.01,
+    1.0
+   ],
+   "bezier": [
+    0.79,
+    1.47,
+    0.22,
+    -0.01
+   ],
+   "from_to": "area 2.3%->50.7%, height 18%->95%, angle 0->-20deg then flat",
+   "notes": "rmse 0.076 = rough; two-stage: skewed plane, pause, snap flat",
+   "reel": "r03"
+  },
+  {
+   "name": "node-pan",
+   "t0": 29.2,
+   "t1": 29.9,
+   "active_ms": 720,
+   "curve": [
+    0.0,
+    0.11,
+    0.38,
+    0.62,
+    0.76,
+    0.85,
+    0.91,
+    0.95,
+    0.97,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.28,
+    0.14,
+    0.07,
+    0.95
+   ],
+   "from_to": "pan x -1%->-58%, y 1.5%->84%",
+   "notes": "camera mode, rmse 0.001",
+   "reel": "r03"
+  },
+  {
+   "name": "carousel-pan",
+   "t0": 2.2,
+   "t1": 3.05,
+   "active_ms": 900,
+   "curve": [
+    0,
+    0.04,
+    0.12,
+    0.25,
+    0.45,
+    0.66,
+    0.81,
+    0.9,
+    0.95,
+    0.98,
+    1
+   ],
+   "bezier": [
+    0.52,
+    0.15,
+    0.31,
+    0.93
+   ],
+   "from_to": "pan x 0 -> -48% card, roll -1.4deg",
+   "notes": "camera mode rmse 0.001; symmetric S, rests longer on exit",
+   "reel": "r04"
+  },
+  {
+   "name": "pull-back-reveal",
+   "t0": 3.33,
+   "t1": 3.93,
+   "active_ms": 600,
+   "curve": [
+    0,
+    0.07,
+    0.18,
+    0.31,
+    0.46,
+    0.61,
+    0.73,
+    0.83,
+    0.9,
+    0.96,
+    1
+   ],
+   "bezier": [
+    0.37,
+    0.2,
+    0.44,
+    0.82
+   ],
+   "from_to": "zoom 0.99 -> 0.68, pan +9% x, +22% y",
+   "notes": "rmse 0.001",
+   "reel": "r04"
+  },
+  {
+   "name": "zoom-out-reveal",
+   "t0": 7.7,
+   "t1": 8.45,
+   "active_ms": 800,
+   "curve": [
+    0,
+    0.05,
+    0.13,
+    0.26,
+    0.5,
+    0.71,
+    0.83,
+    0.9,
+    0.94,
+    0.98,
+    1
+   ],
+   "bezier": [
+    0.58,
+    0.23,
+    0.18,
+    0.84
+   ],
+   "from_to": "zoom 1.0 -> 0.63, pan +12% x, -7% y",
+   "notes": "rmse 0.001; steeper middle than the pull-back",
+   "reel": "r04"
+  },
+  {
+   "name": "icon-drop",
+   "t0": 5.75,
+   "t1": 6.15,
+   "active_ms": 467,
+   "curve": [
+    0,
+    0.17,
+    0.35,
+    0.5,
+    0.62,
+    0.71,
+    0.77,
+    0.82,
+    0.86,
+    0.93,
+    1
+   ],
+   "bezier": [
+    0.51,
+    0.95,
+    0.5,
+    0.62
+   ],
+   "from_to": "y 18.3% -> 30.5% card, size ~21%",
+   "notes": "enter mode rmse 0.005; motion-blurred first frames",
+   "reel": "r04"
+  },
+  {
+   "name": "card-to-button-morph",
+   "t0": 8.85,
+   "t1": 9.25,
+   "active_ms": 467,
+   "curve": [
+    0,
+    0.01,
+    0.02,
+    0.03,
+    0.06,
+    0.14,
+    0.27,
+    0.44,
+    0.64,
+    0.84,
+    1
+   ],
+   "bezier": [
+    0.66,
+    0.01,
+    0.52,
+    0.21
+   ],
+   "from_to": "rules card ~35% wide -> Start pill ~82% wide, ~10% tall",
+   "notes": "settle mode rmse 0.007; hard landing on the sparkle whoosh",
+   "reel": "r04"
+  },
+  {
+   "name": "chart-3d-push-whip",
+   "t0": 0.0,
+   "t1": 1.73,
+   "active_ms": 1733,
+   "curve": [
+    0,
+    -0.03,
+    -0.07,
+    -0.01,
+    0.18,
+    0.34,
+    0.41,
+    0.45,
+    0.5,
+    0.59,
+    1
+   ],
+   "bezier": null,
+   "from_to": "zoom 1.0 -> 1.78, pan y -61%, x -24%, roll 3.5deg, tilt flattens",
+   "notes": "from strips (rmse 0.07 rejected); ~40% of zoom in last 5 frames",
+   "reel": "r04"
+  },
+  {
+   "name": "ring-stroke-count",
+   "t0": 1.74,
+   "t1": 2.4,
+   "active_ms": 600,
+   "curve": null,
+   "bezier": null,
+   "from_to": "stroke 0 -> ~75% perimeter, counter 0 -> 61",
+   "notes": "from strips: outline at +0, stroke head top-right +60 ms, label + readable number +120 ms",
+   "reel": "r04"
+  },
+  {
+   "name": "lock-bloom-shockwave",
+   "t0": 6.33,
+   "t1": 6.73,
+   "active_ms": 400,
+   "curve": null,
+   "bezier": null,
+   "from_to": "ring radius ~0.25 -> beyond card, opacity ~0.6 -> 0",
+   "notes": "soft blurred annulus ~15 px blur; red glow stays after ring leaves",
+   "reel": "r04"
+  },
+  {
+   "name": "frame-to-ticket",
+   "t0": 5.2,
+   "t1": 5.95,
+   "active_ms": 800,
+   "curve": [
+    0.0,
+    0.15,
+    0.32,
+    0.5,
+    0.67,
+    0.81,
+    0.9,
+    0.95,
+    0.97,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.49,
+    0.71,
+    0.38,
+    0.96
+   ],
+   "from_to": "zoom 0.98->0.30, pan 1%->58%",
+   "notes": "camera mode, rmse 0.003; the whole shot becomes the UI card",
+   "reel": "r05"
+  },
+  {
+   "name": "go-anywhere",
+   "t0": 7.3,
+   "t1": 7.7,
+   "active_ms": 433,
+   "curve": [
+    0.0,
+    0.52,
+    0.89,
+    1.0,
+    1.05,
+    1.07,
+    1.05,
+    1.02,
+    1.01,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.24,
+    1.17,
+    0.07,
+    1.09
+   ],
+   "from_to": "text area 5%->17%",
+   "notes": "rmse 0.01; 7% overshoot",
+   "reel": "r05"
+  },
+  {
+   "name": "bg-dolly",
+   "t0": 8.7,
+   "t1": 10.5,
+   "active_ms": 1833,
+   "curve": [
+    0.0,
+    0.45,
+    0.76,
+    0.95,
+    1.05,
+    1.09,
+    1.09,
+    1.06,
+    1.02,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.31,
+    1.62,
+    0.62,
+    0.95
+   ],
+   "from_to": "zoom 0.99->0.89, pan 6% x / 10% y",
+   "notes": "camera mode, rmse 0.003; 9% overshoot then settle",
+   "reel": "r05"
+  },
+  {
+   "name": "plane-wipe",
+   "t0": 10.55,
+   "t1": 10.95,
+   "active_ms": 467,
+   "curve": [
+    0.0,
+    0.08,
+    0.14,
+    0.26,
+    0.47,
+    0.65,
+    0.79,
+    0.9,
+    0.96,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.49,
+    0.2,
+    0.39,
+    0.98
+   ],
+   "from_to": "white revealed 4%->92%",
+   "notes": "rmse 0.013",
+   "reel": "r05"
+  },
+  {
+   "name": "spain-zoom-out",
+   "t0": 3.87,
+   "t1": 5.2,
+   "active_ms": 1367,
+   "curve": [
+    0.0,
+    0.06,
+    0.21,
+    0.39,
+    0.51,
+    0.57,
+    0.62,
+    0.69,
+    0.78,
+    0.88,
+    1.0
+   ],
+   "bezier": [
+    1.0,
+    1.23,
+    0.12,
+    0.05
+   ],
+   "from_to": "zoom 1.00->0.41, pan 44%",
+   "notes": "rmse 0.027; flows straight into frame-to-ticket",
+   "reel": "r05"
+  },
+  {
+   "name": "handheld-pullback-reveal",
+   "t0": 0.0,
+   "t1": 1.95,
+   "active_ms": 1967,
+   "curve": [
+    0.0,
+    0.19,
+    0.47,
+    0.75,
+    0.93,
+    1.03,
+    1.05,
+    1.03,
+    1.02,
+    1.01,
+    1.0
+   ],
+   "bezier": [
+    0.43,
+    0.8,
+    0.16,
+    1.16
+   ],
+   "from_to": "zoom 1.0->0.39, pan_x 0->82.7%, pan_y 0->68%, rot <1 deg",
+   "notes": "camera mode, fit_rmse 0.012 accepted; ~5% overshoot at 60% time",
+   "reel": "r06"
+  },
+  {
+   "name": "letter-type-glow",
+   "t0": 2.0,
+   "t1": 2.9,
+   "active_ms": 327,
+   "curve": null,
+   "bezier": null,
+   "from_to": "0->4 letters at ~82 ms stagger; glow cyan->white by ~+650 ms",
+   "notes": "wipe fit rmse 0.036, glow fit 0.043: rejected, described from strips; raw reveal samples [0,0.11,0.55,0.76,0.88,0.91,0.93,0.97,0.95,0.96,1.0]; letters pop with no slide/scale/blur",
+   "reel": "r06"
+  },
+  {
+   "name": "led-dot-dissolve",
+   "t0": 4.4,
+   "t1": 5.95,
+   "active_ms": 1567,
+   "curve": null,
+   "bezier": null,
+   "from_to": "prompt scene -> sparkle dots -> full LED grid (~55 cols, estimate) -> mosaic -> sharp wallpaper",
+   "notes": "settle fit rmse 0.047 rejected; raw closeness [0,0.01,0.02,0.04,0.09,0.23,0.26,0.28,0.39,0.88,1.0]; strips: dots +0-280, half +420, full grid +560-990, mosaic +1270, sharp +1410 ms",
+   "reel": "r06"
+  },
+  {
+   "name": "app-window-bloom",
+   "t0": 6.45,
+   "t1": 7.15,
+   "active_ms": 640,
+   "curve": null,
+   "bezier": null,
+   "from_to": "size 31->68% of screen, from lower right, blurred + tilted -> sharp",
+   "notes": "enter fit rmse 0.085 rejected; raw samples [0,0.44,0.58,0.71,1.13,1.12,1.11,1.08,1.05,1.01,1.0] (overshoot); variant window-fan-3d 10.75-11.40, 667 ms, y 55->36%, rmse 0.066",
+   "reel": "r06"
+  },
+  {
+   "name": "word-whip-in",
+   "t0": 14.08,
+   "t1": 14.6,
+   "active_ms": 50,
+   "curve": [
+    0.0,
+    1.02,
+    1.01,
+    1.0,
+    0.99,
+    0.99,
+    0.99,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.07,
+    1.56,
+    0.0,
+    0.85
+   ],
+   "from_to": "width 57->85% (blur-smeared), angle -4->0 deg",
+   "notes": "enter fit rmse 0.022 accepted; reads as a blurred cut, then ~700 ms slow drift",
+   "reel": "r06"
+  },
+  {
+   "name": "text-bloom-logo-spin",
+   "t0": 15.8,
+   "t1": 16.6,
+   "active_ms": 817,
+   "curve": [
+    0.0,
+    -0.01,
+    0.21,
+    0.49,
+    0.67,
+    0.85,
+    0.93,
+    0.96,
+    0.97,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.29,
+    -0.22,
+    0.13,
+    1.07
+   ],
+   "from_to": "white-bloomed text -> teal X mark rotating ~90 deg into + glyph, glow decays",
+   "notes": "settle fit rmse 0.016 accepted; mostly settled by +490 ms",
+   "reel": "r06"
+  },
+  {
+   "name": "reimagined-scroll",
+   "t0": 1.25,
+   "t1": 2.45,
+   "active_ms": 1267,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.04,
+    0.35,
+    0.72,
+    0.88,
+    0.95,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.81,
+    -0.2,
+    0.23,
+    0.94
+   ],
+   "from_to": "pan x 0 -> -22.5%",
+   "notes": "camera mode, rmse 0.016; holds 40% then slides",
+   "reel": "r07"
+  },
+  {
+   "name": "check-iris",
+   "t0": 22.55,
+   "t1": 23.25,
+   "active_ms": 733,
+   "curve": [
+    0.0,
+    0.12,
+    0.26,
+    0.57,
+    0.93,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.6,
+    0.64,
+    0.0,
+    1.13
+   ],
+   "from_to": "reveal radius 5% -> 100%",
+   "notes": "rmse 0.018; full in ~400 ms",
+   "reel": "r07"
+  },
+  {
+   "name": "sorted-shrink",
+   "t0": 24.75,
+   "t1": 25.7,
+   "active_ms": 1000,
+   "curve": [
+    0.0,
+    0.51,
+    0.7,
+    0.8,
+    0.86,
+    0.9,
+    0.93,
+    0.95,
+    0.98,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.1,
+    0.6,
+    0.08,
+    0.91
+   ],
+   "from_to": "zoom 0.87 -> 0.23, pan 6% -> 70%",
+   "notes": "rmse 0.003; very front-loaded",
+   "reel": "r07"
+  },
+  {
+   "name": "chat-pullback",
+   "t0": 30.95,
+   "t1": 32.4,
+   "active_ms": 1500,
+   "curve": [
+    0.0,
+    0.04,
+    0.1,
+    0.22,
+    0.46,
+    0.71,
+    0.83,
+    0.9,
+    0.95,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.63,
+    0.21,
+    0.16,
+    0.86
+   ],
+   "from_to": "zoom 1.00 -> 0.48, pan x 29%, y -15%",
+   "notes": "rmse 0.0",
+   "reel": "r07"
+  },
+  {
+   "name": "fast-ring-zoom",
+   "t0": 7.55,
+   "t1": 7.85,
+   "active_ms": 367,
+   "curve": [
+    0.0,
+    0.39,
+    0.76,
+    0.93,
+    0.97,
+    0.97,
+    0.97,
+    0.97,
+    0.98,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.34,
+    1.28,
+    0.13,
+    0.88
+   ],
+   "from_to": "zoom 0.99 -> 0.96",
+   "notes": "rmse 0.003; tiny but snappy camera kick",
+   "reel": "r07"
+  },
+  {
+   "name": "logo-light-draw",
+   "t0": 40.0,
+   "t1": 41.1,
+   "active_ms": 1133,
+   "curve": [
+    0.0,
+    0.29,
+    0.32,
+    0.48,
+    0.64,
+    0.82,
+    1.01,
+    1.11,
+    1.11,
+    1.07,
+    1.0
+   ],
+   "bezier": [
+    0.83,
+    1.37,
+    0.65,
+    1.18
+   ],
+   "from_to": "mark area 1% -> 10%",
+   "notes": "rmse 0.041 (just over 0.035, treat as approximate); 11% overshoot from glow bloom",
+   "reel": "r07"
+  },
+  {
+   "name": "dock-push",
+   "t0": 0.1,
+   "t1": 0.8,
+   "active_ms": 717,
+   "curve": [
+    0.0,
+    0.2,
+    0.4,
+    0.56,
+    0.68,
+    0.78,
+    0.85,
+    0.91,
+    0.95,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.23,
+    0.45,
+    0.39,
+    0.9
+   ],
+   "from_to": "pan_y 1.55%->52.35% of frame, zoom 1.00->0.93",
+   "notes": "camera mode, fit rmse 0.002; opens on motion from black with motion blur",
+   "reel": "r08"
+  },
+  {
+   "name": "icon-to-pill",
+   "t0": 1.0,
+   "t1": 1.45,
+   "active_ms": 467,
+   "curve": [
+    0.0,
+    0.46,
+    0.87,
+    0.92,
+    0.91,
+    0.9,
+    0.92,
+    0.93,
+    0.96,
+    0.99,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "area 14.7%->59.3% of ROI",
+   "notes": "fit rmse 0.04 rejected; samples are raw measurement. Match morph: icon stays in place while dock dissolves; labels blur-wipe in L->R at +133..+356 ms",
+   "reel": "r08"
+  },
+  {
+   "name": "toggle-liquid-slide",
+   "t0": 2.95,
+   "t1": 3.2,
+   "active_ms": 267,
+   "curve": [
+    0.0,
+    0.28,
+    0.47,
+    0.76,
+    0.98,
+    1.04,
+    1.0,
+    0.98,
+    0.98,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.64,
+    1.54,
+    0.2,
+    0.87
+   ],
+   "from_to": "thumb area 25.2%->45.3% of ROI (stretches across then contracts)",
+   "notes": "fit rmse 0.018; click lands ~50 ms after start",
+   "reel": "r08"
+  },
+  {
+   "name": "enhance-scan",
+   "t0": 3.3,
+   "t1": 4.3,
+   "active_ms": 900,
+   "curve": null,
+   "bezier": null,
+   "from_to": "toggle -> 'Enhancing notes' pill; rough notes -> structured notes",
+   "notes": "described from strips; pill rides up then scans down, lines glow+blur and resolve; reveal 4.00-4.27 on the loudest low hit",
+   "reel": "r08"
+  },
+  {
+   "name": "pill-bloom-to-buttons",
+   "t0": 6.15,
+   "t1": 6.45,
+   "active_ms": 317,
+   "curve": [
+    0.0,
+    -0.04,
+    -0.12,
+    -0.23,
+    -0.25,
+    -0.12,
+    0.05,
+    0.25,
+    0.48,
+    0.74,
+    1.0
+   ],
+   "bezier": [
+    0.37,
+    -0.01,
+    0.24,
+    -1.0
+   ],
+   "from_to": "recorder pill -> white bloom -> mic + cam + red end-call buttons",
+   "notes": "settle mode fit rmse 0.007; negative dip = bloom moves away from final look; bezier is a fitting artefact, use samples. Buttons stagger ~55 ms with overshoot (x fit rmse 0.098 rejected)",
+   "reel": "r08"
+  },
+  {
+   "name": "logo-blur-resolve",
+   "t0": 8.4,
+   "t1": 8.75,
+   "active_ms": 367,
+   "curve": [
+    0.0,
+    0.07,
+    0.32,
+    0.54,
+    0.71,
+    0.87,
+    0.92,
+    0.95,
+    0.97,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.22,
+    -0.05,
+    0.19,
+    1.06
+   ],
+   "from_to": "blur 90px -> 0, wordmark grows out of icon",
+   "notes": "fit rmse 0.015; bright hit then music low-passed for the outro",
+   "reel": "r08"
+  },
+  {
+   "name": "you-grow",
+   "t0": 0.0,
+   "t1": 0.7,
+   "active_ms": 733,
+   "curve": [
+    0.0,
+    0.0,
+    0.02,
+    0.27,
+    0.42,
+    0.53,
+    0.67,
+    0.85,
+    0.98,
+    1.08,
+    1.0
+   ],
+   "bezier": [
+    0.17,
+    -0.27,
+    0.86,
+    1.44
+   ],
+   "from_to": "word width 0 -> 65% frame",
+   "notes": "fit rmse 0.033; letters rise from baseline mask and grow, 8% overshoot",
+   "reel": "r09"
+  },
+  {
+   "name": "pill-shrink",
+   "t0": 2.0,
+   "t1": 2.75,
+   "active_ms": 800,
+   "curve": [
+    0.0,
+    0.03,
+    0.05,
+    0.08,
+    0.11,
+    0.17,
+    0.29,
+    0.43,
+    0.55,
+    0.73,
+    1.0
+   ],
+   "bezier": [
+    0.1,
+    0.08,
+    0.61,
+    -0.1
+   ],
+   "from_to": "area 45% -> 21% of ROI, ends as a dash",
+   "notes": "fit rmse 0.019; accelerating exit that hands off to the pixel burst",
+   "reel": "r09"
+  },
+  {
+   "name": "robot-fly",
+   "t0": 13.0,
+   "t1": 14.3,
+   "active_ms": 1333,
+   "curve": [
+    0.0,
+    0.15,
+    0.24,
+    0.43,
+    0.58,
+    0.66,
+    0.78,
+    0.84,
+    0.93,
+    0.97,
+    1.0
+   ],
+   "bezier": [
+    0.33,
+    0.42,
+    0.46,
+    0.82
+   ],
+   "from_to": "area 11% -> 57%",
+   "notes": "fit rmse 0.016; near-linear approach",
+   "reel": "r09"
+  },
+  {
+   "name": "autopilot-pullback",
+   "t0": 23.45,
+   "t1": 24.4,
+   "active_ms": 1000,
+   "curve": [
+    0.0,
+    0.05,
+    0.17,
+    0.67,
+    0.86,
+    0.92,
+    0.95,
+    0.97,
+    0.98,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.44,
+    0.11,
+    0.0,
+    1.12
+   ],
+   "from_to": "zoom 0.99 -> 0.24 (full-screen collage becomes monitor on desk)",
+   "notes": "fit rmse 0.027; huge snap in 3rd-4th tenth then long settle",
+   "reel": "r09"
+  },
+  {
+   "name": "card-to-dot",
+   "t0": 25.85,
+   "t1": 26.45,
+   "active_ms": 633,
+   "curve": [
+    0.0,
+    0.07,
+    0.18,
+    0.35,
+    0.59,
+    0.89,
+    0.97,
+    0.96,
+    0.97,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.73,
+    0.6,
+    0.11,
+    1.03
+   ],
+   "from_to": "area 64% -> 5%",
+   "notes": "fit rmse 0.017; dot becomes the list bullet",
+   "reel": "r09"
+  },
+  {
+   "name": "bars-rise",
+   "t0": 39.65,
+   "t1": 40.4,
+   "active_ms": 800,
+   "curve": [
+    0.0,
+    0.32,
+    0.56,
+    0.71,
+    0.81,
+    0.87,
+    0.91,
+    0.94,
+    0.97,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.21,
+    0.65,
+    0.24,
+    0.9
+   ],
+   "from_to": "chart size 23% -> 68%",
+   "notes": "fit rmse 0.003; counter rolls in parallel 45 691 -> 45 708",
+   "reel": "r09"
+  },
+  {
+   "name": "pixel-wipe",
+   "t0": 1.133,
+   "t1": 1.667,
+   "active_ms": 567,
+   "curve": [
+    0.0,
+    0.02,
+    0.05,
+    0.13,
+    0.32,
+    0.55,
+    0.76,
+    0.9,
+    0.96,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.59,
+    -0.01,
+    0.35,
+    1.0
+   ],
+   "from_to": "revealed area 0 -> 80% of frame",
+   "notes": "rmse 0.008; edge is a stair-step of square blocks, remaining blocks sink and clear by 2.0 s",
+   "reel": "r10"
+  },
+  {
+   "name": "punch-in-settle",
+   "t0": 2.133,
+   "t1": 2.6,
+   "active_ms": 500,
+   "curve": [
+    0.0,
+    0.29,
+    0.52,
+    0.66,
+    0.76,
+    0.84,
+    0.89,
+    0.94,
+    0.97,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.08,
+    0.0,
+    0.04,
+    0.91
+   ],
+   "from_to": "pan_x -1.9% -> -13.2% after a hard zoom cut onto the send button",
+   "notes": "rmse 0.000",
+   "reel": "r10"
+  },
+  {
+   "name": "list-push",
+   "t0": 3.6,
+   "t1": 6.1,
+   "active_ms": 2533,
+   "curve": [
+    0.0,
+    0.04,
+    0.13,
+    0.22,
+    0.48,
+    0.76,
+    0.91,
+    0.96,
+    1.01,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.64,
+    0.23,
+    0.21,
+    1.08
+   ],
+   "from_to": "zoom 1.00 -> 1.21",
+   "notes": "rmse 0.008; slow push while checklist builds",
+   "reel": "r10"
+  },
+  {
+   "name": "collapse-to-dot",
+   "t0": 6.2,
+   "t1": 6.6,
+   "active_ms": 433,
+   "curve": [
+    0.0,
+    0.04,
+    0.09,
+    0.16,
+    0.26,
+    0.39,
+    0.57,
+    0.77,
+    0.92,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.74,
+    0.24,
+    0.57,
+    1.03
+   ],
+   "from_to": "full UI -> one orange dot",
+   "notes": "rmse 0.001",
+   "reel": "r10"
+  },
+  {
+   "name": "dot-grid-fill",
+   "t0": 6.97,
+   "t1": 7.53,
+   "active_ms": 600,
+   "curve": [
+    0.0,
+    0.0,
+    0.01,
+    0.03,
+    0.05,
+    0.1,
+    0.16,
+    0.26,
+    0.39,
+    0.62,
+    1.0
+   ],
+   "bezier": [
+    1.0,
+    -0.01,
+    0.91,
+    0.9
+   ],
+   "from_to": "1 dot -> dot grid covering 25% frame",
+   "notes": "rmse 0.007; then resolves to image in 433 ms near-linear",
+   "reel": "r10"
+  },
+  {
+   "name": "orb-rise",
+   "t0": 12.367,
+   "t1": 13.0,
+   "active_ms": 667,
+   "curve": [
+    0.0,
+    0.16,
+    0.37,
+    0.54,
+    0.67,
+    0.77,
+    0.85,
+    0.91,
+    0.95,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.18,
+    0.18,
+    0.25,
+    0.88
+   ],
+   "from_to": "orb area 2% -> 54% of frame",
+   "notes": "rmse 0.001",
+   "reel": "r10"
+  },
+  {
+   "name": "sun-rise-logo",
+   "t0": 15.7,
+   "t1": 16.05,
+   "active_ms": 400,
+   "curve": [
+    0.0,
+    0.03,
+    0.13,
+    0.28,
+    0.44,
+    0.56,
+    0.65,
+    0.77,
+    0.88,
+    0.95,
+    1.0
+   ],
+   "bezier": [
+    0.25,
+    -0.02,
+    0.3,
+    0.56
+   ],
+   "from_to": "mark height 7% -> 38% of crop",
+   "notes": "rmse 0.012; echoes the big orb as the logo",
+   "reel": "r10"
+  },
+  {
+   "name": "title-blur-rise",
+   "t0": 0.1,
+   "t1": 0.45,
+   "active_ms": 400,
+   "curve": [
+    0.0,
+    0.0,
+    0.05,
+    0.15,
+    0.33,
+    0.57,
+    0.75,
+    0.87,
+    0.93,
+    0.97,
+    1.0
+   ],
+   "bezier": [
+    0.6,
+    0.01,
+    0.26,
+    0.85
+   ],
+   "from_to": "blur 40px -> 1.25px",
+   "notes": "rmse 0.004",
+   "reel": "r11"
+  },
+  {
+   "name": "card-flock-enter",
+   "t0": 0.43,
+   "t1": 0.9,
+   "active_ms": 500,
+   "curve": [
+    0.0,
+    0.26,
+    0.63,
+    0.84,
+    0.91,
+    0.93,
+    0.93,
+    0.95,
+    0.99,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.34,
+    0.82,
+    0.0,
+    0.92
+   ],
+   "from_to": "cluster size 14% -> 57%",
+   "notes": "rmse 0.015; white card backs, images grow in via blob mask",
+   "reel": "r11"
+  },
+  {
+   "name": "card-rise-carry",
+   "t0": 3.2,
+   "t1": 3.9,
+   "active_ms": 733,
+   "curve": [
+    0.0,
+    0.2,
+    0.35,
+    0.45,
+    0.56,
+    0.68,
+    0.77,
+    0.84,
+    0.91,
+    0.96,
+    1.0
+   ],
+   "bezier": [
+    0.08,
+    0.24,
+    0.57,
+    0.88
+   ],
+   "from_to": "card y 86% -> 41%",
+   "notes": "rmse 0.009; cursor stays glued to card",
+   "reel": "r11"
+  },
+  {
+   "name": "whip-to-send",
+   "t0": 5.1,
+   "t1": 5.5,
+   "active_ms": 433,
+   "curve": [
+    0.0,
+    0.19,
+    0.56,
+    0.92,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.45,
+    0.99,
+    0.0,
+    1.07
+   ],
+   "from_to": "pan_x -1.6% -> -12.4%",
+   "notes": "rmse 0.028; done in ~170 ms then still",
+   "reel": "r11"
+  },
+  {
+   "name": "avatars-spread",
+   "t0": 6.2,
+   "t1": 6.6,
+   "active_ms": 433,
+   "curve": [
+    0.0,
+    0.25,
+    0.47,
+    0.6,
+    0.69,
+    0.77,
+    0.83,
+    0.89,
+    0.93,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.12,
+    0.08,
+    0.0,
+    0.7
+   ],
+   "from_to": "row width 26% -> 78% of crop",
+   "notes": "rmse 0.003",
+   "reel": "r11"
+  },
+  {
+   "name": "logo-pull-back",
+   "t0": 8.35,
+   "t1": 8.95,
+   "active_ms": 667,
+   "curve": [
+    0.0,
+    0.03,
+    0.07,
+    0.11,
+    0.33,
+    0.59,
+    0.75,
+    0.85,
+    0.92,
+    0.97,
+    1.0
+   ],
+   "bezier": [
+    0.68,
+    0.09,
+    0.14,
+    0.7
+   ],
+   "from_to": "zoom 1.00 -> 0.76",
+   "notes": "rmse 0.009",
+   "reel": "r11"
+  },
+  {
+   "name": "use-rise",
+   "t0": 0.0,
+   "t1": 0.6,
+   "active_ms": 633,
+   "curve": [
+    0.0,
+    0.1,
+    0.71,
+    1.22,
+    1.4,
+    1.45,
+    1.4,
+    1.27,
+    1.26,
+    1.14,
+    1.0
+   ],
+   "bezier": [
+    0.31,
+    -0.07,
+    0.0,
+    2.36
+   ],
+   "from_to": "y 85.9% -> 65.2% of canvas, tracking wide -> normal",
+   "notes": "fit rmse 0.028; big overshoot spring on a single small word",
+   "reel": "r12"
+  },
+  {
+   "name": "imagination-blur",
+   "t0": 0.55,
+   "t1": 1.0,
+   "active_ms": 500,
+   "curve": [
+    0.0,
+    0.07,
+    0.48,
+    0.81,
+    0.88,
+    0.93,
+    0.95,
+    0.96,
+    0.98,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.31,
+    0.15,
+    0.0,
+    1.14
+   ],
+   "from_to": "blur 40px -> 0",
+   "notes": "fit rmse 0.038 (slightly over 0.035, treat as approximate)",
+   "reel": "r12"
+  },
+  {
+   "name": "cursor-glide",
+   "t0": 4.6,
+   "t1": 5.1,
+   "active_ms": 533,
+   "curve": [
+    0.0,
+    0.4,
+    0.71,
+    0.84,
+    0.91,
+    0.96,
+    1.02,
+    1.04,
+    1.01,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.13,
+    0.26,
+    0.0,
+    1.16
+   ],
+   "from_to": "x 53.8% -> 59.0%",
+   "notes": "fit rmse 0.014; tiny overshoot so the pointer 'lands'",
+   "reel": "r12"
+  },
+  {
+   "name": "card-fan",
+   "t0": 6.88,
+   "t1": 7.3,
+   "active_ms": 467,
+   "curve": [
+    0.0,
+    0.06,
+    0.11,
+    0.29,
+    0.6,
+    0.82,
+    0.92,
+    0.98,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.56,
+    0.1,
+    0.14,
+    1.09
+   ],
+   "from_to": "group width 58% -> 87% of canvas",
+   "notes": "fit rmse 0.012",
+   "reel": "r12"
+  },
+  {
+   "name": "cards-squash",
+   "t0": 7.45,
+   "t1": 7.7,
+   "active_ms": 300,
+   "curve": [
+    0.0,
+    0.01,
+    0.03,
+    0.07,
+    0.11,
+    0.16,
+    0.26,
+    0.45,
+    0.68,
+    0.9,
+    1.0
+   ],
+   "bezier": [
+    0.95,
+    0.11,
+    0.61,
+    0.73
+   ],
+   "from_to": "width 82.6% -> 41.7% then -> logo",
+   "notes": "fit rmse 0.001; pure ease-in so it slams into the logo",
+   "reel": "r12"
+  },
+  {
+   "name": "anything-push",
+   "t0": 3.2,
+   "t1": 3.85,
+   "active_ms": 700,
+   "curve": [
+    0.0,
+    0.16,
+    0.35,
+    0.52,
+    0.66,
+    0.78,
+    0.86,
+    0.93,
+    0.97,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.13,
+    0.12,
+    0.38,
+    1.0
+   ],
+   "from_to": "pan_x -2.6% -> -57.9% across a word ~5x frame height",
+   "notes": "rmse 0.001; scale cut in and out",
+   "reel": "r13"
+  },
+  {
+   "name": "card-in",
+   "t0": 1.27,
+   "t1": 1.7,
+   "active_ms": 467,
+   "curve": [
+    0.0,
+    0.53,
+    0.77,
+    0.87,
+    0.98,
+    1.02,
+    1.02,
+    1.02,
+    1.02,
+    1.01,
+    1.0
+   ],
+   "bezier": [
+    0.12,
+    1.29,
+    0.69,
+    1.0
+   ],
+   "from_to": "width 60% -> 96%",
+   "notes": "rmse 0.017; 2% overshoot",
+   "reel": "r13"
+  },
+  {
+   "name": "colour-flood",
+   "t0": 4.4,
+   "t1": 4.75,
+   "active_ms": 400,
+   "curve": [
+    0.0,
+    0.67,
+    0.95,
+    0.95,
+    0.95,
+    0.95,
+    0.96,
+    0.96,
+    0.97,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.21,
+    1.43,
+    0.0,
+    0.78
+   ],
+   "from_to": "frame -> full lime",
+   "notes": "rmse 0.006; almost instant then tiny settle",
+   "reel": "r13"
+  },
+  {
+   "name": "squiggle-draw",
+   "t0": 5.1,
+   "t1": 5.5,
+   "active_ms": 433,
+   "curve": [
+    0.0,
+    0.02,
+    0.04,
+    0.07,
+    0.12,
+    0.19,
+    0.3,
+    0.44,
+    0.6,
+    0.8,
+    1.0
+   ],
+   "bezier": [
+    0.43,
+    0.08,
+    0.57,
+    0.1
+   ],
+   "from_to": "stroke area 1% -> 34% of frame",
+   "notes": "rmse 0.003; accelerating draw into the iris cut",
+   "reel": "r13"
+  },
+  {
+   "name": "logo-pullback",
+   "t0": 5.6,
+   "t1": 6.15,
+   "active_ms": 600,
+   "curve": [
+    0.0,
+    0.22,
+    0.5,
+    0.68,
+    0.81,
+    0.86,
+    0.9,
+    0.94,
+    0.96,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.21,
+    0.23,
+    0.04,
+    0.91
+   ],
+   "from_to": "zoom 1.00 -> 0.71",
+   "notes": "rmse 0.010",
+   "reel": "r13"
+  },
+  {
+   "name": "send-ripple",
+   "t0": 9.77,
+   "t1": 10.25,
+   "active_ms": 533,
+   "curve": null,
+   "bezier": null,
+   "from_to": "lime ring radius grows past frame then fades",
+   "notes": "fit rmse 0.093 rejected; strips: ring at +200-350 ms largest, gone by +500 ms",
+   "reel": "r13"
+  },
+  {
+   "name": "hours-pullback",
+   "t0": 13.53,
+   "t1": 14.1,
+   "active_ms": 600,
+   "curve": [
+    -0.0,
+    0.1,
+    0.18,
+    0.34,
+    0.52,
+    0.63,
+    0.74,
+    0.88,
+    0.92,
+    0.96,
+    1.0
+   ],
+   "bezier": [
+    0.35,
+    0.21,
+    0.43,
+    0.86
+   ],
+   "from_to": "camera pan_x 0 -> -28% of frame",
+   "notes": "giant-type whip; fit rmse 0.016",
+   "reel": "r14"
+  },
+  {
+   "name": "viewer-push",
+   "t0": 32.7,
+   "t1": 33.6,
+   "active_ms": 933,
+   "curve": [
+    -0.0,
+    0.03,
+    0.07,
+    0.13,
+    0.3,
+    0.76,
+    0.87,
+    0.92,
+    0.96,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.83,
+    0.18,
+    0.02,
+    0.89
+   ],
+   "from_to": "pan_x -0.4% -> -73%, pan_y 0 -> +11%",
+   "notes": "slow start, snap, long settle; push from AE viewer into phone shot; fit rmse 0.006",
+   "reel": "r14"
+  },
+  {
+   "name": "phone-rise",
+   "t0": 36.95,
+   "t1": 37.7,
+   "active_ms": 767,
+   "curve": [
+    0.0,
+    0.56,
+    0.86,
+    0.94,
+    0.97,
+    0.98,
+    0.99,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.21,
+    1.01,
+    0.0,
+    0.99
+   ],
+   "from_to": "size 22.6% -> 79.9%, area 5% -> 64%, centre moves left 17%",
+   "notes": "phone grows out of a slot next to the word and covers the text; fit rmse 0.013",
+   "reel": "r14"
+  },
+  {
+   "name": "collage-in",
+   "t0": 9.7,
+   "t1": 10.1,
+   "active_ms": 433,
+   "curve": [
+    -0.0,
+    0.23,
+    0.39,
+    0.54,
+    0.69,
+    0.8,
+    0.88,
+    0.93,
+    0.96,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.47,
+    1.03,
+    0.75,
+    0.95
+   ],
+   "from_to": "width 93% -> 74%, rotation 8deg -> 3.6deg",
+   "notes": "poster cards thrown in and straightened; fit rmse 0.009",
+   "reel": "r14"
+  },
+  {
+   "name": "pill-grow",
+   "t0": 16.38,
+   "t1": 16.75,
+   "active_ms": 433,
+   "curve": [
+    0.0,
+    0.07,
+    0.12,
+    0.24,
+    0.56,
+    0.92,
+    1.01,
+    1.01,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.8,
+    0.36,
+    0.0,
+    1.16
+   ],
+   "from_to": "toggle reveal area 1% -> 29%",
+   "notes": "fast start, tiny overshoot (1.01) then settle; fit rmse 0.014",
+   "reel": "r14"
+  },
+  {
+   "name": "logo-track",
+   "t0": 17.1,
+   "t1": 17.55,
+   "active_ms": 500,
+   "curve": [
+    0.0,
+    0.13,
+    0.3,
+    0.67,
+    0.86,
+    0.87,
+    0.91,
+    0.95,
+    0.98,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.5,
+    0.57,
+    0.0,
+    0.93
+   ],
+   "from_to": "wordmark block width 23% -> 96%",
+   "notes": "letters arrive out of order, then block settles; fit rmse 0.022",
+   "reel": "r14"
+  },
+  {
+   "name": "redact-bar",
+   "t0": 3.0,
+   "t1": 3.4,
+   "active_ms": 458,
+   "curve": [
+    0.0,
+    0.26,
+    0.45,
+    0.55,
+    0.64,
+    0.73,
+    0.81,
+    0.87,
+    0.93,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.15,
+    0.69,
+    1.0,
+    1.05
+   ],
+   "from_to": "orange bar wipes across 'Not any more' (bar = line width)",
+   "notes": "the bar then becomes the logo dash; fit rmse 0.008",
+   "reel": "r15"
+  },
+  {
+   "name": "blob-reveal",
+   "t0": 3.96,
+   "t1": 5.4,
+   "active_ms": 1500,
+   "curve": [
+    0.0,
+    0.3,
+    0.39,
+    0.46,
+    0.53,
+    0.61,
+    0.69,
+    0.82,
+    0.96,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.0,
+    0.35,
+    1.0,
+    1.07
+   ],
+   "from_to": "dark blob radius from bar size to full frame",
+   "notes": "organic edge, halftone dots around it; fit rmse 0.042",
+   "reel": "r15"
+  },
+  {
+   "name": "automate-pan",
+   "t0": 5.7,
+   "t1": 8.2,
+   "active_ms": 2542,
+   "curve": [
+    -0.0,
+    0.21,
+    0.32,
+    0.38,
+    0.43,
+    0.47,
+    0.53,
+    0.62,
+    0.74,
+    0.9,
+    1.0
+   ],
+   "bezier": [
+    0.29,
+    0.7,
+    0.32,
+    0.04
+   ],
+   "from_to": "pan_x -4% -> -165% (giant word crosses frame)",
+   "notes": "slow-in/out with linear middle; motion blur at both ends; fit rmse 0.012",
+   "reel": "r15"
+  },
+  {
+   "name": "many-blur",
+   "t0": 13.76,
+   "t1": 14.3,
+   "active_ms": 583,
+   "curve": [
+    -0.0,
+    0.64,
+    0.79,
+    0.88,
+    0.96,
+    0.99,
+    0.99,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.0,
+    0.95,
+    0.38,
+    1.03
+   ],
+   "from_to": "blur 45 px -> 0",
+   "notes": "text focus-pull on orange card; fit rmse 0.019",
+   "reel": "r15"
+  },
+  {
+   "name": "prompt-punch",
+   "t0": 20.0,
+   "t1": 20.7,
+   "active_ms": 750,
+   "curve": [
+    -0.0,
+    0.27,
+    0.48,
+    0.63,
+    0.74,
+    0.82,
+    0.88,
+    0.93,
+    0.96,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.06,
+    0.03,
+    0.12,
+    0.89
+   ],
+   "from_to": "pan_x -1.6% -> -15%",
+   "notes": "snappy push onto prompt box; fit rmse 0.001",
+   "reel": "r15"
+  },
+  {
+   "name": "logo-wipe",
+   "t0": 21.0,
+   "t1": 21.85,
+   "active_ms": 875,
+   "curve": [
+    0.0,
+    0.23,
+    0.34,
+    0.43,
+    0.56,
+    0.62,
+    0.67,
+    0.8,
+    0.88,
+    0.97,
+    1.0
+   ],
+   "bezier": [
+    0.0,
+    0.29,
+    1.0,
+    1.05
+   ],
+   "from_to": "wordmark revealed right-to-left from the dash",
+   "notes": "ease-in-out; fit rmse 0.02",
+   "reel": "r15"
+  },
+  {
+   "name": "route-line-push (Every RIDE shrink)",
+   "t0": 0.62,
+   "t1": 1.22,
+   "active_ms": 600,
+   "curve": [
+    -0.0,
+    0.21,
+    0.42,
+    0.6,
+    0.77,
+    0.92,
+    1.04,
+    1.06,
+    1.04,
+    1.01,
+    1.0
+   ],
+   "bezier": [
+    0.7,
+    1.49,
+    0.64,
+    0.97
+   ],
+   "from_to": "text scale 1.00->0.53, drifts up ~16% of frame; blue line rises from bottom",
+   "fit_rmse": 0.007,
+   "notes": "Measured camera-mode zoom on the L panel, fit_rmse 0.007. Overshoots 6% then settles. Blur-in before it (0.30-0.70) is not curve-fit (rmse 0.089): blur ~16.5px->0 over ~460ms, words staggered 100ms.",
+   "reel": "r16"
+  },
+  {
+   "name": "pill-split (snacks -> Drinks)",
+   "t0": 4.28,
+   "t1": 4.92,
+   "active_ms": 640,
+   "curve": [
+    0.0,
+    0.64,
+    0.98,
+    1.26,
+    1.46,
+    1.42,
+    1.34,
+    1.3,
+    1.18,
+    1.08,
+    1.0
+   ],
+   "bezier": [
+    0.3,
+    2.04,
+    0.54,
+    1.38
+   ],
+   "from_to": "pill height 41.7%->52.8% of ROI; bud pops off top, old pill shrinks to a chip",
+   "fit_rmse": 0.021,
+   "notes": "Peaks at 1.46 (46% overshoot) at ~40% of time, slow settle. Same family as the snacks pill entrance (3.44-3.86, 440ms, peak 1.52; fit 0.047 so described from strips).",
+   "reel": "r16"
+  },
+  {
+   "name": "ring-ripple-reveal (check out SECONDS)",
+   "t0": 9.08,
+   "t1": 9.42,
+   "active_ms": 340,
+   "curve": [
+    0.0,
+    0.21,
+    0.56,
+    0.81,
+    1.02,
+    1.22,
+    1.42,
+    1.57,
+    1.53,
+    1.12,
+    1.0
+   ],
+   "bezier": [
+    0.92,
+    2.65,
+    0.82,
+    0.79
+   ],
+   "from_to": "ring radius 0 -> 0.29 of ROI (peaks at 1.57x then contracts as it thins out)",
+   "fit_rmse": 0.032,
+   "notes": "Thick translucent ring expands; text is revealed inside it from the centre out; ring thins to a 2px outline and fades by +450ms.",
+   "reel": "r16"
+  },
+  {
+   "name": "x-glyph-zoom-through (Place x -> red)",
+   "t0": 10.95,
+   "t1": 11.29,
+   "active_ms": 340,
+   "curve": [
+    0.0,
+    -0.0,
+    -0.0,
+    0.01,
+    0.11,
+    0.22,
+    0.36,
+    0.53,
+    0.62,
+    0.79,
+    1.0
+   ],
+   "bezier": [
+    0.19,
+    0.01,
+    0.32,
+    -0.23
+   ],
+   "from_to": "bg colour closeness 0 -> 0.92 (white -> pink -> red) while the x grows to frame size",
+   "fit_rmse": 0.021,
+   "notes": "Ease-in: nothing changes for ~90ms, then the glyph and colour accelerate together. One arm stays on as a frame for the next text.",
+   "reel": "r16"
+  },
+  {
+   "name": "card-to-device-pullback",
+   "t0": 7.14,
+   "t1": 7.42,
+   "active_ms": 280,
+   "curve": [
+    -0.0,
+    0.22,
+    0.46,
+    0.61,
+    0.65,
+    0.66,
+    0.67,
+    0.72,
+    0.84,
+    0.94,
+    1.0
+   ],
+   "bezier": [
+    0.52,
+    1.24,
+    0.15,
+    0.16
+   ],
+   "from_to": "zoom 0.96 -> 0.57, pan to the phone's centre; bg blue -> white over the last 80ms",
+   "fit_rmse": 0.018,
+   "notes": "Two-stage curve: fast to 0.61 in ~85ms, holds ~100ms (card lands in its slot), then finishes. Reads as 'this card lives inside the app'.",
+   "reel": "r16"
+  },
+  {
+   "name": "iris-to-dot (map -> bullet)",
+   "t0": 11.3,
+   "t1": 11.92,
+   "active_ms": 620,
+   "curve": [
+    0.0,
+    0.25,
+    0.58,
+    0.82,
+    0.92,
+    0.98,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.27,
+    0.47,
+    0.06,
+    1.12
+   ],
+   "from_to": "circle mask radius full -> 0 (reported as reveal 0->1 of the blue)",
+   "fit_rmse": 0.014,
+   "notes": "Fast start, 70% done by 220ms, long tail to a 1-2% dot which becomes the ring bullet of 'Next personal best'. The rider marker deliberately escapes the mask upward.",
+   "reel": "r16"
+  },
+  {
+   "name": "word-blur-in",
+   "t0": 2.4,
+   "t1": 3.1,
+   "active_ms": 733,
+   "curve": [
+    0.0,
+    0.96,
+    0.95,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.92,
+    0.9,
+    0.88,
+    1.0
+   ],
+   "bezier": [
+    0.12,
+    1.64,
+    0.01,
+    0.64
+   ],
+   "from_to": "word box size 28% -> 35% with blur off",
+   "notes": "words arrive almost instantly, slight overshoot, then settle; fit rmse 0.037",
+   "reel": "r17"
+  },
+  {
+   "name": "dash-pushin",
+   "t0": 12.62,
+   "t1": 13.3,
+   "active_ms": 700,
+   "curve": [
+    -0.0,
+    0.29,
+    0.52,
+    0.67,
+    0.78,
+    0.86,
+    0.9,
+    0.93,
+    0.96,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.23,
+    0.68,
+    0.3,
+    0.89
+   ],
+   "from_to": "pan_x +0.7% -> +7.4%, pan_y +0.9% -> +9.7%",
+   "notes": "push into the dashboard after hard cut; fit rmse 0.004",
+   "reel": "r17"
+  },
+  {
+   "name": "green-flood",
+   "t0": 31.8,
+   "t1": 32.6,
+   "active_ms": 833,
+   "curve": [
+    0.0,
+    0.18,
+    0.43,
+    0.83,
+    0.92,
+    0.94,
+    0.97,
+    1.0,
+    1.01,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.43,
+    0.64,
+    0.0,
+    1.05
+   ],
+   "from_to": "green gradient wipe area 0 -> 1",
+   "notes": "fast start, tiny overshoot 1.01; fit rmse 0.021",
+   "reel": "r17"
+  },
+  {
+   "name": "funnel-chain",
+   "t0": 40.3,
+   "t1": 41.6,
+   "active_ms": 1333,
+   "curve": [
+    -0.0,
+    -0.0,
+    0.01,
+    0.04,
+    0.09,
+    0.18,
+    0.38,
+    0.69,
+    0.87,
+    0.95,
+    1.0
+   ],
+   "bezier": [
+    0.86,
+    -0.02,
+    0.44,
+    0.81
+   ],
+   "from_to": "pan_x 0 -> -91%",
+   "notes": "slow start then fast: camera rides the funnel to the logo; fit rmse 0.003",
+   "reel": "r17"
+  },
+  {
+   "name": "logo-type",
+   "t0": 11.75,
+   "t1": 12.3,
+   "active_ms": 600,
+   "curve": [
+    0.0,
+    0.29,
+    0.47,
+    0.55,
+    0.55,
+    0.53,
+    0.52,
+    0.51,
+    0.51,
+    0.62,
+    1.0
+   ],
+   "bezier": [
+    0.32,
+    1.27,
+    0.83,
+    -0.19
+   ],
+   "from_to": "wordmark width 35% -> 47%, angle 2deg -> -1deg",
+   "notes": "letters type out from the orb; fit rmse 0.013",
+   "reel": "r17"
+  },
+  {
+   "name": "meet-zoom",
+   "t0": 10.25,
+   "t1": 10.95,
+   "active_ms": 767,
+   "curve": [
+    -0.0,
+    0.07,
+    0.43,
+    0.78,
+    0.88,
+    0.87,
+    0.86,
+    0.98,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.35,
+    0.29,
+    0.0,
+    1.02
+   ],
+   "from_to": "pan 0 -> +7%/+4%",
+   "notes": "push into 'Meet' before it collapses to orb; fit rmse 0.043",
+   "reel": "r17"
+  },
+  {
+   "name": "hud-data-storm push",
+   "t0": 0,
+   "t1": 4.0,
+   "active_ms": 7767,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 0.067 s: ease-out (fast start, long settle), peak 30.6",
+   "reel": "r18"
+  },
+  {
+   "name": "dot -> prompt bar",
+   "t0": 8.1,
+   "t1": 9.6,
+   "active_ms": 333,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 8.033 s: ease-in-out, peak 10.5",
+   "reel": "r18"
+  },
+  {
+   "name": "light-streak menu reveal",
+   "t0": 28.0,
+   "t1": 31.0,
+   "active_ms": 167,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 29.967 s: ease-in-out, peak 14.6",
+   "reel": "r18"
+  },
+  {
+   "name": "scribble + pull back",
+   "t0": 0,
+   "t1": 2.0,
+   "active_ms": 2700,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 0.033 s: ease-out (fast start, long settle), peak 54.9",
+   "reel": "r19"
+  },
+  {
+   "name": "giant word pan",
+   "t0": 4.3,
+   "t1": 4.7,
+   "active_ms": 1867,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 4.467 s: ease-out (fast start, long settle), peak 175.2",
+   "reel": "r19"
+  },
+  {
+   "name": "icon -> reminder sheet morph",
+   "t0": 9.6,
+   "t1": 11.2,
+   "active_ms": 633,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 10.067 s: ease-in-out, peak 13.3",
+   "reel": "r19"
+  },
+  {
+   "name": "cutout type collage",
+   "t0": 0,
+   "t1": 1.6,
+   "active_ms": 500,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 1.467 s: ease-in (slow start, hard end), peak 233.1",
+   "reel": "r20"
+  },
+  {
+   "name": "prompt macro type",
+   "t0": 5.0,
+   "t1": 8.0,
+   "active_ms": 33,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 4.933 s: ease-out (fast start, long settle), peak 34.0",
+   "reel": "r20"
+  },
+  {
+   "name": "mixed-font word build",
+   "t0": 16.0,
+   "t1": 18.3,
+   "active_ms": 1067,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 18.1 s: ease-in-out, peak 16.2",
+   "reel": "r20"
+  },
+  {
+   "name": "presenter kinetic word swap",
+   "t0": 1.0,
+   "t1": 2.0,
+   "active_ms": 1000,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "no single burst measured",
+   "reel": "r21"
+  },
+  {
+   "name": "radial line burst",
+   "t0": 2.0,
+   "t1": 3.5,
+   "active_ms": 433,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 2.033 s: ease-out (fast start, long settle), peak 18.0",
+   "reel": "r21"
+  },
+  {
+   "name": "dots gather into word",
+   "t0": 0,
+   "t1": 1.5,
+   "active_ms": 67,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 0.3 s: ease-in-out, peak 5.8",
+   "reel": "r22"
+  },
+  {
+   "name": "word swap with typing dots",
+   "t0": 6.5,
+   "t1": 10.0,
+   "active_ms": 333,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 6.333 s: ease-in-out, peak 107.6",
+   "reel": "r22"
+  },
+  {
+   "name": "purple light sweep CTA",
+   "t0": 31.0,
+   "t1": 33.0,
+   "active_ms": 33,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 31.833 s: ease-out (fast start, long settle), peak 4.5",
+   "reel": "r22"
+  },
+  {
+   "name": "script stroke logo",
+   "t0": 0,
+   "t1": 2.5,
+   "active_ms": 240,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 1.08 s: ease-out (fast start, long settle), peak 149.5",
+   "reel": "r23"
+  },
+  {
+   "name": "drum list scroll",
+   "t0": 5.0,
+   "t1": 7.0,
+   "active_ms": 280,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 6.76 s: ease-in-out, peak 25.3",
+   "reel": "r23"
+  },
+  {
+   "name": "giant type -> prompt box",
+   "t0": 57.5,
+   "t1": 59.5,
+   "active_ms": 40,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 58.24 s: ease-out (fast start, long settle), peak 32.8",
+   "reel": "r23"
+  },
+  {
+   "name": "arrow icon turns red",
+   "t0": 2.0,
+   "t1": 3.4,
+   "active_ms": 567,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 1.733 s: ease-in-out, peak 61.9",
+   "reel": "r24"
+  },
+  {
+   "name": "chip burst around sphere",
+   "t0": 4.5,
+   "t1": 6.0,
+   "active_ms": 100,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 5.533 s: ease-in (slow start, hard end), peak 95.2",
+   "reel": "r24"
+  },
+  {
+   "name": "coin into house (pixel)",
+   "t0": 1.5,
+   "t1": 4.0,
+   "active_ms": 1567,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 2.167 s: ease-in (slow start, hard end), peak 27.9",
+   "reel": "r25"
+  },
+  {
+   "name": "conveyor frame label swap",
+   "t0": 5.0,
+   "t1": 12.0,
+   "active_ms": 267,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 5.433 s: ease-out (fast start, long settle), peak 7.2",
+   "reel": "r25"
+  },
+  {
+   "name": "prohibition stamp slam",
+   "t0": 57.0,
+   "t1": 59.0,
+   "active_ms": 2067,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 56.9 s: ease-out (fast start, long settle), peak 18.6",
+   "reel": "r25"
+  },
+  {
+   "name": "dots -> icons",
+   "t0": 4.0,
+   "t1": 5.0,
+   "active_ms": 500,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 4.667 s: ease-out (fast start, long settle), peak 32.2",
+   "reel": "r26"
+  },
+  {
+   "name": "listening ring pulse",
+   "t0": 6.5,
+   "t1": 9.0,
+   "active_ms": 200,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 7.633 s: ease-in-out, peak 12.0",
+   "reel": "r26"
+  },
+  {
+   "name": "3D scrolling text",
+   "t0": 12.0,
+   "t1": 16.0,
+   "active_ms": 100,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 11.867 s: ease-out (fast start, long settle), peak 35.5",
+   "reel": "r26"
+  },
+  {
+   "name": "carousel select ripple",
+   "t0": 3.0,
+   "t1": 4.5,
+   "active_ms": 500,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 2.833 s: ease-out (fast start, long settle), peak 5.8",
+   "reel": "r27"
+  },
+  {
+   "name": "ball -> logo",
+   "t0": 10.0,
+   "t1": 11.5,
+   "active_ms": 333,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 11.133 s: ease-in-out, peak 8.3",
+   "reel": "r27"
+  },
+  {
+   "name": "orbit light ring",
+   "t0": 14.5,
+   "t1": 16.0,
+   "active_ms": 367,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 15.667 s: ease-in-out, peak 112.3",
+   "reel": "r27"
+  },
+  {
+   "name": "title zoom-through",
+   "t0": 1.5,
+   "t1": 2.5,
+   "active_ms": 2708,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 1.875 s: ease-out (fast start, long settle), peak 61.5",
+   "reel": "r28"
+  },
+  {
+   "name": "agent status card",
+   "t0": 22.0,
+   "t1": 23.5,
+   "active_ms": 42,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 22.042 s: ease-out (fast start, long settle), peak 195.6",
+   "reel": "r28"
+  },
+  {
+   "name": "map build",
+   "t0": 46.5,
+   "t1": 49.0,
+   "active_ms": 42,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 46.667 s: ease-out (fast start, long settle), peak 168.6",
+   "reel": "r28"
+  }
+ ]
+}

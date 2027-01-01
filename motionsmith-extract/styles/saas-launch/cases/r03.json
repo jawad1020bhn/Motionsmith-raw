@@ -1,0 +1,681 @@
+{
+ "reel": "r03",
+ "format": {
+  "w": 1276,
+  "h": 718,
+  "aspect": "16:9",
+  "fps": 25,
+  "duration_s": 43.56,
+  "audio": true,
+  "music": true
+ },
+ "type": "finished",
+ "sub_look": "AI-studio launch film: soft light-grey (#e5e2e6) canvas alternating with gradient-map blobs (lavender/coral/peach, later red/yellow/magenta); tiny centred copy in a light grotesk framed by curly braces and four black corner squares; 'imagine -> real' told through grade, pixel and dot-grid reveals; process shown as cards on a node path the camera pans along",
+ "palette": [
+  "#e5e2e6",
+  "#a387e7",
+  "#9d8bf3",
+  "#e9968a",
+  "#f9b492",
+  "#c4659b",
+  "#f94041",
+  "#f6cc3d",
+  "#83b8cf",
+  "#151215",
+  "#c96e81",
+  "#07b2f7",
+  "#faf706"
+ ],
+ "fonts": [
+  {
+   "role": "all copy (statements, prompt, checklist, wordmark)",
+   "look": "light/regular neutral grotesk, sentence/lower case, very small on canvas (~2-3% frame height) except the prompt close-up (~12%)",
+   "lookalike": "Inter Light/Regular or Geist (OFL)"
+  },
+  {
+   "role": "ghost wordmark on clouds",
+   "look": "same grotesk, huge, white at low opacity",
+   "lookalike": "Inter (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook-statement",
+   "t0": 0.0,
+   "t1": 2.28
+  },
+  {
+   "beat": "promise",
+   "t0": 2.28,
+   "t1": 6.4
+  },
+  {
+   "beat": "imagine-to-real",
+   "t0": 6.4,
+   "t1": 9.96
+  },
+  {
+   "beat": "prompt",
+   "t0": 9.96,
+   "t1": 14.2
+  },
+  {
+   "beat": "ai-working",
+   "t0": 14.2,
+   "t1": 17.7
+  },
+  {
+   "beat": "output-proof",
+   "t0": 17.7,
+   "t1": 24.7
+  },
+  {
+   "beat": "process",
+   "t0": 24.7,
+   "t1": 36.36
+  },
+  {
+   "beat": "proof-montage",
+   "t0": 36.36,
+   "t1": 39.6
+  },
+  {
+   "beat": "brand",
+   "t0": 39.6,
+   "t1": 43.56
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 2.28,
+   "beat": "hook-statement",
+   "screen": "full-frame gradient-map blobs (lavender/coral/peach) drifting; 'If you can imagine it.' small, centred",
+   "technique": "text-colour-sweep",
+   "text_anim": "line reveals left to right under a soft blurred colour sweep, then settles white",
+   "camera": "none; blobs drift",
+   "transition_in": "from blobs",
+   "transition_out": "pixel dissolve",
+   "colour": "#a387e7 / #e9968a / #f9b492, white text",
+   "dur_ms": 2280,
+   "easing": "ease-in (holds then accelerates; rmse 0.017)",
+   "sfx": [
+    {
+     "t": 0.17,
+     "type": "low hit (+21 dB rise, music downbeat? unclear)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 2.28,
+   "t1": 3.0,
+   "beat": "promise",
+   "screen": "gradient frame breaks into blocky stair-step pixels that clear to the grey canvas",
+   "technique": "pixel-dissolve",
+   "text_anim": "text dissolves with the pixels",
+   "camera": "none",
+   "transition_in": "continuous",
+   "transition_out": "clean grey canvas",
+   "colour": "gradient -> #e5e2e6",
+   "dur_ms": 1040,
+   "easing": "ease-out (bezier 0.35,0.27,0,1.15; rmse 0.014)",
+   "sfx": [
+    {
+     "t": 2.26,
+     "type": "bright glitch/shimmer (hi band, unclear)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 3.0,
+   "t1": 6.4,
+   "beat": "promise",
+   "screen": "'{ we can turn }' grows word by word inside curly braces; four small black squares jump to new corner positions on each word; then '{ ideas [thumbs] real }' in pink with arrows sliding outward, tiny thumbnails cycling inside the gap",
+   "technique": "bracket-sentence",
+   "text_anim": "word-by-word append (~330-500 ms per word), braces push outward; thumbnail flip-book inside the sentence",
+   "camera": "none",
+   "transition_in": "cut from dissolve",
+   "transition_out": "gradient smear rises from bottom",
+   "colour": "#151215 text, #c96e81 pink words, black corner squares",
+   "dur_ms": 3400,
+   "easing": "snap (corner squares jump 1 frame)",
+   "sfx": [
+    {
+     "t": 2.99,
+     "type": "unclear (music kick)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 6.4,
+   "t1": 8.6,
+   "beat": "imagine-to-real",
+   "screen": "gradient-mapped (purple/peach) render of a designer room with monitor; grade wipes away to real colour photo",
+   "technique": "grade-reveal",
+   "text_anim": "none",
+   "camera": "slow push",
+   "transition_in": "gradient smear rises from bottom of the bracket frame",
+   "transition_out": "cut 8.6",
+   "colour": "gradient map -> natural daylight",
+   "dur_ms": 2200,
+   "easing": "gradual (~1.4 s grade change)",
+   "sfx": [
+    {
+     "t": 6.43,
+     "type": "swell (unclear)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 8.6,
+   "t1": 9.96,
+   "beat": "imagine-to-real",
+   "screen": "closer room shot, monitor shows clouds",
+   "technique": "push-to-screen",
+   "text_anim": "none",
+   "camera": "cut closer, push toward the monitor",
+   "transition_in": "cut",
+   "transition_out": "cut 9.96 into the screen content",
+   "colour": "natural",
+   "dur_ms": 1360,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 8.66,
+     "type": "low hit (+11 dB)",
+     "lead_ms": -60
+    }
+   ]
+  },
+  {
+   "t0": 9.96,
+   "t1": 12.6,
+   "beat": "prompt",
+   "screen": "halftone sky with ghost 'DoableStudio' wordmark and a small prompt bar; zoom into the bar: huge 'create an motion launch |' typing",
+   "technique": "caret-follow-type",
+   "text_anim": "letters type with a black caret (~1 char / 67 ms); frame scrolls horizontally to keep the caret at ~center-left",
+   "camera": "zoom into prompt bar, then horizontal track following the caret",
+   "transition_in": "cut",
+   "transition_out": "zoom back out",
+   "colour": "#83b8cf sky, white halftone, black type",
+   "dur_ms": 2640,
+   "easing": "linear track",
+   "sfx": [
+    {
+     "t": 10.74,
+     "type": "brighter tick/whoosh (hi band)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 12.6,
+   "t1": 14.2,
+   "beat": "prompt",
+   "screen": "pull back to full sky with prompt bar; cursor submits",
+   "technique": "cursor-click",
+   "text_anim": "none",
+   "camera": "zoom out",
+   "transition_in": "continuous",
+   "transition_out": "cut to grey",
+   "colour": "sky blue",
+   "dur_ms": 1600,
+   "easing": "unclear",
+   "sfx": []
+  },
+  {
+   "t0": 14.2,
+   "t1": 16.7,
+   "beat": "ai-working",
+   "screen": "grey canvas: 'Building video' then moves top-left; checklist Scripting / Storyboard / Animation / Sound Design with small coloured icons and grey descriptions, 'Working' label",
+   "technique": "shimmer-checklist",
+   "text_anim": "'Building video' fades in with a pastel gradient shimmer sweep (~330 ms to settle black); list items appear one by one (~0.4-0.5 s apart)",
+   "camera": "none",
+   "transition_in": "cut 14.2",
+   "transition_out": "list vanishes, single dot appears",
+   "colour": "#151215, icon accents magenta/blue/yellow",
+   "dur_ms": 2500,
+   "easing": "ease-out",
+   "sfx": [
+    {
+     "t": 14.29,
+     "type": "low hit (+10 dB)",
+     "lead_ms": -90
+    }
+   ]
+  },
+  {
+   "t0": 16.7,
+   "t1": 17.7,
+   "beat": "ai-working",
+   "screen": "one red dot spawns, multiplies into a colourful dot grid, grid recolours into a skier photo, dots merge to pixels then full image, image shrinks to a card",
+   "technique": "dot-grid-resolve",
+   "text_anim": "none",
+   "camera": "none",
+   "transition_in": "single dot",
+   "transition_out": "image shrinks to card",
+   "colour": "coral/purple dots -> photo",
+   "dur_ms": 1040,
+   "easing": "ease-in (bezier 0.4,-0.13,1,0.36; rmse 0.025)",
+   "sfx": [
+    {
+     "t": 17.12,
+     "type": "low hit / granular (unclear)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 17.7,
+   "t1": 23.3,
+   "beat": "output-proof",
+   "screen": "single card replaced every 2-4 frames (logos, websites, renders); replaced cards leave a thin edge stack on the left; then many website thumbnails cascade into an overlapping pile",
+   "technique": "card-flipbook-stack",
+   "text_anim": "none",
+   "camera": "none",
+   "transition_in": "continuous",
+   "transition_out": "cards part for words",
+   "colour": "mixed thumbnails on #e5e2e6",
+   "dur_ms": 5600,
+   "easing": "hard swaps (67-130 ms per card)",
+   "sfx": [
+    {
+     "t": 18.15,
+     "type": "low hit",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 23.3,
+   "t1": 24.7,
+   "beat": "output-proof",
+   "screen": "'we' and 'create' slide out to the sides as a red hero card lands between them, then blur-out",
+   "technique": "word-split-card",
+   "text_anim": "words push apart from centre as card grows (~400 ms)",
+   "camera": "none",
+   "transition_in": "continuous",
+   "transition_out": "blur dissolve into gradient",
+   "colour": "#e74052 hero card, black words",
+   "dur_ms": 1400,
+   "easing": "ease-out",
+   "sfx": [
+    {
+     "t": 23.74,
+     "type": "whoosh (unclear)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 24.7,
+   "t1": 27.98,
+   "beat": "process",
+   "screen": "red/yellow/magenta gradient rises from bottom; 'quality launch video for clients.' tiny with corner squares",
+   "technique": "bracket-sentence",
+   "text_anim": "words appear then letter-spacing widens",
+   "camera": "none",
+   "transition_in": "blur dissolve",
+   "transition_out": "line unfolds into card",
+   "colour": "#f94041 / #f6cc3d / magenta on grey",
+   "dur_ms": 3280,
+   "easing": "slow",
+   "sfx": [
+    {
+     "t": 24.29,
+     "type": "swell (+14 dB, 1.65 s)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 27.98,
+   "t1": 36.36,
+   "beat": "process",
+   "screen": "a thin line opens into a skewed photo plane with four corner handles that snaps flat as card '1. Script'; camera pans along a curved white line with yellow/cyan node dots to '2. Storyboard' (image fills in from gradient to photo) and '3. Animation'",
+   "technique": "node-path-cards",
+   "text_anim": "card captions small, centred under image",
+   "camera": "2D pans: 58% x / 84% y in 720 ms; 34% x / 66% y in 640 ms",
+   "transition_in": "card unfold (800 ms, 2%->51% area, rotates to -20deg then flat)",
+   "transition_out": "zoom out to node map ~35.5",
+   "colour": "white cards, #faf706 and #07b2f7 dots on red/magenta gradient",
+   "dur_ms": 8380,
+   "easing": "pan ease-out (bezier 0.28,0.14,0.07,0.95; rmse 0.001)",
+   "sfx": [
+    {
+     "t": 29.45,
+     "type": "low hit / whoosh (unclear)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 36.36,
+   "t1": 38.0,
+   "beat": "proof-montage",
+   "screen": "dark product UI cards (sparkle light trail, 'Hypertune' dashboard) on gradient",
+   "technique": "ui-card-push",
+   "text_anim": "none",
+   "camera": "push in",
+   "transition_in": "cut",
+   "transition_out": "cut 38.0",
+   "colour": "dark UI, green glow",
+   "dur_ms": 1640,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 36.32,
+     "type": "swell",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 38.0,
+   "t1": 39.6,
+   "beat": "proof-montage",
+   "screen": "website cards each grow bigger than the last (portrait, forest site, mountain), cuts every 120-360 ms",
+   "technique": "cards-grow-cut",
+   "text_anim": "none",
+   "camera": "scale up per card",
+   "transition_in": "cut",
+   "transition_out": "cut 39.6 to blobs",
+   "colour": "mixed",
+   "dur_ms": 1600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 37.93,
+     "type": "low hit",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 39.6,
+   "t1": 43.56,
+   "beat": "brand",
+   "screen": "gradient-map blobs again; small white 'DoableStudio' wordmark centred",
+   "technique": "bookend-wordmark",
+   "text_anim": "fade in, hold, fade",
+   "camera": "none; blobs drift",
+   "transition_in": "cut",
+   "transition_out": "black",
+   "colour": "lavender/coral blobs, white text",
+   "dur_ms": 3960,
+   "easing": "fade",
+   "sfx": [
+    {
+     "t": 39.76,
+     "type": "low hit (+10.6 dB)",
+     "lead_ms": 0
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "pixel-dissolve",
+   "t0": 2.28,
+   "t1": 3.28,
+   "active_ms": 1040,
+   "curve": [
+    0.0,
+    0.1,
+    0.45,
+    0.77,
+    0.92,
+    0.95,
+    0.98,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.35,
+    0.27,
+    0.0,
+    1.15
+   ],
+   "from_to": "grey canvas revealed 2%->96%",
+   "notes": "rmse 0.014; blocky stair-step edge, not a soft dissolve"
+  },
+  {
+   "name": "text-colour-sweep",
+   "t0": 0.24,
+   "t1": 1.2,
+   "active_ms": 1000,
+   "curve": [
+    0.0,
+    -0.07,
+    -0.09,
+    -0.16,
+    -0.23,
+    -0.2,
+    0.02,
+    0.37,
+    0.63,
+    0.79,
+    1.0
+   ],
+   "bezier": [
+    0.83,
+    -0.49,
+    0.32,
+    -0.15
+   ],
+   "from_to": "closeness to end frame -0.01->0.94",
+   "notes": "rmse 0.017; first half gets further from the end (colour sweep passes), then resolves"
+  },
+  {
+   "name": "dot-grid-resolve",
+   "t0": 16.7,
+   "t1": 17.66,
+   "active_ms": 1040,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.02,
+    0.07,
+    0.17,
+    0.3,
+    0.41,
+    0.52,
+    1.0
+   ],
+   "bezier": [
+    0.4,
+    -0.13,
+    1.0,
+    0.36
+   ],
+   "from_to": "closeness to final image 0->0.73",
+   "notes": "rmse 0.025; one dot -> many -> photo"
+  },
+  {
+   "name": "card-unfold",
+   "t0": 27.98,
+   "t1": 28.72,
+   "active_ms": 800,
+   "curve": [
+    0.0,
+    0.04,
+    0.37,
+    0.58,
+    0.65,
+    0.67,
+    0.65,
+    0.6,
+    0.75,
+    1.01,
+    1.0
+   ],
+   "bezier": [
+    0.79,
+    1.47,
+    0.22,
+    -0.01
+   ],
+   "from_to": "area 2.3%->50.7%, height 18%->95%, angle 0->-20deg then flat",
+   "notes": "rmse 0.076 = rough; two-stage: skewed plane, pause, snap flat"
+  },
+  {
+   "name": "node-pan",
+   "t0": 29.2,
+   "t1": 29.9,
+   "active_ms": 720,
+   "curve": [
+    0.0,
+    0.11,
+    0.38,
+    0.62,
+    0.76,
+    0.85,
+    0.91,
+    0.95,
+    0.97,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.28,
+    0.14,
+    0.07,
+    0.95
+   ],
+   "from_to": "pan x -1%->-58%, y 1.5%->84%",
+   "notes": "camera mode, rmse 0.001"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "bracket-sentence",
+   "name": "Bracketed word-append sentence",
+   "description": "Tiny centred sentence inside curly braces; each new word pushes the braces outward and four black corner squares jump to new spots. Key words turn pink and hold a mini thumbnail flip-book in the gap.",
+   "numbers": "~330-500 ms per word; corner squares jump in 1 frame",
+   "sfx": "texter tick per word (ref unclear under music)"
+  },
+  {
+   "id": "grade-reveal",
+   "name": "Gradient-map to real grade reveal",
+   "description": "A scene first appears through the brand gradient map (imagined), then the grade wipes away to the natural photo (real). Story told by colour alone.",
+   "numbers": "~1.4 s grade change inside a 2.2 s shot",
+   "sfx": "swell"
+  },
+  {
+   "id": "pixel-dissolve",
+   "name": "Stair-step pixel dissolve",
+   "description": "Full frame breaks into blocky pixels that clear to the canvas, like a low-res wipe.",
+   "numbers": "1.04 s, ease-out, 2%->96% reveal",
+   "sfx": "glitch/shimmer"
+  },
+  {
+   "id": "caret-follow-type",
+   "name": "Caret-following prompt type",
+   "description": "Zoom deep into the prompt bar so the typed text is huge; the frame tracks horizontally with the caret.",
+   "numbers": "~67 ms per character; type ~12% frame height",
+   "sfx": "typing"
+  },
+  {
+   "id": "dot-grid-resolve",
+   "name": "Dot grid to image",
+   "description": "One dot spawns, multiplies into a coloured grid, which recolours and merges into the output image.",
+   "numbers": "1.04 s, ease-in",
+   "sfx": "granular spawn"
+  },
+  {
+   "id": "card-flipbook-stack",
+   "name": "Flip-book card swap with edge stack",
+   "description": "Cards replace each other every 2-4 frames; each old card leaves a sliver on the left so the stack visibly thickens.",
+   "numbers": "67-130 ms per card, ~5.6 s run",
+   "sfx": "card tick per swap"
+  },
+  {
+   "id": "node-path-cards",
+   "name": "Process cards on a node path",
+   "description": "Steps are cards joined by a curved line with coloured node dots; the camera pans along the line between them; a card unfolds from a line with perspective handles.",
+   "numbers": "pan 720 ms ease-out over 58%x/84%y; unfold 800 ms",
+   "sfx": "transform swoosh per pan"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "bracket-sentence word appends",
+   "type": "texter tick",
+   "gain_db": -14,
+   "lead_s": 0.005
+  },
+  {
+   "event": "pixel-dissolve",
+   "type": "glitch flicker",
+   "gain_db": -12,
+   "lead_s": 0.1
+  },
+  {
+   "event": "caret-follow-type / prompt",
+   "type": "typing",
+   "gain_db": -14,
+   "lead_s": 0.01
+  },
+  {
+   "event": "prompt submit click",
+   "type": "click",
+   "gain_db": -10,
+   "lead_s": 0.01
+  },
+  {
+   "event": "shimmer-checklist / 'Building video'",
+   "type": "tonal shimmer",
+   "gain_db": -12,
+   "lead_s": 0.1
+  },
+  {
+   "event": "dot-grid-resolve",
+   "type": "granular splash",
+   "gain_db": -12,
+   "lead_s": 0.07
+  },
+  {
+   "event": "card-flipbook swaps",
+   "type": "short select tick",
+   "gain_db": -16,
+   "lead_s": 0.02
+  },
+  {
+   "event": "card-unfold / node-pan",
+   "type": "transform swoosh",
+   "gain_db": -12,
+   "lead_s": 0.27
+  },
+  {
+   "event": "grade-reveal / gradient rises",
+   "type": "riser/swell",
+   "gain_db": -12,
+   "lead_s": 0.6
+  }
+ ],
+ "stats": {
+  "move_median_ms": 120,
+  "still_ratio": 0.37,
+  "shots": 16,
+  "hits_per_s": null,
+  "notes": "8 hard cuts (cuts.txt); 36 motion bursts, many 40-80 ms = flip-book card swaps; audio is beat-driven music (30.6 onsets/10s, low hits 0.1-0.2 kHz centroid track cuts) so individual SFX types are mostly unclear; hi-band events of 2-5 kHz ~600 ms recur every 0.3-1 s (likely hats/swooshes in the track)"
+ },
+ "lessons": [
+  "Tell 'imagine -> real' with colour: gradient-map first, then wipe to the natural grade.",
+  "A tiny sentence in curly braces with jumping corner squares makes text feel like code/system UI without a UI mockup.",
+  "Zoom deep into the prompt bar and track the caret: typing becomes cinematic, not a small box.",
+  "Show the AI working with a short checklist plus one generative visual (dot grid -> image) rather than a spinner.",
+  "Flip-book cards every 2-4 frames give 'lots of output' in seconds; leave an edge stack so the volume reads.",
+  "Process = cards on a node path with camera pans (720 ms ease-out), not slides.",
+  "Bookend with the same gradient blobs + small wordmark.",
+  "Avoid: 43 s is long and copy is tiny (2-3% height); trim for social and enlarge text."
+ ]
+}

@@ -1,0 +1,16 @@
+[
+{
+"label": "3d title assemble 0.0-1.0",
+"video": "D:/Motion-Graphics/References/vox/r14.mp4",
+"t0": 0.0,
+"t1": 1.0,
+"n": 10
+},
+{
+"label": "pawn break 12.25-13.5",
+"video": "D:/Motion-Graphics/References/vox/r14.mp4",
+"t0": 12.25,
+"t1": 13.5,
+"n": 10
+}
+]

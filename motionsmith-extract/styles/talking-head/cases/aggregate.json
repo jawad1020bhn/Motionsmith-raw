@@ -1,0 +1,1463 @@
+{
+ "reels": [
+  {
+   "reel": "r01",
+   "type": "finished piece (presenter cut-out explainer, 9:16, short teaser)",
+   "sub_look": "bright-flat alternating with deep red/navy studio stages; filmed presenter cut out and placed into designed stages",
+   "palette": [
+    {
+     "hex": "#180409",
+     "share": 0.241
+    },
+    {
+     "hex": "#fcfcfc",
+     "share": 0.231
+    },
+    {
+     "hex": "#eceaed",
+     "share": 0.222
+    },
+    {
+     "hex": "#0f1e38",
+     "share": 0.109
+    },
+    {
+     "hex": "#674b3d",
+     "share": 0.067
+    },
+    {
+     "hex": "#9da460",
+     "share": 0.058
+    },
+    {
+     "hex": "#c3c1af",
+     "share": 0.05
+    },
+    {
+     "hex": "#346baf",
+     "share": 0.022
+    }
+   ],
+   "fonts": [
+    {
+     "role": "kinetic words",
+     "look": "grotesk light/regular + heavy black weights mixed, lowercase",
+     "lookalike": "Inter Light + Inter Black (OFL)"
+    },
+    {
+     "role": "stickers",
+     "look": "small grotesk on neon-yellow labels",
+     "lookalike": "Inter SemiBold (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30.0,
+    "duration_s": 6.89,
+    "audio": true,
+    "music": "unclear"
+   },
+   "lessons": [
+    "Hard stage colour switches on every beat give talking content rhythm.",
+    "Neon-yellow sticker labels are a quick hierarchy tool.",
+    "Faces were blurred by the source; for your own work use the client presenter or no person.",
+    "7 s is a teaser; each word gets only ~0.3 s, readable only because words are huge."
+   ]
+  },
+  {
+   "reel": "r02",
+   "type": "finished piece (presenter cut-out explainer, 9:16, short)",
+   "sub_look": "deep navy studio with a cut-out seated presenter; red alert stage and green organic stage for contrast",
+   "palette": [
+    {
+     "hex": "#0a1b38",
+     "share": 0.372
+    },
+    {
+     "hex": "#150a0d",
+     "share": 0.17
+    },
+    {
+     "hex": "#a4bc60",
+     "share": 0.104
+    },
+    {
+     "hex": "#535a38",
+     "share": 0.103
+    },
+    {
+     "hex": "#7d894b",
+     "share": 0.078
+    },
+    {
+     "hex": "#dae0b5",
+     "share": 0.074
+    },
+    {
+     "hex": "#306ab2",
+     "share": 0.062
+    },
+    {
+     "hex": "#9e9ea5",
+     "share": 0.037
+    }
+   ],
+   "fonts": [
+    {
+     "role": "lines",
+     "look": "grotesk light lowercase with one heavy black keyword",
+     "lookalike": "Inter Light + Inter Black (OFL)"
+    },
+    {
+     "role": "accent word",
+     "look": "neon-yellow italic script",
+     "lookalike": "Caveat (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30.0,
+    "duration_s": 8.22,
+    "audio": true,
+    "music": "unclear"
+   },
+   "lessons": [
+    "A cut-out presenter on a deep colour stage reads premium.",
+    "One heavy keyword per line in black weight; rest light.",
+    "The arrow-turning-red icon is a clear 1-s problem beat.",
+    "Short pieces still need a clear end; this one stops mid-thought."
+   ]
+  },
+  {
+   "reel": "r03",
+   "type": "split-board talking head (9:16): graphic card on top, interview video card below",
+   "sub_look": "board: grey textured backdrop, two rounded cards stacked, small brand pill at the top, green accent",
+   "palette": [
+    {
+     "hex": "#848482",
+     "share": 0.165
+    },
+    {
+     "hex": "#020302",
+     "share": 0.159
+    },
+    {
+     "hex": "#999997",
+     "share": 0.146
+    },
+    {
+     "hex": "#6b6a68",
+     "share": 0.119
+    },
+    {
+     "hex": "#4c4e4b",
+     "share": 0.118
+    },
+    {
+     "hex": "#151915",
+     "share": 0.109
+    },
+    {
+     "hex": "#33332e",
+     "share": 0.101
+    },
+    {
+     "hex": "#c8c4bf",
+     "share": 0.084
+    }
+   ],
+   "fonts": [
+    {
+     "role": "board words",
+     "look": "heavy condensed caps in green/yellow",
+     "lookalike": "Anton (OFL)"
+    },
+    {
+     "role": "small lines",
+     "look": "grotesk regular green",
+     "lookalike": "Inter (OFL)"
+    }
+   ],
+   "format": {
+    "w": 716,
+    "h": 1274,
+    "aspect": "9:16",
+    "fps": 30.0,
+    "duration_s": 20.82,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "Split board keeps the face on screen while the top card does the storytelling.",
+    "One metaphor object (pawns) carried through the whole video.",
+    "No subtitles works only because the top card carries one word per point.",
+    "End card is too small and too long (1.7 s of black)."
+   ]
+  },
+  {
+   "reel": "r04",
+   "type": "AI-generated presenter explainer with kinetic captions (9:16)",
+   "sub_look": "warm red brick studio set, presenter at a desk, cream/maroon type, pixel-square glitch accents",
+   "palette": [
+    {
+     "hex": "#080808",
+     "share": 0.207
+    },
+    {
+     "hex": "#524c3b",
+     "share": 0.158
+    },
+    {
+     "hex": "#262a22",
+     "share": 0.146
+    },
+    {
+     "hex": "#7c7151",
+     "share": 0.14
+    },
+    {
+     "hex": "#431011",
+     "share": 0.135
+    },
+    {
+     "hex": "#af9866",
+     "share": 0.107
+    },
+    {
+     "hex": "#82271d",
+     "share": 0.056
+    },
+    {
+     "hex": "#e2ce9a",
+     "share": 0.052
+    }
+   ],
+   "fonts": [
+    {
+     "role": "giant words",
+     "look": "ultra-condensed caps cream with dot texture",
+     "lookalike": "Bebas Neue (OFL)"
+    },
+    {
+     "role": "caption mix",
+     "look": "mixed: condensed caps, rounded bold, handwritten, curved text",
+     "lookalike": "Anton + Fredoka + Caveat (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30.0,
+    "duration_s": 13.6,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "Giant word behind the subject is the strongest hook frame.",
+    "AI-still inserts keep a talking head moving without footage.",
+    "Too many fonts at once gets messy; keep to 2-3.",
+    "Pixel-square sparkle is a cheap texture that ties the edit together."
+   ]
+  },
+  {
+   "reel": "r05",
+   "type": "cut-out presenter teaser (9:16), single variant of talking-head r01",
+   "sub_look": "deep maroon studio, white-clad seated presenter (face blurred in source), white grotesk words, black graphic beats",
+   "palette": [
+    {
+     "hex": "#070001",
+     "share": 0.387
+    },
+    {
+     "hex": "#23050a",
+     "share": 0.23
+    },
+    {
+     "hex": "#440914",
+     "share": 0.121
+    },
+    {
+     "hex": "#fdfdfd",
+     "share": 0.12
+    },
+    {
+     "hex": "#5f242d",
+     "share": 0.053
+    },
+    {
+     "hex": "#824049",
+     "share": 0.042
+    },
+    {
+     "hex": "#a37e77",
+     "share": 0.024
+    },
+    {
+     "hex": "#c6b9b5",
+     "share": 0.023
+    }
+   ],
+   "fonts": [
+    {
+     "role": "words",
+     "look": "grotesk light/regular lowercase, white",
+     "lookalike": "Inter Light (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30.0,
+    "duration_s": 6.89,
+    "audio": true,
+    "music": "unclear"
+   },
+   "lessons": [
+    "One word per beat behind the subject reads instantly.",
+    "Graphic beats without the person give rhythm in a 7 s piece.",
+    "Brand card must stay on screen longer than 0.7 s."
+   ]
+  },
+  {
+   "reel": "r06",
+   "type": "podcast clip with designed intro (9:16)",
+   "sub_look": "dark stage: blue-black studio, two people at a lit table seen wide; mid/close multicam; red serif title; projected brand logo + portrait",
+   "palette": [
+    {
+     "hex": "#050308",
+     "share": 0.278
+    },
+    {
+     "hex": "#1e1f2c",
+     "share": 0.243
+    },
+    {
+     "hex": "#2e3646",
+     "share": 0.181
+    },
+    {
+     "hex": "#888fa6",
+     "share": 0.089
+    },
+    {
+     "hex": "#b5b2ca",
+     "share": 0.085
+    },
+    {
+     "hex": "#566071",
+     "share": 0.076
+    },
+    {
+     "hex": "#ae6565",
+     "share": 0.025
+    },
+    {
+     "hex": "#712d2f",
+     "share": 0.023
+    }
+   ],
+   "fonts": [
+    {
+     "role": "title",
+     "look": "serif italic bold red for the key words, small white grotesk 'Money is'",
+     "lookalike": "Playfair Display Italic (OFL) + Inter"
+    },
+    {
+     "role": "captions",
+     "look": "small white grotesk, 1-3 words, centred mid-low",
+     "lookalike": "Inter SemiBold (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 23.976,
+    "duration_s": 32.06,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "Open a podcast clip on the wide set with a poster-style title.",
+    "Projecting the subject of the story behind the set adds context without leaving it.",
+    "Captions are too small for phones here; go bigger.",
+    "Faces of real public figures: never reproduce them."
+   ]
+  },
+  {
+   "reel": "r07",
+   "type": "walk-and-talk on location with kinetic captions (9:16, real estate)",
+   "sub_look": "bright new-build house interiors, presenter in black walking to camera, colourful bold captions (yellow, red, cyan)",
+   "palette": [
+    {
+     "hex": "#999691",
+     "share": 0.211
+    },
+    {
+     "hex": "#b4b1ac",
+     "share": 0.193
+    },
+    {
+     "hex": "#756e64",
+     "share": 0.142
+    },
+    {
+     "hex": "#f9f9f9",
+     "share": 0.124
+    },
+    {
+     "hex": "#4c483f",
+     "share": 0.121
+    },
+    {
+     "hex": "#1a1b18",
+     "share": 0.115
+    },
+    {
+     "hex": "#cfdad8",
+     "share": 0.085
+    },
+    {
+     "hex": "#d58a1f",
+     "share": 0.008
+    }
+   ],
+   "fonts": [
+    {
+     "role": "captions",
+     "look": "rounded heavy sans, mixed colours per word, outline/shadow",
+     "lookalike": "Poppins ExtraBold (OFL)"
+    },
+    {
+     "role": "logo",
+     "look": "chrome/3D wordmark",
+     "lookalike": "unclear"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30.0,
+    "duration_s": 35.69,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "Walk-and-talk through the product (the house) proves the service.",
+    "Colourful pop captions fit friendly local businesses, not premium brands.",
+    "Logo card at the end is too long (3.7 s).",
+    "Show results b-roll, not people, for the proof beat."
+   ]
+  },
+  {
+   "reel": "r08",
+   "type": "studio talking head with neon props and graphic inserts (9:16)",
+   "sub_look": "dark studio: slatted wood wall, plant, mic with glowing 3D icons perched on it (key, brain, mic); purple/yellow neon accents",
+   "palette": [
+    {
+     "hex": "#090609",
+     "share": 0.473
+    },
+    {
+     "hex": "#1d191e",
+     "share": 0.208
+    },
+    {
+     "hex": "#2a2f48",
+     "share": 0.088
+    },
+    {
+     "hex": "#4f2a1d",
+     "share": 0.067
+    },
+    {
+     "hex": "#c8c7c7",
+     "share": 0.061
+    },
+    {
+     "hex": "#725742",
+     "share": 0.05
+    },
+    {
+     "hex": "#938684",
+     "share": 0.031
+    },
+    {
+     "hex": "#d8b075",
+     "share": 0.022
+    }
+   ],
+   "fonts": [
+    {
+     "role": "captions",
+     "look": "white grotesk bold, keyword in purple/yellow, centred chest height",
+     "lookalike": "Inter Bold (OFL)"
+    },
+    {
+     "role": "insert titles",
+     "look": "small grotesk on dark",
+     "lookalike": "Inter (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30.0,
+    "duration_s": 33.32,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "Props on the mic give chapters without cutting away.",
+    "Inserts in the same dark palette keep it premium.",
+    "Do not use real people portraits; make an anonymous authority card.",
+    "Captions sit over the mic: keep them clear of the props."
+   ]
+  },
+  {
+   "reel": "r09",
+   "type": "talking head + screen demo split with AI-cinematic intro (9:16)",
+   "sub_look": "intro: warm AI period scenes (1931 city bridge, gilded portrait, noir chair); body: top half app UI, bottom half talker in a warm room",
+   "palette": [
+    {
+     "hex": "#100606",
+     "share": 0.266
+    },
+    {
+     "hex": "#faf8f6",
+     "share": 0.189
+    },
+    {
+     "hex": "#e9d2c8",
+     "share": 0.141
+    },
+    {
+     "hex": "#382727",
+     "share": 0.127
+    },
+    {
+     "hex": "#938278",
+     "share": 0.087
+    },
+    {
+     "hex": "#bfa99f",
+     "share": 0.082
+    },
+    {
+     "hex": "#555458",
+     "share": 0.071
+    },
+    {
+     "hex": "#8c4b2d",
+     "share": 0.036
+    }
+   ],
+   "fonts": [
+    {
+     "role": "intro titles",
+     "look": "serif caps + italic serif title in gold",
+     "lookalike": "Cormorant Garamond (OFL)"
+    },
+    {
+     "role": "captions",
+     "look": "tiny white grotesk under the talker",
+     "lookalike": "Inter (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30.0,
+    "duration_s": 33.44,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "Show the finished result first (cold open), then the how.",
+    "Split screen keeps a demo personal.",
+    "Captions are far too small; use the style minimum.",
+    "Never reuse famous film characters or real people; end on your own result."
+   ]
+  }
+ ],
+ "stats": {
+  "move_median_ms": {
+   "n": 9,
+   "p25": 167.0,
+   "median": 233.0,
+   "p75": 300.0,
+   "min": 33.0,
+   "max": 800.0
+  },
+  "still_ratio": {
+   "n": 9,
+   "p25": 0.113,
+   "median": 0.289,
+   "p75": 0.515,
+   "min": 0.025,
+   "max": 0.911
+  },
+  "hits_per_s": {
+   "n": 9,
+   "p25": 2.73,
+   "median": 2.79,
+   "p75": 3.83,
+   "min": 2.55,
+   "max": 5.95
+  },
+  "duration_s": {
+   "n": 9,
+   "p25": 8.2,
+   "median": 20.6,
+   "p75": 33.3,
+   "min": 6.9,
+   "max": 35.7
+  },
+  "shot_ms": {
+   "n": 66,
+   "p25": 1400.0,
+   "median": 2275.0,
+   "p75": 3700.0,
+   "min": 250.0,
+   "max": 17000.0
+  },
+  "shots_per_s": {
+   "n": 9,
+   "p25": 0.2801120448179272,
+   "median": 0.48543689320388345,
+   "p75": 0.5147058823529412,
+   "min": 0.21021021021021022,
+   "max": 0.8695652173913043
+  },
+  "sig_active_ms": {
+   "n": 17,
+   "p25": 633.0,
+   "median": 833.0,
+   "p75": 1543.0,
+   "min": 100.0,
+   "max": 3033.0
+  }
+ },
+ "beats": [
+  [
+   "hook",
+   9
+  ],
+  [
+   "point",
+   4
+  ],
+  [
+   "problem",
+   3
+  ],
+  [
+   "talk",
+   3
+  ],
+  [
+   "cta",
+   3
+  ],
+  [
+   "promise",
+   2
+  ],
+  [
+   "point 1",
+   2
+  ],
+  [
+   "point 2",
+   2
+  ],
+  [
+   "payoff",
+   2
+  ],
+  [
+   "example",
+   2
+  ],
+  [
+   "brand",
+   2
+  ],
+  [
+   "brand / cta",
+   1
+  ],
+  [
+   "problem 2",
+   1
+  ],
+  [
+   "proof",
+   1
+  ],
+  [
+   "context",
+   1
+  ],
+  [
+   "b-roll",
+   1
+  ],
+  [
+   "logo",
+   1
+  ],
+  [
+   "authority",
+   1
+  ],
+  [
+   "example 2",
+   1
+  ],
+  [
+   "close",
+   1
+  ],
+  [
+   "intro talk",
+   1
+  ],
+  [
+   "demo",
+   1
+  ],
+  [
+   "result",
+   1
+  ]
+ ],
+ "techniques": [
+  {
+   "id": "presenter-cutout-kinetic",
+   "reels": [
+    "r01"
+   ],
+   "names": [
+    "Cut-out presenter in designed stages"
+   ],
+   "numbers": [
+    "stage switch every 0.3-0.6 s; words 8-15% frame height; presenter 50-70% height"
+   ],
+   "sfx": [
+    "pop per word, whoosh per stage switch"
+   ]
+  },
+  {
+   "id": "radial-line-burst",
+   "reels": [
+    "r01"
+   ],
+   "names": [
+    "Radial line burst"
+   ],
+   "numbers": [
+    "12-20 lines, ~300 ms"
+   ],
+   "sfx": [
+    "short burst/whoosh"
+   ]
+  },
+  {
+   "id": "chip-burst",
+   "reels": [
+    "r02"
+   ],
+   "names": [
+    "Task chips burst around an object"
+   ],
+   "numbers": [
+    "8-12 chips, stagger ~40 ms"
+   ],
+   "sfx": [
+    "pop cluster"
+   ]
+  },
+  {
+   "id": "split-board",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Split board (graphic card over talker card)"
+   ],
+   "numbers": [
+    "cards ~88% width, top ~40% height, bottom ~22% height; 3-4% gap; brand pill ~6% width at top"
+   ],
+   "sfx": [
+    "flash/whoosh on top-card swaps"
+   ]
+  },
+  {
+   "id": "multicam-split",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Two angles at once"
+   ],
+   "numbers": [
+    "swap back to graphics every 2-3 s"
+   ],
+   "sfx": [
+    "none"
+   ]
+  },
+  {
+   "id": "giant-word-behind",
+   "reels": [
+    "r04"
+   ],
+   "names": [
+    "Giant word behind the presenter"
+   ],
+   "numbers": [
+    "word height 40-60% of frame; settles in ~0.5 s"
+   ],
+   "sfx": [
+    "low hit"
+   ]
+  },
+  {
+   "id": "mixed-font-captions",
+   "reels": [
+    "r04"
+   ],
+   "names": [
+    "Mixed-font captions"
+   ],
+   "numbers": [
+    "1-3 words per card, ~0.4 s each"
+   ],
+   "sfx": [
+    "small ticks"
+   ]
+  },
+  {
+   "id": "label-tags-around",
+   "reels": [
+    "r04"
+   ],
+   "names": [
+    "Label tags around the talker"
+   ],
+   "numbers": [
+    "5-7 tags, ~60 ms stagger"
+   ],
+   "sfx": [
+    "pop per tag"
+   ]
+  },
+  {
+   "id": "word-card-behind",
+   "reels": [
+    "r05"
+   ],
+   "names": [
+    "Word card behind the talker"
+   ],
+   "numbers": [
+    "~0.3 s per word; card ~70% of frame height"
+   ],
+   "sfx": [
+    "tick per word"
+   ]
+  },
+  {
+   "id": "title-over-wide",
+   "reels": [
+    "r06"
+   ],
+   "names": [
+    "Title over the wide stage"
+   ],
+   "numbers": [
+    "people ~15% of frame height; title in top third"
+   ],
+   "sfx": [
+    "low swell"
+   ]
+  },
+  {
+   "id": "podcast-multicam-rhythm",
+   "reels": [
+    "r06"
+   ],
+   "names": [
+    "Podcast multicam rhythm"
+   ],
+   "numbers": [
+    "shots 2-4 s; wide breather ~2.5 s"
+   ],
+   "sfx": [
+    "none (voice only)"
+   ]
+  },
+  {
+   "id": "walk-and-talk",
+   "reels": [
+    "r07"
+   ],
+   "names": [
+    "Walk-and-talk"
+   ],
+   "numbers": [
+    "one room per 3-6 s; presenter full body to knees"
+   ],
+   "sfx": [
+    "whoosh on whips"
+   ]
+  },
+  {
+   "id": "logo-pop-over-talker",
+   "reels": [
+    "r07"
+   ],
+   "names": [
+    "Logo pops over the talker"
+   ],
+   "numbers": [
+    "logo ~70% width, overshoot ~1.1"
+   ],
+   "sfx": [
+    "pop + shimmer"
+   ]
+  },
+  {
+   "id": "prop-icon-on-mic",
+   "reels": [
+    "r08"
+   ],
+   "names": [
+    "Glowing prop on the mic"
+   ],
+   "numbers": [
+    "icon ~12% of frame width, glow pulse ~1 s"
+   ],
+   "sfx": [
+    "shimmer on swap"
+   ]
+  },
+  {
+   "id": "portrait-circle-card",
+   "reels": [
+    "r08"
+   ],
+   "names": [
+    "Portrait on a red circle"
+   ],
+   "numbers": [
+    "circle ~60% width; name ~5% height"
+   ],
+   "sfx": [
+    "paper slide"
+   ]
+  },
+  {
+   "id": "screen-demo-split",
+   "reels": [
+    "r09"
+   ],
+   "names": [
+    "Screen-demo split"
+   ],
+   "numbers": [
+    "UI ~50% of height, zoom 110-140% on focus; talker ~45%"
+   ],
+   "sfx": [
+    "clicks on clicks"
+   ]
+  },
+  {
+   "id": "cinematic-cold-open",
+   "reels": [
+    "r09"
+   ],
+   "names": [
+    "AI-cinematic cold open"
+   ],
+   "numbers": [
+    "4 scenes in ~7 s"
+   ],
+   "sfx": [
+    "low swell, cinematic hit on the cut to the talker"
+   ]
+  }
+ ],
+ "sfx": {
+  "whoosh / swell": {
+   "top_files": [],
+   "lead_s": {
+    "n": 9,
+    "p25": 0.13,
+    "median": 0.13,
+    "p75": 0.13,
+    "min": 0.13,
+    "max": 0.13
+   },
+   "gain_db": {
+    "n": 9,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "click / tick / pop": {
+   "top_files": [],
+   "lead_s": {
+    "n": 9,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 9,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "low impact / boom": {
+   "top_files": [],
+   "lead_s": {
+    "n": 2,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 2,
+    "p25": -6.0,
+    "median": -6.0,
+    "p75": -6.0,
+    "min": -6.0,
+    "max": -6.0
+   }
+  }
+ },
+ "signature_moves": [
+  {
+   "name": "presenter kinetic word swap",
+   "t0": 1.0,
+   "t1": 2.0,
+   "active_ms": 1000,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "no single burst measured",
+   "reel": "r01"
+  },
+  {
+   "name": "radial line burst",
+   "t0": 2.0,
+   "t1": 3.5,
+   "active_ms": 433,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 2.033 s: ease-out (fast start, long settle), peak 18.0",
+   "reel": "r01"
+  },
+  {
+   "name": "arrow icon turns red",
+   "t0": 2.0,
+   "t1": 3.4,
+   "active_ms": 567,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 1.733 s: ease-in-out, peak 61.9",
+   "reel": "r02"
+  },
+  {
+   "name": "chip burst around sphere",
+   "t0": 4.5,
+   "t1": 6.0,
+   "active_ms": 100,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 5.533 s: ease-in (slow start, hard end), peak 95.2",
+   "reel": "r02"
+  },
+  {
+   "name": "card green swap",
+   "t0": 3.0,
+   "t1": 3.6,
+   "mode": "settle",
+   "active_ms": 633,
+   "curve": [
+    0.0,
+    -0.08,
+    -0.32,
+    -0.18,
+    0.25,
+    0.99,
+    0.99,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "closeness_to_end: [-0.0, 1.0]",
+   "notes": "fit rmse 0.058; curve shape only, read the strip",
+   "reel": "r03"
+  },
+  {
+   "name": "pawns branch",
+   "t0": 13.0,
+   "t1": 15.0,
+   "mode": "settle",
+   "active_ms": 2033,
+   "curve": [
+    0.0,
+    0.63,
+    0.88,
+    0.91,
+    0.93,
+    0.94,
+    0.94,
+    0.94,
+    0.94,
+    0.94,
+    1.0
+   ],
+   "bezier": [
+    0.24,
+    1.3,
+    0.0,
+    0.75
+   ],
+   "from_to": "closeness_to_end: [0.0, 0.96]",
+   "notes": "fit rmse 0.027",
+   "reel": "r03"
+  },
+  {
+   "name": "giant WHAT settles",
+   "t0": 0.0,
+   "t1": 0.7,
+   "mode": "settle",
+   "active_ms": 733,
+   "curve": [
+    0.0,
+    -0.06,
+    -0.44,
+    -0.55,
+    -0.54,
+    -0.39,
+    -0.17,
+    -0.0,
+    0.18,
+    0.48,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "closeness_to_end: [0.01, 0.82]",
+   "notes": "fit rmse 0.038; curve shape only, read the strip",
+   "reel": "r04"
+  },
+  {
+   "name": "labels pop",
+   "t0": 12.0,
+   "t1": 12.8,
+   "mode": "enter",
+   "active_ms": 833,
+   "curve": [
+    0.0,
+    0.43,
+    0.61,
+    0.77,
+    1.15,
+    1.15,
+    1.11,
+    0.97,
+    0.98,
+    0.99,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "width_pct: [49.48, 88.54]",
+   "notes": "fit rmse 0.059; curve shape only, read the strip",
+   "reel": "r04"
+  },
+  {
+   "name": "word card swaps",
+   "t0": 0.25,
+   "t1": 2.3,
+   "mode": "settle",
+   "active_ms": 2100,
+   "curve": [
+    0.0,
+    -0.26,
+    -0.48,
+    -0.53,
+    -0.55,
+    -0.51,
+    -0.32,
+    -0.14,
+    -0.12,
+    -0.17,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "closeness_to_end: [-0.02, 0.52]",
+   "notes": "fit rmse 0.106; curve shape only, read the strip",
+   "reel": "r05"
+  },
+  {
+   "name": "radial burst",
+   "t0": 4.0,
+   "t1": 4.6,
+   "mode": "iris",
+   "active_ms": 633,
+   "curve": [
+    0.0,
+    0.66,
+    0.81,
+    0.88,
+    0.91,
+    0.92,
+    0.98,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.11,
+    0.81,
+    0.0,
+    0.93
+   ],
+   "from_to": "reveal_radius: [0.06, 0.19]",
+   "notes": "fit rmse 0.016",
+   "reel": "r05"
+  },
+  {
+   "name": "title build",
+   "t0": 0.5,
+   "t1": 2.0,
+   "mode": "settle",
+   "active_ms": 1543,
+   "curve": [
+    0.0,
+    0.12,
+    0.26,
+    0.38,
+    0.5,
+    0.61,
+    0.69,
+    0.77,
+    0.85,
+    0.92,
+    1.0
+   ],
+   "bezier": [
+    0.51,
+    0.61,
+    0.28,
+    0.46
+   ],
+   "from_to": "closeness_to_end: [0.01, 0.98]",
+   "notes": "fit rmse 0.005",
+   "reel": "r06"
+  },
+  {
+   "name": "walk push",
+   "t0": 0.5,
+   "t1": 3.5,
+   "mode": "camera",
+   "active_ms": 3033,
+   "curve": [
+    0.0,
+    0.07,
+    0.16,
+    0.29,
+    0.49,
+    0.62,
+    0.73,
+    0.81,
+    0.97,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.22,
+    0.02,
+    0.65,
+    1.07
+   ],
+   "from_to": "pan_x_pct: [0.23, 37.22]",
+   "notes": "fit rmse 0.025",
+   "reel": "r07"
+  },
+  {
+   "name": "logo pop",
+   "t0": 6.6,
+   "t1": 7.4,
+   "mode": "enter",
+   "active_ms": 833,
+   "curve": [
+    0.0,
+    0.28,
+    0.59,
+    0.79,
+    0.96,
+    1.07,
+    1.12,
+    1.16,
+    1.15,
+    1.08,
+    1.0
+   ],
+   "bezier": [
+    0.0,
+    -0.25,
+    0.3,
+    1.71
+   ],
+   "from_to": "size_pct: [34.16, 56.48]",
+   "notes": "fit rmse 0.009",
+   "reel": "r07"
+  },
+  {
+   "name": "key icon glow on",
+   "t0": 10.5,
+   "t1": 11.3,
+   "mode": "settle",
+   "active_ms": 833,
+   "curve": [
+    0.0,
+    0.7,
+    0.84,
+    0.86,
+    0.87,
+    0.88,
+    0.9,
+    0.92,
+    0.94,
+    0.96,
+    1.0
+   ],
+   "bezier": [
+    0.19,
+    1.32,
+    0.0,
+    0.64
+   ],
+   "from_to": "closeness_to_end: [0.0, 0.99]",
+   "notes": "fit rmse 0.023",
+   "reel": "r08"
+  },
+  {
+   "name": "icon slides in",
+   "t0": 22.0,
+   "t1": 23.5,
+   "mode": "enter",
+   "active_ms": 1533,
+   "curve": [
+    0.0,
+    1.04,
+    1.03,
+    1.03,
+    1.02,
+    1.02,
+    1.01,
+    1.01,
+    1.01,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.02,
+    1.56,
+    0.0,
+    0.91
+   ],
+   "from_to": "angle_deg: [17.5, 76.35]",
+   "notes": "fit rmse 0.026",
+   "reel": "r08"
+  },
+  {
+   "name": "IN 1931 title",
+   "t0": 0.0,
+   "t1": 0.8,
+   "mode": "settle",
+   "active_ms": 833,
+   "curve": [
+    0.0,
+    -0.0,
+    0.0,
+    0.01,
+    -0.0,
+    -0.05,
+    -0.09,
+    -0.06,
+    0.09,
+    0.43,
+    1.0
+   ],
+   "bezier": [
+    0.64,
+    0.15,
+    0.75,
+    -0.69
+   ],
+   "from_to": "closeness_to_end: [0.0, 0.77]",
+   "notes": "fit rmse 0.013",
+   "reel": "r09"
+  },
+  {
+   "name": "prompt typing",
+   "t0": 22.5,
+   "t1": 24.5,
+   "mode": "settle",
+   "active_ms": 2033,
+   "curve": [
+    0.0,
+    0.15,
+    0.21,
+    0.23,
+    0.25,
+    0.39,
+    0.38,
+    0.54,
+    0.7,
+    0.85,
+    1.0
+   ],
+   "bezier": [
+    0.23,
+    0.45,
+    0.31,
+    -0.15
+   ],
+   "from_to": "closeness_to_end: [0.0, 0.95]",
+   "notes": "fit rmse 0.028",
+   "reel": "r09"
+  }
+ ]
+}

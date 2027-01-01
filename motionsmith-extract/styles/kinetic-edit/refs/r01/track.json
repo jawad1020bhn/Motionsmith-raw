@@ -1,0 +1,143 @@
+[
+ {
+  "name": "diagonal_caps_stack",
+  "mode": "wipe",
+  "t": [
+   0.4,
+   1.6
+  ],
+  "fps": 24.0,
+  "frames": 29,
+  "duration_ms": 1208,
+  "channels": {
+   "reveal_area": [
+    0.09,
+    0.6
+   ]
+  },
+  "dominant": "reveal_area",
+  "curve": [
+   0.0,
+   0.26,
+   0.37,
+   0.55,
+   0.92,
+   0.78,
+   0.72,
+   0.95,
+   0.99,
+   1.0,
+   1.0
+  ],
+  "bezier": [
+   0.81,
+   1.52,
+   0.0,
+   0.45
+  ],
+  "fit_rmse": 0.071,
+  "shape": "ease-out (fast start, long settle)"
+ },
+ {
+  "name": "poster_word_stack",
+  "mode": "enter",
+  "t": [
+   4.7,
+   5.6
+  ],
+  "fps": 24.0,
+  "frames": 22,
+  "duration_ms": 917,
+  "channels": {
+   "x_pct": [
+    42.76,
+    45.29
+   ],
+   "y_pct": [
+    33.92,
+    49.3
+   ],
+   "size_pct": [
+    19.29,
+    77.36
+   ],
+   "height_pct": [
+    53.75,
+    96.39
+   ],
+   "width_pct": [
+    47.91,
+    97.71
+   ],
+   "angle_deg": [
+    -20.33,
+    -3.44
+   ],
+   "area_pct": [
+    4.25,
+    59.85
+   ]
+  },
+  "dominant": "width_pct",
+  "curve": [
+   0.0,
+   0.5,
+   0.54,
+   0.54,
+   0.9,
+   1.01,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "bezier": [
+   0.0,
+   0.46,
+   0.54,
+   1.21
+  ],
+  "fit_rmse": 0.076,
+  "shape": "ease-out (fast start, long settle)"
+ },
+ {
+  "name": "phone_throw_word",
+  "mode": "settle",
+  "t": [
+   21.1,
+   21.8
+  ],
+  "fps": 24.0,
+  "frames": 18,
+  "duration_ms": 750,
+  "channels": {
+   "closeness_to_end": [
+    -0.03,
+    0.94
+   ]
+  },
+  "dominant": "closeness_to_end",
+  "curve": [
+   0.0,
+   -0.12,
+   -0.45,
+   -0.3,
+   0.24,
+   0.53,
+   0.62,
+   0.66,
+   0.71,
+   0.84,
+   1.0
+  ],
+  "bezier": [
+   0.55,
+   -0.86,
+   0.0,
+   0.33
+  ],
+  "fit_rmse": 0.071,
+  "shape": "ease-in-out"
+ }
+]

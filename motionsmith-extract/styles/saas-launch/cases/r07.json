@@ -1,0 +1,693 @@
+{
+ "reel": "r07",
+ "format": {
+  "w": 1276,
+  "h": 718,
+  "aspect": "16:9",
+  "fps": 30,
+  "duration_s": 42.91,
+  "audio": true,
+  "music": true
+ },
+ "type": "finished",
+ "sub_look": "dark messaging-app launch: near-black stage with a faint grid, one electric purple-violet gradient accent, white neutral grotesk; kinetic single words (reimagined / smart / fast / yours / more) that jump to huge crops, turn into dashed 'selection' outlines and purple gradient fills; dark chat UI cards, emoji tray, radial purple iris; closes on typed tagline and a light-drawn logo",
+ "palette": [
+  "#060307",
+  "#1b1625",
+  "#392e43",
+  "#4d1fd6",
+  "#802cec",
+  "#b47dee",
+  "#efe8f0",
+  "#877073"
+ ],
+ "fonts": [
+  {
+   "role": "kinetic words and taglines",
+   "look": "neutral grotesk, regular (bold for 'more'), lower case, small (~4%) to frame-filling (~25%+) crops",
+   "lookalike": "Inter or Geist (OFL)"
+  },
+  {
+   "role": "chat UI",
+   "look": "SF-like grotesk, small, white on purple/dark bubbles",
+   "lookalike": "Inter (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook-title",
+   "t0": 0.0,
+   "t1": 2.45
+  },
+  {
+   "beat": "product-reveal",
+   "t0": 2.45,
+   "t1": 6.45
+  },
+  {
+   "beat": "values",
+   "t0": 6.45,
+   "t1": 10.2
+  },
+  {
+   "beat": "use-case-chat",
+   "t0": 10.2,
+   "t1": 16.6
+  },
+  {
+   "beat": "claim",
+   "t0": 16.6,
+   "t1": 20.0
+  },
+  {
+   "beat": "actions",
+   "t0": 20.0,
+   "t1": 26.0
+  },
+  {
+   "beat": "reactions",
+   "t0": 26.0,
+   "t1": 30.95
+  },
+  {
+   "beat": "overview",
+   "t0": 30.95,
+   "t1": 36.7
+  },
+  {
+   "beat": "tagline-logo",
+   "t0": 36.7,
+   "t1": 42.91
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 1.2,
+   "beat": "hook-title",
+   "screen": "black; 'Messaging' small white, upper centre",
+   "technique": "caret-type",
+   "text_anim": "types letter by letter with caret (~100 ms/char)",
+   "camera": "none",
+   "transition_in": "from black",
+   "transition_out": "huge word cuts in",
+   "colour": "#060307, white",
+   "dur_ms": 1200,
+   "easing": "stepped",
+   "sfx": [
+    {
+     "t": 0.04,
+     "type": "unclear (audio start)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 1.2,
+   "t1": 2.45,
+   "beat": "hook-title",
+   "screen": "'reimagined' frame-wide, scrolls left; second half fills with purple gradient and a dashed outline",
+   "technique": "word-scroll-fill",
+   "text_anim": "word scrolls left, letters switch from white to purple gradient with dashed 'selection' outline",
+   "camera": "pan x 0 -> -22.5% (ease-in-out, 1.27 s)",
+   "transition_in": "cut",
+   "transition_out": "fade to dark",
+   "colour": "white -> #4d1fd6/#b47dee gradient",
+   "dur_ms": 1250,
+   "easing": "ease-in-out (bezier 0.81,-0.2,0.23,0.94; rmse 0.016)",
+   "sfx": []
+  },
+  {
+   "t0": 2.45,
+   "t1": 5.7,
+   "beat": "product-reveal",
+   "screen": "macro of a glossy dark rounded device/icon edge; purple glowing orb icon fades up inside",
+   "technique": "dark-macro-reveal",
+   "text_anim": "none",
+   "camera": "slow drift / push",
+   "transition_in": "fade from dark",
+   "transition_out": "glow push",
+   "colour": "near-black with soft specular rims, purple orb",
+   "dur_ms": 3250,
+   "easing": "slow",
+   "sfx": []
+  },
+  {
+   "t0": 5.7,
+   "t1": 6.45,
+   "beat": "product-reveal",
+   "screen": "icon flares purple glow and lunges toward camera with blur, then settles back as 'smart' appears left",
+   "technique": "icon-glow-push",
+   "text_anim": "'smart' cuts in at +818 ms",
+   "camera": "push-in then pull (blur on peak)",
+   "transition_in": "continuous",
+   "transition_out": "pull back",
+   "colour": "#802cec glow",
+   "dur_ms": 750,
+   "easing": "ease-in (rough fit rmse 0.044)",
+   "sfx": [
+    {
+     "t": 5.94,
+     "type": "bright swell/whoosh (1.7 s)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 6.45,
+   "t1": 8.15,
+   "beat": "values",
+   "screen": "'smart' on dashed grid; then 'fast' inside thin concentric rings; 'fast' jumps to huge crop for 2-3 frames, then a dashed outline version, then back",
+   "technique": "word-scale-stutter",
+   "text_anim": "normal -> huge crop (~491-655 ms) -> dashed outline (736-818 ms) -> normal",
+   "camera": "ring fast zoom 0.99->0.96 in 367 ms",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white on #060307, grey rings",
+   "dur_ms": 1700,
+   "easing": "ease-out (bezier 0.34,1.28,0.13,0.88; rmse 0.003)",
+   "sfx": [
+    {
+     "t": 8.02,
+     "type": "low hit (+17.8 dB, 70 ms)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 8.15,
+   "t1": 10.2,
+   "beat": "values",
+   "screen": "'yours' on faint grid with scattered white square pixels; purple squares jump; one frame huge 'urs' crop; then text becomes thin outline, vertical scan line passes",
+   "technique": "pixel-scatter-word",
+   "text_anim": "word appears, purple block hops across letters, huge-crop flash, then outline ghost",
+   "camera": "none",
+   "transition_in": "cut",
+   "transition_out": "word shrinks into a chat bubble",
+   "colour": "white squares, #802cec blocks",
+   "dur_ms": 2050,
+   "easing": "hard steps",
+   "sfx": [
+    {
+     "t": 8.48,
+     "type": "low hit (+15 dB)",
+     "lead_ms": 0
+    },
+    {
+     "t": 8.93,
+     "type": "short bright tick (unclear)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 10.2,
+   "t1": 13.5,
+   "beat": "use-case-chat",
+   "screen": "outlined 'yours' box morphs into a purple message bubble; 'Did you get the tickets for tonight?' types in; time stamp; bubble slides up out",
+   "technique": "word-to-bubble",
+   "text_anim": "message types letter by letter (~60-80 ms/char)",
+   "camera": "none",
+   "transition_in": "morph from word box",
+   "transition_out": "slide up",
+   "colour": "#802cec bubble, white text, soft glow",
+   "dur_ms": 3300,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 10.3,
+     "type": "low hit / pop (unclear)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 13.5,
+   "t1": 16.6,
+   "beat": "use-case-chat",
+   "screen": "avatar + purple pill grows into a dark ticket card (Pulp Fiction poster, date, venue, Row B seats)",
+   "technique": "pill-to-card",
+   "text_anim": "card rows fill in top to bottom",
+   "camera": "none",
+   "transition_in": "pill expand",
+   "transition_out": "card slides up",
+   "colour": "dark card #1b1625, purple chips",
+   "dur_ms": 3100,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 15.29,
+     "type": "low hit (+21 dB)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 16.6,
+   "t1": 20.0,
+   "beat": "claim",
+   "screen": "'chats that do' small white; 'more' bold; 2-frame white (inverted) flash; huge 'more' crop; purple gradient 'more' with dashed outline scrolls left",
+   "technique": "invert-flash-word",
+   "text_anim": "word swap, inversion flash, scale jump, gradient fill + marching-ants outline",
+   "camera": "word scroll left",
+   "transition_in": "cut",
+   "transition_out": "chips row slides in",
+   "colour": "black/white flash, purple gradient fill",
+   "dur_ms": 3400,
+   "easing": "hard cuts (18.767, 18.9)",
+   "sfx": [
+    {
+     "t": 18.93,
+     "type": "bright hit (+19 dB, 150 ms)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 20.0,
+   "t1": 22.55,
+   "beat": "actions",
+   "screen": "row of action chips (Set reminder, Open map, Add tickets to wallet) scrolls; 'Add tickets to wallet' selected, ring appears, chip fills with purple progress, shrinks to a check dot",
+   "technique": "chip-to-check",
+   "text_anim": "chip label scrolls inside chip",
+   "camera": "pan with chips",
+   "transition_in": "slide in",
+   "transition_out": "check iris",
+   "colour": "dark chips, purple-blue progress gradient",
+   "dur_ms": 2550,
+   "easing": "ease-out",
+   "sfx": [
+    {
+     "t": 20.21,
+     "type": "hit (unclear)",
+     "lead_ms": 0
+    },
+    {
+     "t": 22.57,
+     "type": "low hit (+12 dB)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 22.55,
+   "t1": 24.7,
+   "beat": "actions",
+   "screen": "check dot opens into a full-frame radial purple gradient with thin rings; 'one tap' centred with small echo copies drifting around",
+   "technique": "check-iris",
+   "text_anim": "'one tap' fades in, echo copies orbit",
+   "camera": "none",
+   "transition_in": "iris from check (733 ms)",
+   "transition_out": "cut to black 'sorted'",
+   "colour": "#4d1fd6 -> #b47dee radial",
+   "dur_ms": 2150,
+   "easing": "ease-out (bezier 0.6,0.64,0,1.13; rmse 0.018)",
+   "sfx": [
+    {
+     "t": 23.03,
+     "type": "low hit (+16 dB)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 24.7,
+   "t1": 26.0,
+   "beat": "actions",
+   "screen": "'sorted' purple on black; shrinks away toward corner",
+   "technique": "word-shrink-away",
+   "text_anim": "scale 0.87 -> 0.23 + pan ~70%",
+   "camera": "zoom out",
+   "transition_in": "cut",
+   "transition_out": "into reply bubble",
+   "colour": "#802cec on black",
+   "dur_ms": 1300,
+   "easing": "ease-out (bezier 0.1,0.6,0.08,0.91; rmse 0.003)",
+   "sfx": [
+    {
+     "t": 24.84,
+     "type": "low hit (+11 dB)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 26.0,
+   "t1": 30.95,
+   "beat": "reactions",
+   "screen": "reply bubble 'Yep! Row B!' with avatar; bubble blurs as an emoji tray pops above; fire emoji picked, flies down with glow onto the bubble",
+   "technique": "emoji-tray-pop",
+   "text_anim": "emojis pop left to right (~80 ms stagger) with overshoot",
+   "camera": "none",
+   "transition_in": "bubble grows from small pill",
+   "transition_out": "pull back",
+   "colour": "dark bubble, colour emoji, orange glow",
+   "dur_ms": 4950,
+   "easing": "overshoot (rough fit rmse 0.081)",
+   "sfx": [
+    {
+     "t": 28.48,
+     "type": "low hit",
+     "lead_ms": 0
+    },
+    {
+     "t": 30.04,
+     "type": "bright hit (+25 dB)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 30.95,
+   "t1": 36.7,
+   "beat": "overview",
+   "screen": "zoom out to whole dark chat thread; camera descends to a dark moon horizon; the input bar morphs into the purple orb icon",
+   "technique": "chat-pullback",
+   "text_anim": "none",
+   "camera": "zoom 1.00->0.48 + pan 29% x, 1.5 s, then tilt down",
+   "transition_in": "continuous",
+   "transition_out": "orb holds alone",
+   "colour": "dark UI, grey moon, purple orb",
+   "dur_ms": 5750,
+   "easing": "ease-in-out (bezier 0.63,0.21,0.16,0.86; rmse 0.0)",
+   "sfx": [
+    {
+     "t": 31.2,
+     "type": "low hit",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 36.7,
+   "t1": 40.0,
+   "beat": "tagline-logo",
+   "screen": "'say it with a tap.' small white centre on black",
+   "technique": "caret-type",
+   "text_anim": "types letter by letter with caret (~110 ms/char), caret blinks",
+   "camera": "none",
+   "transition_in": "cut",
+   "transition_out": "light trace eats the text",
+   "colour": "white on black",
+   "dur_ms": 3300,
+   "easing": "stepped",
+   "sfx": [
+    {
+     "t": 36.96,
+     "type": "keyboard typing, one click per letter, rising level (music out)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 40.0,
+   "t1": 42.91,
+   "beat": "tagline-logo",
+   "screen": "a blue light point traces the 'a' logo mark over the fading tagline; mark resolves solid white",
+   "technique": "logo-light-draw",
+   "text_anim": "tagline fades as the trace passes",
+   "camera": "none",
+   "transition_in": "continuous",
+   "transition_out": "end",
+   "colour": "blue glow -> white mark on black",
+   "dur_ms": 2910,
+   "easing": "overshoot (bezier 0.83,1.37,0.65,1.18; rmse 0.041)",
+   "sfx": [
+    {
+     "t": 40.25,
+     "type": "soft tonal swell from silence (510 ms)",
+     "lead_ms": 0
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "reimagined-scroll",
+   "t0": 1.25,
+   "t1": 2.45,
+   "active_ms": 1267,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.04,
+    0.35,
+    0.72,
+    0.88,
+    0.95,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.81,
+    -0.2,
+    0.23,
+    0.94
+   ],
+   "from_to": "pan x 0 -> -22.5%",
+   "notes": "camera mode, rmse 0.016; holds 40% then slides"
+  },
+  {
+   "name": "check-iris",
+   "t0": 22.55,
+   "t1": 23.25,
+   "active_ms": 733,
+   "curve": [
+    0.0,
+    0.12,
+    0.26,
+    0.57,
+    0.93,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.6,
+    0.64,
+    0.0,
+    1.13
+   ],
+   "from_to": "reveal radius 5% -> 100%",
+   "notes": "rmse 0.018; full in ~400 ms"
+  },
+  {
+   "name": "sorted-shrink",
+   "t0": 24.75,
+   "t1": 25.7,
+   "active_ms": 1000,
+   "curve": [
+    0.0,
+    0.51,
+    0.7,
+    0.8,
+    0.86,
+    0.9,
+    0.93,
+    0.95,
+    0.98,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.1,
+    0.6,
+    0.08,
+    0.91
+   ],
+   "from_to": "zoom 0.87 -> 0.23, pan 6% -> 70%",
+   "notes": "rmse 0.003; very front-loaded"
+  },
+  {
+   "name": "chat-pullback",
+   "t0": 30.95,
+   "t1": 32.4,
+   "active_ms": 1500,
+   "curve": [
+    0.0,
+    0.04,
+    0.1,
+    0.22,
+    0.46,
+    0.71,
+    0.83,
+    0.9,
+    0.95,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.63,
+    0.21,
+    0.16,
+    0.86
+   ],
+   "from_to": "zoom 1.00 -> 0.48, pan x 29%, y -15%",
+   "notes": "rmse 0.0"
+  },
+  {
+   "name": "fast-ring-zoom",
+   "t0": 7.55,
+   "t1": 7.85,
+   "active_ms": 367,
+   "curve": [
+    0.0,
+    0.39,
+    0.76,
+    0.93,
+    0.97,
+    0.97,
+    0.97,
+    0.97,
+    0.98,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.34,
+    1.28,
+    0.13,
+    0.88
+   ],
+   "from_to": "zoom 0.99 -> 0.96",
+   "notes": "rmse 0.003; tiny but snappy camera kick"
+  },
+  {
+   "name": "logo-light-draw",
+   "t0": 40.0,
+   "t1": 41.1,
+   "active_ms": 1133,
+   "curve": [
+    0.0,
+    0.29,
+    0.32,
+    0.48,
+    0.64,
+    0.82,
+    1.01,
+    1.11,
+    1.11,
+    1.07,
+    1.0
+   ],
+   "bezier": [
+    0.83,
+    1.37,
+    0.65,
+    1.18
+   ],
+   "from_to": "mark area 1% -> 10%",
+   "notes": "rmse 0.041 (just over 0.035, treat as approximate); 11% overshoot from glow bloom"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "word-scale-stutter",
+   "name": "Single-word scale stutter",
+   "description": "One value word per beat; for 2-3 frames it jumps to a huge frame-filling crop, then to a dashed outline version, then back to normal size.",
+   "numbers": "each state 2-5 frames at 30 fps; full cycle ~400 ms",
+   "sfx": "low hit on the jump"
+  },
+  {
+   "id": "selection-outline-fill",
+   "name": "Marching-ants outline + purple gradient fill",
+   "description": "Big words get a dashed 'selection' outline and a purple-violet gradient fill while scrolling sideways, like editing a layer.",
+   "numbers": "scroll 22.5% of width in 1.27 s ease-in-out",
+   "sfx": "none clear"
+  },
+  {
+   "id": "word-to-bubble",
+   "name": "Word morphs into UI",
+   "description": "The value word's box becomes a chat bubble; a pill becomes a ticket card; the chat input becomes the app orb. UI is introduced by morph, not cuts.",
+   "numbers": "unclear",
+   "sfx": "pop/hit at morph"
+  },
+  {
+   "id": "chip-to-check",
+   "name": "Chip -> progress -> check -> iris",
+   "description": "Selected action chip gets a ring, fills with a purple progress gradient, shrinks to a check dot, which explodes into a full-frame radial purple iris.",
+   "numbers": "chip-to-check ~1.2 s; iris 733 ms ease-out",
+   "sfx": "low hits at check and iris"
+  },
+  {
+   "id": "emoji-tray-pop",
+   "name": "Emoji reaction tray pop",
+   "description": "Background bubble blurs, a tray pops in with emojis appearing left to right with overshoot; chosen emoji flies onto the message with glow.",
+   "numbers": "~80 ms stagger, ~0.9 s total",
+   "sfx": "small pops per emoji (ref unclear)"
+  },
+  {
+   "id": "invert-flash-word",
+   "name": "Inverted flash on the key word",
+   "description": "On the payoff word ('more') the frame inverts to white for 2 frames, then cuts to a huge crop.",
+   "numbers": "2 frames at 30 fps",
+   "sfx": "bright hit +19 dB"
+  },
+  {
+   "id": "logo-light-draw",
+   "name": "Light-trace logo",
+   "description": "A glowing blue point traces the logo mark while the typed tagline fades; mark resolves white.",
+   "numbers": "1.13 s, 11% overshoot",
+   "sfx": "soft tonal swell from silence"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "word-scale-stutter / word cuts",
+   "type": "low hit",
+   "gain_db": -10,
+   "lead_s": 0.38
+  },
+  {
+   "event": "invert-flash-word / emoji land",
+   "type": "bright glitch hit",
+   "gain_db": -8,
+   "lead_s": 0.06
+  },
+  {
+   "event": "icon-glow-push / check-iris",
+   "type": "bright swell/whoosh",
+   "gain_db": -10,
+   "lead_s": 0.8
+  },
+  {
+   "event": "caret-type (Messaging, chat, tagline)",
+   "type": "keyboard typing",
+   "gain_db": -14,
+   "lead_s": 0.01
+  },
+  {
+   "event": "emoji-tray-pop / pill-to-card / word-to-bubble",
+   "type": "pop",
+   "gain_db": -12,
+   "lead_s": 0.035
+  },
+  {
+   "event": "logo-light-draw",
+   "type": "sparkle/tonal swell",
+   "gain_db": -12,
+   "lead_s": 0.3
+  }
+ ],
+ "stats": {
+  "move_median_ms": 500,
+  "still_ratio": 0.55,
+  "shots": 16,
+  "hits_per_s": null,
+  "notes": "4 hard cuts (cuts.txt) plus many 1-2 frame word swaps; dense beat-driven music (65.7 onsets/10s) with low hits at ~0.1 kHz lining up with word cuts, so sfx vs music is mostly unclear; clear SFX: typing 36.96-38.5 (music out), bright hits 18.93 and 30.04, tonal swell 40.25"
+ },
+ "lessons": [
+  "One value word per beat (smart / fast / yours / more), each with its own micro-treatment, keeps a 40 s piece moving with tiny copy.",
+  "Stutter a word through huge-crop and dashed-outline states for 2-3 frames each: energy without camera moves.",
+  "Introduce UI by morphing from the previous element (word box -> bubble, pill -> card, check -> iris).",
+  "Use a single purple gradient accent on near-black; reserve full-frame colour for the payoff (check iris 'one tap').",
+  "Drop the music and let keystrokes carry the closing tagline; then a light-trace logo.",
+  "Measured feel: front-loaded ease-outs (bezier ~0.1,0.6,0.08,0.91) for shrinks; ease-in-out for camera pull-backs.",
+  "Avoid: the dark macro section (2.5-5.7 s) is slow and empty; long pieces need trimming for social."
+ ]
+}

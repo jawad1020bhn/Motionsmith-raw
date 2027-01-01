@@ -1,0 +1,704 @@
+{
+ "reel": "r10",
+ "format": {
+  "w": 960,
+  "h": 720,
+  "aspect": "4:3",
+  "fps": 30.0,
+  "duration_s": 74.09,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "news-documentary explainer (4:3, 74 s)",
+ "sub_look": "news-doc: footage montage, Forbes-style article screenshots on white with yellow highlights, stock charts drawing, big black serif dates",
+ "palette": [
+  {
+   "hex": "#e8e8e8",
+   "share": 0.312
+  },
+  {
+   "hex": "#272325",
+   "share": 0.137
+  },
+  {
+   "hex": "#4f4440",
+   "share": 0.122
+  },
+  {
+   "hex": "#090709",
+   "share": 0.117
+  },
+  {
+   "hex": "#736762",
+   "share": 0.115
+  },
+  {
+   "hex": "#9f8a86",
+   "share": 0.105
+  },
+  {
+   "hex": "#bbbcb3",
+   "share": 0.081
+  },
+  {
+   "hex": "#ceca27",
+   "share": 0.01
+  }
+ ],
+ "fonts": [
+  {
+   "role": "narration words",
+   "look": "small serif italic / roman, white, word by word",
+   "lookalike": "Libre Caslon / DM Serif (OFL)"
+  },
+  {
+   "role": "dates",
+   "look": "huge black serif italic numerals sliding",
+   "lookalike": "Playfair Display (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 7.5
+  },
+  {
+   "beat": "evidence",
+   "t0": 7.5,
+   "t1": 14.5
+  },
+  {
+   "beat": "context",
+   "t0": 14.5,
+   "t1": 26.5
+  },
+  {
+   "beat": "relationship",
+   "t0": 26.5,
+   "t1": 46.5
+  },
+  {
+   "beat": "timeline",
+   "t0": 46.5,
+   "t1": 62.0
+  },
+  {
+   "beat": "close",
+   "t0": 62.0,
+   "t1": 74.0
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 1.0,
+   "beat": "hook",
+   "screen": "founder footage with logo wordmark sliding over",
+   "technique": "logo-over-footage",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "from first frame",
+   "transition_out": "cut",
+   "colour": "dark",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.116,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.511,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.673,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 1.0,
+   "t1": 2.25,
+   "beat": "hook",
+   "screen": "framed portrait card 'CEO' + word 'resigned'",
+   "technique": "photo-card + word",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "black + white",
+   "dur_ms": 1250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 1.138,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.474,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.741,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.869,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 7.5,
+   "t1": 10.0,
+   "beat": "evidence",
+   "screen": "white magazine article screenshots, yellow highlights wipe on key lines",
+   "technique": "article-highlight",
+   "text_anim": "marker",
+   "camera": "scroll",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white + yellow",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 7.651,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.744,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.86,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.208,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 10.0,
+   "t1": 12.5,
+   "beat": "evidence",
+   "screen": "stock chart line falls red on black, then article",
+   "technique": "chart-draw",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "black + red/green",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 10.321,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.739,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.855,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.447,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 13.75,
+   "t1": 14.5,
+   "beat": "context",
+   "screen": "white: small serif italic 'here's the story behind it'",
+   "technique": "vo-word-reveal",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white",
+   "dur_ms": 750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 14.002,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.257,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.373,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 14.5,
+   "t1": 22.75,
+   "beat": "context",
+   "screen": "montage of tech founders, logo on a glass building, product name caps slide",
+   "technique": "news montage",
+   "text_anim": "words",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "mixed",
+   "dur_ms": 8250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 14.501,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.64,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.012,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.093,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 30.0,
+   "t1": 37.5,
+   "beat": "relationship",
+   "screen": "factory/data-centre and city footage",
+   "technique": "b-roll montage",
+   "text_anim": "-",
+   "camera": "drift",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "blue grey",
+   "dur_ms": 7500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 30.244,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.407,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 31.01,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 31.115,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 37.75,
+   "t1": 41.0,
+   "beat": "relationship",
+   "screen": "white article with yellow highlighted headline lines",
+   "technique": "article-highlight",
+   "text_anim": "marker",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white + yellow",
+   "dur_ms": 3250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 38.011,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 38.696,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 39.311,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 39.532,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 41.0,
+   "t1": 46.4,
+   "beat": "relationship",
+   "screen": "factory lines, robotic arms, a yellow arrow over a product",
+   "technique": "b-roll + arrow",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "blue",
+   "dur_ms": 5400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 41.366,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 41.482,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 42.225,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 42.434,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 48.0,
+   "t1": 48.75,
+   "beat": "timeline",
+   "screen": "huge black serif '2024' sliding across white",
+   "technique": "giant-date slide",
+   "text_anim": "numerals slide",
+   "camera": "pan",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white + black",
+   "dur_ms": 750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 48.089,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 48.414,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 48.715,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 56.75,
+   "t1": 58.5,
+   "beat": "timeline",
+   "screen": "white: small serif words",
+   "technique": "vo-word-reveal",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white",
+   "dur_ms": 1750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 56.947,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 57.04,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 57.226,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 57.516,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 58.5,
+   "t1": 60.0,
+   "beat": "timeline",
+   "screen": "company letter 'A Message to Our Company' with cyan highlight",
+   "technique": "article-highlight",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white + cyan",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 58.723,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 59.014,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 59.234,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 59.304,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 62.0,
+   "t1": 63.5,
+   "beat": "close",
+   "screen": "article on dark with yellow highlight",
+   "technique": "article-highlight",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 62.531,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 62.833,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 63.437,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 71.0,
+   "t1": 74.0,
+   "beat": "close",
+   "screen": "white: brand mark and serif closing words",
+   "technique": "end-card",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "white",
+   "dur_ms": 3000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 71.088,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 71.32,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 71.773,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 71.947,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "date slide",
+   "t0": 47.5,
+   "t1": 49.0,
+   "mode": "camera",
+   "active_ms": 1533,
+   "curve": [
+    -0.0,
+    -0.01,
+    0.32,
+    0.54,
+    0.62,
+    0.78,
+    0.92,
+    1.0,
+    1.07,
+    1.02,
+    1.0
+   ],
+   "bezier": [
+    0.07,
+    -0.34,
+    0.4,
+    1.29
+   ],
+   "from_to": "pan_x_pct: [0.17, -54.49]",
+   "notes": "fit rmse 0.034"
+  },
+  {
+   "name": "highlight wipe",
+   "t0": 38.0,
+   "t1": 39.0,
+   "mode": "wipe",
+   "active_ms": 1033,
+   "curve": [
+    0.0,
+    1.1,
+    1.11,
+    1.09,
+    1.07,
+    1.05,
+    1.03,
+    1.02,
+    1.02,
+    1.02,
+    1.0
+   ],
+   "bezier": [
+    0.06,
+    1.72,
+    0.0,
+    0.95
+   ],
+   "from_to": "reveal_area: [0.27, 0.5]",
+   "notes": "fit rmse 0.021"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "giant-date-slide",
+   "name": "Giant date slides across",
+   "description": "A huge serif year slides horizontally across white, filling the frame; the cut lands when it settles.",
+   "numbers": "numerals 40-60% of height; slide ~1 s",
+   "sfx": "whoosh"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 239,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 10,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 33,
+  "still_ratio": 0.503,
+  "shots": 14,
+  "hits_per_s": 3.36,
+  "cuts_per_s": 1.26,
+  "notes": "93 detected cuts; 33.7 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 239, 'click / tick / pop': 10}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "Alternate footage with white article cards for rhythm.",
+  "Highlights tell the viewer what to read.",
+  "Real people: for your own work use anonymous footage or illustrations.",
+  "74 s is too long for social."
+ ],
+ "hidden_ranges": {
+  "why": "frames show women; never shown in sheets, strips, taste or frames.jpg",
+  "ranges": [
+   [
+    2.2,
+    6.6
+   ],
+   [
+    22.9,
+    26.0
+   ],
+   [
+    27.2,
+    33.0
+   ],
+   [
+    46.4,
+    56.3
+   ],
+   [
+    60.2,
+    66.2
+   ],
+   [
+    66.0,
+    71.1
+   ]
+  ]
+ }
+}

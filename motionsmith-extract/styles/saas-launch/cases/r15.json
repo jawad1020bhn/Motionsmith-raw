@@ -1,0 +1,590 @@
+{
+ "reel": "r15",
+ "format": {
+  "w": 1280,
+  "h": 720,
+  "aspect": "16:9",
+  "fps": 24,
+  "duration_s": 23.4,
+  "audio": true,
+  "music": true
+ },
+ "type": "finished (Zapier-style brand promo, typographic, no UI mockup until a single prompt box)",
+ "sub_look": "cream paper stage with a blurred orange 'sunrise' horizon glow; tiny neutral grotesk type with orange accent words; brand orange #ea3f05 used as flat full-frame fields and as one bar/dash that becomes the logo; near-black aubergine #1d0f14 for the logo stage",
+ "palette": [
+  "#fbf8f2",
+  "#ea3f05",
+  "#1d0f14",
+  "#e3a387",
+  "#ebcec2",
+  "#a6979b",
+  "#dd7148",
+  "#843820"
+ ],
+ "fonts": [
+  {
+   "role": "body/lines",
+   "look": "neutral grotesk regular, sentence case, very small (~2.5% frame height)",
+   "lookalike": "Inter Regular (OFL)"
+  },
+  {
+   "role": "giant words",
+   "look": "same grotesk, ~60-70% frame height, white-to-peach gradient fill, motion-blurred",
+   "lookalike": "Inter Medium (OFL)"
+  },
+  {
+   "role": "wordmark",
+   "look": "bold grotesk with leading dash (Zapier)",
+   "lookalike": "Inter Bold / Degular-like (unclear)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "problem",
+   "t0": 0.0,
+   "t1": 2.25
+  },
+  {
+   "beat": "glitch-turn",
+   "t0": 2.25,
+   "t1": 3.9
+  },
+  {
+   "beat": "brand reveal",
+   "t0": 3.9,
+   "t1": 5.7
+  },
+  {
+   "beat": "promise",
+   "t0": 5.7,
+   "t1": 9.58
+  },
+  {
+   "beat": "use cases",
+   "t0": 9.58,
+   "t1": 15.1
+  },
+  {
+   "beat": "proof (9000+)",
+   "t0": 15.1,
+   "t1": 19.2
+  },
+  {
+   "beat": "AI prompt",
+   "t0": 19.2,
+   "t1": 21.0
+  },
+  {
+   "beat": "logo + creator",
+   "t0": 21.0,
+   "t1": 23.4
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 2.25,
+   "beat": "problem",
+   "screen": "'> Running a business is often <' then '> chaotic and unpredictable. <' centred, code-chevron brackets; scattered glyphs (#, ?, brackets) appear on 'chaotic'; orange horizon glow at bottom",
+   "technique": "word-type-on + glyph-scatter",
+   "text_anim": "word by word, ~250 ms/word; newest word orange then turns black; brackets hug the line and move outward as it grows",
+   "camera": "static",
+   "transition_in": "from cream",
+   "transition_out": "glitch cut",
+   "colour": "cream #fbf8f2, orange glow, black text, orange accent word",
+   "dur_ms": 2250,
+   "easing": "linear steps",
+   "sfx": [
+    {
+     "t": 0.0,
+     "type": "unclear (music start)",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 2.25,
+   "t1": 2.7,
+   "beat": "glitch-turn",
+   "screen": "rapid alternation cream/black frames with $, %, lightning icons, code snippets, orange blocks while 'Not any more' types on",
+   "technique": "frame-flip-glitch",
+   "text_anim": "'Not any more' types on through the flicker",
+   "camera": "static",
+   "transition_in": "hard cut",
+   "transition_out": "settles to cream",
+   "colour": "black/cream alternation, blue + orange icons",
+   "dur_ms": 450,
+   "easing": "6 cuts at 42 ms (1 frame each)",
+   "sfx": [
+    {
+     "t": 2.554,
+     "type": "click/glitch",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 2.7,
+   "t1": 3.9,
+   "beat": "glitch-turn",
+   "screen": "'Not any more' alone; orange bar wipes across and covers the text, then sits as a dash",
+   "technique": "redact-bar",
+   "text_anim": "text replaced by a solid orange bar the width of the line",
+   "camera": "static",
+   "transition_in": "-",
+   "transition_out": "halftone dots bloom around bar",
+   "colour": "orange bar on cream",
+   "dur_ms": 1200,
+   "easing": "redact-bar bezier(0.15,0.69,1,1.05)",
+   "sfx": []
+  },
+  {
+   "t0": 3.9,
+   "t1": 5.7,
+   "beat": "brand reveal",
+   "screen": "halftone orange dot field blooms; dark blob grows from the bar; bar becomes Zapier's dash; 'Zapier' letters reveal right-to-left out of the dash",
+   "technique": "blob-iris + dash-to-logo",
+   "text_anim": "letters revealed from the right edge back toward the dash (r, ier, apier, Zapier)",
+   "camera": "static",
+   "transition_in": "match: bar = logo dash",
+   "transition_out": "hard cut to giant type",
+   "colour": "aubergine #1d0f14 blob, white wordmark, orange dash",
+   "dur_ms": 1800,
+   "easing": "blob-reveal near-linear 1.5 s",
+   "sfx": []
+  },
+  {
+   "t0": 5.7,
+   "t1": 8.2,
+   "beat": "promise",
+   "screen": "giant 'Automate' (~70% frame height) slides right-to-left across the frame",
+   "technique": "giant-word-pan",
+   "text_anim": "word pans; motion blur on entry/exit",
+   "camera": "pan_x -4% -> -165% in 2.54 s",
+   "transition_in": "blur in",
+   "transition_out": "blur out to dark",
+   "colour": "white-to-peach gradient type on #1d0f14",
+   "dur_ms": 2500,
+   "easing": "near-linear bezier(0.29,0.7,0.32,0.04)",
+   "sfx": []
+  },
+  {
+   "t0": 8.2,
+   "t1": 9.58,
+   "beat": "promise",
+   "screen": "'Automate anything from anywhere' small centred",
+   "technique": "word-type-on",
+   "text_anim": "word by word, new word orange then white",
+   "camera": "static",
+   "transition_in": "fade",
+   "transition_out": "hard cut 9.58",
+   "colour": "dark bg, white + orange",
+   "dur_ms": 1380,
+   "easing": "steps",
+   "sfx": []
+  },
+  {
+   "t0": 9.58,
+   "t1": 13.75,
+   "beat": "use cases",
+   "screen": "'Automate [orange pill]' with faint arrows; pill label changes (project management, customer management, Email and communication, Social media and marketing, AI-assisted workflows); previous labels stack above in grey",
+   "technique": "slot-list-swap",
+   "text_anim": "pill empties, new label fades in; old label drifts up into grey stack; ~0.75-1 s per item",
+   "camera": "static",
+   "transition_in": "hard cut",
+   "transition_out": "hard cut to orange",
+   "colour": "cream, orange pill, grey stack #a6979b, orange dot glow",
+   "dur_ms": 4170,
+   "easing": "unclear (from frames)",
+   "sfx": []
+  },
+  {
+   "t0": 13.75,
+   "t1": 15.1,
+   "beat": "use cases",
+   "screen": "full orange field, 'And many more' small",
+   "technique": "flat-colour-card",
+   "text_anim": "fade in, hold, fade out",
+   "camera": "static",
+   "transition_in": "hard cut",
+   "transition_out": "giant number pans in",
+   "colour": "flat #ea3f05, peach text",
+   "dur_ms": 1350,
+   "easing": "-",
+   "sfx": [
+    {
+     "t": 14.977,
+     "type": "low impact",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 15.1,
+   "t1": 17.0,
+   "beat": "proof",
+   "screen": "giant '9000+' pans across",
+   "technique": "giant-word-pan",
+   "text_anim": "digits pan, '+' slides in last",
+   "camera": "pan_x 0 -> -70% in 1.83 s",
+   "transition_in": "pan in",
+   "transition_out": "'+' shrinks into diagram node",
+   "colour": "white-peach gradient digits on orange",
+   "dur_ms": 1900,
+   "easing": "near-linear",
+   "sfx": [
+    {
+     "t": 15.128,
+     "type": "low impact",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 17.0,
+   "t1": 19.2,
+   "beat": "proof",
+   "screen": "diagram: '9000+ Supported apps' --- Zapier pill --- dashed boxes Slack, Asana, GitHub, Stripe",
+   "technique": "dashed-diagram",
+   "text_anim": "boxes and labels fade in top to bottom; wordmark reveals right-to-left from dash again",
+   "camera": "slight drift",
+   "transition_in": "match from '+'",
+   "transition_out": "hard cut",
+   "colour": "orange bg, white dashed strokes",
+   "dur_ms": 2200,
+   "easing": "ease-out",
+   "sfx": []
+  },
+  {
+   "t0": 19.2,
+   "t1": 21.0,
+   "beat": "AI prompt",
+   "screen": "photo of sunny hills; frosted prompt box 'Make an automation for my business. Make it for my stripe email...' typing",
+   "technique": "prompt-box-type",
+   "text_anim": "text types in the box",
+   "camera": "punch-in pan_x -1.6% -> -15% in 750 ms",
+   "transition_in": "hard cut",
+   "transition_out": "hard cut",
+   "colour": "warm photo, glass box with orange outline",
+   "dur_ms": 1800,
+   "easing": "prompt-punch bezier(0.06,0.03,0.12,0.89)",
+   "sfx": []
+  },
+  {
+   "t0": 21.0,
+   "t1": 22.08,
+   "beat": "logo + creator",
+   "screen": "orange field, dash then 'Zapier' revealed right-to-left",
+   "technique": "dash-to-logo",
+   "text_anim": "letters revealed from the right",
+   "camera": "static",
+   "transition_in": "hard cut",
+   "transition_out": "hard cut",
+   "colour": "orange, white",
+   "dur_ms": 1080,
+   "easing": "logo-wipe bezier(0,0.29,1,1.05)",
+   "sfx": [
+    {
+     "t": 21.525,
+     "type": "click",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 21.641,
+     "type": "click",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 22.08,
+   "t1": 23.4,
+   "beat": "logo + creator",
+   "screen": "cream card, creator memoji with headphones",
+   "technique": "end-card",
+   "text_anim": "none",
+   "camera": "static",
+   "transition_in": "hard cut",
+   "transition_out": "end",
+   "colour": "cream",
+   "dur_ms": 1320,
+   "easing": "-",
+   "sfx": [
+    {
+     "t": 22.245,
+     "type": "low impact",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "redact-bar",
+   "t0": 3.0,
+   "t1": 3.4,
+   "active_ms": 458,
+   "curve": [
+    0.0,
+    0.26,
+    0.45,
+    0.55,
+    0.64,
+    0.73,
+    0.81,
+    0.87,
+    0.93,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.15,
+    0.69,
+    1.0,
+    1.05
+   ],
+   "from_to": "orange bar wipes across 'Not any more' (bar = line width)",
+   "notes": "the bar then becomes the logo dash; fit rmse 0.008"
+  },
+  {
+   "name": "blob-reveal",
+   "t0": 3.96,
+   "t1": 5.4,
+   "active_ms": 1500,
+   "curve": [
+    0.0,
+    0.3,
+    0.39,
+    0.46,
+    0.53,
+    0.61,
+    0.69,
+    0.82,
+    0.96,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.0,
+    0.35,
+    1.0,
+    1.07
+   ],
+   "from_to": "dark blob radius from bar size to full frame",
+   "notes": "organic edge, halftone dots around it; fit rmse 0.042"
+  },
+  {
+   "name": "automate-pan",
+   "t0": 5.7,
+   "t1": 8.2,
+   "active_ms": 2542,
+   "curve": [
+    -0.0,
+    0.21,
+    0.32,
+    0.38,
+    0.43,
+    0.47,
+    0.53,
+    0.62,
+    0.74,
+    0.9,
+    1.0
+   ],
+   "bezier": [
+    0.29,
+    0.7,
+    0.32,
+    0.04
+   ],
+   "from_to": "pan_x -4% -> -165% (giant word crosses frame)",
+   "notes": "slow-in/out with linear middle; motion blur at both ends; fit rmse 0.012"
+  },
+  {
+   "name": "many-blur",
+   "t0": 13.76,
+   "t1": 14.3,
+   "active_ms": 583,
+   "curve": [
+    -0.0,
+    0.64,
+    0.79,
+    0.88,
+    0.96,
+    0.99,
+    0.99,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.0,
+    0.95,
+    0.38,
+    1.03
+   ],
+   "from_to": "blur 45 px -> 0",
+   "notes": "text focus-pull on orange card; fit rmse 0.019"
+  },
+  {
+   "name": "prompt-punch",
+   "t0": 20.0,
+   "t1": 20.7,
+   "active_ms": 750,
+   "curve": [
+    -0.0,
+    0.27,
+    0.48,
+    0.63,
+    0.74,
+    0.82,
+    0.88,
+    0.93,
+    0.96,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.06,
+    0.03,
+    0.12,
+    0.89
+   ],
+   "from_to": "pan_x -1.6% -> -15%",
+   "notes": "snappy push onto prompt box; fit rmse 0.001"
+  },
+  {
+   "name": "logo-wipe",
+   "t0": 21.0,
+   "t1": 21.85,
+   "active_ms": 875,
+   "curve": [
+    0.0,
+    0.23,
+    0.34,
+    0.43,
+    0.56,
+    0.62,
+    0.67,
+    0.8,
+    0.88,
+    0.97,
+    1.0
+   ],
+   "bezier": [
+    0.0,
+    0.29,
+    1.0,
+    1.05
+   ],
+   "from_to": "wordmark revealed right-to-left from the dash",
+   "notes": "ease-in-out; fit rmse 0.02"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "frame-flip-glitch",
+   "name": "1-frame light/dark flicker",
+   "description": "Six consecutive single-frame cuts alternating cream and black, each with different icons/code, while the turn line types on. A violent 'problem breaks' beat inside an otherwise calm piece.",
+   "numbers": "6 cuts x 42 ms at 24 fps, total ~0.45 s",
+   "sfx": "glitch/flicker burst, click at 2.55 s"
+  },
+  {
+   "id": "redact-bar",
+   "name": "Redaction bar becomes logo dash",
+   "description": "An orange bar wipes over the sentence (censor/strike) and is then reused as the brand's logo dash; the logo is revealed out of it.",
+   "numbers": "458 ms bezier(0.15,0.69,1,1.05); later logo wipe 875 ms",
+   "sfx": "swipe/whoosh on bar, texter on logo"
+  },
+  {
+   "id": "giant-word-pan",
+   "name": "Giant word crosses frame",
+   "description": "One word ('Automate', '9000+') fills ~70% of frame height and pans across slowly with motion blur, then the same idea is restated small.",
+   "numbers": "165% in 2.54 s; 70% in 1.83 s; near-linear",
+   "sfx": "low swell / impact at entry (low impact at 15.0 s)"
+  },
+  {
+   "id": "slot-list-swap",
+   "name": "Slot pill with history stack",
+   "description": "Fixed 'Automate [pill]' line; the pill's label changes and previous labels stack above in grey, so the list grows while the eye stays put.",
+   "numbers": "5 items in ~4.2 s, ~0.8 s each",
+   "sfx": "mini list tick per swap"
+  },
+  {
+   "id": "horizon-glow",
+   "name": "Blurred brand-colour horizon",
+   "description": "A soft orange semicircular glow sits on the bottom edge of cream frames, like a sunrise, giving depth without any 3D.",
+   "numbers": "glow occupies bottom ~25% of frame",
+   "sfx": "none"
+  },
+  {
+   "id": "dashed-diagram",
+   "name": "Dashed integration diagram",
+   "description": "White dashed-outline boxes and lines on flat orange: source count -> brand pill -> app boxes.",
+   "numbers": "4 app boxes, ~2.2 s hold",
+   "sfx": "soft pops per box (not audible, music)"
+  },
+  {
+   "id": "accent-word-type-on",
+   "name": "Orange newest word",
+   "description": "Lines type on word by word; the newest word is orange and turns black/white when the next word arrives.",
+   "numbers": "~250 ms per word",
+   "sfx": "type tick per word"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "word type-on",
+   "type": "type tick",
+   "gain_db": -14,
+   "lead_s": 0.007
+  },
+  {
+   "event": "frame-flip glitch",
+   "type": "glitch/flicker",
+   "gain_db": -10,
+   "lead_s": 0.087
+  },
+  {
+   "event": "redact bar / giant pans",
+   "type": "short deep whoosh",
+   "gain_db": -10,
+   "lead_s": 0.119
+  },
+  {
+   "event": "slot pill swap",
+   "type": "list tick",
+   "gain_db": -12,
+   "lead_s": 0.015
+  },
+  {
+   "event": "9000+ entry / hard cut to orange",
+   "type": "low impact",
+   "gain_db": -12,
+   "lead_s": 0.058
+  },
+  {
+   "event": "logo reveal from dash",
+   "type": "gratonal text move",
+   "gain_db": -10,
+   "lead_s": 0.188
+  }
+ ],
+ "stats": {
+  "move_median_ms": 42,
+  "still_ratio": 0.528,
+  "shots": 13,
+  "hits_per_s": null,
+  "notes": "music present (32 onsets/10s) masks SFX; distinct non-swell onsets: clicks 2.55, 21.53, 21.64, 23.27; low impacts 14.98, 15.13, 22.25; 11 cuts (6 are the 1-frame glitch); median burst 42 ms because of the glitch frames"
+ },
+ "lessons": [
+  "Reuse one shape through the story: the redaction bar becomes the logo dash, so the brand reveal feels earned.",
+  "A single 0.45 s burst of 1-frame light/dark flicker is enough chaos; the rest stays calm.",
+  "Giant word pans (60-70% frame height, near-linear, motion-blurred ends) give scale without any 3D.",
+  "Keep the eye fixed: slot-pill swaps with a grey history stack show a list without moving the anchor word.",
+  "Brand colour as a full flat field for 'And many more' / proof beats resets the eye between sections.",
+  "Tiny body type (~2.5% height) works only because everything else is empty; don't add UI clutter.",
+  "Avoid: the photo prompt shot breaks the flat palette; if used, keep it short (here 1.8 s)."
+ ]
+}

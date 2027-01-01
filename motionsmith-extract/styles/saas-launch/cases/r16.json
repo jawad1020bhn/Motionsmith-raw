@@ -1,0 +1,1272 @@
+{
+ "reel": "r16",
+ "format": {
+  "w": 1916,
+  "h": 1080,
+  "fps": 50,
+  "duration_s": 14.6,
+  "layout": "triptych: 3 vertical panels 636/645/634 x 1080 (aspect ~0.59)",
+  "audio_s": 13.03
+ },
+ "type": "finished (portfolio showreel: three finished vertical app promos playing side by side)",
+ "sub_look": "bright flat app-launch: white/pale canvas + one saturated brand colour per panel (blue RideFlow, red redBus, blue Instamart), UI pills, phones, 3D renders",
+ "palette": [
+  "#f5f7fb",
+  "#ffffff",
+  "#0b57fa",
+  "#004efe",
+  "#9bbafc",
+  "#377aff",
+  "#e62020",
+  "#f38f91",
+  "#00c4fe",
+  "#f0eef0"
+ ],
+ "fonts": [
+  "geometric grotesk bold (Poppins SemiBold/Bold look-alike) for headlines and pills",
+  "light/regular geometric sans (Outfit / Urbanist Light look-alike) for numerals and 'SECONDS'",
+  "ultra-condensed tall caps (Big Shoulders Display / Six Caps look-alike) for 'DELIVER'",
+  "small regular sans with wide word spacing for 'all in one' captions"
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0.0,
+   "t1": 2.36
+  },
+  {
+   "beat": "brand",
+   "t0": 2.36,
+   "t1": 3.4
+  },
+  {
+   "beat": "features",
+   "t0": 3.4,
+   "t1": 7.12
+  },
+  {
+   "beat": "speed-benefit",
+   "t0": 7.12,
+   "t1": 11.3
+  },
+  {
+   "beat": "proof",
+   "t0": 11.3,
+   "t1": 13.5
+  },
+  {
+   "beat": "logo-end",
+   "t0": 13.5,
+   "t1": 14.6
+  }
+ ],
+ "shots": [
+  {
+   "panel": "L",
+   "t0": 0.0,
+   "t1": 1.2,
+   "beat": "hook",
+   "screen": "'Every RIDE' 2-line bold headline, centred, pale bg; blue nav-arrow orbits above",
+   "technique": "word-blur-in, route-line-push",
+   "text_anim": "per word: blur ~16px->0, scale ~1.08->1, fade; 'RIDE' +100ms after 'Every'; 0.62s on: whole block shrinks 1->0.53 and drifts up",
+   "camera": "2D, none (text itself scales)",
+   "transition_in": "fade from pale",
+   "transition_out": "line pushes text out top",
+   "colour": "#f5f7fb bg, text #7e9efd->#0b57fa",
+   "dur_ms": 1200,
+   "easing": "blur ~linear 460ms; shrink overshoot 600ms",
+   "sfx": []
+  },
+  {
+   "panel": "L",
+   "t0": 1.2,
+   "t1": 2.36,
+   "beat": "hook",
+   "screen": "blue route line runs up through a tilted 3D street map with grey speed-streaks; arrowhead appears at the line tip",
+   "technique": "route-line-push",
+   "text_anim": "none",
+   "camera": "3D map tilt (perspective grid), upward travel",
+   "transition_in": "continuous",
+   "transition_out": "colour-flash-dissolve",
+   "colour": "line #377aff on #f5f7fb",
+   "dur_ms": 1160,
+   "easing": "constant speed",
+   "sfx": []
+  },
+  {
+   "panel": "L",
+   "t0": 2.36,
+   "t1": 2.66,
+   "beat": "brand",
+   "screen": "light-blue flash with arrow cursor",
+   "technique": "colour-flash-dissolve",
+   "text_anim": "-",
+   "camera": "-",
+   "transition_in": "pale->#9bbafc",
+   "transition_out": "back to pale",
+   "colour": "#9bbafc",
+   "dur_ms": 300,
+   "easing": "~120ms each way",
+   "sfx": []
+  },
+  {
+   "panel": "L",
+   "t0": 2.66,
+   "t1": 4.5,
+   "beat": "features",
+   "screen": "step counter '13,101 -> 13,138 Steps', soft halo ring, two small blue data chips pop under",
+   "technique": "number-ticker",
+   "text_anim": "digits roll ~22 counts/s, light weight numerals; chips pop scale 0->1",
+   "camera": "2D slow push-in",
+   "transition_in": "from flash",
+   "transition_out": "number blurs, collapses to pill then dot",
+   "colour": "blue numerals on pale",
+   "dur_ms": 1840,
+   "easing": "linear count, chip pops ease-out",
+   "sfx": []
+  },
+  {
+   "panel": "L",
+   "t0": 4.55,
+   "t1": 6.13,
+   "beat": "features",
+   "screen": "ring loader: arc draws round '7'->'753' (score), stats row '4h 18m / 54%'",
+   "technique": "ring-loader, number-ticker",
+   "text_anim": "number counts with arc; stats fade up",
+   "camera": "none",
+   "transition_in": "dot grows into ring",
+   "transition_out": "ring shrinks to 0.5x and flies up-right, an arc segment orbits it",
+   "colour": "#0b57fa ring, grey labels",
+   "dur_ms": 1580,
+   "easing": "arc ease-out ~500ms; exit ease-in ~280ms",
+   "sfx": []
+  },
+  {
+   "panel": "L",
+   "t0": 6.18,
+   "t1": 7.13,
+   "beat": "features",
+   "screen": "blue flood with expanding thin ring outlines; white UI card 'Exercise for 45 minutes' + caption 'Set your goals / beat your records'; blurred translucent UI bars drift",
+   "technique": "colour-flash-dissolve, bokeh-ui-shapes",
+   "text_anim": "card blur-in 70ms + scale ~0.9->1; caption types word by word",
+   "camera": "slow drift left",
+   "transition_in": "ring ripple from old ring position",
+   "transition_out": "card-to-device-pullback",
+   "colour": "#0b57fa bg, white card",
+   "dur_ms": 950,
+   "easing": "card in ~70ms, drift linear",
+   "sfx": []
+  },
+  {
+   "panel": "L",
+   "t0": 7.13,
+   "t1": 7.45,
+   "beat": "features",
+   "screen": "card shrinks into the phone UI it belongs to; phone pulls back",
+   "technique": "card-to-device-pullback",
+   "text_anim": "-",
+   "camera": "2D zoom-out 0.96->0.57 + pan",
+   "transition_in": "card",
+   "transition_out": "bg blue->#9bbafc->white",
+   "colour": "#0b57fa -> #ffffff",
+   "dur_ms": 320,
+   "easing": "280ms, two-stage (fast, hold, fast)",
+   "sfx": []
+  },
+  {
+   "panel": "L",
+   "t0": 7.45,
+   "t1": 8.55,
+   "beat": "speed-benefit",
+   "screen": "phone hero '1644' (label under it unreadable) on white; giant pale ghost '1644' behind",
+   "technique": "ghost-type",
+   "text_anim": "ghost numerals fade",
+   "camera": "slight float",
+   "transition_in": "from pull-back",
+   "transition_out": "phone-perspective-push",
+   "colour": "white, pale-blue phone UI",
+   "dur_ms": 1100,
+   "easing": "static hold ~1.1s",
+   "sfx": []
+  },
+  {
+   "panel": "L",
+   "t0": 8.55,
+   "t1": 9.45,
+   "beat": "speed-benefit",
+   "screen": "phone tilts back in 3D and pushes down out of frame; a blue line continues up from the notch",
+   "technique": "phone-perspective-push",
+   "text_anim": "-",
+   "camera": "3D tilt + zoom 1->1.66, pan down",
+   "transition_in": "-",
+   "transition_out": "line match into map",
+   "colour": "white + #377aff line",
+   "dur_ms": 900,
+   "easing": "920ms near-linear (accelerating at end)",
+   "sfx": []
+  },
+  {
+   "panel": "L",
+   "t0": 9.45,
+   "t1": 11.3,
+   "beat": "speed-benefit",
+   "screen": "vertical route line on light map; rider marker travels up with a small red tag (text unreadable at this size)",
+   "technique": "route-line-push",
+   "text_anim": "tag pops",
+   "camera": "map scroll",
+   "transition_in": "line match from phone notch",
+   "transition_out": "iris-to-dot",
+   "colour": "#f0eef0 map, #377aff route, red tag",
+   "dur_ms": 1850,
+   "easing": "linear travel",
+   "sfx": []
+  },
+  {
+   "panel": "L",
+   "t0": 11.3,
+   "t1": 11.9,
+   "beat": "proof",
+   "screen": "map closes into a circle -> dot; rider marker escapes the mask upward",
+   "technique": "iris-to-dot",
+   "text_anim": "-",
+   "camera": "-",
+   "transition_in": "-",
+   "transition_out": "dot becomes ring bullet",
+   "colour": "map inside white disc on #0b57fa",
+   "dur_ms": 600,
+   "easing": "620ms ease-out",
+   "sfx": []
+  },
+  {
+   "panel": "L",
+   "t0": 11.9,
+   "t1": 13.1,
+   "beat": "proof",
+   "screen": "'○ Next personal best' one line, ring bullet left; white comet arc swoops under",
+   "technique": "word-stagger-rise, letter-to-icon",
+   "text_anim": "per word ~100ms stagger, rise + blur + light->medium weight",
+   "camera": "none",
+   "transition_in": "from dot",
+   "transition_out": "blur cross-morph to logo",
+   "colour": "white on #0b57fa",
+   "dur_ms": 1200,
+   "easing": "each word ~250ms ease-out",
+   "sfx": []
+  },
+  {
+   "panel": "L",
+   "t0": 13.1,
+   "t1": 14.56,
+   "beat": "logo-end",
+   "screen": "'RideFlow' wordmark; bike icon draws beside it",
+   "technique": "logo-resolve",
+   "text_anim": "text blur-morph 200ms; icon stroke draw ~200ms",
+   "camera": "none",
+   "transition_in": "blur cross-morph",
+   "transition_out": "end",
+   "colour": "white on #0b57fa",
+   "dur_ms": 1460,
+   "easing": "hold ~1.2s",
+   "sfx": []
+  },
+  {
+   "panel": "M",
+   "t0": 0.0,
+   "t1": 0.18,
+   "beat": "hook",
+   "screen": "full red",
+   "technique": "colour-flash-dissolve",
+   "text_anim": "-",
+   "camera": "-",
+   "transition_in": "start",
+   "transition_out": "dissolve to white 40ms",
+   "colour": "#e62020",
+   "dur_ms": 180,
+   "easing": "-",
+   "sfx": []
+  },
+  {
+   "panel": "M",
+   "t0": 0.18,
+   "t1": 1.5,
+   "beat": "hook",
+   "screen": "redBus app icon spins in (rotated -30deg -> 0) under 'Your next trip'; + and x sparkles; pale concentric rings",
+   "technique": "icon-spin-in, sparkle-burst",
+   "text_anim": "'Your next trip' fades/slides in above icon",
+   "camera": "none",
+   "transition_in": "from white",
+   "transition_out": "icon rises and motion-blurs out top",
+   "colour": "white, #e62020 icon, pale pink rings",
+   "dur_ms": 1320,
+   "easing": "icon spin ~400ms overshoot",
+   "sfx": []
+  },
+  {
+   "panel": "M",
+   "t0": 1.5,
+   "t1": 2.36,
+   "beat": "hook",
+   "screen": "'Now Bus...' small text, letters stretch with vertical motion blur; red dot bounces",
+   "technique": "letter-stretch",
+   "text_anim": "per-letter vertical stretch/blur in",
+   "camera": "none",
+   "transition_in": "icon exits up",
+   "transition_out": "colour-flash-dissolve",
+   "colour": "red text on white",
+   "dur_ms": 860,
+   "easing": "~300ms",
+   "sfx": []
+  },
+  {
+   "panel": "M",
+   "t0": 2.36,
+   "t1": 3.04,
+   "beat": "brand",
+   "screen": "red: 'REDBUS' wordmark reveals letter by letter, underline swoosh draws; white dot bounces; radar arcs at bottom",
+   "technique": "letter-reveal, colour-flash-dissolve",
+   "text_anim": "~35ms per letter L->R with small y offset",
+   "camera": "none",
+   "transition_in": "white->pink->red dissolve ~200ms",
+   "transition_out": "frame-shrink-to-card",
+   "colour": "white on #e62020",
+   "dur_ms": 680,
+   "easing": "ease-out",
+   "sfx": []
+  },
+  {
+   "panel": "M",
+   "t0": 3.04,
+   "t1": 3.7,
+   "beat": "features",
+   "screen": "red frame shrinks into rounded card top-right; 'Finding the perfect Bus' bold red text in grey rounded card bottom-left",
+   "technique": "frame-shrink-to-card",
+   "text_anim": "word stack pops; 'the' and 'perfect' small, 'Finding'/'Bus' big",
+   "camera": "none",
+   "transition_in": "frame shrink 280ms",
+   "transition_out": "phone-whip-in",
+   "colour": "#e62020 + white + light grey card",
+   "dur_ms": 660,
+   "easing": "280ms ease-in then snap",
+   "sfx": []
+  },
+  {
+   "panel": "M",
+   "t0": 3.7,
+   "t1": 5.0,
+   "beat": "features",
+   "screen": "huge phone whips in from left close to camera (heavy motion blur), resolves to hand-held phone with bus search UI; 'search routes instantly' letters blur in above",
+   "technique": "phone-whip-in",
+   "text_anim": "per-letter blur-in L->R",
+   "camera": "whip pan + rack focus",
+   "transition_in": "motion blur",
+   "transition_out": "phone exits, white",
+   "colour": "white, red UI accents",
+   "dur_ms": 1300,
+   "easing": "whip ~300ms",
+   "sfx": []
+  },
+  {
+   "panel": "M",
+   "t0": 5.0,
+   "t1": 6.4,
+   "beat": "features",
+   "screen": "phone flips in 3D to lock screen '3:03' with redBus notification; 'all in one place' words pop on the screen",
+   "technique": "phone-flip-3d",
+   "text_anim": "word by word pop",
+   "camera": "3D rotate",
+   "transition_in": "from white",
+   "transition_out": "phone drops/shrinks down",
+   "colour": "white, grey",
+   "dur_ms": 1400,
+   "easing": "~300ms",
+   "sfx": []
+  },
+  {
+   "panel": "M",
+   "t0": 6.4,
+   "t1": 7.12,
+   "beat": "features",
+   "screen": "red pill blob -> 'travel' word pops with 3 emphasis dashes; red dot",
+   "technique": "pill-pop, sparkle-burst",
+   "text_anim": "letters squash-pop",
+   "camera": "none",
+   "transition_in": "pill morphs into word",
+   "transition_out": "hard cut",
+   "colour": "#e62020 on white",
+   "dur_ms": 720,
+   "easing": "~250ms overshoot",
+   "sfx": []
+  },
+  {
+   "panel": "M",
+   "t0": 7.12,
+   "t1": 8.1,
+   "beat": "speed-benefit",
+   "screen": "HARD CUT to red: 'Book in Seconds', letters scatter in from blur; red swipe bar",
+   "technique": "letter-scatter-in",
+   "text_anim": "letters assemble from spread + blur",
+   "camera": "none",
+   "transition_in": "hard cut",
+   "transition_out": "red disc shrinks revealing white (iris out)",
+   "colour": "white on #e62020",
+   "dur_ms": 980,
+   "easing": "~400ms",
+   "sfx": []
+  },
+  {
+   "panel": "M",
+   "t0": 8.18,
+   "t1": 9.8,
+   "beat": "speed-benefit",
+   "screen": "white: thin pink circle outlines expand; 'pick your seat •' small text in circle",
+   "technique": "ring-ripple-reveal",
+   "text_anim": "fade/blur in",
+   "camera": "none",
+   "transition_in": "iris out",
+   "transition_out": "ring fades",
+   "colour": "#e62020 thin lines on white",
+   "dur_ms": 1620,
+   "easing": "slow ~1s",
+   "sfx": []
+  },
+  {
+   "panel": "M",
+   "t0": 9.8,
+   "t1": 10.45,
+   "beat": "speed-benefit",
+   "screen": "'all in one|' typed with red caret",
+   "technique": "typewriter-caret",
+   "text_anim": "per-letter type, red caret",
+   "camera": "none",
+   "transition_in": "-",
+   "transition_out": "implode",
+   "colour": "grey text, red caret",
+   "dur_ms": 650,
+   "easing": "~60ms/letter",
+   "sfx": []
+  },
+  {
+   "panel": "M",
+   "t0": 10.45,
+   "t1": 10.95,
+   "beat": "speed-benefit",
+   "screen": "text implodes in a burst of small red x/+ glyphs and 3 emphasis dashes; 'Place x' pops, then turns bold red",
+   "technique": "sparkle-burst",
+   "text_anim": "scale-up pop, weight shift light->bold",
+   "camera": "none",
+   "transition_in": "implode",
+   "transition_out": "x-glyph-zoom-through",
+   "colour": "#e62020 on white",
+   "dur_ms": 500,
+   "easing": "~150ms pop",
+   "sfx": []
+  },
+  {
+   "panel": "M",
+   "t0": 10.95,
+   "t1": 11.92,
+   "beat": "proof",
+   "screen": "the x glyph scales to frame size (white X on red), rotates; one L-shaped arm stays as a frame for 'Passenger satisfaction' with a red offset outline; arm spins out",
+   "technique": "x-glyph-zoom-through",
+   "text_anim": "'Passenger' slides in from right",
+   "camera": "none",
+   "transition_in": "bg white->pink->red under the growing X",
+   "transition_out": "arm exits with motion blur",
+   "colour": "white X on #e62020",
+   "dur_ms": 970,
+   "easing": "340ms ease-in colour; spin-out ~200ms",
+   "sfx": []
+  },
+  {
+   "panel": "M",
+   "t0": 11.92,
+   "t1": 12.56,
+   "beat": "proof",
+   "screen": "pink->white dissolve; 'Over 10->27' big counter with thin grid lines",
+   "technique": "number-ticker, colour-flash-dissolve",
+   "text_anim": "'Over' blur-in, digits count",
+   "camera": "none",
+   "transition_in": "dissolve",
+   "transition_out": "dissolve to red",
+   "colour": "#e62020 numerals on white",
+   "dur_ms": 640,
+   "easing": "linear count",
+   "sfx": []
+  },
+  {
+   "panel": "M",
+   "t0": 12.56,
+   "t1": 13.5,
+   "beat": "proof",
+   "screen": "red: 'Route Across • 6470->6929 destinations', thin grid lines, bus icon top-right",
+   "technique": "number-ticker",
+   "text_anim": "small counter, big 'Across'",
+   "camera": "none",
+   "transition_in": "dissolve",
+   "transition_out": "icon flies out",
+   "colour": "white on #e62020",
+   "dur_ms": 940,
+   "easing": "-",
+   "sfx": []
+  },
+  {
+   "panel": "M",
+   "t0": 13.5,
+   "t1": 14.56,
+   "beat": "logo-end",
+   "screen": "bus logo with burst marks, 'www.redbus.in'",
+   "technique": "logo-resolve, sparkle-burst",
+   "text_anim": "url types",
+   "camera": "none",
+   "transition_in": "-",
+   "transition_out": "end",
+   "colour": "white on #e62020",
+   "dur_ms": 1060,
+   "easing": "hold ~1s",
+   "sfx": []
+  },
+  {
+   "panel": "R",
+   "t0": 0.0,
+   "t1": 1.08,
+   "beat": "hook",
+   "screen": "3D grocery renders (box, banana, apple, milk, bread, a purple box that looks like tissues) burst out from centre; 'out of groceries?' blur-in in centre",
+   "technique": "3d-object-burst, word-blur-in",
+   "text_anim": "word blur-in, '?' last",
+   "camera": "slight push",
+   "transition_in": "from white",
+   "transition_out": "colour-flash-dissolve",
+   "colour": "white + full-colour 3D objects, blue text",
+   "dur_ms": 1080,
+   "easing": "burst ~400ms ease-out",
+   "sfx": []
+  },
+  {
+   "panel": "R",
+   "t0": 1.08,
+   "t1": 1.35,
+   "beat": "brand",
+   "screen": "light blue flash with swirl arcs",
+   "technique": "colour-flash-dissolve",
+   "text_anim": "-",
+   "camera": "-",
+   "transition_in": "white->#6190ff->#004efe",
+   "transition_out": "-",
+   "colour": "#004efe",
+   "dur_ms": 270,
+   "easing": "~250ms",
+   "sfx": []
+  },
+  {
+   "panel": "R",
+   "t0": 1.35,
+   "t1": 3.36,
+   "beat": "brand",
+   "screen": "3D phone (cyan screen) swings in; 'open instamart' huge text whips in from left with motion blur; 'fresh fruit' whip",
+   "technique": "phone-swing-3d, whip-text",
+   "text_anim": "huge word whip ~150ms with motion blur",
+   "camera": "3D phone rotate",
+   "transition_in": "from flash",
+   "transition_out": "colour-flash-dissolve",
+   "colour": "#004efe, #00c4fe, white text",
+   "dur_ms": 2010,
+   "easing": "whip ease-out",
+   "sfx": []
+  },
+  {
+   "panel": "R",
+   "t0": 3.36,
+   "t1": 4.28,
+   "beat": "features",
+   "screen": "white: 'snacks' pill pops in rotated with halo + swing trail; blurred light-blue pills drift in foreground",
+   "technique": "pill-pop, bokeh-ui-shapes",
+   "text_anim": "pill text slides in inside the pill",
+   "camera": "none",
+   "transition_in": "blue->white dissolve 100ms",
+   "transition_out": "pill-split",
+   "colour": "#004efe pill on white, #9bbafc bokeh",
+   "dur_ms": 920,
+   "easing": "440ms overshoot (from strips)",
+   "sfx": []
+  },
+  {
+   "panel": "R",
+   "t0": 4.28,
+   "t1": 5.34,
+   "beat": "features",
+   "screen": "pill bulges; new pill buds off the top and grows to 'Drinks'; old pill shrinks to small 'snacks' chip below",
+   "technique": "pill-split",
+   "text_anim": "'Drinks' blur-in once the pill settles",
+   "camera": "none",
+   "transition_in": "-",
+   "transition_out": "colour-flash-dissolve",
+   "colour": "#004efe on white",
+   "dur_ms": 1060,
+   "easing": "640ms overshoot",
+   "sfx": []
+  },
+  {
+   "panel": "R",
+   "t0": 5.34,
+   "t1": 6.18,
+   "beat": "features",
+   "screen": "blue: 'Daily essentials' bold big blur-in; underline; lighter blue circle grows behind",
+   "technique": "word-blur-in",
+   "text_anim": "word blur + scale-down settle",
+   "camera": "none",
+   "transition_in": "dissolve",
+   "transition_out": "circle grows -> white",
+   "colour": "white on #004efe",
+   "dur_ms": 840,
+   "easing": "~300ms",
+   "sfx": []
+  },
+  {
+   "panel": "R",
+   "t0": 6.18,
+   "t1": 6.85,
+   "beat": "features",
+   "screen": "white: blue circle exits right; 'all in one' word by word",
+   "technique": "word-stagger-rise",
+   "text_anim": "word stagger ~100ms",
+   "camera": "none",
+   "transition_in": "circle wipe",
+   "transition_out": "flash",
+   "colour": "grey on white",
+   "dur_ms": 670,
+   "easing": "-",
+   "sfx": []
+  },
+  {
+   "panel": "R",
+   "t0": 6.85,
+   "t1": 7.9,
+   "beat": "speed-benefit",
+   "screen": "light-blue flash; burst lines; 'Place' pill with + icon grows letter by letter",
+   "technique": "pill-pop, sparkle-burst",
+   "text_anim": "pill width grows with text",
+   "camera": "none",
+   "transition_in": "flash",
+   "transition_out": "pill becomes 'Add to cart'",
+   "colour": "white pill on #004efe",
+   "dur_ms": 1050,
+   "easing": "~400ms",
+   "sfx": []
+  },
+  {
+   "panel": "R",
+   "t0": 7.9,
+   "t1": 9.05,
+   "beat": "speed-benefit",
+   "screen": "'Add to cart' check pill; ghost outline pills scroll up behind (list scroll)",
+   "technique": "pill-pop, bokeh-ui-shapes",
+   "text_anim": "check ticks",
+   "camera": "list scroll up",
+   "transition_in": "pill morph",
+   "transition_out": "pill shrinks to outline",
+   "colour": "white on #004efe",
+   "dur_ms": 1150,
+   "easing": "scroll linear",
+   "sfx": []
+  },
+  {
+   "panel": "R",
+   "t0": 9.05,
+   "t1": 10.15,
+   "beat": "speed-benefit",
+   "screen": "ring ripples out revealing 'check out SECONDS'; the O becomes a clock that grows ~3x, hands spin, shrinks back",
+   "technique": "ring-ripple-reveal, letter-to-icon",
+   "text_anim": "'SE DS' first then 'CON' fills from centre; 'check out' small",
+   "camera": "none",
+   "transition_in": "pill outline vanishes",
+   "transition_out": "clock shrinks, words exit",
+   "colour": "white on #004efe",
+   "dur_ms": 1100,
+   "easing": "ring 340ms overshoot; clock grow ~250ms",
+   "sfx": []
+  },
+  {
+   "panel": "R",
+   "t0": 10.15,
+   "t1": 11.74,
+   "beat": "proof",
+   "screen": "scooter illustration rides in; 'DELIVER' ultra-condensed tall letters drop in staggered; speed lines",
+   "technique": "condensed-letter-drop",
+   "text_anim": "per-letter drop from top, ~50ms stagger, overshoot",
+   "camera": "none",
+   "transition_in": "scooter enters left",
+   "transition_out": "dot -> white",
+   "colour": "white type on #004efe, red scooter",
+   "dur_ms": 1590,
+   "easing": "~300ms per letter",
+   "sfx": []
+  },
+  {
+   "panel": "R",
+   "t0": 11.74,
+   "t1": 13.5,
+   "beat": "proof",
+   "screen": "dot -> blurred map grid; scooter pin travels to red destination pin",
+   "technique": "iris-to-dot",
+   "text_anim": "-",
+   "camera": "map defocus -> focus",
+   "transition_in": "dot",
+   "transition_out": "pin exits",
+   "colour": "#f0eef0 map, red pins",
+   "dur_ms": 1760,
+   "easing": "linear travel",
+   "sfx": []
+  },
+  {
+   "panel": "R",
+   "t0": 13.5,
+   "t1": 14.56,
+   "beat": "logo-end",
+   "screen": "Instamart app icon in pulsing ring; then app-store style card 'Instamart: Groceries & more ★'",
+   "technique": "logo-resolve, ring-ripple-reveal",
+   "text_anim": "card text fades",
+   "camera": "none",
+   "transition_in": "ring pulse",
+   "transition_out": "end",
+   "colour": "#004efe icon on white",
+   "dur_ms": 1060,
+   "easing": "~300ms",
+   "sfx": []
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "route-line-push (Every RIDE shrink)",
+   "t0": 0.62,
+   "t1": 1.22,
+   "active_ms": 600,
+   "curve": [
+    -0.0,
+    0.21,
+    0.42,
+    0.6,
+    0.77,
+    0.92,
+    1.04,
+    1.06,
+    1.04,
+    1.01,
+    1.0
+   ],
+   "bezier": [
+    0.7,
+    1.49,
+    0.64,
+    0.97
+   ],
+   "from_to": "text scale 1.00->0.53, drifts up ~16% of frame; blue line rises from bottom",
+   "fit_rmse": 0.007,
+   "notes": "Measured camera-mode zoom on the L panel, fit_rmse 0.007. Overshoots 6% then settles. Blur-in before it (0.30-0.70) is not curve-fit (rmse 0.089): blur ~16.5px->0 over ~460ms, words staggered 100ms."
+  },
+  {
+   "name": "pill-split (snacks -> Drinks)",
+   "t0": 4.28,
+   "t1": 4.92,
+   "active_ms": 640,
+   "curve": [
+    0.0,
+    0.64,
+    0.98,
+    1.26,
+    1.46,
+    1.42,
+    1.34,
+    1.3,
+    1.18,
+    1.08,
+    1.0
+   ],
+   "bezier": [
+    0.3,
+    2.04,
+    0.54,
+    1.38
+   ],
+   "from_to": "pill height 41.7%->52.8% of ROI; bud pops off top, old pill shrinks to a chip",
+   "fit_rmse": 0.021,
+   "notes": "Peaks at 1.46 (46% overshoot) at ~40% of time, slow settle. Same family as the snacks pill entrance (3.44-3.86, 440ms, peak 1.52; fit 0.047 so described from strips)."
+  },
+  {
+   "name": "ring-ripple-reveal (check out SECONDS)",
+   "t0": 9.08,
+   "t1": 9.42,
+   "active_ms": 340,
+   "curve": [
+    0.0,
+    0.21,
+    0.56,
+    0.81,
+    1.02,
+    1.22,
+    1.42,
+    1.57,
+    1.53,
+    1.12,
+    1.0
+   ],
+   "bezier": [
+    0.92,
+    2.65,
+    0.82,
+    0.79
+   ],
+   "from_to": "ring radius 0 -> 0.29 of ROI (peaks at 1.57x then contracts as it thins out)",
+   "fit_rmse": 0.032,
+   "notes": "Thick translucent ring expands; text is revealed inside it from the centre out; ring thins to a 2px outline and fades by +450ms."
+  },
+  {
+   "name": "x-glyph-zoom-through (Place x -> red)",
+   "t0": 10.95,
+   "t1": 11.29,
+   "active_ms": 340,
+   "curve": [
+    0.0,
+    -0.0,
+    -0.0,
+    0.01,
+    0.11,
+    0.22,
+    0.36,
+    0.53,
+    0.62,
+    0.79,
+    1.0
+   ],
+   "bezier": [
+    0.19,
+    0.01,
+    0.32,
+    -0.23
+   ],
+   "from_to": "bg colour closeness 0 -> 0.92 (white -> pink -> red) while the x grows to frame size",
+   "fit_rmse": 0.021,
+   "notes": "Ease-in: nothing changes for ~90ms, then the glyph and colour accelerate together. One arm stays on as a frame for the next text."
+  },
+  {
+   "name": "card-to-device-pullback",
+   "t0": 7.14,
+   "t1": 7.42,
+   "active_ms": 280,
+   "curve": [
+    -0.0,
+    0.22,
+    0.46,
+    0.61,
+    0.65,
+    0.66,
+    0.67,
+    0.72,
+    0.84,
+    0.94,
+    1.0
+   ],
+   "bezier": [
+    0.52,
+    1.24,
+    0.15,
+    0.16
+   ],
+   "from_to": "zoom 0.96 -> 0.57, pan to the phone's centre; bg blue -> white over the last 80ms",
+   "fit_rmse": 0.018,
+   "notes": "Two-stage curve: fast to 0.61 in ~85ms, holds ~100ms (card lands in its slot), then finishes. Reads as 'this card lives inside the app'."
+  },
+  {
+   "name": "iris-to-dot (map -> bullet)",
+   "t0": 11.3,
+   "t1": 11.92,
+   "active_ms": 620,
+   "curve": [
+    0.0,
+    0.25,
+    0.58,
+    0.82,
+    0.92,
+    0.98,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.27,
+    0.47,
+    0.06,
+    1.12
+   ],
+   "from_to": "circle mask radius full -> 0 (reported as reveal 0->1 of the blue)",
+   "fit_rmse": 0.014,
+   "notes": "Fast start, 70% done by 220ms, long tail to a 1-2% dot which becomes the ring bullet of 'Next personal best'. The rider marker deliberately escapes the mask upward."
+  }
+ ],
+ "techniques": [
+  {
+   "id": "triptych-showreel",
+   "name": "3-up vertical panel showreel",
+   "description": "Frame split into three ~9:16 panels (636/645/634 px of 1916, gutter 0-1px). Each panel plays a different brand's promo built from the same script template, each with its own brand colour.",
+   "numbers": {
+    "panel_w_px": [
+     636,
+     645,
+     634
+    ],
+    "panel_aspect": 0.59,
+    "shared_template": true
+   },
+   "sfx": "one lead panel per moment; never sound all three"
+  },
+  {
+   "id": "word-blur-in",
+   "name": "Word blur-in with stagger",
+   "description": "Words fade in from heavy blur and slight oversize, second word ~100ms later.",
+   "numbers": {
+    "blur_px_from": 16.5,
+    "blur_px_to": 0,
+    "scale_from": 1.08,
+    "stagger_ms": 100,
+    "dur_ms": 400
+   },
+   "sfx": "texter tick on each word, -16 dB"
+  },
+  {
+   "id": "route-line-push",
+   "name": "Route line pushes headline out",
+   "description": "A thick brand-coloured vertical line grows from the bottom; the headline shrinks and drifts up ahead of it; the line becomes a map route.",
+   "numbers": {
+    "scale_from": 1.0,
+    "scale_to": 0.53,
+    "overshoot": 0.06,
+    "dur_ms": 600,
+    "bezier": [
+     0.7,
+     1.49,
+     0.64,
+     0.97
+    ]
+   },
+   "sfx": "short soft whoosh, peak at line top"
+  },
+  {
+   "id": "colour-flash-dissolve",
+   "name": "Tint-step colour dissolve",
+   "description": "Scene changes go through a lighter tint of the next colour (white -> #9bbafc -> #0b57fa, white -> #f38f91 -> #e62020) rather than a cut.",
+   "numbers": {
+    "dur_ms": [
+     40,
+     250
+    ],
+    "steps": "bg -> 40-60% tint -> full"
+   },
+   "sfx": "mini whoosh, -14 dB"
+  },
+  {
+   "id": "number-ticker",
+   "name": "Live number ticker",
+   "description": "Large light-weight numerals count continuously (13,101->13,138; Over 10->27; 6470->6929 destinations) with a tiny label.",
+   "numbers": {
+    "rate_per_s": 22,
+    "weight": "light/regular",
+    "size_pct_frame_h": 10
+   },
+   "sfx": "count-up ticks under -18 dB"
+  },
+  {
+   "id": "ring-loader",
+   "name": "Ring loader score",
+   "description": "Arc draws around a counting number (7->753) with a stats row below.",
+   "numbers": {
+    "arc_ms": 500,
+    "ring_stroke_pct_of_diam": 10
+   },
+   "sfx": "gratonal shimmer"
+  },
+  {
+   "id": "pill-pop",
+   "name": "Pill pop with halo and swing trail",
+   "description": "Rounded pill enters rotated ~-20deg, grows to ~1.5x then settles, a lighter halo pill behind and a curved swing-trail stroke.",
+   "numbers": {
+    "dur_ms": 440,
+    "peak_overshoot": 1.52,
+    "angle_from_deg": -30,
+    "angle_to_deg": -5
+   },
+   "sfx": "UI pop, -10 dB"
+  },
+  {
+   "id": "pill-split",
+   "name": "Pill budding split",
+   "description": "Pill bulges, a new pill buds off its top and grows; the old pill shrinks to a small chip beneath.",
+   "numbers": {
+    "dur_ms": 640,
+    "peak_overshoot": 1.46,
+    "bezier": [
+     0.3,
+     2.04,
+     0.54,
+     1.38
+    ]
+   },
+   "sfx": "cartoon/granular pop at bud moment"
+  },
+  {
+   "id": "bokeh-ui-shapes",
+   "name": "Defocused UI shapes for depth",
+   "description": "Large blurred light-tint pills/bars drift slowly in front and behind the hero element.",
+   "numbers": {
+    "blur_px": "~20-40 at 1080h",
+    "opacity": "0.2-0.5",
+    "drift_px_s": "~40"
+   },
+   "sfx": "none"
+  },
+  {
+   "id": "ring-ripple-reveal",
+   "name": "Ring ripple reveals text",
+   "description": "Thick translucent ring expands from a point, text appears inside from the centre outward, ring thins and fades.",
+   "numbers": {
+    "dur_ms": 340,
+    "peak_overshoot": 1.57,
+    "fade_ms": 150
+   },
+   "sfx": "gratonal shimmer, peak at ring max"
+  },
+  {
+   "id": "letter-to-icon",
+   "name": "Letter becomes icon",
+   "description": "The O in SECONDS is a white clock that grows ~3x with spinning hands, then shrinks back; a dot becomes a ○ bullet.",
+   "numbers": {
+    "grow_x": 3,
+    "grow_ms": 250
+   },
+   "sfx": "spin tick riser"
+  },
+  {
+   "id": "iris-to-dot",
+   "name": "Iris closes to a dot that becomes a bullet",
+   "description": "Scene closes into a circle mask to a dot on the next colour; the dot is reused as the next line's bullet.",
+   "numbers": {
+    "dur_ms": 620,
+    "bezier": [
+     0.27,
+     0.47,
+     0.06,
+     1.12
+    ]
+   },
+   "sfx": "short power-down / reverse whoosh"
+  },
+  {
+   "id": "x-glyph-zoom-through",
+   "name": "Icon glyph grows into a transition",
+   "description": "A small x icon next to a word grows to frame size, rotating, while the bg dissolves to the brand colour; one arm stays as a framing device then spins out.",
+   "numbers": {
+    "dur_ms": 340,
+    "rotation_deg": "~45 then ~90 on exit",
+    "exit_ms": 200
+   },
+   "sfx": "whoosh into soft hit"
+  },
+  {
+   "id": "card-to-device-pullback",
+   "name": "UI card pulls back into its phone",
+   "description": "A floating UI card zooms out to reveal it is a component inside a phone screen.",
+   "numbers": {
+    "zoom_from": 0.96,
+    "zoom_to": 0.57,
+    "dur_ms": 280
+   },
+   "sfx": "mini whoosh"
+  },
+  {
+   "id": "phone-perspective-push",
+   "name": "Phone tilts back and pushes away",
+   "description": "Phone tips back in 3D perspective and moves down/out; a line from its notch continues as the next scene's route.",
+   "numbers": {
+    "zoom_from": 1.0,
+    "zoom_to": 1.66,
+    "dur_ms": 920
+   },
+   "sfx": "low swell"
+  },
+  {
+   "id": "phone-whip-in",
+   "name": "Close-to-lens phone whip",
+   "description": "A huge, motion-blurred phone edge whips across, then resolves into a hand-held phone photo.",
+   "numbers": {
+    "dur_ms": 300
+   },
+   "sfx": "bright whoosh, peak at frame fill"
+  },
+  {
+   "id": "frame-shrink-to-card",
+   "name": "Full frame shrinks to a card",
+   "description": "The full red brand frame scales into a rounded card in the top-right, revealing the next scene around it.",
+   "numbers": {
+    "dur_ms": 280,
+    "area_from_pct": 76,
+    "area_to_pct": 8
+   },
+   "sfx": "mini whoosh"
+  },
+  {
+   "id": "typewriter-caret",
+   "name": "Typewriter with brand caret",
+   "description": "Small text typed letter by letter with a thick brand-red caret.",
+   "numbers": {
+    "ms_per_letter": 60
+   },
+   "sfx": "single soft key per letter -18 dB"
+  },
+  {
+   "id": "sparkle-burst",
+   "name": "x/+ glyph sparkle burst",
+   "description": "Tiny x and + glyphs plus three emphasis dashes burst around a word as it pops.",
+   "numbers": {
+    "count": "6-10",
+    "life_ms": 300
+   },
+   "sfx": "sparkle whoosh"
+  },
+  {
+   "id": "condensed-letter-drop",
+   "name": "Ultra-condensed letter drop",
+   "description": "Tall condensed caps (DELIVER, ~25% of frame height) drop in from the top per letter behind an illustration.",
+   "numbers": {
+    "stagger_ms": 50,
+    "letter_ms": 300,
+    "cap_h_pct_frame": 25
+   },
+   "sfx": "texter tick per letter"
+  },
+  {
+   "id": "3d-object-burst",
+   "name": "3D product burst",
+   "description": "3D-rendered objects explode radially from centre and settle around a question headline.",
+   "numbers": {
+    "dur_ms": 400
+   },
+   "sfx": "granular splash"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "colour-flash-dissolve / frame-shrink / card pull-back",
+   "type": "mini whoosh",
+   "gain_db": -14,
+   "lead_s": 0.12
+  },
+  {
+   "event": "word-blur-in / letter-reveal / DELIVER letters",
+   "type": "texter tick",
+   "gain_db": -16,
+   "lead_s": 0.025
+  },
+  {
+   "event": "pill-pop / Add to cart",
+   "type": "UI pop",
+   "gain_db": -10,
+   "lead_s": 0.03
+  },
+  {
+   "event": "pill-split bud",
+   "type": "bubbly pop",
+   "gain_db": -12,
+   "lead_s": 0.1
+  },
+  {
+   "event": "number-ticker",
+   "type": "count-up ticks",
+   "gain_db": -18,
+   "lead_s": 0.0
+  },
+  {
+   "event": "typewriter-caret",
+   "type": "typing (one key per letter)",
+   "gain_db": -18,
+   "lead_s": 0.01
+  },
+  {
+   "event": "sparkle-burst",
+   "type": "sparkle",
+   "gain_db": -14,
+   "lead_s": 0.3
+  },
+  {
+   "event": "x-glyph-zoom-through",
+   "type": "whoosh into soft hit",
+   "gain_db": -10,
+   "lead_s": 0.77
+  },
+  {
+   "event": "phone-whip-in",
+   "type": "bright whoosh",
+   "gain_db": -11,
+   "lead_s": 0.95
+  },
+  {
+   "event": "iris-to-dot",
+   "type": "power-down / reverse swell",
+   "gain_db": -14,
+   "lead_s": 0.0
+  },
+  {
+   "event": "ring-ripple-reveal / ring-loader",
+   "type": "gratonal shimmer",
+   "gain_db": -12,
+   "lead_s": 0.08
+  },
+  {
+   "event": "letter-to-icon clock spin",
+   "type": "spinner tick",
+   "gain_db": -16,
+   "lead_s": 0.3
+  },
+  {
+   "event": "hard cut (M 7.12)",
+   "type": "short glitch hit",
+   "gain_db": -12,
+   "lead_s": 0.06
+  },
+  {
+   "event": "3d-object-burst",
+   "type": "granular splash",
+   "gain_db": -12,
+   "lead_s": 0.07
+  },
+  {
+   "event": "logo-resolve",
+   "type": "approve chime",
+   "gain_db": -10,
+   "lead_s": 0.09
+  }
+ ],
+ "audio": {
+  "music": true,
+  "separable_sfx": false,
+  "notes": "Music only: onsets lock to a 157.5ms grid (16ths at ~95 BPM); filtered intro 0-1.88s (-20 to -28 dB RMS), full mix from ~1.9s (~-14 dB RMS); audio ends at 13.03s so the logo end-cards are silent. Panel colour changes do not lock to the music grid (median offset 39ms = chance)."
+ },
+ "stats": {
+  "move_median_ms": 400,
+  "burst_median_ms_whole_frame": 220,
+  "still_ratio": 0.193,
+  "still_ratio_per_panel": {
+   "L": 0.288,
+   "M": 0.196,
+   "R": 0.147
+  },
+  "shots": 42,
+  "shots_per_panel": {
+   "L": 13,
+   "M": 16,
+   "R": 13
+  },
+  "median_shot_s_per_panel": 1.0,
+  "hits_per_s": 4.2,
+  "visual_bursts_per_s": 1.3
+ }
+}

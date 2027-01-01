@@ -1,0 +1,5489 @@
+{
+ "reels": [
+  {
+   "reel": "r01",
+   "type": "finished piece (kinetic-quote explainer, poster collage)",
+   "sub_look": "editorial poster collage: dark cinematic 3D-object posters (spartan helmet, gold brain) that flip into warm cream paper posters (gold-framed bust, quote card); bold condensed caps + red accent word, italic serif second voice, tiny print-style metadata columns in the margins, black highlighter box on the key phrase",
+   "palette": [
+    "#f9eed7",
+    "#040201",
+    "#33221b",
+    "#d3c8b8",
+    "#a99d90",
+    "#716a5f",
+    "#8a2e1b",
+    "#cb6944"
+   ],
+   "fonts": [
+    {
+     "role": "hook headline 'YOU DON'T NEED!', 'UNDERSTAND'",
+     "look": "heavy condensed grotesk, all caps, tight tracking, white with the last word in red; ~70% of frame width",
+     "lookalike": "Bebas Neue / Oswald Bold (OFL)"
+    },
+    {
+     "role": "label 'EVERYONE TO NOTICE YOU'",
+     "look": "small white caps on a red bar, wide-ish tracking",
+     "lookalike": "Inter SemiBold caps (OFL)"
+    },
+    {
+     "role": "kinetic sentences 'turn that attention.', 'Because the right message...'",
+     "look": "neutral grotesk, sentence case, regular-medium weight",
+     "lookalike": "Inter / Helvetica Now look (Inter OFL)"
+    },
+    {
+     "role": "second voice 'their', 'they want!', 'INTO ACTION', 'right one'",
+     "look": "high-contrast didone/serif, bold or italic, red",
+     "lookalike": "Playfair Display Bold / Italic (OFL)"
+    },
+    {
+     "role": "'rewire / think'",
+     "look": "bold italic grotesk, lower case, big; 'the way they' thin below",
+     "lookalike": "Inter Bold Italic + Inter Thin (OFL)"
+    },
+    {
+     "role": "margin metadata",
+     "look": "tiny 4-6 px (at 1080) print-style columns, vertical side text",
+     "lookalike": "any mono / small sans"
+    }
+   ],
+   "format": {
+    "w": 1080,
+    "h": 1920,
+    "aspect": "9:16 full frame",
+    "fps": 60,
+    "duration_s": 14.35,
+    "audio": true,
+    "voice": "likely voice-over (syllabic modulation 0.42, on-screen words appear in speech rhythm)",
+    "music": "likely bed under the voice (no silent second); not analysed"
+   },
+   "lessons": [
+    "Alternate dark cinematic posters and cream paper posters; switch with a white bloom flash.",
+    "Each shot is one poster with one hero object and one red accent word; text follows the voice word by word.",
+    "Open inside a blurred giant headline and pull back 0.99->0.42 in 1.2 s ease-out.",
+    "A black highlighter box that moves in word steps reads as 'this is the point'.",
+    "Two type voices: condensed caps / grotesk for statements, red serif or script for the emotional word.",
+    "Tiny print metadata in margins sells 'printed editorial' without competing.",
+    "Avoid: it is more motivational poster than Vox map/chart explainer; no archival textures or maps here."
+   ]
+  },
+  {
+   "reel": "r02",
+   "type": "finished piece (history-story explainer, AI-generated period scenes + collage, ends in a product plug)",
+   "sub_look": "cinematic AI-photo history story: warm sepia lab, grey prison stone, orange wall with window-light shadow, dark wood table top-down, grid-paper desk with red/navy fabric; one serif italic voice for narration words, one loud display word per scene (glowing yellow serif, red 3D caps, neon retro screen type); about half the shots animated on 2s for a hand-made, stop-motion feel",
+   "palette": [
+    "#121214",
+    "#312927",
+    "#4f4d4e",
+    "#7f4526",
+    "#bd7a43",
+    "#925722",
+    "#b91617",
+    "#c13437",
+    "#cbcbcd",
+    "#a59e9e"
+   ],
+   "fonts": [
+    {
+     "role": "hook title 'Most Great Inventions come from Labs.'",
+     "look": "yellow glowing italic serif, big key words ('Inventions', 'Labs.') with small roman words between, layered",
+     "lookalike": "Playfair Display Italic (OFL)"
+    },
+    {
+     "role": "'THIS ONE'",
+     "look": "heavy all-caps display, red, 3D extruded with drop shadow on the wall",
+     "lookalike": "Anton or Bebas Neue + extrusion (OFL)"
+    },
+    {
+     "role": "'1780', polaroid caption 'William Addis'",
+     "look": "heavy condensed italic sans, white; caption bold condensed black",
+     "lookalike": "Oswald Bold Italic / Saira Condensed (OFL)"
+    },
+    {
+     "role": "narration words (wood table, staircase, floating words, tape label)",
+     "look": "small italic serif, lower case, one word at a time",
+     "lookalike": "Playfair Display Italic / Libre Caslon Italic (OFL)"
+    },
+    {
+     "role": "retro screen text",
+     "look": "chunky rounded heavy caps, each line a different neon colour with glow",
+     "lookalike": "Rubik Black / Lilita One (OFL)"
+    },
+    {
+     "role": "CTA one-word captions",
+     "look": "thin neutral sans, lower case, grey on charcoal",
+     "lookalike": "Inter Light (OFL)"
+    }
+   ],
+   "format": {
+    "w": 1080,
+    "h": 1920,
+    "aspect": "9:16 full frame",
+    "fps": 30,
+    "duration_s": 39.73,
+    "audio": true,
+    "voice": "likely voice-over throughout (syllabic modulation 0.36; one-word captions follow speech)",
+    "music": "likely low bed (no silent second); not analysed"
+   },
+   "lessons": [
+    "Tell a history story with one strong AI period image per beat and one display word per scene.",
+    "Change worlds with a whip-blur + low boom, not a dissolve.",
+    "Captioned polaroid that flips to a second photo = 'then this happened' in one move.",
+    "Narration words: small italic serif, one at a time, over live-action hands or on paper.",
+    "Animate designed shots on 2s, keep live action on 1s; the mix reads hand-made.",
+    "Avoid: the product plug at the end switches look completely (charcoal UI); keep CTA visually tied if the style must stay pure."
+   ]
+  },
+  {
+   "reel": "r03",
+   "type": "finished piece (history-story explainer, AI-generated scenes + desk collage, ends in a product plug)",
+   "sub_look": "Vox-like desk collage meets AI cinema: stormy red-lit hospital, blue-sky field with a long 3D headline, grid-paper desk with taped old photos and a hand-drawn line chart, side-scrolling studio corridor, dark chalk chart with typewriter text, clipboard on wood, newspaper on red medical cloth with a yellow highlighter; circle irises connect most scenes",
+   "palette": [
+    "#d9dbdb",
+    "#1b1c19",
+    "#4f3535",
+    "#b2adaa",
+    "#a8413f",
+    "#b32529",
+    "#3fbbec",
+    "#5eaa0c",
+    "#004b00",
+    "#e0a704",
+    "#9d423b"
+   ],
+   "fonts": [
+    {
+     "role": "3D headline 'DISCOVERED A SIMPLE HABIT THAT COULD SAVE LIVES', 'DOCTORS REJECTED HIS IDEA.', CTA",
+     "look": "very heavy rounded-corner grotesk caps, red key word + dark grey rest, slight 3D extrusion/shadow",
+     "lookalike": "Archivo Black / Rubik Black (OFL)"
+    },
+    {
+     "role": "'1840s', narration words 'discovered that clean hands save lives.'",
+     "look": "bold/italic serif with ink softness, lower case for narration",
+     "lookalike": "Playfair Display Bold Italic (OFL)"
+    },
+    {
+     "role": "'THE DEATH RATE DROPPED DRAMATICALLY'",
+     "look": "typewriter mono caps, white line + green line with underline",
+     "lookalike": "Special Elite / Courier Prime (OFL)"
+    },
+    {
+     "role": "newspaper masthead + headline",
+     "look": "blackletter-ish masthead, bold serif headline",
+     "lookalike": "UnifrakturMaguntia + Libre Caslon Bold (OFL)"
+    },
+    {
+     "role": "name tag 'Ignaz Semmelweis'",
+     "look": "small red serif on a black torn-paper strip",
+     "lookalike": "Libre Caslon (OFL)"
+    }
+   ],
+   "format": {
+    "w": 1080,
+    "h": 1920,
+    "aspect": "9:16 full frame",
+    "fps": 30,
+    "duration_s": 40.87,
+    "audio": true,
+    "voice": "likely voice-over throughout (syllabic modulation 0.41)",
+    "music": "likely low bed; clear level dips (-27/-29 dB) right before several scene hits"
+   },
+   "lessons": [
+    "Chain scenes through shapes: window -> zoom through; dot -> iris; hands -> black hole; eyepiece -> microscope.",
+    "Show data as an object on the desk: a chart card that draws its line, a newspaper with a highlighter.",
+    "Lay a key sentence out as one long line in 3D space and truck the camera along it.",
+    "Dip the sound bed for a beat before each new world, then hit.",
+    "One loud word per statement in red heavy caps; narration in small italic serif.",
+    "Avoid: the 40 s story ends in an unrelated product plug with a different look."
+   ]
+  },
+  {
+   "reel": "r04",
+   "type": "finished piece (short art-history explainer hook: the story behind The Scream; ends mid-story on a held painting, no CTA)",
+   "sub_look": "cinematic AI-photo museum: dark wood-panelled gallery corridor lit by one brass wall sconce, sepia studio with tall windows, a sepia sky collage with a Norwegian flag; one archival black-and-white WWII photo pile with a red brush stamp. Warm browns everywhere, one hot red accent per screen",
+   "palette": [
+    "#382720",
+    "#110c0b",
+    "#5a4439",
+    "#88583f",
+    "#b9aea4",
+    "#e9e5df",
+    "#e43f16",
+    "#c15749",
+    "#d5854a",
+    "#716f6e"
+   ],
+   "fonts": [
+    {
+     "role": "hook 'What if / Fear / could be turned into a / Painting?'",
+     "look": "mixed stack: small white italic serif ('What if'), large red heavy italic display serif ('Fear'), tiny white sans connector line, white bold italic serif ('Painting?'); key word ~3x the connectors",
+     "lookalike": "Playfair Display Black Italic + Inter (OFL)"
+    },
+    {
+     "role": "date '1892'",
+     "look": "white heavy italic grotesk numerals with a short red bar underneath, sits on the wall under the sconce as if lit by it",
+     "lookalike": "Archivo Black Italic / Montserrat ExtraBold Italic (OFL)"
+    },
+    {
+     "role": "title 'THE / SCREAM'",
+     "look": "white very heavy rounded grotesk caps, two lines, 'THE' small over 'SCREAM'; soft glow",
+     "lookalike": "Archivo Black / Rubik Black (OFL)"
+    },
+    {
+     "role": "material labels 'oil', 'paster' [sic], 'paper'",
+     "look": "small white lower-case sans with soft glow, placed around the frame like museum annotations",
+     "lookalike": "Inter SemiBold (OFL)"
+    },
+    {
+     "role": "stamp 'WWII'",
+     "look": "red distressed brush/stencil caps over the photo, semi-transparent ink",
+     "lookalike": "Permanent Marker / Rubik Wet Paint (OFL) at 85% opacity"
+    }
+   ],
+   "format": {
+    "w": 1080,
+    "h": 1920,
+    "aspect": "9:16 full frame",
+    "fps": 30,
+    "duration_s": 17.07,
+    "audio": true,
+    "voice": "voice-over likely throughout (syllabic modulation 0.45)",
+    "music": "a bed is present; clear dips before two scene hits (-26.7 dB before 2.47, -33 dB before 9.40); last ~1 s is black and near silent"
+   },
+   "lessons": [
+    "Keep one location (the lit corridor) as home base and leave it twice (collage, archive) before returning; the return feels like a resolution.",
+    "Put dates and titles on the wall inside a light cone so type looks physically lit, not overlaid.",
+    "Let the artwork hang crooked; the small tilt is what makes the composite feel handmade.",
+    "Annotate the hero object with small museum-style labels typed on around it.",
+    "Dip the bed for ~300 ms before each new world, then hit low.",
+    "Avoid: the label typo ('paster'), and ending on a black tail with no payoff text."
+   ]
+  },
+  {
+   "reel": "r05",
+   "type": "finished piece, looped twice (business-story hook: 'twenty billion... he said no', Nvidia/Jensen Huang 2008, ending in a subscribe button)",
+   "sub_look": "meme-edit explainer more than Vox: flat seamless studio backdrops (grey, black, lime green, white sky, deep red), one AI-photo prop per screen (a green quilted envelope stuffed with dollar bills on a wooden stool), cut-out hands holding a logo and a cash stack with white scribble outlines, a real stage photo of the CEO, colour-invert flash frames and glowing red eyes",
+   "palette": [
+    "#c8c9c8",
+    "#73b700",
+    "#699810",
+    "#100404",
+    "#430102",
+    "#680206",
+    "#850000",
+    "#c2a400",
+    "#3a392e",
+    "#86a0a0"
+   ],
+   "fonts": [
+    {
+     "role": "'TWENTY' / 'BILLION'",
+     "look": "wide very heavy grotesk caps; TWENTY in lime green, BILLION green on black then black on green with a slight 3D skew",
+     "lookalike": "Archivo Black / Montserrat Black (OFL)"
+    },
+    {
+     "role": "'HE SAID / NO'",
+     "look": "heavy grotesk caps in deep red; 'NO' ~2x the size of 'HE SAID'",
+     "lookalike": "Archivo Black (OFL)"
+    },
+    {
+     "role": "'2008'",
+     "look": "white medium rounded sans numerals, slightly transparent, top of frame",
+     "lookalike": "Montserrat SemiBold (OFL)"
+    },
+    {
+     "role": "'subscribe & like' button",
+     "look": "small white sans on a yellow rounded rectangle; turns grey when 'pressed'",
+     "lookalike": "Inter Medium (OFL)"
+    }
+   ],
+   "format": {
+    "w": 1080,
+    "h": 1920,
+    "aspect": "9:16 full frame",
+    "fps": 30,
+    "duration_s": 23.29,
+    "audio": true,
+    "voice": "voice likely but music-heavy (syllabic share 0.31); numbers marked unclear where music masks them",
+    "music": "loud bed, no silent second",
+    "loop": "the file holds the same 11.63 s piece twice: every picture event and cut repeats at +11.633 s (cuts 0.400/12.033, 3.067/14.700, 8.967/20.600) and audio transients repeat at +11.6 s"
+   },
+   "lessons": [
+    "Drain the colour on the twist word and keep only the red type: instant 'bad news'.",
+    "Use a 1-frame invert flash plus a low boom to change mood without a transition.",
+    "Scribble outlines that redraw every few frames make photo cut-outs feel hand-made.",
+    "Roll a year in digit by digit instead of fading it.",
+    "Avoid: subscribe buttons and red-eye meme effects; they break the editorial look.",
+    "Avoid: shipping a reference file that contains the piece twice; measure on one copy."
+   ]
+  },
+  {
+   "reel": "r06",
+   "type": "finished piece (money explainer fragment about Warren Buffett's fortune vs a country's economy; ends mid-sentence on a captioned photo)",
+   "sub_look": "Vox-like paper desk collage at 16 fps: grid cutting mat with a map, banknotes, a passport and a tablet; a red-and-white paper-cut op-art tunnel behind a caricature cut-out; a rotating fan of $100 bills; a Greek flag on a desk with pens framing a type block, coins, stamp and an olive bowl; then a real photo with a gold caption. The whole reel runs at 16 fps, so every move looks slightly stepped (stop-motion feel)",
+   "palette": [
+    "#e0e1df",
+    "#b3b0aa",
+    "#848a8b",
+    "#700a11",
+    "#560000",
+    "#3371bb",
+    "#133b6b",
+    "#00264d",
+    "#af7c00",
+    "#161717"
+   ],
+   "fonts": [
+    {
+     "role": "counter '300' -> '381'",
+     "look": "black very heavy geometric grotesk numerals on a white paper label; '81' white on a red paper tag slapped over the last two digits",
+     "lookalike": "Archivo Black (OFL)"
+    },
+    {
+     "role": "'Billion Dollars'",
+     "look": "yellow brush script, handwritten, thin to thick strokes",
+     "lookalike": "Kaushan Script / Yellowtail (OFL)"
+    },
+    {
+     "role": "'THEN THE / WHOLE / COUNTRY / OF / GREECE'",
+     "look": "white heavy condensed caps with a grunge/print-wear texture, centred stack, tight leading",
+     "lookalike": "Anton + paper grain overlay (OFL)"
+    },
+    {
+     "role": "caption 'BUT HE IS NOT / SPENDING IT'",
+     "look": "gold heavy caps with a dark soft shadow, two lines, lower third",
+     "lookalike": "Archivo Black / Montserrat ExtraBold in #c99a1e (OFL)"
+    },
+    {
+     "role": "speech bubble on the tablet",
+     "look": "tiny black text in a white bubble (not readable at this size)",
+     "lookalike": "unclear"
+    }
+   ],
+   "format": {
+    "w": 1080,
+    "h": 1920,
+    "aspect": "9:16 full frame",
+    "fps": 16,
+    "duration_s": 10.01,
+    "audio": true,
+    "voice": "voice-over likely throughout (syllabic share 0.41)",
+    "music": "bed present, never silent; event lengths unclear (levels stay within 10 dB for >1 s almost everywhere)"
+   },
+   "lessons": [
+    "Build the 'how much' beat from paper objects: a white label number corrected by a slapped red tag.",
+    "A wobbly red-white paper tunnel behind a cut-out turns a static caricature into a focal point.",
+    "Frame a sentence with real desk objects (pens) on a themed surface (the country's flag).",
+    "Carry rotation across a cut (spin wipe into a rotating fan).",
+    "Rendering at 16 fps is a cheap way to get the stop-motion paper feel.",
+    "Avoid: the caricature-on-a-tablet opener reads like clip art; and ending mid-sentence."
+   ]
+  },
+  {
+   "reel": "r07",
+   "type": "news-documentary explainer (4:3, 51 s)",
+   "sub_look": "news-doc: dark grade, real news footage and portraits, article screenshots with yellow highlights, small white serif words on black",
+   "palette": [
+    {
+     "hex": "#09090a",
+     "share": 0.449
+    },
+    {
+     "hex": "#1b1b1d",
+     "share": 0.141
+    },
+    {
+     "hex": "#f1f0f0",
+     "share": 0.087
+    },
+    {
+     "hex": "#383133",
+     "share": 0.083
+    },
+    {
+     "hex": "#574a4b",
+     "share": 0.065
+    },
+    {
+     "hex": "#a28d80",
+     "share": 0.064
+    },
+    {
+     "hex": "#756c6f",
+     "share": 0.057
+    },
+    {
+     "hex": "#c1b9b6",
+     "share": 0.054
+    }
+   ],
+   "fonts": [
+    {
+     "role": "narration words",
+     "look": "small serif italic / roman, white, word by word",
+     "lookalike": "Libre Caslon / DM Serif (OFL)"
+    },
+    {
+     "role": "article",
+     "look": "screenshot of a news article, yellow marker on the key line",
+     "lookalike": "n/a"
+    }
+   ],
+   "format": {
+    "w": 960,
+    "h": 720,
+    "aspect": "4:3",
+    "fps": 30.0,
+    "duration_s": 51.5,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "News-doc pieces are carried by highlighted articles and black word cards.",
+    "Real people are the subject: in your own videos use anonymous stand-ins, never their likeness.",
+    "Black word cards are the breathers between footage.",
+    "51 s is long; the structure works at 25-30 s."
+   ]
+  },
+  {
+   "reel": "r08",
+   "type": "AI-scene promo for editing styles (9:16)",
+   "sub_look": "collage of worlds: sky-blue paper title, gilded frames on a dark wall, grid paper with taped cards, dark keyboard stage, retro TV on a rope, desktop window on green hill",
+   "palette": [
+    {
+     "hex": "#b2b0ad",
+     "share": 0.202
+    },
+    {
+     "hex": "#0a0806",
+     "share": 0.183
+    },
+    {
+     "hex": "#1d52b8",
+     "share": 0.162
+    },
+    {
+     "hex": "#cdcdcc",
+     "share": 0.156
+    },
+    {
+     "hex": "#312218",
+     "share": 0.136
+    },
+    {
+     "hex": "#644539",
+     "share": 0.074
+    },
+    {
+     "hex": "#928074",
+     "share": 0.058
+    },
+    {
+     "hex": "#3bad08",
+     "share": 0.029
+    }
+   ],
+   "fonts": [
+    {
+     "role": "title caps",
+     "look": "heavy block caps, yellow or white with black shadow/3D extrude",
+     "lookalike": "Anton / Archivo Black (OFL)"
+    },
+    {
+     "role": "labels",
+     "look": "serif bold italic on paper cards",
+     "lookalike": "DM Serif Display (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 25.0,
+    "duration_s": 21.2,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "A list video can change the whole world per item.",
+    "Paper, frames and retro objects make AI scenes feel tactile.",
+    "Hook sticker title on sky paper is an instant read.",
+    "Skip the DM-me ending for client work."
+   ]
+  },
+  {
+   "reel": "r09",
+   "type": "pixel-voxel world community promo (9:16)",
+   "sub_look": "blocky voxel/pixel game world: brick and dirt walls, grass, lava light, pixel heroes; gold lock/key icons; chunky pixel caps",
+   "palette": [
+    {
+     "hex": "#100d09",
+     "share": 0.342
+    },
+    {
+     "hex": "#312618",
+     "share": 0.312
+    },
+    {
+     "hex": "#5d4a29",
+     "share": 0.108
+    },
+    {
+     "hex": "#c1cfd7",
+     "share": 0.062
+    },
+    {
+     "hex": "#3d4d8a",
+     "share": 0.052
+    },
+    {
+     "hex": "#958692",
+     "share": 0.048
+    },
+    {
+     "hex": "#6896d4",
+     "share": 0.042
+    },
+    {
+     "hex": "#9e922c",
+     "share": 0.035
+    }
+   ],
+   "fonts": [
+    {
+     "role": "titles",
+     "look": "pixel/blocky caps white or yellow with dark outline",
+     "lookalike": "Press Start 2P / Silkscreen (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30.0,
+    "duration_s": 44.44,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "A consistent game world makes a list of features fun.",
+    "Lock-and-key is a clear \"access\" metaphor.",
+    "Long CTA tail (7 s) should be cut."
+   ]
+  },
+  {
+   "reel": "r10",
+   "type": "news-documentary explainer (4:3, 74 s)",
+   "sub_look": "news-doc: footage montage, Forbes-style article screenshots on white with yellow highlights, stock charts drawing, big black serif dates",
+   "palette": [
+    {
+     "hex": "#e8e8e8",
+     "share": 0.312
+    },
+    {
+     "hex": "#272325",
+     "share": 0.137
+    },
+    {
+     "hex": "#4f4440",
+     "share": 0.122
+    },
+    {
+     "hex": "#090709",
+     "share": 0.117
+    },
+    {
+     "hex": "#736762",
+     "share": 0.115
+    },
+    {
+     "hex": "#9f8a86",
+     "share": 0.105
+    },
+    {
+     "hex": "#bbbcb3",
+     "share": 0.081
+    },
+    {
+     "hex": "#ceca27",
+     "share": 0.01
+    }
+   ],
+   "fonts": [
+    {
+     "role": "narration words",
+     "look": "small serif italic / roman, white, word by word",
+     "lookalike": "Libre Caslon / DM Serif (OFL)"
+    },
+    {
+     "role": "dates",
+     "look": "huge black serif italic numerals sliding",
+     "lookalike": "Playfair Display (OFL)"
+    }
+   ],
+   "format": {
+    "w": 960,
+    "h": 720,
+    "aspect": "4:3",
+    "fps": 30.0,
+    "duration_s": 74.09,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "Alternate footage with white article cards for rhythm.",
+    "Highlights tell the viewer what to read.",
+    "Real people: for your own work use anonymous footage or illustrations.",
+    "74 s is too long for social."
+   ]
+  },
+  {
+   "reel": "r11",
+   "type": "AI cinematic history story (9:16)",
+   "sub_look": "cinematic-archive: AI period scenes (church trial, candles, crimson robes), warm parchment desk, sepia portrait cards, red paper document",
+   "palette": [
+    {
+     "hex": "#292323",
+     "share": 0.307
+    },
+    {
+     "hex": "#4e4038",
+     "share": 0.176
+    },
+    {
+     "hex": "#b88b68",
+     "share": 0.142
+    },
+    {
+     "hex": "#8a5d49",
+     "share": 0.132
+    },
+    {
+     "hex": "#d8b995",
+     "share": 0.091
+    },
+    {
+     "hex": "#97111e",
+     "share": 0.078
+    },
+    {
+     "hex": "#e8e7e3",
+     "share": 0.048
+    },
+    {
+     "hex": "#4397d9",
+     "share": 0.027
+    }
+   ],
+   "fonts": [
+    {
+     "role": "title caps",
+     "look": "heavy block caps, yellow or white with black shadow/3D extrude",
+     "lookalike": "Anton / Archivo Black (OFL)"
+    },
+    {
+     "role": "narration words",
+     "look": "small serif italic / roman, white, word by word",
+     "lookalike": "Libre Caslon / DM Serif (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30.0,
+    "duration_s": 39.45,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "Hook = the strangest image + 4-word block caps.",
+    "Parchment + sepia cards give the who/when beat.",
+    "Red colour-pop keeps AI scenes on brand.",
+    "Skip the ad tail."
+   ]
+  },
+  {
+   "reel": "r12",
+   "type": "AI cinematic story framed inside a phone-app UI (9:16)",
+   "sub_look": "app frame: white UI chrome around a dark story panel, blue bottom bar; inside: moon, 1950s lab, space, newspapers on wood",
+   "palette": [
+    {
+     "hex": "#e8ebf3",
+     "share": 0.324
+    },
+    {
+     "hex": "#0d0e10",
+     "share": 0.215
+    },
+    {
+     "hex": "#272426",
+     "share": 0.166
+    },
+    {
+     "hex": "#1a19ea",
+     "share": 0.085
+    },
+    {
+     "hex": "#515259",
+     "share": 0.072
+    },
+    {
+     "hex": "#8d857b",
+     "share": 0.057
+    },
+    {
+     "hex": "#bbb3af",
+     "share": 0.041
+    },
+    {
+     "hex": "#813629",
+     "share": 0.04
+    }
+   ],
+   "fonts": [
+    {
+     "role": "title caps",
+     "look": "heavy block caps, yellow or white with black shadow/3D extrude",
+     "lookalike": "Anton / Archivo Black (OFL)"
+    },
+    {
+     "role": "labels",
+     "look": "red/yellow sticker labels with condensed caps",
+     "lookalike": "Anton (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30.0,
+    "duration_s": 40.85,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "A UI frame makes a story feel native to the platform.",
+    "Sticker labels on the key noun keep a fast story readable.",
+    "Newspaper-on-desk is the proof beat."
+   ]
+  },
+  {
+   "reel": "r13",
+   "type": "AI history explainer on a desk (9:16, 17 s)",
+   "sub_look": "paper-desk: sky + grass hero for the object, black textured title cards, dark wood desk with blueprints and polaroids, torn red paper band, sunburst",
+   "palette": [
+    {
+     "hex": "#201c1b",
+     "share": 0.326
+    },
+    {
+     "hex": "#44362d",
+     "share": 0.23
+    },
+    {
+     "hex": "#dcded5",
+     "share": 0.12
+    },
+    {
+     "hex": "#8abadd",
+     "share": 0.097
+    },
+    {
+     "hex": "#d2091e",
+     "share": 0.083
+    },
+    {
+     "hex": "#b1aaa4",
+     "share": 0.054
+    },
+    {
+     "hex": "#2f5289",
+     "share": 0.053
+    },
+    {
+     "hex": "#927d59",
+     "share": 0.038
+    }
+   ],
+   "fonts": [
+    {
+     "role": "title caps",
+     "look": "heavy block caps, yellow or white with black shadow/3D extrude",
+     "lookalike": "Anton / Archivo Black (OFL)"
+    },
+    {
+     "role": "labels",
+     "look": "white rounded box with black caps",
+     "lookalike": "Archivo Black (OFL)"
+    }
+   ],
+   "format": {
+    "w": 716,
+    "h": 1274,
+    "aspect": "9:16",
+    "fps": 12.0,
+    "duration_s": 17.56,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "17 s is enough for a full history twist.",
+    "Object hero on sky/grass for the hook is very clear.",
+    "Hand-on-desk inserts make it feel handmade."
+   ]
+  },
+  {
+   "reel": "r14",
+   "type": "AI-scene creator promo (9:16, 15 s)",
+   "sub_look": "bright 3D: white page with chrome-blue 3D number, black stages with retro TVs, saturated red field with a hand and card, blue chessboard, yellow field, pixel trophy",
+   "palette": [
+    {
+     "hex": "#0e0c0c",
+     "share": 0.288
+    },
+    {
+     "hex": "#0655d5",
+     "share": 0.174
+    },
+    {
+     "hex": "#fafafa",
+     "share": 0.146
+    },
+    {
+     "hex": "#d6a532",
+     "share": 0.104
+    },
+    {
+     "hex": "#d42120",
+     "share": 0.093
+    },
+    {
+     "hex": "#41302e",
+     "share": 0.083
+    },
+    {
+     "hex": "#a6b7d3",
+     "share": 0.06
+    },
+    {
+     "hex": "#8a6a64",
+     "share": 0.051
+    }
+   ],
+   "fonts": [
+    {
+     "role": "hero",
+     "look": "chunky 3D chrome/blue extruded numerals and caps",
+     "lookalike": "Archivo Black (OFL) extruded"
+    },
+    {
+     "role": "italic words",
+     "look": "thin italic serif white",
+     "lookalike": "Playfair Italic (OFL)"
+    },
+    {
+     "role": "pixel",
+     "look": "pixel caps yellow",
+     "lookalike": "Silkscreen (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 25.0,
+    "duration_s": 15.42,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "Flat colour + one 3D object per idea is premium and clear.",
+    "Change the field colour per idea.",
+    "15 s, 9 ideas: fast but readable because each has one word."
+   ]
+  },
+  {
+   "reel": "r15",
+   "type": "editorial data triptych (9:16, three stacked 16:9 panels)",
+   "sub_look": "red and black: three stacked rounded panels with news photos, flags, network maps and giant white numbers (60, 70%)",
+   "palette": [
+    {
+     "hex": "#050001",
+     "share": 0.327
+    },
+    {
+     "hex": "#fdfdfd",
+     "share": 0.308
+    },
+    {
+     "hex": "#38080c",
+     "share": 0.1
+    },
+    {
+     "hex": "#dbd7d8",
+     "share": 0.074
+    },
+    {
+     "hex": "#7e030b",
+     "share": 0.054
+    },
+    {
+     "hex": "#cc050d",
+     "share": 0.054
+    },
+    {
+     "hex": "#6c454c",
+     "share": 0.046
+    },
+    {
+     "hex": "#b17f85",
+     "share": 0.037
+    }
+   ],
+   "fonts": [
+    {
+     "role": "numbers",
+     "look": "big white grotesk numerals",
+     "lookalike": "Inter Bold (OFL)"
+    },
+    {
+     "role": "small",
+     "look": "tiny white grotesk lines",
+     "lookalike": "Inter (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30.0,
+    "duration_s": 13.95,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "Triptych panels turn a few data points into a dense loop.",
+    "Red monochrome holds all the different sources together.",
+    "Too fast to read the small lines; numbers carry it."
+   ]
+  },
+  {
+   "reel": "r16",
+   "type": "AI cinematic crime story (9:16)",
+   "sub_look": "cinematic-archive: cloudy skies, 1970s airport and plane cabin, money bags, wanted posters on wood, bold yellow condensed caps with black shadow",
+   "palette": [
+    {
+     "hex": "#151515",
+     "share": 0.318
+    },
+    {
+     "hex": "#3e3126",
+     "share": 0.182
+    },
+    {
+     "hex": "#888a86",
+     "share": 0.143
+    },
+    {
+     "hex": "#947424",
+     "share": 0.1
+    },
+    {
+     "hex": "#655a4f",
+     "share": 0.098
+    },
+    {
+     "hex": "#b5b1a6",
+     "share": 0.098
+    },
+    {
+     "hex": "#dfdad3",
+     "share": 0.05
+    },
+    {
+     "hex": "#e3dc1f",
+     "share": 0.011
+    }
+   ],
+   "fonts": [
+    {
+     "role": "title caps",
+     "look": "heavy block caps, yellow or white with black shadow/3D extrude",
+     "lookalike": "Anton / Archivo Black (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30.0,
+    "duration_s": 43.47,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "Block caps + AI scene per beat is the core of this sub-genre.",
+    "Use one transition family (clouds) for the whole story.",
+    "Flat mustard end card is a strong close."
+   ]
+  },
+  {
+   "reel": "r17",
+   "type": "AI cinematic history story (9:16, Halloween origins)",
+   "sub_look": "dark orange-red: blood moon, bonfires, pumpkins, bats; polaroids on a black slate; 3D red/white titles",
+   "palette": [
+    {
+     "hex": "#1d1a1c",
+     "share": 0.412
+    },
+    {
+     "hex": "#333133",
+     "share": 0.173
+    },
+    {
+     "hex": "#5f271b",
+     "share": 0.138
+    },
+    {
+     "hex": "#cbcdcd",
+     "share": 0.093
+    },
+    {
+     "hex": "#ae2e1c",
+     "share": 0.072
+    },
+    {
+     "hex": "#76635e",
+     "share": 0.044
+    },
+    {
+     "hex": "#3f74b9",
+     "share": 0.042
+    },
+    {
+     "hex": "#d68e44",
+     "share": 0.026
+    }
+   ],
+   "fonts": [
+    {
+     "role": "title caps",
+     "look": "heavy block caps, yellow or white with black shadow/3D extrude",
+     "lookalike": "Anton / Archivo Black (OFL)"
+    },
+    {
+     "role": "narration words",
+     "look": "small serif italic / roman, white, word by word",
+     "lookalike": "Libre Caslon / DM Serif (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30.0,
+    "duration_s": 42.03,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "Seasonal stories need one strong colour (orange-red).",
+    "Era list as single words over a texture is fast and clear.",
+    "Avoid crowd scenes with people; use objects and places."
+   ]
+  },
+  {
+   "reel": "r18",
+   "type": "documentary portrait story (9:16)",
+   "sub_look": "news-doc/editorial: real portraits with giant orange/blue numbers, orange spark dark title cards, code close-ups, b/w archive conference footage; orange italic serif captions",
+   "palette": [
+    {
+     "hex": "#0d0a0c",
+     "share": 0.3
+    },
+    {
+     "hex": "#262425",
+     "share": 0.204
+    },
+    {
+     "hex": "#534545",
+     "share": 0.123
+    },
+    {
+     "hex": "#9f999a",
+     "share": 0.119
+    },
+    {
+     "hex": "#7d6c69",
+     "share": 0.1
+    },
+    {
+     "hex": "#c9c8cb",
+     "share": 0.088
+    },
+    {
+     "hex": "#4c1c06",
+     "share": 0.05
+    },
+    {
+     "hex": "#d9661c",
+     "share": 0.016
+    }
+   ],
+   "fonts": [
+    {
+     "role": "captions",
+     "look": "italic serif orange, small, centred",
+     "lookalike": "Playfair Italic (OFL)"
+    },
+    {
+     "role": "numbers",
+     "look": "heavy orange/blue grotesk numerals",
+     "lookalike": "Anton (OFL)"
+    }
+   ],
+   "format": {
+    "w": 716,
+    "h": 1274,
+    "aspect": "9:16",
+    "fps": 24.0,
+    "duration_s": 22.12,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "Orange italic serif captions read as premium documentary.",
+    "One giant number per scale beat.",
+    "Real people as subjects: use anonymous stand-ins in your own work."
+   ]
+  },
+  {
+   "reel": "r19",
+   "type": "AI cinematic brand history (9:16)",
+   "sub_look": "warm workshop: AI-3D character of an old craftsman, toy blocks, parchment logo sketch, fire, yellow 3D titles with glow",
+   "palette": [
+    {
+     "hex": "#110d0c",
+     "share": 0.364
+    },
+    {
+     "hex": "#302620",
+     "share": 0.238
+    },
+    {
+     "hex": "#5b4231",
+     "share": 0.147
+    },
+    {
+     "hex": "#856755",
+     "share": 0.08
+    },
+    {
+     "hex": "#a3978f",
+     "share": 0.058
+    },
+    {
+     "hex": "#cccdc7",
+     "share": 0.044
+    },
+    {
+     "hex": "#486a80",
+     "share": 0.036
+    },
+    {
+     "hex": "#cd971a",
+     "share": 0.033
+    }
+   ],
+   "fonts": [
+    {
+     "role": "titles",
+     "look": "yellow 3D bevelled caps with glow",
+     "lookalike": "Archivo Black (OFL) bevel"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 16.0,
+    "duration_s": 40.52,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "A stylised character avoids real-person likeness and stays consistent.",
+    "Glowing yellow 3D titles fit warm nostalgia.",
+    "Setback beat: fire + dark title card."
+   ]
+  },
+  {
+   "reel": "r20",
+   "type": "paper diorama on a laptop screen (9:16, 15 s)",
+   "sub_look": "filmed laptop screen in a dark room showing a paper-cut diorama: torn blue sea paper, red coral, ship, iceberg, yellow tag date",
+   "palette": [
+    {
+     "hex": "#030405",
+     "share": 0.488
+    },
+    {
+     "hex": "#9da2a7",
+     "share": 0.129
+    },
+    {
+     "hex": "#4e525d",
+     "share": 0.084
+    },
+    {
+     "hex": "#d2ccc8",
+     "share": 0.084
+    },
+    {
+     "hex": "#252938",
+     "share": 0.081
+    },
+    {
+     "hex": "#767b81",
+     "share": 0.08
+    },
+    {
+     "hex": "#1c6b9d",
+     "share": 0.034
+    },
+    {
+     "hex": "#549aca",
+     "share": 0.021
+    }
+   ],
+   "fonts": [
+    {
+     "role": "title",
+     "look": "serif bold blue / black",
+     "lookalike": "DM Serif Display (OFL)"
+    },
+    {
+     "role": "tag",
+     "look": "yellow label with serif",
+     "lookalike": "DM Serif (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30.0,
+    "duration_s": 15.09,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "Paper-cut layers make a hard topic gentle.",
+    "Filming it on a laptop gives creator authenticity (optional).",
+    "Short (15 s) and one idea."
+   ]
+  },
+  {
+   "reel": "r21",
+   "type": "AI cinematic invention story (9:16)",
+   "sub_look": "cinematic-archive: 1780 prison and tavern AI scenes, amber window light on wood, polaroid cards, grid paper with red tape, dark device screens, a funny macro face shot",
+   "palette": [
+    {
+     "hex": "#121214",
+     "share": 0.252
+    },
+    {
+     "hex": "#302826",
+     "share": 0.24
+    },
+    {
+     "hex": "#4d4b4c",
+     "share": 0.12
+    },
+    {
+     "hex": "#7c4225",
+     "share": 0.088
+    },
+    {
+     "hex": "#717072",
+     "share": 0.08
+    },
+    {
+     "hex": "#9a9c9f",
+     "share": 0.08
+    },
+    {
+     "hex": "#c8c9ca",
+     "share": 0.077
+    },
+    {
+     "hex": "#bb7842",
+     "share": 0.063
+    }
+   ],
+   "fonts": [
+    {
+     "role": "title caps",
+     "look": "heavy block caps, yellow or white with black shadow/3D extrude",
+     "lookalike": "Anton / Archivo Black (OFL)"
+    },
+    {
+     "role": "narration words",
+     "look": "small serif italic / roman, white, word by word",
+     "lookalike": "Libre Caslon / DM Serif (OFL)"
+    },
+    {
+     "role": "glow",
+     "look": "multicolour glowing caps on a dark device",
+     "lookalike": "Archivo Black (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30.0,
+    "duration_s": 39.82,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "The comic macro shot is a great pattern break in a serious story.",
+    "Grid paper + red tape is the evidence world.",
+    "Keep crowd scenes out."
+   ]
+  },
+  {
+   "reel": "r22",
+   "type": "AI cinematic science history (9:16)",
+   "sub_look": "mixed: red-lit hospital, green fields under blue sky, priest-doctor portrait scenes, grid-paper with photos and chalkboard chart, white corridor doors, top-down sink, red newspaper with stethoscope",
+   "palette": [
+    {
+     "hex": "#d9dbdb",
+     "share": 0.25
+    },
+    {
+     "hex": "#1b1c19",
+     "share": 0.2
+    },
+    {
+     "hex": "#4f3535",
+     "share": 0.157
+    },
+    {
+     "hex": "#b2aca9",
+     "share": 0.155
+    },
+    {
+     "hex": "#6b6f75",
+     "share": 0.086
+    },
+    {
+     "hex": "#a9423f",
+     "share": 0.074
+    },
+    {
+     "hex": "#3fbbed",
+     "share": 0.055
+    },
+    {
+     "hex": "#5ba90c",
+     "share": 0.023
+    }
+   ],
+   "fonts": [
+    {
+     "role": "title caps",
+     "look": "heavy block caps, yellow or white with black shadow/3D extrude",
+     "lookalike": "Anton / Archivo Black (OFL)"
+    },
+    {
+     "role": "narration words",
+     "look": "small serif italic / roman, white, word by word",
+     "lookalike": "Libre Caslon / DM Serif (OFL)"
+    }
+   ],
+   "format": {
+    "w": 720,
+    "h": 1280,
+    "aspect": "9:16",
+    "fps": 30.0,
+    "duration_s": 40.96,
+    "audio": true,
+    "music": "likely"
+   },
+   "lessons": [
+    "Clean white corridor and sink shots make a medical story legible.",
+    "Each beat has one location; no clutter.",
+    "End on a light shaft and one raised hand: quiet, emotional."
+   ]
+  }
+ ],
+ "stats": {
+  "move_median_ms": {
+   "n": 22,
+   "p25": 33.0,
+   "median": 404.0,
+   "p75": 583.0,
+   "min": 33.0,
+   "max": 1000.0
+  },
+  "still_ratio": {
+   "n": 22,
+   "p25": 0.145,
+   "median": 0.2485,
+   "p75": 0.503,
+   "min": 0.006,
+   "max": 0.722
+  },
+  "hits_per_s": {
+   "n": 22,
+   "p25": 0.8,
+   "median": 2.625,
+   "p75": 3.33,
+   "min": 0.4,
+   "max": 4.84
+  },
+  "duration_s": {
+   "n": 22,
+   "p25": 17.07,
+   "median": 39.565,
+   "p75": 41.0,
+   "min": 10.01,
+   "max": 74.0
+  },
+  "shot_ms": {
+   "n": 230,
+   "p25": 1500.0,
+   "median": 2435.0,
+   "p75": 3500.0,
+   "min": 67.0,
+   "max": 11660.0
+  },
+  "shots_per_s": {
+   "n": 22,
+   "p25": 0.30952380952380953,
+   "median": 0.34242391792689925,
+   "p75": 0.3686635944700461,
+   "min": 0.1891891891891892,
+   "max": 0.6622516556291391
+  },
+  "sig_active_ms": {
+   "n": 64,
+   "p25": 733.0,
+   "median": 983.5,
+   "p75": 1188.0,
+   "min": 330.0,
+   "max": 2800.0
+  }
+ },
+ "beats": [
+  [
+   "hook",
+   17
+  ],
+  [
+   "evidence",
+   6
+  ],
+  [
+   "end",
+   5
+  ],
+  [
+   "when",
+   5
+  ],
+  [
+   "context",
+   4
+  ],
+  [
+   "twist",
+   4
+  ],
+  [
+   "close",
+   4
+  ],
+  [
+   "story",
+   4
+  ],
+  [
+   "who",
+   4
+  ],
+  [
+   "promo",
+   4
+  ],
+  [
+   "scale",
+   3
+  ],
+  [
+   "product plug / cta",
+   2
+  ],
+  [
+   "cta",
+   2
+  ],
+  [
+   "today",
+   2
+  ],
+  [
+   "brain / mechanism",
+   1
+  ],
+  [
+   "insight (understand what captures)",
+   1
+  ],
+  [
+   "speak to what they want",
+   1
+  ],
+  [
+   "into action",
+   1
+  ],
+  [
+   "payoff quote",
+   1
+  ],
+  [
+   "hook (labs vs prison)",
+   1
+  ],
+  [
+   "who: william addis, 1780",
+   1
+  ],
+  [
+   "prison context",
+   1
+  ],
+  [
+   "the invention (how)",
+   1
+  ],
+  [
+   "commercialised",
+   1
+  ],
+  [
+   "scale (billions)",
+   1
+  ],
+  [
+   "bridge to today",
+   1
+  ],
+  [
+   "lesson callback",
+   1
+  ],
+  [
+   "hook (hospital, surgery)",
+   1
+  ],
+  [
+   "claim (discovered a simple habit)",
+   1
+  ],
+  [
+   "who (semmelweis)",
+   1
+  ],
+  [
+   "problem (1840s, deaths rising)",
+   1
+  ],
+  [
+   "cause (autopsy room -> patient room)",
+   1
+  ],
+  [
+   "fix + result (wash hands, deaths drop)",
+   1
+  ],
+  [
+   "conflict (rejected) + vindication (newspaper, microbes)",
+   1
+  ],
+  [
+   "moral (clean hands save lives)",
+   1
+  ],
+  [
+   "hook question (what if fear could be a painting?)",
+   1
+  ],
+  [
+   "when (1892)",
+   1
+  ],
+  [
+   "who (munch, norway)",
+   1
+  ],
+  [
+   "what (the scream, oil/pastel/paper)",
+   1
+  ],
+  [
+   "context jump (wwii archive)",
+   1
+  ],
+  [
+   "return + hold on the painting",
+   1
+  ],
+  [
+   "black tail",
+   1
+  ],
+  [
+   "hook number (twenty billion)",
+   1
+  ],
+  [
+   "offer (money bag on a stool)",
+   1
+  ],
+  [
+   "twist (he said no)",
+   1
+  ],
+  [
+   "who (nvidia, 2008)",
+   1
+  ],
+  [
+   "face (jensen huang) + subscribe ask",
+   1
+  ],
+  [
+   "menace beat (red eyes, button pressed)",
+   1
+  ],
+  [
+   "loop: same 11.63 s again",
+   1
+  ],
+  [
+   "who (caricature on a tablet on a desk)",
+   1
+  ],
+  [
+   "how much (381 billion dollars)",
+   1
+  ],
+  [
+   "scale picture (money fan)",
+   1
+  ],
+  [
+   "comparison (the whole country of greece)",
+   1
+  ],
+  [
+   "turn (but he is not spending it)",
+   1
+  ],
+  [
+   "analysis",
+   1
+  ],
+  [
+   "style 1",
+   1
+  ],
+  [
+   "style 2",
+   1
+  ],
+  [
+   "style 3",
+   1
+  ],
+  [
+   "style 4",
+   1
+  ],
+  [
+   "reveal",
+   1
+  ],
+  [
+   "features",
+   1
+  ],
+  [
+   "benefit",
+   1
+  ],
+  [
+   "relationship",
+   1
+  ],
+  [
+   "timeline",
+   1
+  ],
+  [
+   "who/when",
+   1
+  ],
+  [
+   "result",
+   1
+  ],
+  [
+   "claim",
+   1
+  ],
+  [
+   "point",
+   1
+  ],
+  [
+   "qualities",
+   1
+  ],
+  [
+   "data",
+   1
+  ],
+  [
+   "aftermath",
+   1
+  ],
+  [
+   "belief",
+   1
+  ],
+  [
+   "evolution",
+   1
+  ],
+  [
+   "what",
+   1
+  ],
+  [
+   "setback",
+   1
+  ],
+  [
+   "rebuild",
+   1
+  ],
+  [
+   "scene",
+   1
+  ],
+  [
+   "event",
+   1
+  ],
+  [
+   "setting",
+   1
+  ],
+  [
+   "invention",
+   1
+  ],
+  [
+   "discovery",
+   1
+  ],
+  [
+   "method",
+   1
+  ],
+  [
+   "rejection",
+   1
+  ]
+ ],
+ "techniques": [
+  {
+   "id": "blur-pullback-reveal",
+   "reels": [
+    "r01"
+   ],
+   "names": [
+    "Blurred close-up pulls back to the poster"
+   ],
+   "numbers": [
+    "zoom 0.99->0.42 in 1217 ms, bezier 0.15,0.49,0.10,0.93"
+   ],
+   "sfx": [
+    "hit/whoosh at frame 0-8"
+   ]
+  },
+  {
+   "id": "red-bar-label",
+   "reels": [
+    "r01"
+   ],
+   "names": [
+    "Red bar label wipe"
+   ],
+   "numbers": [
+    "~750 ms, word-stepped"
+   ],
+   "sfx": [
+    "none separate (voice carries it)"
+   ]
+  },
+  {
+   "id": "word-flip",
+   "reels": [
+    "r01"
+   ],
+   "names": [
+    "Word rolls into the next word"
+   ],
+   "numbers": [
+    "~200 ms per flip"
+   ],
+   "sfx": [
+    "small tick/transient (unclear)"
+   ]
+  },
+  {
+   "id": "white-bloom-flash",
+   "reels": [
+    "r01"
+   ],
+   "names": [
+    "White bloom flash"
+   ],
+   "numbers": [
+    "spikes 167 ms apart, wash ~250-350 ms"
+   ],
+   "sfx": [
+    "none clear (masked)"
+   ]
+  },
+  {
+   "id": "frame-slam-settle",
+   "reels": [
+    "r01"
+   ],
+   "names": [
+    "Tilted frame slams and settles"
+   ],
+   "numbers": [
+    "967 ms, bezier 0.14,0.85,0.42,0.92"
+   ],
+   "sfx": [
+    "none clear"
+   ]
+  },
+  {
+   "id": "karaoke-word-reveal",
+   "reels": [
+    "r01"
+   ],
+   "names": [
+    "Grey-to-black spoken words"
+   ],
+   "numbers": [
+    "150-330 ms per word"
+   ],
+   "sfx": [
+    "voice only"
+   ]
+  },
+  {
+   "id": "black-highlighter",
+   "reels": [
+    "r01"
+   ],
+   "names": [
+    "Black highlighter box"
+   ],
+   "numbers": [
+    "~550 ms, 2 steps"
+   ],
+   "sfx": [
+    "none clear"
+   ]
+  },
+  {
+   "id": "focus-swap-headline",
+   "reels": [
+    "r01"
+   ],
+   "names": [
+    "Focus swap between two headlines"
+   ],
+   "numbers": [
+    "~600 ms"
+   ],
+   "sfx": [
+    "transient (unclear)"
+   ]
+  },
+  {
+   "id": "poster-pullback",
+   "reels": [
+    "r01"
+   ],
+   "names": [
+    "End pull-back to the whole poster"
+   ],
+   "numbers": [
+    "zoom 1.00->0.84 in 617 ms"
+   ],
+   "sfx": [
+    "none clear"
+   ]
+  },
+  {
+   "id": "pullback-pan-reveal",
+   "reels": [
+    "r02"
+   ],
+   "names": [
+    "Pull-back pan reveal"
+   ],
+   "numbers": [
+    "zoom 0.98->0.34, pan 51%, 1833 ms, bezier 0.33,0.78,0.29,0.87"
+   ],
+   "sfx": [
+    "air bed; low boom on the exit whip"
+   ]
+  },
+  {
+   "id": "glow-serif-title",
+   "reels": [
+    "r02"
+   ],
+   "names": [
+    "Glowing serif title, big/small word mix"
+   ],
+   "numbers": [
+    "~250 ms per word; key words ~3x the connector size"
+   ],
+   "sfx": [
+    "voice carries it"
+   ]
+  },
+  {
+   "id": "whip-blur",
+   "reels": [
+    "r02"
+   ],
+   "names": [
+    "Whip-blur scene change"
+   ],
+   "numbers": [
+    "267 ms"
+   ],
+   "sfx": [
+    "low boom, ~10 ms after the blur starts"
+   ]
+  },
+  {
+   "id": "extruded-word-slam",
+   "reels": [
+    "r02"
+   ],
+   "names": [
+    "Red 3D word on a wall"
+   ],
+   "numbers": [
+    "~60 ms per letter"
+   ],
+   "sfx": [
+    "low hit"
+   ]
+  },
+  {
+   "id": "polaroid-fly-flip",
+   "reels": [
+    "r02"
+   ],
+   "names": [
+    "Polaroid flies in and flips to a new photo"
+   ],
+   "numbers": [
+    "fly-in 733 ms; spin ~800 ms; exit ~200 ms"
+   ],
+   "sfx": [
+    "whoosh ~250 ms before arrival"
+   ]
+  },
+  {
+   "id": "panel-wipe",
+   "reels": [
+    "r02"
+   ],
+   "names": [
+    "Bar/panel slide wipe"
+   ],
+   "numbers": [
+    "~830 ms (fit rejected; slight overshoot seen)"
+   ],
+   "sfx": [
+    "none clear"
+   ]
+  },
+  {
+   "id": "one-word-caption-table",
+   "reels": [
+    "r02"
+   ],
+   "names": [
+    "One word at a time over live action"
+   ],
+   "numbers": [
+    "250-400 ms per word, hard swaps"
+   ],
+   "sfx": [
+    "voice only"
+   ]
+  },
+  {
+   "id": "tape-ticker-label",
+   "reels": [
+    "r02"
+   ],
+   "names": [
+    "Red tape ticker"
+   ],
+   "numbers": [
+    "700 ms slide, steep ease-in-out"
+   ],
+   "sfx": [
+    "flash hit at the cut"
+   ]
+  },
+  {
+   "id": "retro-screen-typeon",
+   "reels": [
+    "r02"
+   ],
+   "names": [
+    "Neon retro screen type-on"
+   ],
+   "numbers": [
+    "40-60 ms per letter; exit 733 ms zoom 1->0.59, -21 deg"
+   ],
+   "sfx": [
+    "low hit at the cut"
+   ]
+  },
+  {
+   "id": "floating-depth-words",
+   "reels": [
+    "r02"
+   ],
+   "names": [
+    "Words floating at depths"
+   ],
+   "numbers": [
+    "~1.3 s"
+   ],
+   "sfx": [
+    "soft transient"
+   ]
+  },
+  {
+   "id": "staircase-words",
+   "reels": [
+    "r02"
+   ],
+   "names": [
+    "Staircase word layout"
+   ],
+   "numbers": [
+    "~250 ms per word"
+   ],
+   "sfx": [
+    "low thump on the first word"
+   ]
+  },
+  {
+   "id": "glass-card-cta",
+   "reels": [
+    "r02"
+   ],
+   "names": [
+    "Glass card product CTA"
+   ],
+   "numbers": [
+    "833 ms, 2% overshoot"
+   ],
+   "sfx": [
+    "small transient on the search pill"
+   ]
+  },
+  {
+   "id": "mixed-frame-rate",
+   "reels": [
+    "r02"
+   ],
+   "names": [
+    "On-2s and on-1s mixed"
+   ],
+   "numbers": [
+    "~55% of moving shots on 2s"
+   ],
+   "sfx": [
+    "n/a"
+   ]
+  },
+  {
+   "id": "rotate-pullback-reveal",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Spin-out pull-back from a symbol"
+   ],
+   "numbers": [
+    "zoom 0.98->0.45, 1000 ms, bezier 0.20,0.28,0.00,0.95"
+   ],
+   "sfx": [
+    "low boom on frame 2"
+   ]
+  },
+  {
+   "id": "window-zoom-through",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Zoom through a window"
+   ],
+   "numbers": [
+    "1400 ms ease-in-out"
+   ],
+   "sfx": [
+    "low whoosh"
+   ]
+  },
+  {
+   "id": "paper-curl-reveal",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Paper curl / circle reveal"
+   ],
+   "numbers": [
+    "~300 ms"
+   ],
+   "sfx": [
+    "big swell after a dip (+14 dB)"
+   ]
+  },
+  {
+   "id": "headline-truck",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Camera reads a long 3D headline"
+   ],
+   "numbers": [
+    "123% of frame width in 2233 ms, on 2s"
+   ],
+   "sfx": [
+    "voice carries it"
+   ]
+  },
+  {
+   "id": "dot-iris",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Dot-to-circle iris"
+   ],
+   "numbers": [
+    "567-800 ms, nearly done in 250 ms, 1% overshoot"
+   ],
+   "sfx": [
+    "voice dip or transient ~140 ms before"
+   ]
+  },
+  {
+   "id": "torn-name-tag",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Torn-paper name tag"
+   ],
+   "numbers": [
+    "~200 ms"
+   ],
+   "sfx": [
+    "bright tick"
+   ]
+  },
+  {
+   "id": "taped-photo-desk",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Taped photos on grid paper"
+   ],
+   "numbers": [
+    "~600 ms per photo"
+   ],
+   "sfx": [
+    "paper swish (bright)"
+   ]
+  },
+  {
+   "id": "chart-line-draw",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Line chart draws on a photo card"
+   ],
+   "numbers": [
+    "~2 s draw"
+   ],
+   "sfx": [
+    "transient at draw start"
+   ]
+  },
+  {
+   "id": "side-scroll-walk",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Side-scroller corridor walk"
+   ],
+   "numbers": [
+    "~5 s, linear truck"
+   ],
+   "sfx": [
+    "low whoosh at the cut"
+   ]
+  },
+  {
+   "id": "typewriter-chart-reveal",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Typewriter result over an area chart"
+   ],
+   "numbers": [
+    "~50 ms per letter"
+   ],
+   "sfx": [
+    "level dip (sound steps back)"
+   ]
+  },
+  {
+   "id": "newspaper-highlighter",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Newspaper headline highlighter"
+   ],
+   "numbers": [
+    "~1 s, word-stepped"
+   ],
+   "sfx": [
+    "marker transient ~200 ms before"
+   ]
+  },
+  {
+   "id": "microscope-ring-wipe",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Microscope eyepiece wipe"
+   ],
+   "numbers": [
+    "~270 ms"
+   ],
+   "sfx": [
+    "low thump before, bright fizz inside"
+   ]
+  },
+  {
+   "id": "spotlight-word-swap",
+   "reels": [
+    "r03"
+   ],
+   "names": [
+    "Words in a light beam"
+   ],
+   "numbers": [
+    "~350-450 ms per word"
+   ],
+   "sfx": [
+    "hit on the cut"
+   ]
+  },
+  {
+   "id": "cloud-part-reveal",
+   "reels": [
+    "r04"
+   ],
+   "names": [
+    "Clouds part like a curtain"
+   ],
+   "numbers": [
+    "667 ms, bezier 0.40,0.33,0.48,0.91"
+   ],
+   "sfx": [
+    "soft low air boom on frame 1"
+   ]
+  },
+  {
+   "id": "mixed-serif-word-stack",
+   "reels": [
+    "r04"
+   ],
+   "names": [
+    "Question stack with one red key word"
+   ],
+   "numbers": [
+    "~250 ms per word; key word ~3x connector size; block ~45% of frame width"
+   ],
+   "sfx": [
+    "voice only"
+   ]
+  },
+  {
+   "id": "lit-wall-date-rack",
+   "reels": [
+    "r04"
+   ],
+   "names": [
+    "Date lit by a wall sconce, rack focus"
+   ],
+   "numbers": [
+    "85 px -> 0 in 567 ms; red bar ~40% of the numeral width"
+   ],
+   "sfx": [
+    "low thump after a 300 ms bed dip"
+   ]
+  },
+  {
+   "id": "layered-collage-slide-in",
+   "reels": [
+    "r04"
+   ],
+   "names": [
+    "Sepia collage built from sliding layers"
+   ],
+   "numbers": [
+    "~520 ms to settle, layers offset ~100 ms"
+   ],
+   "sfx": [
+    "none (voice)"
+   ]
+  },
+  {
+   "id": "painting-swing-hang",
+   "reels": [
+    "r04"
+   ],
+   "names": [
+    "Painting swings onto the wall and hangs crooked"
+   ],
+   "numbers": [
+    "in place by ~330 ms, final tilt ~-12 deg"
+   ],
+   "sfx": [
+    "airy whoosh on entry"
+   ]
+  },
+  {
+   "id": "letter-fade-title",
+   "reels": [
+    "r04"
+   ],
+   "names": [
+    "Heavy title fades in letter by letter"
+   ],
+   "numbers": [
+    "~40 ms per letter, ~800 ms total"
+   ],
+   "sfx": [
+    "low thump as it completes (unclear)"
+   ]
+  },
+  {
+   "id": "annotation-type-on",
+   "reels": [
+    "r04"
+   ],
+   "names": [
+    "Museum-label annotations"
+   ],
+   "numbers": [
+    "~70 ms per letter, ~300 ms between labels"
+   ],
+   "sfx": [
+    "soft onsets (unclear)"
+   ]
+  },
+  {
+   "id": "painting-to-photo-iris",
+   "reels": [
+    "r04"
+   ],
+   "names": [
+    "Iris from inside the artwork"
+   ],
+   "numbers": [
+    "733 ms, bezier 0.00,0.45,1.00,1.01"
+   ],
+   "sfx": [
+    "low hit after a deep bed dip"
+   ]
+  },
+  {
+   "id": "archival-photo-pile",
+   "reels": [
+    "r04"
+   ],
+   "names": [
+    "Archival photo pile with red brush stamp"
+   ],
+   "numbers": [
+    "stamp pops in ~100 ms; planes cross ~1/3 frame per second"
+   ],
+   "sfx": [
+    "bright air (plane/paper, unclear)"
+   ]
+  },
+  {
+   "id": "blur-cut-tilt-settle",
+   "reels": [
+    "r04"
+   ],
+   "names": [
+    "Blur cut into a rolled camera that levels out"
+   ],
+   "numbers": [
+    "~800 ms roll, then a 2.5 s hold with slow drift"
+   ],
+   "sfx": [
+    "soft whoosh"
+   ]
+  },
+  {
+   "id": "black-tail",
+   "reels": [
+    "r04"
+   ],
+   "names": [
+    "Black tail"
+   ],
+   "numbers": [
+    "1040 ms"
+   ],
+   "sfx": [
+    "silence"
+   ]
+  },
+  {
+   "id": "drop-blur-word",
+   "reels": [
+    "r05"
+   ],
+   "names": [
+    "Word drops in with motion blur"
+   ],
+   "numbers": [
+    "400 ms, 6% overshoot, bezier 0.24,-0.02,0.26,1.38"
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "id": "two-frame-word-flash",
+   "reels": [
+    "r05"
+   ],
+   "names": [
+    "Two-frame word flash"
+   ],
+   "numbers": [
+    "67 ms"
+   ],
+   "sfx": [
+    "none (level drops)"
+   ]
+  },
+  {
+   "id": "prop-fly-in-blur",
+   "reels": [
+    "r05"
+   ],
+   "names": [
+    "Hero prop flies in over a flat colour"
+   ],
+   "numbers": [
+    "~250 ms to land"
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "id": "pull-back-backdrop-swap",
+   "reels": [
+    "r05"
+   ],
+   "names": [
+    "Pull-back that swaps the backdrop"
+   ],
+   "numbers": [
+    "~400 ms"
+   ],
+   "sfx": [
+    "none clear"
+   ]
+  },
+  {
+   "id": "colour-drain",
+   "reels": [
+    "r05"
+   ],
+   "names": [
+    "World drains to grey on the twist"
+   ],
+   "numbers": [
+    "833 ms, slow start, bezier 0.52,0.43,0.67,-0.13"
+   ],
+   "sfx": [
+    "hit after a dip"
+   ]
+  },
+  {
+   "id": "invert-flash-cut",
+   "reels": [
+    "r05"
+   ],
+   "names": [
+    "One-frame colour-invert flash"
+   ],
+   "numbers": [
+    "1 frame (33 ms)"
+   ],
+   "sfx": [
+    "low boom"
+   ]
+  },
+  {
+   "id": "scribble-outline-cutouts",
+   "reels": [
+    "r05"
+   ],
+   "names": [
+    "Cut-out hands with boiling scribble outlines"
+   ],
+   "numbers": [
+    "outline boil ~every 2-3 frames (from frames)"
+   ],
+   "sfx": [
+    "none clear"
+   ]
+  },
+  {
+   "id": "digit-roll",
+   "reels": [
+    "r05"
+   ],
+   "names": [
+    "Year rolls in digit by digit"
+   ],
+   "numbers": [
+    "~150 ms per digit, ~733 ms total"
+   ],
+   "sfx": [
+    "mid transient ~140 ms early"
+   ]
+  },
+  {
+   "id": "portrait-rise",
+   "reels": [
+    "r05"
+   ],
+   "names": [
+    "Portrait rises from the bottom with overshoot"
+   ],
+   "numbers": [
+    "~930 ms"
+   ],
+   "sfx": [
+    "low whoosh ~80 ms early"
+   ]
+  },
+  {
+   "id": "subscribe-button-pop",
+   "reels": [
+    "r05"
+   ],
+   "names": [
+    "Subscribe button pop + press"
+   ],
+   "numbers": [
+    "~400 ms, ~27% overshoot"
+   ],
+   "sfx": [
+    "click/pop"
+   ]
+  },
+  {
+   "id": "red-eye-glow",
+   "reels": [
+    "r05"
+   ],
+   "names": [
+    "Red glowing eyes"
+   ],
+   "numbers": [
+    "held 2.66 s"
+   ],
+   "sfx": [
+    "low boom"
+   ]
+  },
+  {
+   "id": "desk-tablet-push",
+   "reels": [
+    "r06"
+   ],
+   "names": [
+    "Push into a device on a paper desk"
+   ],
+   "numbers": [
+    "zoom 1.04->1.40 in 1188 ms, near-linear"
+   ],
+   "sfx": [
+    "low-mid transient ~265 ms before the cut"
+   ]
+  },
+  {
+   "id": "paper-cut-tunnel-bloom",
+   "reels": [
+    "r06"
+   ],
+   "names": [
+    "Red-white paper-cut tunnel behind a cut-out"
+   ],
+   "numbers": [
+    "688 ms bloom after a ~200 ms hold on white"
+   ],
+   "sfx": [
+    "swell lift on the cut"
+   ]
+  },
+  {
+   "id": "tag-slap-counter",
+   "reels": [
+    "r06"
+   ],
+   "names": [
+    "Counter changed by a slapped paper tag"
+   ],
+   "numbers": [
+    "lands in ~340 ms, bezier 0.34,0.94,0.23,1.04"
+   ],
+   "sfx": [
+    "onset as it lands (unclear)"
+   ]
+  },
+  {
+   "id": "script-write-on",
+   "reels": [
+    "r06"
+   ],
+   "names": [
+    "Brush-script write-on"
+   ],
+   "numbers": [
+    "1062 ms, fast start"
+   ],
+   "sfx": [
+    "onset at the start (unclear)"
+   ]
+  },
+  {
+   "id": "spin-wipe",
+   "reels": [
+    "r06"
+   ],
+   "names": [
+    "Spin wipe into a rotating prop"
+   ],
+   "numbers": [
+    "~1 frame of the old scene at the edge; rotation ~50 deg over 1.25 s"
+   ],
+   "sfx": [
+    "whoosh ~140 ms early"
+   ]
+  },
+  {
+   "id": "bill-fan-rotate",
+   "reels": [
+    "r06"
+   ],
+   "names": [
+    "Rotating fan of banknotes"
+   ],
+   "numbers": [
+    "~40 deg/s"
+   ],
+   "sfx": [
+    "paper flutter (unclear)"
+   ]
+  },
+  {
+   "id": "pen-frame-type-stack",
+   "reels": [
+    "r06"
+   ],
+   "names": [
+    "Type block framed by pens on a flag desk"
+   ],
+   "numbers": [
+    "~450 ms per word, 5 lines, block ~45% of frame width"
+   ],
+   "sfx": [
+    "soft onsets on some words (unclear)"
+   ]
+  },
+  {
+   "id": "photo-gold-caption",
+   "reels": [
+    "r06"
+   ],
+   "names": [
+    "Real photo with gold two-line caption"
+   ],
+   "numbers": [
+    "~250 ms per pair, 938 ms total"
+   ],
+   "sfx": [
+    "short transient"
+   ]
+  },
+  {
+   "id": "sixteen-fps-texture",
+   "reels": [
+    "r06"
+   ],
+   "names": [
+    "Whole reel at 16 fps"
+   ],
+   "numbers": [
+    "16 fps = 62.5 ms per frame"
+   ],
+   "sfx": [
+    "n/a"
+   ]
+  },
+  {
+   "id": "article-highlight",
+   "reels": [
+    "r07"
+   ],
+   "names": [
+    "News article with a marker highlight"
+   ],
+   "numbers": [
+    "marker wipe ~0.4 s; push 5-10%"
+   ],
+   "sfx": [
+    "marker squeak or soft whoosh"
+   ]
+  },
+  {
+   "id": "question-close",
+   "reels": [
+    "r07"
+   ],
+   "names": [
+    "Question close on black"
+   ],
+   "numbers": [
+    "~0.25 s per word"
+   ],
+   "sfx": [
+    "none"
+   ]
+  },
+  {
+   "id": "world-per-beat",
+   "reels": [
+    "r08"
+   ],
+   "names": [
+    "A new world per point"
+   ],
+   "numbers": [
+    "one world per 2.5-4 s"
+   ],
+   "sfx": [
+    "room tone change + whoosh"
+   ]
+  },
+  {
+   "id": "voxel-world",
+   "reels": [
+    "r09"
+   ],
+   "names": [
+    "Voxel/pixel game world"
+   ],
+   "numbers": [
+    "chunky caps 6-10% height; one world per chapter"
+   ],
+   "sfx": [
+    "pixel blips, 8-bit hits (no music)"
+   ]
+  },
+  {
+   "id": "giant-date-slide",
+   "reels": [
+    "r10"
+   ],
+   "names": [
+    "Giant date slides across"
+   ],
+   "numbers": [
+    "numerals 40-60% of height; slide ~1 s"
+   ],
+   "sfx": [
+    "whoosh"
+   ]
+  },
+  {
+   "id": "ai-period-scene",
+   "reels": [
+    "r11"
+   ],
+   "names": [
+    "AI period scene"
+   ],
+   "numbers": [
+    "push 5-10% over 2-4 s"
+   ],
+   "sfx": [
+    "room tone + low hit on cuts"
+   ]
+  },
+  {
+   "id": "block-caps-over-scene",
+   "reels": [
+    "r11"
+   ],
+   "names": [
+    "Block caps over the scene"
+   ],
+   "numbers": [
+    "caps 10-15% height, 2-3 lines"
+   ],
+   "sfx": [
+    "impact"
+   ]
+  },
+  {
+   "id": "framed-story",
+   "reels": [
+    "r12"
+   ],
+   "names": [
+    "Story inside an app frame"
+   ],
+   "numbers": [
+    "frame ~8% margins"
+   ],
+   "sfx": [
+    "none"
+   ]
+  },
+  {
+   "id": "torn-paper-band",
+   "reels": [
+    "r13"
+   ],
+   "names": [
+    "Torn red paper band"
+   ],
+   "numbers": [
+    "band ~25% height"
+   ],
+   "sfx": [
+    "paper tear"
+   ]
+  },
+  {
+   "id": "flat-colour-hero-object",
+   "reels": [
+    "r14"
+   ],
+   "names": [
+    "One hero object on a flat colour field"
+   ],
+   "numbers": [
+    "object 40-60% of frame; one word"
+   ],
+   "sfx": [
+    "whoosh + soft hit"
+   ]
+  },
+  {
+   "id": "triptych-panels",
+   "reels": [
+    "r15"
+   ],
+   "names": [
+    "Three stacked data panels"
+   ],
+   "numbers": [
+    "panels ~30% height each, swap every ~0.75 s, offset"
+   ],
+   "sfx": [
+    "ticks per swap"
+   ]
+  },
+  {
+   "id": "cloud-wipe",
+   "reels": [
+    "r16"
+   ],
+   "names": [
+    "Cloud wipe"
+   ],
+   "numbers": [
+    "~0.5 s"
+   ],
+   "sfx": [
+    "air whoosh"
+   ]
+  },
+  {
+   "id": "polaroid-drop-slate",
+   "reels": [
+    "r17"
+   ],
+   "names": [
+    "Polaroids drop on a slate"
+   ],
+   "numbers": [
+    "drop ~0.4 s each, slight rotation"
+   ],
+   "sfx": [
+    "paper slap"
+   ]
+  },
+  {
+   "id": "number-over-footage",
+   "reels": [
+    "r18"
+   ],
+   "names": [
+    "Giant number over footage"
+   ],
+   "numbers": [
+    "number 25-35% of height"
+   ],
+   "sfx": [
+    "low hit"
+   ]
+  },
+  {
+   "id": "character-history",
+   "reels": [
+    "r19"
+   ],
+   "names": [
+    "Stylised character as the narrator of history"
+   ],
+   "numbers": [
+    "one character, 3-4 scenes"
+   ],
+   "sfx": [
+    "room tone"
+   ]
+  },
+  {
+   "id": "paper-cut-diorama",
+   "reels": [
+    "r20"
+   ],
+   "names": [
+    "Paper-cut diorama"
+   ],
+   "numbers": [
+    "layers slide ~0.5 s, 3-5 layers"
+   ],
+   "sfx": [
+    "paper slides"
+   ]
+  },
+  {
+   "id": "object-line-up",
+   "reels": [
+    "r21"
+   ],
+   "names": [
+    "Objects line up on grid paper"
+   ],
+   "numbers": [
+    "~0.4 s per object"
+   ],
+   "sfx": [
+    "tick per object"
+   ]
+  },
+  {
+   "id": "walk-between-doors",
+   "reels": [
+    "r22"
+   ],
+   "names": [
+    "Walk between labelled doors"
+   ],
+   "numbers": [
+    "track ~4 s"
+   ],
+   "sfx": [
+    "footsteps"
+   ]
+  }
+ ],
+ "sfx": {
+  "hit + air whoosh on frame 0": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.02,
+    "median": 0.02,
+    "p75": 0.02,
+    "min": 0.02,
+    "max": 0.02
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -6.0,
+    "median": -6.0,
+    "p75": -6.0,
+    "min": -6.0,
+    "max": -6.0
+   }
+  },
+  "bright hit / short whoosh": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "tiny tick / paper flick": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.03,
+    "median": 0.03,
+    "p75": 0.03,
+    "min": 0.03,
+    "max": 0.03
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -18.0,
+    "median": -18.0,
+    "p75": -18.0,
+    "min": -18.0,
+    "max": -18.0
+   }
+  },
+  "soft whoosh/swell (masked in ref, unclear)": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.15,
+    "median": 0.15,
+    "p75": 0.15,
+    "min": 0.15,
+    "max": 0.15
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -16.0,
+    "median": -16.0,
+    "p75": -16.0,
+    "min": -16.0,
+    "max": -16.0
+   }
+  },
+  "short transient": {
+   "top_files": [],
+   "lead_s": {
+    "n": 2,
+    "p25": 0.0,
+    "median": 0.025,
+    "p75": 0.05,
+    "min": 0.0,
+    "max": 0.05
+   },
+   "gain_db": {
+    "n": 2,
+    "p25": -16.0,
+    "median": -16.0,
+    "p75": -16.0,
+    "min": -16.0,
+    "max": -16.0
+   }
+  },
+  "low boom + short air whoosh": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -6.0,
+    "median": -6.0,
+    "p75": -6.0,
+    "min": -6.0,
+    "max": -6.0
+   }
+  },
+  "hit with a bright top (flash)": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -8.0,
+    "median": -8.0,
+    "p75": -8.0,
+    "min": -8.0,
+    "max": -8.0
+   }
+  },
+  "whoosh into a soft paper/card thump": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.25,
+    "median": 0.25,
+    "p75": 0.25,
+    "min": 0.25,
+    "max": 0.25
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "low hit": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "low thump": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "bright metallic swish or click": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.06,
+    "median": 0.06,
+    "p75": 0.06,
+    "min": 0.06,
+    "max": 0.06
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -14.0,
+    "median": -14.0,
+    "p75": -14.0,
+    "min": -14.0,
+    "max": -14.0
+   }
+  },
+  "small click/tick": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.02,
+    "median": 0.02,
+    "p75": 0.02,
+    "min": 0.02,
+    "max": 0.02
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -16.0,
+    "median": -16.0,
+    "p75": -16.0,
+    "min": -16.0,
+    "max": -16.0
+   }
+  },
+  "low whoosh/boom, sometimes a big swell": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -6.0,
+    "median": -6.0,
+    "p75": -6.0,
+    "min": -6.0,
+    "max": -6.0
+   }
+  },
+  "low air whoosh": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "short transient or simply a dip in the bed": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.14,
+    "median": 0.14,
+    "p75": 0.14,
+    "min": 0.14,
+    "max": 0.14
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "bright paper swish": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -14.0,
+    "median": -14.0,
+    "p75": -14.0,
+    "min": -14.0,
+    "max": -14.0
+   }
+  },
+  "short marker scratch": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.2,
+    "median": 0.2,
+    "p75": 0.2,
+    "min": 0.2,
+    "max": 0.2
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -16.0,
+    "median": -16.0,
+    "p75": -16.0,
+    "min": -16.0,
+    "max": -16.0
+   }
+  },
+  "bright splash/hiss": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "low thump then bright fizz": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.44,
+    "median": 0.44,
+    "p75": 0.44,
+    "min": 0.44,
+    "max": 0.44
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -14.0,
+    "median": -14.0,
+    "p75": -14.0,
+    "min": -14.0,
+    "max": -14.0
+   }
+  },
+  "bright tick/sparkle": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.06,
+    "median": 0.06,
+    "p75": 0.06,
+    "min": 0.06,
+    "max": 0.06
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -16.0,
+    "median": -16.0,
+    "p75": -16.0,
+    "min": -16.0,
+    "max": -16.0
+   }
+  },
+  "low thump/whoosh hit right after a ~300 ms dip of the bed": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -8.0,
+    "median": -8.0,
+    "p75": -8.0,
+    "min": -8.0,
+    "max": -8.0
+   }
+  },
+  "soft low air boom": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "short airy whoosh": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -16.0,
+    "median": -16.0,
+    "p75": -16.0,
+    "min": -16.0,
+    "max": -16.0
+   }
+  },
+  "bright air pass (unclear)": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -18.0,
+    "median": -18.0,
+    "p75": -18.0,
+    "min": -18.0,
+    "max": -18.0
+   }
+  },
+  "none: the voice carries it": {
+   "top_files": [],
+   "lead_s": null,
+   "gain_db": null
+  },
+  "low boom": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -6.0,
+    "median": -6.0,
+    "p75": -6.0,
+    "min": -6.0,
+    "max": -6.0
+   }
+  },
+  "whoosh": {
+   "top_files": [],
+   "lead_s": {
+    "n": 2,
+    "p25": 0.0,
+    "median": 0.07,
+    "p75": 0.14,
+    "min": 0.0,
+    "max": 0.14
+   },
+   "gain_db": {
+    "n": 2,
+    "p25": -12.0,
+    "median": -11.0,
+    "p75": -10.0,
+    "min": -12.0,
+    "max": -10.0
+   }
+  },
+  "bright hit": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.05,
+    "median": 0.05,
+    "p75": 0.05,
+    "min": 0.05,
+    "max": 0.05
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -8.0,
+    "median": -8.0,
+    "p75": -8.0,
+    "min": -8.0,
+    "max": -8.0
+   }
+  },
+  "mid transient/tick": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.14,
+    "median": 0.14,
+    "p75": 0.14,
+    "min": 0.14,
+    "max": 0.14
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -14.0,
+    "median": -14.0,
+    "p75": -14.0,
+    "min": -14.0,
+    "max": -14.0
+   }
+  },
+  "low whoosh": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.08,
+    "median": 0.08,
+    "p75": 0.08,
+    "min": 0.08,
+    "max": 0.08
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "click/pop": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": -0.16,
+    "median": -0.16,
+    "p75": -0.16,
+    "min": -0.16,
+    "max": -0.16
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -14.0,
+    "median": -14.0,
+    "p75": -14.0,
+    "min": -14.0,
+    "max": -14.0
+   }
+  },
+  "swell/lift": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": -0.15,
+    "median": -0.15,
+    "p75": -0.15,
+    "min": -0.15,
+    "max": -0.15
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "low-mid transient": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.26,
+    "median": 0.26,
+    "p75": 0.26,
+    "min": 0.26,
+    "max": 0.26
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -14.0,
+    "median": -14.0,
+    "p75": -14.0,
+    "min": -14.0,
+    "max": -14.0
+   }
+  },
+  "soft onset (unclear under voice)": {
+   "top_files": [],
+   "lead_s": {
+    "n": 1,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 1,
+    "p25": -18.0,
+    "median": -18.0,
+    "p75": -18.0,
+    "min": -18.0,
+    "max": -18.0
+   }
+  },
+  "whoosh / swell": {
+   "top_files": [],
+   "lead_s": {
+    "n": 16,
+    "p25": 0.13,
+    "median": 0.13,
+    "p75": 0.13,
+    "min": 0.13,
+    "max": 0.13
+   },
+   "gain_db": {
+    "n": 16,
+    "p25": -12.0,
+    "median": -12.0,
+    "p75": -12.0,
+    "min": -12.0,
+    "max": -12.0
+   }
+  },
+  "click / tick / pop": {
+   "top_files": [],
+   "lead_s": {
+    "n": 15,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 15,
+    "p25": -10.0,
+    "median": -10.0,
+    "p75": -10.0,
+    "min": -10.0,
+    "max": -10.0
+   }
+  },
+  "low impact / boom": {
+   "top_files": [],
+   "lead_s": {
+    "n": 6,
+    "p25": 0.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "gain_db": {
+    "n": 6,
+    "p25": -6.0,
+    "median": -6.0,
+    "p75": -6.0,
+    "min": -6.0,
+    "max": -6.0
+   }
+  }
+ },
+ "signature_moves": [
+  {
+   "name": "blur-pullback-reveal",
+   "t0": 0.2,
+   "t1": 1.42,
+   "active_ms": 1217,
+   "curve": [
+    0.0,
+    0.37,
+    0.62,
+    0.76,
+    0.84,
+    0.89,
+    0.93,
+    0.95,
+    0.97,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.15,
+    0.49,
+    0.1,
+    0.93
+   ],
+   "from_to": "zoom 0.99->0.42, pan 0.7%->42.6% x, -0.2%->6.7% y; focus soft->sharp",
+   "notes": "camera mode, rmse 0.002; opening frame is a blurred extreme close-up of the headline, the whole poster lands in ~0.6 s",
+   "reel": "r01"
+  },
+  {
+   "name": "frame-slam-settle",
+   "t0": 6.45,
+   "t1": 7.42,
+   "active_ms": 967,
+   "curve": [
+    0.0,
+    0.42,
+    0.63,
+    0.76,
+    0.84,
+    0.89,
+    0.92,
+    0.95,
+    0.97,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.14,
+    0.85,
+    0.42,
+    0.92
+   ],
+   "from_to": "pan 3%->55%, zoom 0.97->0.61, rotate 0.7->12.6 deg",
+   "notes": "camera mode, rmse 0.003; tilted gold frame flies in large and settles",
+   "reel": "r01"
+  },
+  {
+   "name": "headline-slide-blur",
+   "t0": 8.15,
+   "t1": 8.92,
+   "active_ms": 767,
+   "curve": [
+    0.0,
+    0.27,
+    0.45,
+    0.54,
+    0.68,
+    0.75,
+    0.81,
+    0.85,
+    0.91,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.08,
+    0.0,
+    0.0,
+    0.64
+   ],
+   "from_to": "text area 33%->56% of ROI",
+   "notes": "enter mode, rmse 0.012; words slide in from left with motion blur, word-stepped",
+   "reel": "r01"
+  },
+  {
+   "name": "black-highlighter",
+   "t0": 11.85,
+   "t1": 12.42,
+   "active_ms": 567,
+   "curve": [
+    0.0,
+    0.05,
+    0.28,
+    0.51,
+    0.57,
+    0.58,
+    0.6,
+    0.65,
+    0.71,
+    0.82,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "box covers 0%->100% of 'doesn't reach everyone'",
+   "notes": "fit rmse 0.044 (rejected); from frames: two steps, word 1 then words 2-3, with a hold between - the box follows the voice, not an ease",
+   "reel": "r01"
+  },
+  {
+   "name": "poster-pullback",
+   "t0": 12.3,
+   "t1": 12.92,
+   "active_ms": 617,
+   "curve": [
+    0.0,
+    0.11,
+    0.57,
+    0.8,
+    0.87,
+    0.91,
+    0.94,
+    0.96,
+    0.98,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.33,
+    0.42,
+    0.0,
+    1.02
+   ],
+   "from_to": "zoom 1.00->0.84, pan 8% x / 9% y",
+   "notes": "camera mode, rmse 0.032; motion-blurred, reveals the poster margins as the final frame",
+   "reel": "r01"
+  },
+  {
+   "name": "red-bar-label-wipe",
+   "t0": 1.0,
+   "t1": 1.77,
+   "active_ms": 767,
+   "curve": [
+    0.0,
+    0.53,
+    0.45,
+    0.56,
+    0.68,
+    0.79,
+    0.87,
+    0.91,
+    0.98,
+    0.99,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "bar/label area 5%->32% of ROI",
+   "notes": "fit rmse 0.066 (rejected); from frames: red bar grows left to right, text follows inside it word by word with the voice",
+   "reel": "r01"
+  },
+  {
+   "name": "pullback-pan-reveal",
+   "t0": 0.3,
+   "t1": 2.13,
+   "active_ms": 1833,
+   "curve": [
+    0.0,
+    0.24,
+    0.45,
+    0.67,
+    0.8,
+    0.85,
+    0.89,
+    0.94,
+    0.96,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.33,
+    0.78,
+    0.29,
+    0.87
+   ],
+   "from_to": "zoom 0.98->0.34, pan 1%->51% x, rotate 0->-1.2 deg",
+   "notes": "camera mode, rmse 0.015; animated on 2s (frame diffs alternate ~20 / ~0.3)",
+   "reel": "r02"
+  },
+  {
+   "name": "polaroid-fly-in",
+   "t0": 6.4,
+   "t1": 7.13,
+   "active_ms": 733,
+   "curve": [
+    0.0,
+    0.14,
+    0.27,
+    0.41,
+    0.58,
+    0.7,
+    0.79,
+    0.87,
+    0.93,
+    0.97,
+    1.0
+   ],
+   "bezier": [
+    0.39,
+    0.47,
+    0.45,
+    0.86
+   ],
+   "from_to": "y 95%->53%, size 12%->34%, rotating as it rises",
+   "notes": "enter mode on y, rmse 0.007; animated on 1s",
+   "reel": "r02"
+  },
+  {
+   "name": "cell-pan-overshoot",
+   "t0": 9.2,
+   "t1": 10.63,
+   "active_ms": 1433,
+   "curve": [
+    0.0,
+    0.55,
+    0.95,
+    1.18,
+    1.28,
+    1.29,
+    1.21,
+    1.13,
+    1.11,
+    1.05,
+    1.0
+   ],
+   "bezier": [
+    0.33,
+    1.85,
+    0.39,
+    1.22
+   ],
+   "from_to": "pan -54% y, 35% x, zoom 1.00->0.47",
+   "notes": "camera mode, rmse 0.021; ~29% overshoot then settle; characters enter at the end",
+   "reel": "r02"
+  },
+  {
+   "name": "tape-ticker-label",
+   "t0": 17.95,
+   "t1": 18.65,
+   "active_ms": 700,
+   "curve": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.15,
+    0.44,
+    0.61,
+    0.75,
+    0.88,
+    1.0
+   ],
+   "bezier": [
+    0.89,
+    -0.02,
+    0.11,
+    0.01
+   ],
+   "from_to": "tape width 0%->62% of frame (from the right)",
+   "notes": "enter mode, rmse 0.005; first ~350 ms off-screen, then a fast slide; on 2s",
+   "reel": "r02"
+  },
+  {
+   "name": "screen-tilt-away",
+   "t0": 25.4,
+   "t1": 26.13,
+   "active_ms": 733,
+   "curve": [
+    0.0,
+    0.04,
+    0.11,
+    0.18,
+    0.26,
+    0.36,
+    0.51,
+    0.65,
+    0.81,
+    0.87,
+    1.0
+   ],
+   "bezier": [
+    0.69,
+    0.36,
+    0.46,
+    0.49
+   ],
+   "from_to": "zoom 1.00->0.59, rotate 0->-21 deg, pan 36% y",
+   "notes": "camera mode, rmse 0.015; accelerating exit into darkness",
+   "reel": "r02"
+  },
+  {
+   "name": "glass-card-rise",
+   "t0": 35.6,
+   "t1": 36.43,
+   "active_ms": 833,
+   "curve": [
+    0.0,
+    0.38,
+    0.71,
+    0.79,
+    0.88,
+    0.96,
+    0.98,
+    0.98,
+    1.02,
+    1.01,
+    1.0
+   ],
+   "bezier": [
+    0.15,
+    0.31,
+    0.0,
+    1.07
+   ],
+   "from_to": "card size 13%->22%, x 69%->59%",
+   "notes": "enter mode on size, rmse 0.018; 2% overshoot",
+   "reel": "r02"
+  },
+  {
+   "name": "rotate-pullback-reveal",
+   "t0": 0.3,
+   "t1": 1.3,
+   "active_ms": 1000,
+   "curve": [
+    0.0,
+    0.26,
+    0.58,
+    0.74,
+    0.83,
+    0.89,
+    0.93,
+    0.96,
+    0.98,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.2,
+    0.28,
+    0.0,
+    0.95
+   ],
+   "from_to": "zoom 0.98->0.45, rotate -0.6->-23.3 deg, pan 18% x / 18% y",
+   "notes": "camera mode, rmse 0.002; opens on the red cross and spins out to the whole building",
+   "reel": "r03"
+  },
+  {
+   "name": "window-zoom-through",
+   "t0": 1.6,
+   "t1": 3.0,
+   "active_ms": 1400,
+   "curve": [
+    0.0,
+    0.03,
+    0.16,
+    0.28,
+    0.39,
+    0.51,
+    0.63,
+    0.75,
+    0.85,
+    0.94,
+    1.0
+   ],
+   "bezier": [
+    0.05,
+    -0.13,
+    0.72,
+    0.89
+   ],
+   "from_to": "zoom 1.0->7.6x, pan -113% x / -106% y",
+   "notes": "camera mode, rmse 0.007; one lit window becomes the next scene (the surgery inside)",
+   "reel": "r03"
+  },
+  {
+   "name": "headline-truck",
+   "t0": 5.2,
+   "t1": 7.43,
+   "active_ms": 2233,
+   "curve": [
+    0.0,
+    0.11,
+    0.29,
+    0.47,
+    0.64,
+    0.76,
+    0.85,
+    0.9,
+    0.95,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.32,
+    0.33,
+    0.3,
+    0.88
+   ],
+   "from_to": "pan 0->-123% x, zoom 1.0->0.78",
+   "notes": "camera mode, rmse 0.005; the camera reads a sentence laid out as one long line in 3D space; animated on 2s",
+   "reel": "r03"
+  },
+  {
+   "name": "dot-iris",
+   "t0": 7.75,
+   "t1": 8.55,
+   "active_ms": 800,
+   "curve": [
+    0.0,
+    0.6,
+    0.91,
+    0.99,
+    1.0,
+    1.0,
+    1.01,
+    1.01,
+    1.01,
+    1.01,
+    1.0
+   ],
+   "bezier": [
+    0.19,
+    1.15,
+    0.09,
+    1.01
+   ],
+   "from_to": "reveal radius 0.18->0.84",
+   "notes": "iris mode, rmse 0.005; nearly done in 250 ms, tiny overshoot",
+   "reel": "r03"
+  },
+  {
+   "name": "hand-hole-iris",
+   "t0": 23.25,
+   "t1": 23.82,
+   "active_ms": 567,
+   "curve": [
+    0.0,
+    0.38,
+    0.74,
+    0.91,
+    0.97,
+    1.0,
+    1.01,
+    1.01,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.28,
+    0.92,
+    0.07,
+    1.05
+   ],
+   "from_to": "reveal radius 0.12->0.83",
+   "notes": "iris mode, rmse 0.004; black circle grows from between the hands into the chart",
+   "reel": "r03"
+  },
+  {
+   "name": "newspaper-highlighter",
+   "t0": 28.0,
+   "t1": 29.0,
+   "active_ms": 1000,
+   "curve": [
+    0.0,
+    0.79,
+    0.83,
+    0.78,
+    0.81,
+    0.83,
+    0.85,
+    0.97,
+    1.0,
+    0.99,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "yellow covers 0%->100% of the 3-line headline",
+   "notes": "wipe fit rmse 0.042 (rejected; the push-in pollutes the area); from frames: line by line, word-stepped, ~250 ms per step",
+   "reel": "r03"
+  },
+  {
+   "name": "cloud-part-reveal",
+   "t0": 0.05,
+   "t1": 0.72,
+   "active_ms": 667,
+   "curve": [
+    0.0,
+    0.11,
+    0.19,
+    0.36,
+    0.51,
+    0.64,
+    0.78,
+    0.87,
+    0.93,
+    0.97,
+    1.0
+   ],
+   "bezier": [
+    0.4,
+    0.33,
+    0.48,
+    0.91
+   ],
+   "from_to": "revealed area 0% -> 88% of frame",
+   "notes": "wipe mode, rmse 0.014; cloud plate lifts upward like a curtain; first words already visible at 0.4",
+   "reel": "r04"
+  },
+  {
+   "name": "lit-wall-date-rack",
+   "t0": 2.48,
+   "t1": 3.05,
+   "active_ms": 567,
+   "curve": [
+    0.0,
+    0.17,
+    0.36,
+    0.48,
+    0.56,
+    0.63,
+    0.7,
+    0.79,
+    0.88,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.25,
+    0.35,
+    0.0,
+    0.32
+   ],
+   "from_to": "blur 85 px -> 0",
+   "notes": "blur mode, rmse 0.019; whole frame racks in, the date never moves",
+   "reel": "r04"
+  },
+  {
+   "name": "painting-swing-hang",
+   "t0": 6.33,
+   "t1": 7.1,
+   "active_ms": 330,
+   "curve": [
+    0.0,
+    0.03,
+    0.19,
+    0.34,
+    0.44,
+    0.51,
+    0.58,
+    0.65,
+    0.75,
+    0.85,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "frame enters from left edge at ~+30 deg, lands at ~-12 deg (crooked), size ~22% -> 79% of frame width area",
+   "notes": "enter fit rejected (rmse 0.104), curve shown is pixel settle (0.028) for the whole frame including the title; from strips the frame is in place by +330 ms and the title keeps filling until +770 ms",
+   "reel": "r04"
+  },
+  {
+   "name": "annotation-type-on",
+   "t0": 7.9,
+   "t1": 8.83,
+   "active_ms": 933,
+   "curve": [
+    0.0,
+    0.03,
+    0.06,
+    0.1,
+    0.16,
+    0.31,
+    0.5,
+    0.66,
+    0.79,
+    0.9,
+    1.0
+   ],
+   "bezier": [
+    0.72,
+    0.18,
+    0.29,
+    0.32
+   ],
+   "from_to": "3 labels typed on around the frame, ~70 ms per letter, ~300 ms between labels",
+   "notes": "settle mode, rmse 0.002 (includes the slow pull-back)",
+   "reel": "r04"
+  },
+  {
+   "name": "painting-to-photo-iris",
+   "t0": 9.2,
+   "t1": 9.93,
+   "active_ms": 733,
+   "curve": [
+    0.0,
+    0.3,
+    0.42,
+    0.5,
+    0.56,
+    0.65,
+    0.76,
+    0.83,
+    0.89,
+    0.94,
+    1.0
+   ],
+   "bezier": [
+    0.0,
+    0.45,
+    1.0,
+    1.01
+   ],
+   "from_to": "reveal radius 0.08 -> 0.63 (then the circle edge leaves frame)",
+   "notes": "iris mode, rmse 0.018; circle centred on the painting, a quick first jump then steady growth",
+   "reel": "r04"
+  },
+  {
+   "name": "blur-cut-tilt-settle",
+   "t0": 12.6,
+   "t1": 14.0,
+   "active_ms": 800,
+   "curve": [
+    0.0,
+    0.3,
+    0.32,
+    0.39,
+    0.45,
+    0.51,
+    0.6,
+    0.58,
+    0.6,
+    0.69,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "camera roll ~-35 deg -> ~-8 deg, zoom slightly out",
+   "notes": "camera fit rejected (0.041); curve is pixel settle (0.032) and is not geometry; from strips: most of the roll is done by +600 ms",
+   "reel": "r04"
+  },
+  {
+   "name": "drop-blur-word",
+   "t0": 0.05,
+   "t1": 0.45,
+   "active_ms": 400,
+   "curve": [
+    0.0,
+    0.08,
+    0.34,
+    0.61,
+    0.78,
+    0.95,
+    1.05,
+    1.06,
+    1.04,
+    1.01,
+    1.0
+   ],
+   "bezier": [
+    0.24,
+    -0.02,
+    0.26,
+    1.38
+   ],
+   "from_to": "y 24% -> 50% of frame, 6% overshoot",
+   "notes": "enter mode (y_pct forced), rmse 0.017; strong vertical motion blur on the word",
+   "reel": "r05"
+  },
+  {
+   "name": "colour-drain",
+   "t0": 1.9,
+   "t1": 2.73,
+   "active_ms": 833,
+   "curve": [
+    0.0,
+    0.06,
+    0.16,
+    0.16,
+    0.18,
+    0.21,
+    0.26,
+    0.34,
+    0.42,
+    0.72,
+    1.0
+   ],
+   "bezier": [
+    0.52,
+    0.43,
+    0.67,
+    -0.13
+   ],
+   "from_to": "full colour (green bag, green grass) -> greyscale except the red words",
+   "notes": "settle mode, rmse 0.026; slow start, the last 30% happens in the final ~170 ms as 'NO' lands",
+   "reel": "r05"
+  },
+  {
+   "name": "digit-roll",
+   "t0": 4.7,
+   "t1": 5.43,
+   "active_ms": 733,
+   "curve": [
+    0.0,
+    0.44,
+    0.68,
+    0.75,
+    0.83,
+    0.91,
+    1.02,
+    1.02,
+    1.02,
+    1.02,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "'2008' revealed digit by digit L->R",
+   "notes": "wipe fit rmse 0.036 (just over the limit, rejected); from frames each digit rolls up from blur ~150 ms after the previous",
+   "reel": "r05"
+  },
+  {
+   "name": "subscribe-button-pop",
+   "t0": 7.25,
+   "t1": 7.65,
+   "active_ms": 400,
+   "curve": null,
+   "bezier": null,
+   "from_to": "button width sliver -> full, ~27% overshoot",
+   "notes": "enter fits rejected (0.040-0.068); from frames: grows centre-out, overshoots, settles in ~400 ms",
+   "reel": "r05"
+  },
+  {
+   "name": "desk-tablet-push",
+   "t0": 0.0,
+   "t1": 1.1,
+   "active_ms": 1188,
+   "curve": [
+    0.0,
+    0.22,
+    0.36,
+    0.46,
+    0.54,
+    0.6,
+    0.66,
+    0.71,
+    0.79,
+    0.91,
+    1.0
+   ],
+   "bezier": [
+    0.28,
+    0.71,
+    0.51,
+    0.43
+   ],
+   "from_to": "zoom 1.04 -> 1.40, pan ~-17% x / -17% y",
+   "notes": "camera mode, rmse 0.010; at 16 fps the push reads slightly stepped",
+   "reel": "r06"
+  },
+  {
+   "name": "paper-cut-tunnel-bloom",
+   "t0": 1.125,
+   "t1": 1.81,
+   "active_ms": 688,
+   "curve": [
+    0.0,
+    -0.08,
+    -0.12,
+    -0.11,
+    0.09,
+    0.41,
+    0.66,
+    0.79,
+    0.85,
+    0.92,
+    1.0
+   ],
+   "bezier": [
+    0.61,
+    -0.51,
+    0.18,
+    0.61
+   ],
+   "from_to": "plain white -> full red/white ring tunnel behind the cut-out",
+   "notes": "settle mode, rmse 0.013; first ~200 ms the cut-out and '300' are alone on white, then the rings bloom outward",
+   "reel": "r06"
+  },
+  {
+   "name": "tag-slap-counter",
+   "t0": 1.85,
+   "t1": 2.41,
+   "active_ms": 562,
+   "curve": [
+    0.0,
+    0.29,
+    0.57,
+    0.8,
+    0.91,
+    0.97,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.34,
+    0.94,
+    0.23,
+    1.04
+   ],
+   "from_to": "changed area 37% -> 75% (red '81' tag lands over '00')",
+   "notes": "enter mode, rmse 0.001; done in ~340 ms",
+   "reel": "r06"
+  },
+  {
+   "name": "script-write-on",
+   "t0": 2.85,
+   "t1": 3.91,
+   "active_ms": 1062,
+   "curve": [
+    0.0,
+    0.29,
+    0.53,
+    0.68,
+    0.77,
+    0.84,
+    0.91,
+    0.94,
+    0.94,
+    0.96,
+    1.0
+   ],
+   "bezier": [
+    0.32,
+    1.16,
+    0.83,
+    0.86
+   ],
+   "from_to": "'Billion Dollars' 0% -> 100% written left to right",
+   "notes": "wipe mode, rmse 0.012; 'Billion' fast, 'Dollars' slower",
+   "reel": "r06"
+  },
+  {
+   "name": "photo-gold-caption",
+   "t0": 8.6,
+   "t1": 9.54,
+   "active_ms": 938,
+   "curve": [
+    0.0,
+    0.38,
+    0.52,
+    0.59,
+    0.68,
+    0.77,
+    0.85,
+    0.91,
+    0.95,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.0,
+    0.69,
+    1.0,
+    1.05
+   ],
+   "from_to": "caption area 0% -> 100% in word pairs",
+   "notes": "wipe mode, rmse 0.019",
+   "reel": "r06"
+  },
+  {
+   "name": "article highlight",
+   "t0": 9.25,
+   "t1": 9.9,
+   "mode": "wipe",
+   "active_ms": 700,
+   "curve": [
+    0.0,
+    0.39,
+    0.59,
+    0.61,
+    0.66,
+    0.69,
+    0.77,
+    0.84,
+    0.91,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.19,
+    0.77,
+    0.0,
+    0.39
+   ],
+   "from_to": "reveal_area: [0.06, 0.33]",
+   "notes": "fit rmse 0.021",
+   "reel": "r07"
+  },
+  {
+   "name": "folder slide",
+   "t0": 13.5,
+   "t1": 14.2,
+   "mode": "enter",
+   "active_ms": 733,
+   "curve": [
+    0.0,
+    0.0,
+    0.5,
+    0.69,
+    0.8,
+    0.85,
+    0.98,
+    1.01,
+    1.02,
+    1.03,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "area_pct: [nan, 35.89]",
+   "notes": "fit rmse 0.038; curve shape only, read the strip",
+   "reel": "r07"
+  },
+  {
+   "name": "chip spin",
+   "t0": 16.75,
+   "t1": 18.0,
+   "mode": "settle",
+   "active_ms": 1300,
+   "curve": [
+    0.0,
+    -0.01,
+    -0.03,
+    -0.05,
+    0.02,
+    0.1,
+    0.23,
+    0.38,
+    0.68,
+    0.91,
+    1.0
+   ],
+   "bezier": [
+    0.78,
+    -0.25,
+    0.77,
+    0.98
+   ],
+   "from_to": "closeness_to_end: [0.01, 0.97]",
+   "notes": "fit rmse 0.019",
+   "reel": "r07"
+  },
+  {
+   "name": "frame tilt down",
+   "t0": 3.0,
+   "t1": 4.5,
+   "mode": "camera",
+   "active_ms": 1520,
+   "curve": [
+    -0.0,
+    0.2,
+    0.32,
+    0.48,
+    0.55,
+    0.68,
+    0.75,
+    0.83,
+    0.89,
+    0.97,
+    1.0
+   ],
+   "bezier": [
+    0.32,
+    0.69,
+    1.0,
+    1.02
+   ],
+   "from_to": "zoom: [0.98, 0.41]",
+   "notes": "fit rmse 0.011",
+   "reel": "r08"
+  },
+  {
+   "name": "card swap",
+   "t0": 6.75,
+   "t1": 7.5,
+   "mode": "settle",
+   "active_ms": 760,
+   "curve": [
+    0.0,
+    -0.02,
+    -0.04,
+    -0.04,
+    -0.04,
+    -0.03,
+    -0.02,
+    0.02,
+    0.04,
+    0.11,
+    1.0
+   ],
+   "bezier": [
+    1.0,
+    -0.07,
+    0.91,
+    -0.12
+   ],
+   "from_to": "closeness_to_end: [-0.01, 0.52]",
+   "notes": "fit rmse 0.027",
+   "reel": "r08"
+  },
+  {
+   "name": "key unlock",
+   "t0": 4.5,
+   "t1": 5.75,
+   "mode": "settle",
+   "active_ms": 1300,
+   "curve": [
+    0.0,
+    0.28,
+    0.19,
+    0.28,
+    0.33,
+    0.07,
+    -0.28,
+    -0.48,
+    -0.6,
+    -0.43,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "closeness_to_end: [0.06, 0.32]",
+   "notes": "fit rmse 0.09; curve shape only, read the strip",
+   "reel": "r09"
+  },
+  {
+   "name": "tile flip",
+   "t0": 20.0,
+   "t1": 21.0,
+   "mode": "settle",
+   "active_ms": 1033,
+   "curve": [
+    0.0,
+    0.01,
+    0.02,
+    0.04,
+    0.08,
+    0.14,
+    0.27,
+    0.4,
+    0.57,
+    0.8,
+    1.0
+   ],
+   "bezier": [
+    0.83,
+    -0.08,
+    0.97,
+    1.27
+   ],
+   "from_to": "closeness_to_end: [0.0, 1.0]",
+   "notes": "fit rmse 0.013",
+   "reel": "r09"
+  },
+  {
+   "name": "date slide",
+   "t0": 47.5,
+   "t1": 49.0,
+   "mode": "camera",
+   "active_ms": 1533,
+   "curve": [
+    -0.0,
+    -0.01,
+    0.32,
+    0.54,
+    0.62,
+    0.78,
+    0.92,
+    1.0,
+    1.07,
+    1.02,
+    1.0
+   ],
+   "bezier": [
+    0.07,
+    -0.34,
+    0.4,
+    1.29
+   ],
+   "from_to": "pan_x_pct: [0.17, -54.49]",
+   "notes": "fit rmse 0.034",
+   "reel": "r10"
+  },
+  {
+   "name": "highlight wipe",
+   "t0": 38.0,
+   "t1": 39.0,
+   "mode": "wipe",
+   "active_ms": 1033,
+   "curve": [
+    0.0,
+    1.1,
+    1.11,
+    1.09,
+    1.07,
+    1.05,
+    1.03,
+    1.02,
+    1.02,
+    1.02,
+    1.0
+   ],
+   "bezier": [
+    0.06,
+    1.72,
+    0.0,
+    0.95
+   ],
+   "from_to": "reveal_area: [0.27, 0.5]",
+   "notes": "fit rmse 0.021",
+   "reel": "r10"
+  },
+  {
+   "name": "portrait card drop",
+   "t0": 7.0,
+   "t1": 7.7,
+   "mode": "enter",
+   "active_ms": 733,
+   "curve": [
+    0.0,
+    0.62,
+    1.01,
+    1.27,
+    1.35,
+    1.32,
+    1.24,
+    1.15,
+    1.12,
+    1.05,
+    1.0
+   ],
+   "bezier": [
+    0.31,
+    2.04,
+    0.42,
+    1.19
+   ],
+   "from_to": "size_pct: [33.9, 50.67]",
+   "notes": "fit rmse 0.011",
+   "reel": "r11"
+  },
+  {
+   "name": "document settle",
+   "t0": 24.5,
+   "t1": 25.5,
+   "mode": "settle",
+   "active_ms": 1033,
+   "curve": [
+    0.0,
+    0.0,
+    0.01,
+    0.47,
+    0.55,
+    0.63,
+    0.7,
+    0.76,
+    0.82,
+    0.9,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "closeness_to_end: [-0.0, 0.98]",
+   "notes": "fit rmse 0.048; curve shape only, read the strip",
+   "reel": "r11"
+  },
+  {
+   "name": "newspaper settle",
+   "t0": 23.0,
+   "t1": 24.5,
+   "mode": "settle",
+   "active_ms": 1533,
+   "curve": [
+    0.0,
+    0.01,
+    0.03,
+    0.01,
+    -0.02,
+    0.01,
+    0.11,
+    0.22,
+    0.37,
+    0.59,
+    1.0
+   ],
+   "bezier": [
+    0.13,
+    0.11,
+    0.74,
+    -0.39
+   ],
+   "from_to": "closeness_to_end: [-0.0, 0.9]",
+   "notes": "fit rmse 0.02",
+   "reel": "r12"
+  },
+  {
+   "name": "missile flash",
+   "t0": 16.5,
+   "t1": 17.5,
+   "mode": "settle",
+   "active_ms": 1033,
+   "curve": [
+    0.0,
+    0.09,
+    0.11,
+    0.23,
+    0.6,
+    0.74,
+    0.79,
+    0.82,
+    0.83,
+    0.86,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "closeness_to_end: [0.01, 0.95]",
+   "notes": "fit rmse 0.048; curve shape only, read the strip",
+   "reel": "r12"
+  },
+  {
+   "name": "camera drop",
+   "t0": 0.0,
+   "t1": 0.6,
+   "mode": "enter",
+   "active_ms": 667,
+   "curve": [
+    0.0,
+    0.23,
+    0.45,
+    0.66,
+    0.79,
+    0.89,
+    0.93,
+    0.97,
+    0.98,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.37,
+    0.81,
+    0.3,
+    0.95
+   ],
+   "from_to": "y_pct: [33.46, 73.84]",
+   "notes": "fit rmse 0.002",
+   "reel": "r13"
+  },
+  {
+   "name": "stamp",
+   "t0": 15.25,
+   "t1": 15.9,
+   "mode": "settle",
+   "active_ms": 750,
+   "curve": [
+    0.0,
+    0.1,
+    0.27,
+    0.46,
+    0.62,
+    0.69,
+    0.71,
+    0.73,
+    0.79,
+    0.89,
+    1.0
+   ],
+   "bezier": [
+    1.0,
+    1.53,
+    0.0,
+    0.05
+   ],
+   "from_to": "closeness_to_end: [0.05, 0.89]",
+   "notes": "fit rmse 0.028",
+   "reel": "r13"
+  },
+  {
+   "name": "3d title assemble",
+   "t0": 0.0,
+   "t1": 1.0,
+   "mode": "settle",
+   "active_ms": 1040,
+   "curve": [
+    0.0,
+    0.16,
+    0.24,
+    0.32,
+    0.35,
+    0.41,
+    0.5,
+    0.62,
+    0.74,
+    0.87,
+    1.0
+   ],
+   "bezier": [
+    0.37,
+    0.59,
+    0.25,
+    -0.04
+   ],
+   "from_to": "closeness_to_end: [0.06, 0.97]",
+   "notes": "fit rmse 0.009",
+   "reel": "r14"
+  },
+  {
+   "name": "pawn break",
+   "t0": 12.25,
+   "t1": 13.5,
+   "mode": "settle",
+   "active_ms": 1320,
+   "curve": [
+    0.0,
+    0.16,
+    0.3,
+    0.46,
+    0.58,
+    0.61,
+    0.69,
+    0.75,
+    0.86,
+    0.93,
+    1.0
+   ],
+   "bezier": [
+    0.57,
+    0.91,
+    0.23,
+    0.34
+   ],
+   "from_to": "closeness_to_end: [0.13, 0.99]",
+   "notes": "fit rmse 0.032",
+   "reel": "r14"
+  },
+  {
+   "name": "percent roll",
+   "t0": 4.5,
+   "t1": 5.5,
+   "mode": "settle",
+   "active_ms": 1033,
+   "curve": [
+    0.0,
+    0.0,
+    -0.05,
+    -0.2,
+    -0.2,
+    -0.2,
+    -0.2,
+    -0.2,
+    -0.2,
+    0.1,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "closeness_to_end: [-0.0, 1.0]",
+   "notes": "fit rmse 0.081; curve shape only, read the strip",
+   "reel": "r15"
+  },
+  {
+   "name": "caps stamp",
+   "t0": 1.0,
+   "t1": 1.75,
+   "mode": "enter",
+   "active_ms": 800,
+   "curve": [
+    -0.0,
+    0.22,
+    0.76,
+    0.85,
+    0.88,
+    0.9,
+    0.92,
+    0.94,
+    0.93,
+    0.92,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "angle_deg: [-34.6, -79.35]",
+   "notes": "fit rmse 0.051; curve shape only, read the strip",
+   "reel": "r16"
+  },
+  {
+   "name": "date build",
+   "t0": 9.5,
+   "t1": 10.5,
+   "mode": "settle",
+   "active_ms": 1033,
+   "curve": [
+    0.0,
+    0.07,
+    0.14,
+    0.17,
+    0.21,
+    0.35,
+    0.43,
+    0.59,
+    0.74,
+    0.81,
+    1.0
+   ],
+   "bezier": [
+    0.61,
+    0.46,
+    0.08,
+    -0.26
+   ],
+   "from_to": "closeness_to_end: [0.01, 0.93]",
+   "notes": "fit rmse 0.021",
+   "reel": "r16"
+  },
+  {
+   "name": "title rise",
+   "t0": 0.5,
+   "t1": 1.5,
+   "mode": "enter",
+   "active_ms": 1033,
+   "curve": [
+    -0.0,
+    1.2,
+    -0.02,
+    -0.04,
+    -0.03,
+    -0.04,
+    -0.06,
+    -0.08,
+    1.07,
+    1.32,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "angle_deg: [78.31, -0.96]",
+   "notes": "fit rmse 0.347; curve shape only, read the strip",
+   "reel": "r17"
+  },
+  {
+   "name": "polaroid drop",
+   "t0": 9.0,
+   "t1": 10.0,
+   "mode": "enter",
+   "active_ms": 1033,
+   "curve": [
+    0.0,
+    0.04,
+    0.12,
+    0.21,
+    0.31,
+    0.43,
+    0.46,
+    0.42,
+    0.81,
+    0.95,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "width_pct: [67.92, 96.67]",
+   "notes": "fit rmse 0.063; curve shape only, read the strip",
+   "reel": "r17"
+  },
+  {
+   "name": "460 roll",
+   "t0": 3.5,
+   "t1": 4.5,
+   "mode": "settle",
+   "active_ms": 1042,
+   "curve": [
+    0.0,
+    0.03,
+    0.02,
+    0.01,
+    0.0,
+    -0.1,
+    -0.03,
+    0.4,
+    0.6,
+    0.72,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "closeness_to_end: [-0.0, 0.86]",
+   "notes": "fit rmse 0.041; curve shape only, read the strip",
+   "reel": "r18"
+  },
+  {
+   "name": "logo sketch",
+   "t0": 10.75,
+   "t1": 11.75,
+   "mode": "wipe",
+   "active_ms": 1062,
+   "curve": [
+    0.0,
+    0.52,
+    0.93,
+    0.89,
+    0.8,
+    0.83,
+    0.83,
+    0.81,
+    0.86,
+    0.91,
+    1.0
+   ],
+   "bezier": [
+    0.37,
+    1.94,
+    0.0,
+    0.25
+   ],
+   "from_to": "reveal_area: [0.04, 0.16]",
+   "notes": "fit rmse 0.021",
+   "reel": "r19"
+  },
+  {
+   "name": "brick build",
+   "t0": 29.0,
+   "t1": 30.0,
+   "mode": "enter",
+   "active_ms": 1062,
+   "curve": [
+    -0.0,
+    1.02,
+    2.15,
+    2.03,
+    1.28,
+    0.98,
+    1.07,
+    1.18,
+    1.25,
+    1.13,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "angle_deg: [6.44, -7.31]",
+   "notes": "fit rmse 0.126; curve shape only, read the strip",
+   "reel": "r19"
+  },
+  {
+   "name": "paper slide",
+   "t0": 1.0,
+   "t1": 2.0,
+   "mode": "enter",
+   "active_ms": 1033,
+   "curve": [
+    -0.0,
+    0.2,
+    0.64,
+    0.82,
+    0.88,
+    0.9,
+    0.93,
+    0.96,
+    0.99,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.33,
+    0.77,
+    0.0,
+    0.89
+   ],
+   "from_to": "angle_deg: [43.03, -2.41]",
+   "notes": "fit rmse 0.024",
+   "reel": "r20"
+  },
+  {
+   "name": "ship sink",
+   "t0": 12.5,
+   "t1": 14.5,
+   "mode": "settle",
+   "active_ms": 2033,
+   "curve": [
+    0.0,
+    0.04,
+    0.15,
+    0.27,
+    0.35,
+    0.4,
+    0.41,
+    0.43,
+    0.46,
+    0.58,
+    1.0
+   ],
+   "bezier": [
+    0.83,
+    0.82,
+    0.85,
+    0.06
+   ],
+   "from_to": "closeness_to_end: [-0.0, 0.92]",
+   "notes": "fit rmse 0.025",
+   "reel": "r20"
+  },
+  {
+   "name": "card tumble",
+   "t0": 6.75,
+   "t1": 7.9,
+   "mode": "settle",
+   "active_ms": 1200,
+   "curve": [
+    0.0,
+    0.09,
+    0.15,
+    0.19,
+    0.19,
+    0.18,
+    0.15,
+    0.21,
+    0.02,
+    0.17,
+    1.0
+   ],
+   "bezier": [
+    0.86,
+    0.71,
+    0.88,
+    -0.81
+   ],
+   "from_to": "closeness_to_end: [0.02, 0.72]",
+   "notes": "fit rmse 0.028",
+   "reel": "r21"
+  },
+  {
+   "name": "toothbrush line-up",
+   "t0": 18.0,
+   "t1": 20.0,
+   "mode": "enter",
+   "active_ms": 2033,
+   "curve": [
+    0.0,
+    0.76,
+    0.37,
+    0.52,
+    0.67,
+    0.78,
+    0.89,
+    1.01,
+    1.03,
+    1.0,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "width_pct: [6.04, 92.08]",
+   "notes": "fit rmse 0.149; curve shape only, read the strip",
+   "reel": "r21"
+  },
+  {
+   "name": "caps scroll",
+   "t0": 4.75,
+   "t1": 7.5,
+   "mode": "camera",
+   "active_ms": 2800,
+   "curve": [
+    -0.0,
+    0.07,
+    0.17,
+    0.34,
+    0.53,
+    0.7,
+    0.81,
+    0.88,
+    0.94,
+    0.97,
+    1.0
+   ],
+   "bezier": [
+    0.45,
+    0.25,
+    0.29,
+    0.86
+   ],
+   "from_to": "pan_x_pct: [-0.87, -148.11]",
+   "notes": "fit rmse 0.004",
+   "reel": "r22"
+  },
+  {
+   "name": "stamp",
+   "t0": 26.0,
+   "t1": 26.75,
+   "mode": "settle",
+   "active_ms": 800,
+   "curve": [
+    0.0,
+    0.07,
+    0.16,
+    0.27,
+    0.38,
+    0.47,
+    0.55,
+    0.64,
+    0.75,
+    0.87,
+    1.0
+   ],
+   "bezier": [
+    0.0,
+    -0.03,
+    0.96,
+    0.87
+   ],
+   "from_to": "closeness_to_end: [0.02, 0.96]",
+   "notes": "fit rmse 0.012",
+   "reel": "r22"
+  }
+ ]
+}

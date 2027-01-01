@@ -1,0 +1,23 @@
+[
+{
+"label": "floating word 4.0-4.6",
+"video": "D:/Motion-Graphics/References/kinetic-edit/r02.mp4",
+"t0": 4.0,
+"t1": 4.6,
+"n": 10
+},
+{
+"label": "caps word hits 23.5-25.0",
+"video": "D:/Motion-Graphics/References/kinetic-edit/r02.mp4",
+"t0": 23.5,
+"t1": 25.0,
+"n": 10
+},
+{
+"label": "silhouette word 30.5-31.8",
+"video": "D:/Motion-Graphics/References/kinetic-edit/r02.mp4",
+"t0": 30.5,
+"t1": 31.8,
+"n": 10
+}
+]

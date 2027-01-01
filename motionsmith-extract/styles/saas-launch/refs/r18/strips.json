@@ -1,0 +1,23 @@
+[
+{
+"label": "hud-data-storm push 0-4.0",
+"video": "D:/Motion-Graphics/References/saas-launch/r18.mp4",
+"t0": 0,
+"t1": 4.0,
+"n": 10
+},
+{
+"label": "dot -> prompt bar 8.1-9.6",
+"video": "D:/Motion-Graphics/References/saas-launch/r18.mp4",
+"t0": 8.1,
+"t1": 9.6,
+"n": 10
+},
+{
+"label": "light-streak menu reveal 28.0-31.0",
+"video": "D:/Motion-Graphics/References/saas-launch/r18.mp4",
+"t0": 28.0,
+"t1": 31.0,
+"n": 10
+}
+]

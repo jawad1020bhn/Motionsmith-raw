@@ -1,0 +1,836 @@
+{
+ "reel": "r09",
+ "format": {
+  "w": 1276,
+  "h": 718,
+  "aspect": "16:9",
+  "fps": 30,
+  "duration_s": 44.72,
+  "audio": true,
+  "music": "likely (165 onsets, 3.7/s, mostly whoosh/swell at 50-250 ms spacing = rhythmic bed; ignored)"
+ },
+ "type": "finished",
+ "sub_look": "white-stage holographic: pure white background, one iridescent gradient (orange/pink/periwinkle) used as type fill, blurred blob behind reeded/fluted glass, glow border on UI cards and as bar-chart fill; black or white geometric sans; 3D mascot + real product photos as accents (brand 'holo')",
+ "palette": [
+  "#fefefe",
+  "#d7d3dc",
+  "#e15e48",
+  "#d951ae",
+  "#8f91e6",
+  "#b1a49c",
+  "#625a5e",
+  "#25181d"
+ ],
+ "fonts": [
+  {
+   "role": "headline / list",
+   "look": "geometric grotesk, medium, sentence case, tight tracking",
+   "lookalike": "Outfit Medium or Plus Jakarta Sans Medium (OFL)"
+  },
+  {
+   "role": "hero words (You / Now)",
+   "look": "same family, very large (~45-65% frame width), filled with holographic gradient, soft white rim",
+   "lookalike": "Outfit SemiBold (OFL)"
+  },
+  {
+   "role": "counter",
+   "look": "bold geometric sans, tabular digits, black",
+   "lookalike": "Outfit Bold (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0.0,
+   "t1": 2.75
+  },
+  {
+   "beat": "promise",
+   "t0": 2.75,
+   "t1": 6.8
+  },
+  {
+   "beat": "now-reveal",
+   "t0": 6.8,
+   "t1": 10.5
+  },
+  {
+   "beat": "brand",
+   "t0": 10.5,
+   "t1": 12.23
+  },
+  {
+   "beat": "onboard",
+   "t0": 12.23,
+   "t1": 15.07
+  },
+  {
+   "beat": "features",
+   "t0": 15.07,
+   "t1": 21.25
+  },
+  {
+   "beat": "autopilot",
+   "t0": 21.25,
+   "t1": 25.85
+  },
+  {
+   "beat": "work-log",
+   "t0": 25.85,
+   "t1": 31.77
+  },
+  {
+   "beat": "output",
+   "t0": 31.77,
+   "t1": 37.7
+  },
+  {
+   "beat": "result",
+   "t0": 37.7,
+   "t1": 41.1
+  },
+  {
+   "beat": "cta",
+   "t0": 41.1,
+   "t1": 44.72
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 0.9,
+   "beat": "hook",
+   "screen": "'You' huge, holographic fill on white",
+   "technique": "letter-rise-grow",
+   "text_anim": "letters rise from a baseline mask one after another (Y, o, u), each grows from a sliver; ~100 ms stagger",
+   "camera": "none",
+   "transition_in": "from white",
+   "transition_out": "word shrinks into blob behind glass",
+   "colour": "gradient fill #e15e48/#d951ae/#8f91e6 on #fefefe",
+   "dur_ms": 733,
+   "easing": "overshoot, cubic-bezier(0.17,-0.27,0.86,1.44), 8% overshoot",
+   "sfx": [
+    {
+     "t": 0.45,
+     "type": "swell (music, low confidence)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 0.9,
+   "t1": 2.0,
+   "beat": "hook",
+   "screen": "'You built' / 'something' white text on blurred holographic blob seen through vertical reeded glass",
+   "technique": "reeded-glass-blob",
+   "text_anim": "words wipe in L->R with soft edge; word swap You built -> something",
+   "camera": "static",
+   "transition_in": "scale-down from hero word",
+   "transition_out": "blob tightens into pill",
+   "colour": "white text on gradient blob, glass ribs ~5 per blob width",
+   "dur_ms": 1100,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 1.51,
+     "type": "whoosh/swell cluster (music-masked)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 2.0,
+   "t1": 2.75,
+   "beat": "hook",
+   "screen": "'something' pill shrinks to small orange dash",
+   "technique": "pill-shrink-to-dash",
+   "text_anim": "text clips out as pill narrows",
+   "camera": "static",
+   "transition_in": "-",
+   "transition_out": "dash bursts into pixel dots",
+   "colour": "pill gradient -> solid #e15e48",
+   "dur_ms": 800,
+   "easing": "ease-in, cubic-bezier(0.10,0.08,0.61,-0.10), fit rmse 0.019",
+   "sfx": [
+    {
+     "t": 2.28,
+     "type": "low impact",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 2.75,
+   "t1": 4.6,
+   "beat": "promise",
+   "screen": "'A business' over gradient field; phone-in-hand UI with floating 3D app icons (Slack, Gmail, Instagram, Facebook, $)",
+   "technique": "pixel-assemble",
+   "text_anim": "headline sharpens in during dot build",
+   "camera": "slow push-in",
+   "transition_in": "scattered dot-matrix points converge and fill into the image (~500 ms)",
+   "transition_out": "image dissolves back into pixels",
+   "colour": "full-bleed gradient, white headline",
+   "dur_ms": 1850,
+   "easing": "unclear (from frames)",
+   "sfx": [
+    {
+     "t": 4.38,
+     "type": "low impact",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 4.6,
+   "t1": 6.8,
+   "beat": "promise",
+   "screen": "'An idea' -> 'Worth knowing about' with floating rounded photo cards and grey chips",
+   "technique": "floating-card-orbit",
+   "text_anim": "word swap with blur",
+   "camera": "slow drift",
+   "transition_in": "pixel dissolve",
+   "transition_out": "cards swirl and collapse into a tight cluster",
+   "colour": "white stage, photo colour only",
+   "dur_ms": 2200,
+   "easing": "ease-out, long settle (burst 1433 ms)",
+   "sfx": [
+    {
+     "t": 4.89,
+     "type": "whoosh (music-masked)",
+     "lead_ms": -100
+    }
+   ]
+  },
+  {
+   "t0": 6.8,
+   "t1": 8.2,
+   "beat": "now-reveal",
+   "screen": "'Now' hero word, holographic fill",
+   "technique": "letter-rise-grow",
+   "text_anim": "letters grow out of the card cluster; fill colour flows inside letters",
+   "camera": "none",
+   "transition_in": "card cluster implodes into word",
+   "transition_out": "'o' becomes sphere, other letters fall away",
+   "colour": "gradient fill",
+   "dur_ms": 833,
+   "easing": "ease-out (fit rmse 0.085 rejected)",
+   "sfx": [
+    {
+     "t": 6.48,
+     "type": "click",
+     "lead_ms": 320
+    }
+   ]
+  },
+  {
+   "t0": 8.2,
+   "t1": 10.5,
+   "beat": "now-reveal",
+   "screen": "glossy holographic sphere (globe) with tiny city/flag chips orbiting",
+   "technique": "letter-to-globe",
+   "text_anim": "chips are small grey labels",
+   "camera": "slow orbit (chips parallax)",
+   "transition_in": "letter 'o' morph",
+   "transition_out": "sphere slides left and blurs off",
+   "colour": "sphere gradient, white highlight",
+   "dur_ms": 2300,
+   "easing": "unclear",
+   "sfx": []
+  },
+  {
+   "t0": 10.5,
+   "t1": 12.23,
+   "beat": "brand",
+   "screen": "'Meet' (gradient-filled) -> 'holo' logo black on white",
+   "technique": "word-to-logo",
+   "text_anim": "'Meet' fades in; swaps to logo",
+   "camera": "none",
+   "transition_in": "cut on blur",
+   "transition_out": "hard cut",
+   "colour": "black on white",
+   "dur_ms": 1730,
+   "easing": "-",
+   "sfx": [
+    {
+     "t": 11.74,
+     "type": "click pair",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 12.23,
+   "t1": 13.0,
+   "beat": "onboard",
+   "screen": "input pill on gradient, 'domain' typed",
+   "technique": "type-on-input",
+   "text_anim": "char by char ~130 ms/char",
+   "camera": "static",
+   "transition_in": "hard cut",
+   "transition_out": "hard cut",
+   "colour": "white text on gradient pill",
+   "dur_ms": 767,
+   "easing": "-",
+   "sfx": [
+    {
+     "t": 12.27,
+     "type": "whoosh on cut",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 13.0,
+   "t1": 15.07,
+   "beat": "onboard",
+   "screen": "3D white robot mascot with jetpack flies in carrying 'domain.com' chip",
+   "technique": "mascot-fly-in",
+   "text_anim": "none",
+   "camera": "follows mascot, zoom-in",
+   "transition_in": "hard cut",
+   "transition_out": "mascot exits frame, white wipe",
+   "colour": "white robot over gradient smoke",
+   "dur_ms": 1333,
+   "easing": "near-linear, area 11%->57%, fit rmse 0.016",
+   "sfx": [
+    {
+     "t": 13.02,
+     "type": "whoosh",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 15.07,
+   "t1": 21.25,
+   "beat": "features",
+   "screen": "left list Ads / Socials / Emails / SEO; right: UI card (ad, Instagram profile, email inbox, Google results) with holographic glow border",
+   "technique": "list-highlight-swap",
+   "text_anim": "active item turns black + gradient dot, others grey; ~1.5 s per item",
+   "camera": "static",
+   "transition_in": "card blur-in from below",
+   "transition_out": "list + card blur out",
+   "colour": "grey #d7d3dc inactive, black active, glow border on card",
+   "dur_ms": 6180,
+   "easing": "card swaps 400-700 ms ease-out",
+   "sfx": [
+    {
+     "t": 17.18,
+     "type": "click pair (item change)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 21.25,
+   "t1": 22.27,
+   "beat": "autopilot",
+   "screen": "single iOS toggle grey on white, switches",
+   "technique": "toggle-flip",
+   "text_anim": "none",
+   "camera": "static",
+   "transition_in": "blur-in",
+   "transition_out": "toggle shrinks beside 'Autopilot' while collage builds",
+   "colour": "grey track -> green (hex unclear)",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": []
+  },
+  {
+   "t0": 22.27,
+   "t1": 23.45,
+   "beat": "autopilot",
+   "screen": "'Autopilot' + green toggle framed by a ring of ad creatives",
+   "technique": "collage-frame-build",
+   "text_anim": "label steady",
+   "camera": "slight push",
+   "transition_in": "tiles pop in around edges with stagger",
+   "transition_out": "pull back",
+   "colour": "red/yellow/green creatives around white centre",
+   "dur_ms": 1180,
+   "easing": "ease-in-out (2267 ms burst)",
+   "sfx": []
+  },
+  {
+   "t0": 23.45,
+   "t1": 25.85,
+   "beat": "autopilot",
+   "screen": "frame becomes a monitor on a desk: 'All Day' -> lights dim -> 'All Night'",
+   "technique": "screen-pullback + day-night",
+   "text_anim": "word swap Day -> Night",
+   "camera": "pull-back zoom 0.99->0.24 in 1000 ms",
+   "transition_in": "zoom-out reveal",
+   "transition_out": "monitor shrinks to card -> dot",
+   "colour": "photo desk grey; darkens linearly",
+   "dur_ms": 2400,
+   "easing": "pullback cubic-bezier(0.44,0.11,0.00,1.12); day-night linear 1033 ms",
+   "sfx": [
+    {
+     "t": 23.8,
+     "type": "low impact",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 25.85,
+   "t1": 28.2,
+   "beat": "work-log",
+   "screen": "vertical wheel list of tasks (Reading Slack, Drafting Newsletter, Looking up Trends...), centre item black with dot",
+   "technique": "card-to-dot + task-wheel",
+   "text_anim": "list scrolls like a picker wheel; items fade with distance from centre",
+   "camera": "static",
+   "transition_in": "monitor collapses to dot 633 ms",
+   "transition_out": "cut to photo",
+   "colour": "black active, grey fading",
+   "dur_ms": 2350,
+   "easing": "card-to-dot cubic-bezier(0.73,0.60,0.11,1.03); wheel steps 100-200 ms",
+   "sfx": [
+    {
+     "t": 25.82,
+     "type": "low impact",
+     "lead_ms": 30
+    },
+    {
+     "t": 26.94,
+     "type": "tick per scroll step",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 28.2,
+   "t1": 30.6,
+   "beat": "work-log",
+   "screen": "product photos pop in, build into a collage grid",
+   "technique": "photo-grid-build",
+   "text_anim": "none",
+   "camera": "static",
+   "transition_in": "single image -> 3 -> grid",
+   "transition_out": "grid fades",
+   "colour": "product reds",
+   "dur_ms": 2400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 28.15,
+     "type": "click",
+     "lead_ms": 0
+    },
+    {
+     "t": 30.0,
+     "type": "low impact",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 30.6,
+   "t1": 31.77,
+   "beat": "work-log",
+   "screen": "'Generating' + cycling inline thumbnail",
+   "technique": "inline-icon-cycle",
+   "text_anim": "thumbnail after word swaps every ~250 ms",
+   "camera": "none",
+   "transition_in": "cut",
+   "transition_out": "hard cut",
+   "colour": "black on white",
+   "dur_ms": 1170,
+   "easing": "-",
+   "sfx": [
+    {
+     "t": 31.22,
+     "type": "click pair",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 31.77,
+   "t1": 35.23,
+   "beat": "output",
+   "screen": "many generated creatives scattered in 3D space around a person shot",
+   "technique": "image-burst-flythrough",
+   "text_anim": "none",
+   "camera": "push forward through scattered images",
+   "transition_in": "hard cut",
+   "transition_out": "hard cut",
+   "colour": "white stage + creative colours",
+   "dur_ms": 3460,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 32.76,
+     "type": "low impact",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 35.23,
+   "t1": 37.7,
+   "beat": "output",
+   "screen": "phone lying on a grey table (photo/3D), static",
+   "technique": "hold",
+   "text_anim": "none",
+   "camera": "slow drift",
+   "transition_in": "hard cut",
+   "transition_out": "hard cut",
+   "colour": "cool grey",
+   "dur_ms": 2470,
+   "easing": "-",
+   "sfx": [
+    {
+     "t": 37.07,
+     "type": "click",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 37.7,
+   "t1": 39.63,
+   "beat": "result",
+   "screen": "'Chief Marketing Officer' with small icons popping between words",
+   "technique": "word-by-word + inline-icons",
+   "text_anim": "words fade in one by one with gradient tint then settle black; icons pop between words",
+   "camera": "none",
+   "transition_in": "hard cut",
+   "transition_out": "cut",
+   "colour": "black + gradient tint",
+   "dur_ms": 1930,
+   "easing": "unclear",
+   "sfx": []
+  },
+  {
+   "t0": 39.63,
+   "t1": 41.1,
+   "beat": "result",
+   "screen": "counter '45 691' -> '45 708$' over rising gradient bar chart",
+   "technique": "counter-roll + bars-rise",
+   "text_anim": "digits enter with gradient tint, roll up, settle black; $ appears last",
+   "camera": "slight push-down",
+   "transition_in": "digits blur-in L->R",
+   "transition_out": "cut to white",
+   "colour": "black digits, bars gradient",
+   "dur_ms": 800,
+   "easing": "bars cubic-bezier(0.21,0.65,0.24,0.90), fit rmse 0.003",
+   "sfx": [
+    {
+     "t": 40.64,
+     "type": "click pair",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 41.1,
+   "t1": 44.72,
+   "beat": "cta",
+   "screen": "'tryholo.ai' small black URL centred",
+   "technique": "type-on-url",
+   "text_anim": "types on char by char then holds",
+   "camera": "none",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "black on white, ~10% frame width",
+   "dur_ms": 3620,
+   "easing": "-",
+   "sfx": [
+    {
+     "t": 42.56,
+     "type": "clicks (typing, unclear)",
+     "lead_ms": 0
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "you-grow",
+   "t0": 0.0,
+   "t1": 0.7,
+   "active_ms": 733,
+   "curve": [
+    0.0,
+    0.0,
+    0.02,
+    0.27,
+    0.42,
+    0.53,
+    0.67,
+    0.85,
+    0.98,
+    1.08,
+    1.0
+   ],
+   "bezier": [
+    0.17,
+    -0.27,
+    0.86,
+    1.44
+   ],
+   "from_to": "word width 0 -> 65% frame",
+   "notes": "fit rmse 0.033; letters rise from baseline mask and grow, 8% overshoot"
+  },
+  {
+   "name": "pill-shrink",
+   "t0": 2.0,
+   "t1": 2.75,
+   "active_ms": 800,
+   "curve": [
+    0.0,
+    0.03,
+    0.05,
+    0.08,
+    0.11,
+    0.17,
+    0.29,
+    0.43,
+    0.55,
+    0.73,
+    1.0
+   ],
+   "bezier": [
+    0.1,
+    0.08,
+    0.61,
+    -0.1
+   ],
+   "from_to": "area 45% -> 21% of ROI, ends as a dash",
+   "notes": "fit rmse 0.019; accelerating exit that hands off to the pixel burst"
+  },
+  {
+   "name": "robot-fly",
+   "t0": 13.0,
+   "t1": 14.3,
+   "active_ms": 1333,
+   "curve": [
+    0.0,
+    0.15,
+    0.24,
+    0.43,
+    0.58,
+    0.66,
+    0.78,
+    0.84,
+    0.93,
+    0.97,
+    1.0
+   ],
+   "bezier": [
+    0.33,
+    0.42,
+    0.46,
+    0.82
+   ],
+   "from_to": "area 11% -> 57%",
+   "notes": "fit rmse 0.016; near-linear approach"
+  },
+  {
+   "name": "autopilot-pullback",
+   "t0": 23.45,
+   "t1": 24.4,
+   "active_ms": 1000,
+   "curve": [
+    0.0,
+    0.05,
+    0.17,
+    0.67,
+    0.86,
+    0.92,
+    0.95,
+    0.97,
+    0.98,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.44,
+    0.11,
+    0.0,
+    1.12
+   ],
+   "from_to": "zoom 0.99 -> 0.24 (full-screen collage becomes monitor on desk)",
+   "notes": "fit rmse 0.027; huge snap in 3rd-4th tenth then long settle"
+  },
+  {
+   "name": "card-to-dot",
+   "t0": 25.85,
+   "t1": 26.45,
+   "active_ms": 633,
+   "curve": [
+    0.0,
+    0.07,
+    0.18,
+    0.35,
+    0.59,
+    0.89,
+    0.97,
+    0.96,
+    0.97,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.73,
+    0.6,
+    0.11,
+    1.03
+   ],
+   "from_to": "area 64% -> 5%",
+   "notes": "fit rmse 0.017; dot becomes the list bullet"
+  },
+  {
+   "name": "bars-rise",
+   "t0": 39.65,
+   "t1": 40.4,
+   "active_ms": 800,
+   "curve": [
+    0.0,
+    0.32,
+    0.56,
+    0.71,
+    0.81,
+    0.87,
+    0.91,
+    0.94,
+    0.97,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.21,
+    0.65,
+    0.24,
+    0.9
+   ],
+   "from_to": "chart size 23% -> 68%",
+   "notes": "fit rmse 0.003; counter rolls in parallel 45 691 -> 45 708"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "letter-rise-grow",
+   "name": "Hero word rises and grows",
+   "description": "Giant single word, letters rise out of a baseline mask with stagger and grow, filled with the brand's iridescent gradient that flows inside the letters.",
+   "numbers": "733 ms, ~100 ms letter stagger, 8% overshoot, word ~65% frame width",
+   "sfx": "soft swell into a low hit on settle"
+  },
+  {
+   "id": "reeded-glass-blob",
+   "name": "Gradient blob behind fluted glass",
+   "description": "Soft blurred gradient blob refracted by vertical ribbed glass; white text sits on top. Same texture repeats on pills and the domain field.",
+   "numbers": "~5 ribs across blob, blob ~35% frame width",
+   "sfx": "airy whoosh / shimmer pad"
+  },
+  {
+   "id": "pixel-assemble",
+   "name": "Dot-matrix assemble",
+   "description": "A small shape bursts into scattered dots that converge into a grid and fill into the next image; reverse used to leave.",
+   "numbers": "~500 ms build, dots ~1% frame",
+   "sfx": "granular glitch/scan under a low hit"
+  },
+  {
+   "id": "letter-to-globe",
+   "name": "Letter becomes a 3D object",
+   "description": "The 'o' of a hero word inflates into a glossy gradient sphere with orbiting label chips.",
+   "numbers": "morph ~200-300 ms, hold ~2 s",
+   "sfx": "transform swell"
+  },
+  {
+   "id": "list-highlight-swap",
+   "name": "Feature list with live card",
+   "description": "Left stacked list, active item black with a gradient dot, others grey; right-side UI card swaps per item with a glow border.",
+   "numbers": "~1.5 s per item, card swap 400-700 ms",
+   "sfx": "click per item change"
+  },
+  {
+   "id": "screen-pullback",
+   "name": "Full-screen to monitor pull-back",
+   "description": "A full-frame graphic pulls back to reveal it is on a monitor in a real room, then the room goes from day to night.",
+   "numbers": "zoom 0.99->0.24 in 1000 ms, day->night linear 1033 ms",
+   "sfx": "low impact on snap"
+  },
+  {
+   "id": "task-wheel",
+   "name": "Picker-wheel task log",
+   "description": "Tasks scroll past a centre line like an iOS picker; centre item black with bullet, others fade by distance.",
+   "numbers": "steps 100-200 ms",
+   "sfx": "tick per step"
+  },
+  {
+   "id": "counter-roll",
+   "name": "Counter with rising bars",
+   "description": "Big black number counts up while gradient bars rise behind it; digits arrive tinted then go black.",
+   "numbers": "800 ms, cubic-bezier(0.21,0.65,0.24,0.90), digits ~12% frame height",
+   "sfx": "fast ticks then one pop on final value"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "letter-rise-grow",
+   "type": "swell into low hit",
+   "gain_db": -8,
+   "lead_s": 0.82
+  },
+  {
+   "event": "pill-shrink / card-to-dot",
+   "type": "pop",
+   "gain_db": -8,
+   "lead_s": 0.19
+  },
+  {
+   "event": "pixel-assemble",
+   "type": "granular glitch",
+   "gain_db": -12,
+   "lead_s": 0.07
+  },
+  {
+   "event": "hard cuts / pullback / mascot",
+   "type": "whoosh + low impact",
+   "gain_db": -10,
+   "lead_s": 0.12
+  },
+  {
+   "event": "list-highlight-swap / toggle",
+   "type": "click",
+   "gain_db": -12,
+   "lead_s": 0.05
+  },
+  {
+   "event": "task-wheel / counter-roll",
+   "type": "ticks",
+   "gain_db": -14,
+   "lead_s": 0.02
+  },
+  {
+   "event": "type-on-url / domain",
+   "type": "typing",
+   "gain_db": -16,
+   "lead_s": 0.01
+  },
+  {
+   "event": "letter-to-globe",
+   "type": "tonal transform swell",
+   "gain_db": -12,
+   "lead_s": 0.19
+  }
+ ],
+ "stats": {
+  "move_median_ms": 200,
+  "still_ratio": 0.295,
+  "shots": 22,
+  "hits_per_s": null,
+  "notes": "music bed masks SFX (onsets 3.7/s); 5 hard cuts, all with a whoosh within ~15 ms; 37 motion bursts in 44.6 s"
+ },
+ "lessons": [
+  "One brand texture (iridescent gradient) reused everywhere: type fill, glass blob, card glow, chart bars. On a white stage that is the whole identity.",
+  "Hero single words at 50-65% frame width with letter-rise and 8% overshoot give the hook energy without any camera move.",
+  "Morph chains carry the story: pill -> dash -> pixels -> image, letter 'o' -> globe, monitor -> card -> dot -> list bullet.",
+  "Pull-back from a full-screen graphic to a real monitor in a room sells 'runs on its own' better than any caption.",
+  "Feature list on the left + live card on the right is a clean, readable pattern for 4 features in ~6 s.",
+  "Avoid: 44 s is long; the 35.2-37.7 s phone-on-table hold is dead air and the CTA is tiny (~10% width).",
+  "Real product photos bring colour; keep UI and type monochrome so the gradient stays the only accent."
+ ]
+}

@@ -1,0 +1,657 @@
+{
+ "reel": "r21",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16",
+  "fps": 30.0,
+  "duration_s": 39.82,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "AI cinematic invention story (9:16)",
+ "sub_look": "cinematic-archive: 1780 prison and tavern AI scenes, amber window light on wood, polaroid cards, grid paper with red tape, dark device screens, a funny macro face shot",
+ "palette": [
+  {
+   "hex": "#121214",
+   "share": 0.252
+  },
+  {
+   "hex": "#302826",
+   "share": 0.24
+  },
+  {
+   "hex": "#4d4b4c",
+   "share": 0.12
+  },
+  {
+   "hex": "#7c4225",
+   "share": 0.088
+  },
+  {
+   "hex": "#717072",
+   "share": 0.08
+  },
+  {
+   "hex": "#9a9c9f",
+   "share": 0.08
+  },
+  {
+   "hex": "#c8c9ca",
+   "share": 0.077
+  },
+  {
+   "hex": "#bb7842",
+   "share": 0.063
+  }
+ ],
+ "fonts": [
+  {
+   "role": "title caps",
+   "look": "heavy block caps, yellow or white with black shadow/3D extrude",
+   "lookalike": "Anton / Archivo Black (OFL)"
+  },
+  {
+   "role": "narration words",
+   "look": "small serif italic / roman, white, word by word",
+   "lookalike": "Libre Caslon / DM Serif (OFL)"
+  },
+  {
+   "role": "glow",
+   "look": "multicolour glowing caps on a dark device",
+   "lookalike": "Archivo Black (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 2.5
+  },
+  {
+   "beat": "setting",
+   "t0": 2.5,
+   "t1": 4.75
+  },
+  {
+   "beat": "when",
+   "t0": 4.75,
+   "t1": 9.0
+  },
+  {
+   "beat": "story",
+   "t0": 9.0,
+   "t1": 17.0
+  },
+  {
+   "beat": "invention",
+   "t0": 17.0,
+   "t1": 21.0
+  },
+  {
+   "beat": "scale",
+   "t0": 21.0,
+   "t1": 26.0
+  },
+  {
+   "beat": "today",
+   "t0": 26.0,
+   "t1": 30.0
+  },
+  {
+   "beat": "close",
+   "t0": 30.0,
+   "t1": 39.8
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 2.6,
+   "beat": "hook",
+   "screen": "tavern scene with men drinking, yellow caps title (crowd: hidden)",
+   "technique": "block-caps over scene",
+   "text_anim": "stamp",
+   "camera": "push",
+   "transition_in": "from first frame",
+   "transition_out": "cut",
+   "colour": "amber",
+   "dur_ms": 2600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.221,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.337,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.022,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.277,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 2.75,
+   "t1": 4.5,
+   "beat": "setting",
+   "screen": "prison window bars, red caps 'THIS ONE …'",
+   "technique": "block-caps over scene",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "grey + red",
+   "dur_ms": 1750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 2.81,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.042,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.111,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.367,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 4.75,
+   "t1": 6.6,
+   "beat": "when",
+   "screen": "amber window light on wood, '1780' serif",
+   "technique": "date-on-texture",
+   "text_anim": "fade",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "amber",
+   "dur_ms": 1850,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 4.783,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.19,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.48,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.13,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 6.75,
+   "t1": 9.0,
+   "beat": "when",
+   "screen": "polaroid portrait card tumbles and settles, name label",
+   "technique": "photo-card drop",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "amber + white",
+   "dur_ms": 2250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 6.803,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.628,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.986,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 9.25,
+   "t1": 12.0,
+   "beat": "story",
+   "screen": "prison yard with prisoners in brown",
+   "technique": "ai-period-scene",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "grey",
+   "dur_ms": 2750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 9.66,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.741,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.507,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.238,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 12.0,
+   "t1": 16.0,
+   "beat": "story",
+   "screen": "top-down dark wood: hands carve a toothbrush from bone, words appear",
+   "technique": "hands-craft insert",
+   "text_anim": "word by word",
+   "camera": "top-down",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark grey",
+   "dur_ms": 4000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 12.516,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.608,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.607,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.7,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 16.25,
+   "t1": 17.0,
+   "beat": "story",
+   "screen": "man walks out of prison gate",
+   "technique": "ai-period-scene",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "grey",
+   "dur_ms": 750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 16.417,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.614,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.8,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 17.25,
+   "t1": 21.0,
+   "beat": "invention",
+   "screen": "grid paper: red tape strip, toothbrushes line up one by one",
+   "technique": "object-line-up",
+   "text_anim": "labels",
+   "camera": "top-down",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white + red",
+   "dur_ms": 3750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 17.81,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.355,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.437,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.553,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 21.25,
+   "t1": 25.75,
+   "beat": "scale",
+   "screen": "dark device screen: glowing multicolour caps build",
+   "technique": "glow-text device",
+   "text_anim": "line by line",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark + rainbow",
+   "dur_ms": 4500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 21.281,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.14,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.5,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.674,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 27.25,
+   "t1": 29.0,
+   "beat": "today",
+   "screen": "funny fisheye close-up of a man brushing teeth",
+   "technique": "comic-macro shot",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "bathroom",
+   "dur_ms": 1750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 27.852,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 28.305,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 28.433,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 28.839,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 29.75,
+   "t1": 32.25,
+   "beat": "close",
+   "screen": "polaroid on red/white/blue paper flag",
+   "technique": "photo-card on flag",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "red + blue",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 30.337,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.639,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.836,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.987,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 32.5,
+   "t1": 33.5,
+   "beat": "close",
+   "screen": "grid paper with serif words",
+   "technique": "vo-word-reveal",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 32.624,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 33.019,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 34.0,
+   "t1": 39.8,
+   "beat": "close",
+   "screen": "dark device with a timeline graphic (promo)",
+   "technique": "promo",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "dark",
+   "dur_ms": 5800,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 34.052,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 34.47,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 34.876,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 35.434,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "card tumble",
+   "t0": 6.75,
+   "t1": 7.9,
+   "mode": "settle",
+   "active_ms": 1200,
+   "curve": [
+    0.0,
+    0.09,
+    0.15,
+    0.19,
+    0.19,
+    0.18,
+    0.15,
+    0.21,
+    0.02,
+    0.17,
+    1.0
+   ],
+   "bezier": [
+    0.86,
+    0.71,
+    0.88,
+    -0.81
+   ],
+   "from_to": "closeness_to_end: [0.02, 0.72]",
+   "notes": "fit rmse 0.028"
+  },
+  {
+   "name": "toothbrush line-up",
+   "t0": 18.0,
+   "t1": 20.0,
+   "mode": "enter",
+   "active_ms": 2033,
+   "curve": [
+    0.0,
+    0.76,
+    0.37,
+    0.52,
+    0.67,
+    0.78,
+    0.89,
+    1.01,
+    1.03,
+    1.0,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "width_pct: [6.04, 92.08]",
+   "notes": "fit rmse 0.149; curve shape only, read the strip"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "object-line-up",
+   "name": "Objects line up on grid paper",
+   "description": "Evolution of an object shown as copies lining up on grid paper under a red tape label.",
+   "numbers": "~0.4 s per object",
+   "sfx": "tick per object"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 106,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 1,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 33,
+  "still_ratio": 0.202,
+  "shots": 13,
+  "hits_per_s": 2.69,
+  "cuts_per_s": 0.23,
+  "notes": "9 detected cuts; 26.9 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 106, 'click / tick / pop': 1}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "The comic macro shot is a great pattern break in a serious story.",
+  "Grid paper + red tape is the evidence world.",
+  "Keep crowd scenes out."
+ ],
+ "hidden_ranges": {
+  "why": "frames show women; never shown in sheets, strips, taste or frames.jpg",
+  "ranges": [
+   [
+    0.0,
+    2.6
+   ]
+  ]
+ }
+}

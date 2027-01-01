@@ -1,0 +1,77 @@
+id,family,reel,time_s,description
+k001,word-stack,r01,1.42,"top-down creator on white floor, giant red diagonal caps lines stacked around"
+k002,stage,r01,3.25,product on a deep red patterned field with a small line
+k003,silhouette,r01,5.58,"black silhouette on flat yellow, poster caps stack"
+k004,silhouette,r01,6.92,"silhouette with tripod on flat red, poster caps stack"
+k005,integrated-type,r01,9.0,"creator lying on a patterned rug, red curved words wrap around him"
+k006,integrated-type,r01,11.17,"blue-lit creator with chat bubbles, red bent words"
+k007,word-stack,r01,14.17,"giant red caps word over sky with an inverted figure, small white words"
+k008,integrated-type,r01,15.08,calendar close-up with yellow block caps DEAD LINE
+k009,silhouette,r01,18.33,"silhouette at a big window, red caps word and curved red word"
+k010,word-stack,r01,21.75,"red caps PHONE with a phone inside the letters, AWAY. in white"
+k011,integrated-type,r01,24.33,"night desk, red bent words around the monitor"
+k012,end,r01,32.17,sky with red bent words EXACT SETUP
+k013,word-stack,r02,1.58,hunched creator in front of a red poster title
+k014,integrated-type,r02,3.25,"dark editing desk, small white words floating in the shadow"
+k015,integrated-type,r02,14.25,"dark keyboard close-up, red word and large faded white line"
+k016,integrated-type,r02,19.25,"creator on a white chair, words in a vertical column beside him"
+k017,integrated-type,r02,25.83,"monitor glow, bold white caps word per beat"
+k018,silhouette,r02,32.17,black silhouette hides part of a giant grey caps word
+k019,integrated-type,r02,35.75,"dark desk, one red word in the shadow"
+k020,end,r02,38.25,light-leak glass refraction frame with one small word
+k021,product-graphics,r03,1.17,"yellow comic panels around the creator, big yellow word"
+k022,product-graphics,r03,4.25,comic layout of video thumbnails with yellow outlines and question marks
+k023,talker,r03,8.75,"creator on orange wall with white sunburst, yellow marker swipe caption"
+k024,talker,r03,11.67,"sunburst backdrop, yellow keyword caption"
+k025,product-graphics,r03,13.42,octagon comic panel with RULE 1-4 tags
+k026,stage,r03,14.25,mustard grid with gold 3D star (branded wipe)
+k027,integrated-type,r03,18.33,"footage inside a tilted rounded card, stacked yellow/white words"
+k028,integrated-type,r03,23.42,tilted card with curved white caption
+k029,product-graphics,r03,48.0,dark editor timeline UI with one yellow keyword
+k030,print-collage,r04,0.33,black ink splash with red scribble and the theme word
+k031,print-collage,r04,1.42,ransom-note letters over an eyes strip on red
+k032,integrated-type,r04,3.25,"keyboard close-up, white/red words lying on the desk"
+k033,word-stack,r04,5.17,red outlined giant word over the talker
+k034,integrated-type,r04,7.0,"walking past a stadium, words with a drawn arrow"
+k035,stage,r04,10.92,"circle vignette on the talker, red and white words"
+k036,stage,r04,13.17,rotating red 3D tiles with tumbling white words
+k037,integrated-type,r04,14.17,"talker in dark with white scribble cloud, red word"
+k038,stage,r04,14.83,giant white caps word on flat red
+k039,stage,r04,17.75,"cut-out people sitting on a red wall ledge, heavy words stacked"
+k040,integrated-type,r04,20.92,"face behind a stretched paper strip on blue, white words"
+k041,integrated-type,r04,25.25,keyboard with skewed red/white words lying on it
+k042,talker,r04,27.67,talker on a sofa with red caps stack
+k043,print-collage,r04,31.42,ransom letters above the talker
+k044,silhouette,r05,1.17,"solid red cut-out figure on a night street, giant red poster words"
+k045,silhouette,r05,4.75,"red silhouette at a subway window, skewed white caps"
+k046,integrated-type,r05,5.92,"creator with yellow/red outline stroke, stencil caps at night"
+k047,print-collage,r05,6.75,cream paper with comic yellow bubble letters
+k048,stage,r05,7.75,"black stage, tiny white figure, drawn eyes all around"
+k049,print-collage,r05,9.08,"white page, b/w profile with giant black stripe letters"
+k050,print-collage,r05,9.92,red NEW stamp over the white print page
+k051,integrated-type,r05,11.33,phone mockup on dark with red/white skewed words
+k052,integrated-type,r05,15.0,"TV in a room, red bent word over it"
+k053,integrated-type,r05,17.5,"city window, white bubbly serif words"
+k054,print-collage,r05,18.58,"b/w print page, cut-out with yellow outline"
+k055,integrated-type,r05,21.5,talker close-up with red word wrapping
+k056,print-collage,r05,30.75,"white page, b/w portrait, huge black type bending"
+k057,print-collage,r05,32.83,white page with red/blue paper stars and a thinking figure
+k058,word-stack,r06,2.25,"top-down creator on red round rug, giant red letters"
+k059,word-stack,r06,3.83,giant red/white stack over seated creator
+k060,integrated-type,r06,6.5,"creator at editing desk, red bent word"
+k061,talker,r06,10.5,"creator with film camera, white and red words"
+k062,integrated-type,r06,13.5,red/white words wrap around the talker
+k063,word-stack,r06,15.42,"lamp and clock scene, giant red number"
+k064,word-stack,r06,19.42,"podcast desk, giant word stack"
+k065,word-stack,r06,22.17,"blue close-up, red/white word stack"
+k066,integrated-type,r06,23.67,"phone in hands, red word over it"
+k067,word-stack,r07,0.75,"red room, glow-white sunglasses, bent words around seated creator"
+k068,integrated-type,r07,2.92,"blue room, white word bending in an arc"
+k069,integrated-type,r07,4.0,multi-colour letters on the product word beside the creator
+k070,word-stack,r07,6.17,giant white bending word in front of standing creator
+k071,integrated-type,r07,7.75,close-up with scribble circle and timeline chip
+k072,product-graphics,r07,9.67,neon timeline blocks on black with a word between
+k073,product-graphics,r07,15.92,green/magenta timeline blocks flying in 3D
+k074,talker,r07,19.33,"red doodled sunglasses, giant word stack"
+k075,talker,r07,26.08,talker with multi-colour word stack
+k076,end,r07,30.25,talker with bending product name and small CTA

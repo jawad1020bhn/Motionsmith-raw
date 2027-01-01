@@ -1,0 +1,688 @@
+{
+ "reel": "r14",
+ "format": {
+  "w": 1276,
+  "h": 720,
+  "aspect": "16:9",
+  "fps": 30,
+  "duration_s": 40.12,
+  "audio": true,
+  "music": true
+ },
+ "type": "finished (promo for an AI-in-After-Effects workflow; motion graphics + AE screen recordings)",
+ "sub_look": "white-paper stage with acid-lime (#c5f623) paint-smear blobs; neutral grotesk type, one lime highlight word per line; multiplayer-style cursor with lime name pill; dark AE screen recordings framed on lime; grid-paper end card",
+ "palette": [
+  "#fbfbf9",
+  "#272528",
+  "#100f14",
+  "#c5f623",
+  "#d9f589",
+  "#64c20c",
+  "#b2b1b3",
+  "#6b696a"
+ ],
+ "fonts": [
+  {
+   "role": "headline/body",
+   "look": "neutral grotesk, medium, sentence case, tight tracking, small (~3-4% frame height) except one giant whip-pan line",
+   "lookalike": "Inter Medium / Inter Display (OFL)"
+  },
+  {
+   "role": "wordmark",
+   "look": "rounded geometric bold (Higgsfield)",
+   "lookalike": "Plus Jakarta Sans Bold (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook-question",
+   "t0": 0.0,
+   "t1": 4.6
+  },
+  {
+   "beat": "what-designers-know",
+   "t0": 4.6,
+   "t1": 9.7
+  },
+  {
+   "beat": "product-taste",
+   "t0": 9.7,
+   "t1": 13.0
+  },
+  {
+   "beat": "pain (it took hours)",
+   "t0": 13.0,
+   "t1": 15.2
+  },
+  {
+   "beat": "reveal",
+   "t0": 15.2,
+   "t1": 18.0
+  },
+  {
+   "beat": "demo (AE + Claude)",
+   "t0": 18.0,
+   "t1": 32.7
+  },
+  {
+   "beat": "result on phone",
+   "t0": 32.7,
+   "t1": 34.9
+  },
+  {
+   "beat": "CTA",
+   "t0": 34.9,
+   "t1": 40.12
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 1.75,
+   "beat": "hook-question",
+   "screen": "'what seperates' small centred, lime blob melts up through the words; lime glass folder cluster rises; cursor with lime label pill",
+   "technique": "blob-melt-text",
+   "text_anim": "words blur/fade out as lime smear passes over (~0.75-1.25 s)",
+   "camera": "static 2D",
+   "transition_in": "from white",
+   "transition_out": "continuous: lime smear grows over lower half",
+   "colour": "white, lime only on smear/folders",
+   "dur_ms": 1750,
+   "easing": "unclear (organic)",
+   "sfx": [
+    {
+     "t": 0.255,
+     "type": "whoosh/swell (music-masked, low confidence)",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 1.75,
+   "t1": 4.6,
+   "beat": "hook-question",
+   "screen": "'from motion design people actually remember?' beside 3x3 lime glass folder cluster",
+   "technique": "word-by-word blur-in",
+   "text_anim": "words appear left->right with blur, ~1 word per 250 ms",
+   "camera": "slow drift",
+   "transition_in": "continuous",
+   "transition_out": "hard cut 4.6 to grey stage",
+   "colour": "lime smear left, white bg",
+   "dur_ms": 2850,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 2.438,
+     "type": "whoosh/swell (music-masked, low confidence)",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 4.6,
+   "t1": 7.17,
+   "beat": "what-designers-know",
+   "screen": "grey blurred stage; 'Motion Designer' checklist panel; photo card whose colour grade cycles (green, blue, cyan)",
+   "technique": "ui-checklist + photo-grade-cycle",
+   "text_anim": "checklist items tick in one by one",
+   "camera": "static",
+   "transition_in": "hard cut (burst 533 ms)",
+   "transition_out": "hard cut 7.17",
+   "colour": "grey #6b696a-#b2b1b3 blur, lime folders",
+   "dur_ms": 2570,
+   "easing": "ease-out burst",
+   "sfx": [
+    {
+     "t": 6.397,
+     "type": "click/pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 7.17,
+   "t1": 9.7,
+   "beat": "what-designers-know",
+   "screen": "checklist back on white + lime smear; items Depth, Bounce, Typography, Smooth Animations add",
+   "technique": "list-build",
+   "text_anim": "each new line appears ~0.5-0.7 s apart",
+   "camera": "static",
+   "transition_in": "hard cut",
+   "transition_out": "collage cards thrown in",
+   "colour": "white + lime",
+   "dur_ms": 2530,
+   "easing": "unclear",
+   "sfx": []
+  },
+  {
+   "t0": 9.7,
+   "t1": 13.0,
+   "beat": "product-taste",
+   "screen": "'EVERY ... Product' with collage of chair posters, red chair on lime card",
+   "technique": "card-collage-throw",
+   "text_anim": "two words placed far apart, collage between",
+   "camera": "static",
+   "transition_in": "cards thrown in rotated 8deg->3.6deg (collage-in 433 ms)",
+   "transition_out": "cards scatter out small on white",
+   "colour": "b/w posters + one red/lime card",
+   "dur_ms": 3300,
+   "easing": "ease-out",
+   "sfx": [
+    {
+     "t": 9.741,
+     "type": "whoosh/swell (music-masked, low confidence)",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.678,
+     "type": "click/pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 13.0,
+   "t1": 13.5,
+   "beat": "pain",
+   "screen": "'Before' small centred",
+   "technique": "hold",
+   "text_anim": "cut on",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "whip pan",
+   "colour": "white",
+   "dur_ms": 500,
+   "easing": "-",
+   "sfx": []
+  },
+  {
+   "t0": 13.5,
+   "t1": 14.1,
+   "beat": "pain",
+   "screen": "giant 'it took hours' (~25% frame height) pans past, 'hours' in lime->green gradient, then same line small",
+   "technique": "whip-type-pan",
+   "text_anim": "huge type slides horizontally, then shown small",
+   "camera": "pan_x 0 -> -28% in 600 ms",
+   "transition_in": "whip in",
+   "transition_out": "settles to small line",
+   "colour": "black type, lime gradient word",
+   "dur_ms": 600,
+   "easing": "ease-in-out bezier(0.35,0.21,0.43,0.86)",
+   "sfx": []
+  },
+  {
+   "t0": 14.1,
+   "t1": 15.2,
+   "beat": "pain",
+   "screen": "'To make animations'",
+   "technique": "word-by-word grey-to-black",
+   "text_anim": "each word fades in grey then darkens, ~170 ms per word",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "lime glow blooms",
+   "colour": "white; last word grey first",
+   "dur_ms": 1100,
+   "easing": "unclear",
+   "sfx": []
+  },
+  {
+   "t0": 15.2,
+   "t1": 15.9,
+   "beat": "reveal",
+   "screen": "'Like this' with soft lime glow blob growing behind",
+   "technique": "glow-flood",
+   "text_anim": "text fades in then glow takes over",
+   "camera": "static",
+   "transition_in": "-",
+   "transition_out": "glow floods to full lime frame",
+   "colour": "lime radial glow on white",
+   "dur_ms": 700,
+   "easing": "overshoot (iris fit rmse 0.139 rejected; from strips)",
+   "sfx": []
+  },
+  {
+   "t0": 15.9,
+   "t1": 17.0,
+   "beat": "reveal",
+   "screen": "full lime frame, dark toggle grows, 'Different' appears as knob slides right",
+   "technique": "toggle-reveal",
+   "text_anim": "label wipes in behind knob",
+   "camera": "static",
+   "transition_in": "from glow flood",
+   "transition_out": "hard cut 17.1",
+   "colour": "lime #c5f623 bg, dark #272528 toggle",
+   "dur_ms": 1100,
+   "easing": "pill-grow bezier(0.8,0.36,0,1.16)",
+   "sfx": [
+    {
+     "t": 16.95,
+     "type": "impact/whoosh (masked)",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 17.1,
+   "t1": 18.0,
+   "beat": "reveal",
+   "screen": "Higgsfield wordmark over giant logo-mark texture, black->lime vertical gradient",
+   "technique": "letter-scramble-in",
+   "text_anim": "letters appear out of order with wide spacing that tightens, mark icon draws, then 'in After Effects' word by word",
+   "camera": "lockup grows ~500 ms ease-out",
+   "transition_in": "hard cut",
+   "transition_out": "hard cut 18.0",
+   "colour": "black->lime gradient, lime type",
+   "dur_ms": 900,
+   "easing": "ease-out",
+   "sfx": []
+  },
+  {
+   "t0": 18.0,
+   "t1": 19.5,
+   "beat": "demo",
+   "screen": "dark Claude panel on lime streaked bg; dark organic blob iris grows from panel to reveal After Effects",
+   "technique": "blob-iris-reveal",
+   "text_anim": "none",
+   "camera": "static",
+   "transition_in": "hard cut",
+   "transition_out": "blob covers frame -> AE UI",
+   "colour": "dark #100f14 blob on lime",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": []
+  },
+  {
+   "t0": 19.5,
+   "t1": 22.9,
+   "beat": "demo",
+   "screen": "After Effects screen recording, prompt typed in Claude panel",
+   "technique": "screen-rec",
+   "text_anim": "UI typing",
+   "camera": "slight zooms",
+   "transition_in": "blob reveal",
+   "transition_out": "hard cut",
+   "colour": "dark AE UI, lime accents",
+   "dur_ms": 3400,
+   "easing": "-",
+   "sfx": []
+  },
+  {
+   "t0": 22.9,
+   "t1": 23.8,
+   "beat": "demo",
+   "screen": "result: lime squiggle animating on white comp, full frame",
+   "technique": "result-punch-in",
+   "text_anim": "none",
+   "camera": "static",
+   "transition_in": "hard cut",
+   "transition_out": "pull back into AE (burst 1.8 s)",
+   "colour": "lime on white",
+   "dur_ms": 900,
+   "easing": "ease-in-out",
+   "sfx": []
+  },
+  {
+   "t0": 23.8,
+   "t1": 32.7,
+   "beat": "demo",
+   "screen": "AE screen recording scaled inside a lime border; bright green frame flashes ~26.5-30 s",
+   "technique": "framed-screen-rec",
+   "text_anim": "prompt typing",
+   "camera": "slow scale changes",
+   "transition_in": "continuous",
+   "transition_out": "viewer-push",
+   "colour": "dark UI inside lime frame",
+   "dur_ms": 8900,
+   "easing": "-",
+   "sfx": [
+    {
+     "t": 29.95,
+     "type": "unclear",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 32.7,
+   "t1": 34.9,
+   "beat": "result",
+   "screen": "3D tilted phone, 'Just drop and' on screen, purple light rays on black",
+   "technique": "viewer-push",
+   "text_anim": "words on phone type on",
+   "camera": "pan_x -73% / pan_y +11% in 933 ms, then slow drift",
+   "transition_in": "push out of AE preview",
+   "transition_out": "hard cut",
+   "colour": "black, purple rays, white phone",
+   "dur_ms": 2200,
+   "easing": "bezier(0.83,0.18,0.02,0.89)",
+   "sfx": []
+  },
+  {
+   "t0": 34.9,
+   "t1": 35.8,
+   "beat": "CTA",
+   "screen": "'Want the Exact' on white",
+   "technique": "colour-wave",
+   "text_anim": "line turns lime then back, ~0.5 s",
+   "camera": "static",
+   "transition_in": "hard cut",
+   "transition_out": "cut",
+   "colour": "black -> lime -> black type",
+   "dur_ms": 900,
+   "easing": "-",
+   "sfx": []
+  },
+  {
+   "t0": 35.8,
+   "t1": 38.0,
+   "beat": "CTA",
+   "screen": "grid-paper bg, 'Workflow / Behind it.'; cursor with label pill; phone grows from a slot after 'Workflow'",
+   "technique": "type-on + phone-rise",
+   "text_anim": "second line types in, then phone covers text",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "hard cut 38.0",
+   "colour": "off-white grid, black type, dark phone",
+   "dur_ms": 2200,
+   "easing": "phone-rise bezier(0.21,1.01,0,0.99)",
+   "sfx": [
+    {
+     "t": 38.0,
+     "type": "unclear",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 38.0,
+   "t1": 40.12,
+   "beat": "CTA",
+   "screen": "'I will send it' then 'Straight to your inbox' over lime smear",
+   "technique": "word-by-word blur-in",
+   "text_anim": "words appear with blur",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "white + lime smear",
+   "dur_ms": 2120,
+   "easing": "unclear",
+   "sfx": []
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "hours-pullback",
+   "t0": 13.53,
+   "t1": 14.1,
+   "active_ms": 600,
+   "curve": [
+    -0.0,
+    0.1,
+    0.18,
+    0.34,
+    0.52,
+    0.63,
+    0.74,
+    0.88,
+    0.92,
+    0.96,
+    1.0
+   ],
+   "bezier": [
+    0.35,
+    0.21,
+    0.43,
+    0.86
+   ],
+   "from_to": "camera pan_x 0 -> -28% of frame",
+   "notes": "giant-type whip; fit rmse 0.016"
+  },
+  {
+   "name": "viewer-push",
+   "t0": 32.7,
+   "t1": 33.6,
+   "active_ms": 933,
+   "curve": [
+    -0.0,
+    0.03,
+    0.07,
+    0.13,
+    0.3,
+    0.76,
+    0.87,
+    0.92,
+    0.96,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.83,
+    0.18,
+    0.02,
+    0.89
+   ],
+   "from_to": "pan_x -0.4% -> -73%, pan_y 0 -> +11%",
+   "notes": "slow start, snap, long settle; push from AE viewer into phone shot; fit rmse 0.006"
+  },
+  {
+   "name": "phone-rise",
+   "t0": 36.95,
+   "t1": 37.7,
+   "active_ms": 767,
+   "curve": [
+    0.0,
+    0.56,
+    0.86,
+    0.94,
+    0.97,
+    0.98,
+    0.99,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.21,
+    1.01,
+    0.0,
+    0.99
+   ],
+   "from_to": "size 22.6% -> 79.9%, area 5% -> 64%, centre moves left 17%",
+   "notes": "phone grows out of a slot next to the word and covers the text; fit rmse 0.013"
+  },
+  {
+   "name": "collage-in",
+   "t0": 9.7,
+   "t1": 10.1,
+   "active_ms": 433,
+   "curve": [
+    -0.0,
+    0.23,
+    0.39,
+    0.54,
+    0.69,
+    0.8,
+    0.88,
+    0.93,
+    0.96,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.47,
+    1.03,
+    0.75,
+    0.95
+   ],
+   "from_to": "width 93% -> 74%, rotation 8deg -> 3.6deg",
+   "notes": "poster cards thrown in and straightened; fit rmse 0.009"
+  },
+  {
+   "name": "pill-grow",
+   "t0": 16.38,
+   "t1": 16.75,
+   "active_ms": 433,
+   "curve": [
+    0.0,
+    0.07,
+    0.12,
+    0.24,
+    0.56,
+    0.92,
+    1.01,
+    1.01,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.8,
+    0.36,
+    0.0,
+    1.16
+   ],
+   "from_to": "toggle reveal area 1% -> 29%",
+   "notes": "fast start, tiny overshoot (1.01) then settle; fit rmse 0.014"
+  },
+  {
+   "name": "logo-track",
+   "t0": 17.1,
+   "t1": 17.55,
+   "active_ms": 500,
+   "curve": [
+    0.0,
+    0.13,
+    0.3,
+    0.67,
+    0.86,
+    0.87,
+    0.91,
+    0.95,
+    0.98,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.5,
+    0.57,
+    0.0,
+    0.93
+   ],
+   "from_to": "wordmark block width 23% -> 96%",
+   "notes": "letters arrive out of order, then block settles; fit rmse 0.022"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "blob-melt",
+   "name": "Lime paint-smear blobs",
+   "description": "Organic, vertically streaked lime blobs (melted paint / motion-blurred liquid) rise through the frame behind and over text; background and soft transition at once.",
+   "numbers": "0-4.4 s, 7.2-9.7 s, 18-19.5 s, 38-40 s; #c5f623 fading to white",
+   "sfx": "soft whoosh/swell per wave"
+  },
+  {
+   "id": "one-word-accent",
+   "name": "One lime word per line",
+   "description": "Small neutral grotesk sentence; exactly one word lime or lime->green gradient ('hours'), rest black or grey-then-black.",
+   "numbers": "type ~3-4% frame height; one accent per line",
+   "sfx": "none"
+  },
+  {
+   "id": "whip-type-pan",
+   "name": "Giant type whip-pan",
+   "description": "Line shown huge (~25% frame height) and panned fast sideways, then shown small and centred: scale contrast for the pain line.",
+   "numbers": "pan 28% in 600 ms, ease-in-out",
+   "sfx": "whoosh peak mid-pan"
+  },
+  {
+   "id": "toggle-reveal",
+   "name": "Toggle as reveal device",
+   "description": "Full lime frame; dark UI toggle grows, knob slides, word 'Different' appears inside the pill.",
+   "numbers": "toggle grow 833 ms; label pill-grow 433 ms bezier(0.8,0.36,0,1.16)",
+   "sfx": "pop on toggle, click on knob"
+  },
+  {
+   "id": "letter-scramble-in",
+   "name": "Out-of-order letter reveal",
+   "description": "Wordmark letters pop in random order with wide spacing that tightens; mark icon draws; subline word by word.",
+   "numbers": "~10 letters over ~400 ms; lockup settles in ~900 ms",
+   "sfx": "texter ticks per letter group"
+  },
+  {
+   "id": "blob-iris-reveal",
+   "name": "Organic blob iris",
+   "description": "Dark irregular blob grows out of the app panel, wiping lime into the dark After Effects UI.",
+   "numbers": "~1.5 s, 18.0-19.5",
+   "sfx": "granular swell"
+  },
+  {
+   "id": "cursor-name-pill",
+   "name": "Multiplayer cursor with lime label",
+   "description": "Arrow cursor with a lime name pill hovers by the text on title cards, implying a collaborator/AI at work.",
+   "numbers": "pill ~3% frame width",
+   "sfx": "none observed"
+  },
+  {
+   "id": "phone-rise",
+   "name": "Phone grows out of the line",
+   "description": "A tiny phone sits like a glyph after 'Workflow', then grows to cover the text.",
+   "numbers": "767 ms, size 23%->80%, bezier(0.21,1.01,0,0.99)",
+   "sfx": "whoosh"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "blob waves / pans / pushes",
+   "type": "soft deep whoosh",
+   "gain_db": -10,
+   "lead_s": 0.2
+  },
+  {
+   "event": "glow flood / blob iris",
+   "type": "granular swell",
+   "gain_db": -12,
+   "lead_s": 0.45
+  },
+  {
+   "event": "toggle grow / checklist ticks",
+   "type": "UI pop",
+   "gain_db": -8,
+   "lead_s": 0.04
+  },
+  {
+   "event": "letter-scramble wordmark",
+   "type": "texter",
+   "gain_db": -12,
+   "lead_s": 0.005
+  },
+  {
+   "event": "prompt typing / 'Behind it.' type-on",
+   "type": "typing",
+   "gain_db": -14,
+   "lead_s": 0.4
+  },
+  {
+   "event": "logo lockup / result reveal",
+   "type": "sparkle whoosh",
+   "gain_db": -12,
+   "lead_s": 0.31
+  }
+ ],
+ "stats": {
+  "move_median_ms": 233,
+  "still_ratio": 0.271,
+  "shots": 19,
+  "hits_per_s": null,
+  "notes": "music (35 onsets/10s, all classed swell) masks SFX; 3 click onsets at 6.40, 12.68, 39.51; 9 cuts; lead_s = catalog peak_s"
+ },
+ "lessons": [
+  "One acid accent on white carries the brand: blobs, one word per line, the cursor pill, nothing else.",
+  "Organic paint-smear blobs give soft transitions without cuts; keep them behind text.",
+  "Scale contrast sells the pain line: giant whip-panned type, then the same line small.",
+  "Make a UI primitive (toggle, cursor pill, phone) the reveal device so the motion itself says 'product'.",
+  "Out-of-order letters with tightening tracking make a logo feel assembled, not faded.",
+  "Frame screen recordings on the brand colour and punch into full-frame results; the raw AE stretch (19.5-32.7 s) drags.",
+  "Avoid: on-screen typos ('seperates', 'Striaght') and long low-energy demo stretches."
+ ]
+}

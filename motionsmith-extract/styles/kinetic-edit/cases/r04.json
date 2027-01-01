@@ -1,0 +1,800 @@
+{
+ "reel": "r04",
+ "format": {
+  "w": 900,
+  "h": 720,
+  "aspect": "4:3",
+  "fps": 24.0,
+  "duration_s": 31.88,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "creator story edit with collage type and red graphic beats (4:3)",
+ "sub_look": "warm tungsten cafes and offices + deep red graphic stages; white/red heavy words that skew and wrap; ransom-note letters",
+ "palette": [
+  {
+   "hex": "#160c10",
+   "share": 0.32
+  },
+  {
+   "hex": "#621912",
+   "share": 0.194
+  },
+  {
+   "hex": "#413a47",
+   "share": 0.1
+  },
+  {
+   "hex": "#7b787a",
+   "share": 0.099
+  },
+  {
+   "hex": "#bbac94",
+   "share": 0.099
+  },
+  {
+   "hex": "#974324",
+   "share": 0.09
+  },
+  {
+   "hex": "#eae8dd",
+   "share": 0.06
+  },
+  {
+   "hex": "#c3893d",
+   "share": 0.037
+  }
+ ],
+ "fonts": [
+  {
+   "role": "words",
+   "look": "heavy grotesk white/red, skewed, perspective-warped",
+   "lookalike": "Inter Black (OFL)"
+  },
+  {
+   "role": "ransom",
+   "look": "cut-out letters on mixed paper tiles",
+   "lookalike": "mixed"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 1.5
+  },
+  {
+   "beat": "story",
+   "t0": 1.5,
+   "t1": 14.25
+  },
+  {
+   "beat": "turn",
+   "t0": 14.25,
+   "t1": 15.0
+  },
+  {
+   "beat": "rebuild",
+   "t0": 15.0,
+   "t1": 25.5
+  },
+  {
+   "beat": "message",
+   "t0": 25.5,
+   "t1": 31.7
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 0.5,
+   "beat": "hook",
+   "screen": "red star burst with a small word 'resilience', then ink splash on white",
+   "technique": "ink-burst title",
+   "text_anim": "word inside the splash",
+   "camera": "static",
+   "transition_in": "from first frame",
+   "transition_out": "cut",
+   "colour": "red + black on white",
+   "dur_ms": 500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.093,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 0.5,
+   "t1": 1.4,
+   "beat": "hook",
+   "screen": "eyes strip in a red letterbox, ransom-note letters spelling a line",
+   "technique": "eyes-strip + ransom letters",
+   "text_anim": "letters drop one by one",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "red + b/w",
+   "dur_ms": 900,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.789,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.964,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 1.5,
+   "t1": 4.7,
+   "beat": "story",
+   "screen": "creator at a white desk, heavy words skew across the desk/keyboard",
+   "technique": "perspective-words",
+   "text_anim": "words lie on surfaces",
+   "camera": "slow push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "cool white + red",
+   "dur_ms": 3200,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 1.707,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.8,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.916,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.009,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 4.7,
+   "t1": 5.6,
+   "beat": "story",
+   "screen": "talker medium, huge red outlined 'explain' over head",
+   "technique": "giant-word over talker",
+   "text_anim": "scale in",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 900,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 5.085,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.178,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.492,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 5.6,
+   "t1": 7.1,
+   "beat": "story",
+   "screen": "walking past a stadium, words with a drawn arrow",
+   "technique": "walk b-roll + words",
+   "text_anim": "-",
+   "camera": "tracking",
+   "transition_in": "cut",
+   "transition_out": "glitch",
+   "colour": "daylight",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 5.875,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.002,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.13,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.42,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 7.1,
+   "t1": 8.4,
+   "beat": "story",
+   "screen": "RGB glitch portrait",
+   "technique": "glitch",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "glitch",
+   "transition_out": "cut",
+   "colour": "green/red",
+   "dur_ms": 1300,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 7.338,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.709,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.837,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.011,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 8.4,
+   "t1": 9.6,
+   "beat": "story",
+   "screen": "lying on a patterned sofa, 'sleepless nights' word skews",
+   "technique": "perspective-words",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 1200,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 8.475,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.091,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.172,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.253,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 9.7,
+   "t1": 11.1,
+   "beat": "story",
+   "screen": "circle vignette on the talker, 'JUST WORK' + 'no breaks'",
+   "technique": "circle-vignette",
+   "text_anim": "words",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "black ring",
+   "dur_ms": 1400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 9.88,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.391,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.507,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.728,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 11.1,
+   "t1": 13.1,
+   "beat": "story",
+   "screen": "3D red tiles/doors rotating, words tumble",
+   "technique": "3d-tile-tunnel",
+   "text_anim": "words fly",
+   "camera": "rotate",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "red + black",
+   "dur_ms": 2000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 11.25,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.32,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.401,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.807,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 13.1,
+   "t1": 14.2,
+   "beat": "story",
+   "screen": "talker in dark with a scribble cloud over the head, 'cashflow GONE'",
+   "technique": "scribble-overlay",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark",
+   "dur_ms": 1100,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 13.375,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.549,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 14.2,
+   "t1": 15.0,
+   "beat": "turn",
+   "screen": "'JUST LIKE THAT' giant white caps on red, one word per frame",
+   "technique": "word-per-beat on red",
+   "text_anim": "3 hard swaps",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "red",
+   "dur_ms": 800,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 14.292,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.71,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 15.0,
+   "t1": 16.0,
+   "beat": "rebuild",
+   "screen": "cafe, 'a TEAM building' red caps",
+   "technique": "perspective-words",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 15.0,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.105,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.256,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.337,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 16.0,
+   "t1": 17.9,
+   "beat": "rebuild",
+   "screen": "cut-out people sitting on a red wall ledge, words around",
+   "technique": "cutout-on-red-wall",
+   "text_anim": "words stack",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "red wall",
+   "dur_ms": 1900,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 16.173,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.254,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.463,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.672,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 18.0,
+   "t1": 19.3,
+   "beat": "rebuild",
+   "screen": "hands on a desk, words in spotlights",
+   "technique": "perspective-words",
+   "text_anim": "-",
+   "camera": "top-down",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 1300,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 18.088,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.379,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.506,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.831,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 19.3,
+   "t1": 21.3,
+   "beat": "rebuild",
+   "screen": "'tested me' red, then face behind a stretched paper strip 'but I kept going'",
+   "technique": "paper-strip-face",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "blue + warm",
+   "dur_ms": 2000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 19.342,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.632,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.807,
+     "type": "low impact / boom",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 20.259,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 21.3,
+   "t1": 25.5,
+   "beat": "rebuild",
+   "screen": "cafe work + keyboard, words wrap",
+   "technique": "perspective-words",
+   "text_anim": "-",
+   "camera": "slow push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 4200,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 21.42,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 21.525,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 21.711,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.175,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 25.5,
+   "t1": 31.7,
+   "beat": "message",
+   "screen": "talker on a sofa: 'KEEP GOING', ransom letters 'RESILIENT'",
+   "technique": "talker + ransom letters",
+   "text_anim": "letters drop",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "warm",
+   "dur_ms": 6200,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 25.588,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 25.67,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 25.832,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 25.96,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "ransom letters",
+   "t0": 0.9,
+   "t1": 1.4,
+   "mode": "enter",
+   "active_ms": 542,
+   "curve": [
+    -0.0,
+    -0.09,
+    -0.15,
+    -0.2,
+    -0.25,
+    -0.31,
+    -0.38,
+    -0.14,
+    0.61,
+    1.07,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "angle_deg: [48.16, -48.5]",
+   "notes": "fit rmse 0.07; curve shape only, read the strip"
+  },
+  {
+   "name": "JUST LIKE THAT",
+   "t0": 14.2,
+   "t1": 15.0,
+   "mode": "settle",
+   "active_ms": 833,
+   "curve": [
+    0.0,
+    -0.53,
+    -0.52,
+    -0.37,
+    -0.27,
+    -0.16,
+    -0.17,
+    -0.37,
+    -0.33,
+    -0.25,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "closeness_to_end: [-0.0, 0.4]",
+   "notes": "fit rmse 0.118; curve shape only, read the strip"
+  },
+  {
+   "name": "RESILIENT letters",
+   "t0": 30.5,
+   "t1": 31.6,
+   "mode": "enter",
+   "active_ms": 1125,
+   "curve": [
+    0.0,
+    0.47,
+    0.66,
+    0.79,
+    0.91,
+    0.96,
+    0.99,
+    0.99,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.16,
+    1.34,
+    1.0,
+    0.93
+   ],
+   "from_to": "size_pct: [40.35, 64.09]",
+   "notes": "fit rmse 0.012"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "perspective-words",
+   "name": "Words lying on surfaces",
+   "description": "Heavy words are warped onto the surfaces in the shot (desk, keyboard, wall, floor) so the type lives in the scene.",
+   "numbers": "corner-pin to the surface plane; 1-3 words",
+   "sfx": "swoosh"
+  },
+  {
+   "id": "ransom-letters",
+   "name": "Ransom-note letters",
+   "description": "Key word spelled with cut-out letters on mixed paper tiles that drop one at a time.",
+   "numbers": "~60 ms per letter",
+   "sfx": "paper tick per letter"
+  },
+  {
+   "id": "word-per-beat-on-colour",
+   "name": "One word per beat on flat red",
+   "description": "Turn line on a flat red field, one giant word per beat, hard swaps.",
+   "numbers": "~0.25 s per word",
+   "sfx": "hit per word"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "cuts, slams, new worlds",
+   "type": "low impact / boom",
+   "count": 1,
+   "gain_db": -6,
+   "lead_s": 0.0
+  },
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 120,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 6,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 167,
+  "still_ratio": 0.055,
+  "shots": 17,
+  "hits_per_s": 3.98,
+  "cuts_per_s": 0.69,
+  "notes": "22 detected cuts; 40.0 sound onsets/10s ({'low impact / boom': 1, 'whoosh / swell': 120, 'click / tick / pop': 6}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "Type that sits on real surfaces is the signature of this genre.",
+  "Cycle a small set of graphic stages (red wall, red tiles, circle vignette).",
+  "Cuts ~1 per second keep a 30 s story tight.",
+  "Too many tricks at once; pick 4-5 per video."
+ ],
+ "edit": {
+  "captions": {
+   "words_per_card": "1-3",
+   "highlight": "red/white contrast",
+   "position": "placed into the scene",
+   "entrance": "skew, slam, drop"
+  },
+  "cuts_per_s": 0.9,
+  "punch_in_pct": "n/a",
+  "broll_share": "~80%",
+  "framing": "b-roll heavy, talker at start/end",
+  "sound_on_cuts": "hits"
+ }
+}

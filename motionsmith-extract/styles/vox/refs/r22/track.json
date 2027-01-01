@@ -1,0 +1,92 @@
+[
+ {
+  "name": "caps_scroll",
+  "mode": "camera",
+  "t": [
+   4.75,
+   7.5
+  ],
+  "fps": 30.0,
+  "frames": 84,
+  "duration_ms": 2800,
+  "channels": {
+   "zoom": [
+    1.0,
+    0.74
+   ],
+   "rotate_deg": [
+    -0.0,
+    -2.46
+   ],
+   "pan_x_pct": [
+    -0.87,
+    -148.11
+   ],
+   "pan_y_pct": [
+    0.08,
+    15.22
+   ]
+  },
+  "dominant": "pan_x_pct",
+  "curve": [
+   -0.0,
+   0.07,
+   0.17,
+   0.34,
+   0.53,
+   0.7,
+   0.81,
+   0.88,
+   0.94,
+   0.97,
+   1.0
+  ],
+  "bezier": [
+   0.45,
+   0.25,
+   0.29,
+   0.86
+  ],
+  "fit_rmse": 0.004,
+  "shape": "ease-in-out"
+ },
+ {
+  "name": "stamp",
+  "mode": "settle",
+  "t": [
+   26.0,
+   26.75
+  ],
+  "fps": 30.0,
+  "frames": 24,
+  "duration_ms": 800,
+  "channels": {
+   "closeness_to_end": [
+    0.02,
+    0.96
+   ]
+  },
+  "dominant": "closeness_to_end",
+  "curve": [
+   0.0,
+   0.07,
+   0.16,
+   0.27,
+   0.38,
+   0.47,
+   0.55,
+   0.64,
+   0.75,
+   0.87,
+   1.0
+  ],
+  "bezier": [
+   0.0,
+   -0.03,
+   0.96,
+   0.87
+  ],
+  "fit_rmse": 0.012,
+  "shape": "ease-in-out"
+ }
+]

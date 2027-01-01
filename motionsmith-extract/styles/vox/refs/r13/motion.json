@@ -1,0 +1,133 @@
+{
+ "file": "D:\\Motion-Graphics\\References\\vox\\r13.mp4",
+ "fps": 12.0,
+ "frames": 209,
+ "duration": 17.42,
+ "mean_energy": 10.57,
+ "still_ratio": 0.258,
+ "bursts": [
+  {
+   "t": 0.083,
+   "frames": 10,
+   "ms": 833,
+   "peak": 18.9,
+   "rise_frames": 1,
+   "decay_frames": 8,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 2.417,
+   "frames": 6,
+   "ms": 500,
+   "peak": 30.6,
+   "rise_frames": 4,
+   "decay_frames": 1,
+   "shape": "ease-in (slow start, hard end)"
+  },
+  {
+   "t": 3.083,
+   "frames": 4,
+   "ms": 333,
+   "peak": 21.9,
+   "rise_frames": 1,
+   "decay_frames": 2,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 3.5,
+   "frames": 1,
+   "ms": 83,
+   "peak": 22.7,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 5.0,
+   "frames": 5,
+   "ms": 417,
+   "peak": 43.6,
+   "rise_frames": 0,
+   "decay_frames": 4,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 8.833,
+   "frames": 17,
+   "ms": 1417,
+   "peak": 128.6,
+   "rise_frames": 0,
+   "decay_frames": 16,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 13.25,
+   "frames": 9,
+   "ms": 750,
+   "peak": 57.1,
+   "rise_frames": 0,
+   "decay_frames": 8,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 14.583,
+   "frames": 12,
+   "ms": 1000,
+   "peak": 34.6,
+   "rise_frames": 2,
+   "decay_frames": 9,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 17.0,
+   "frames": 4,
+   "ms": 333,
+   "peak": 50.6,
+   "rise_frames": 1,
+   "decay_frames": 2,
+   "shape": "ease-out (fast start, long settle)"
+  }
+ ],
+ "burst_count": 9,
+ "bursts_per_10s": 5.17,
+ "median_burst_ms": 500,
+ "hard_cuts": 0,
+ "drift_px_per_s_while_calm": {
+  "x": 10.2,
+  "y": 18.3
+ },
+ "palette": [
+  {
+   "hex": "#201c1b",
+   "share": 0.326
+  },
+  {
+   "hex": "#44362d",
+   "share": 0.23
+  },
+  {
+   "hex": "#dcded5",
+   "share": 0.12
+  },
+  {
+   "hex": "#8abadd",
+   "share": 0.097
+  },
+  {
+   "hex": "#d2091e",
+   "share": 0.083
+  },
+  {
+   "hex": "#b1aaa4",
+   "share": 0.054
+  },
+  {
+   "hex": "#2f5289",
+   "share": 0.053
+  },
+  {
+   "hex": "#927d59",
+   "share": 0.038
+  }
+ ]
+}

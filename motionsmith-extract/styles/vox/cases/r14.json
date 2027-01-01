@@ -1,0 +1,512 @@
+{
+ "reel": "r14",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16",
+  "fps": 25.0,
+  "duration_s": 15.42,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "AI-scene creator promo (9:16, 15 s)",
+ "sub_look": "bright 3D: white page with chrome-blue 3D number, black stages with retro TVs, saturated red field with a hand and card, blue chessboard, yellow field, pixel trophy",
+ "palette": [
+  {
+   "hex": "#0e0c0c",
+   "share": 0.288
+  },
+  {
+   "hex": "#0655d5",
+   "share": 0.174
+  },
+  {
+   "hex": "#fafafa",
+   "share": 0.146
+  },
+  {
+   "hex": "#d6a532",
+   "share": 0.104
+  },
+  {
+   "hex": "#d42120",
+   "share": 0.093
+  },
+  {
+   "hex": "#41302e",
+   "share": 0.083
+  },
+  {
+   "hex": "#a6b7d3",
+   "share": 0.06
+  },
+  {
+   "hex": "#8a6a64",
+   "share": 0.051
+  }
+ ],
+ "fonts": [
+  {
+   "role": "hero",
+   "look": "chunky 3D chrome/blue extruded numerals and caps",
+   "lookalike": "Archivo Black (OFL) extruded"
+  },
+  {
+   "role": "italic words",
+   "look": "thin italic serif white",
+   "lookalike": "Playfair Italic (OFL)"
+  },
+  {
+   "role": "pixel",
+   "look": "pixel caps yellow",
+   "lookalike": "Silkscreen (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 2.5
+  },
+  {
+   "beat": "claim",
+   "t0": 2.5,
+   "t1": 4.0
+  },
+  {
+   "beat": "point",
+   "t0": 4.0,
+   "t1": 9.5
+  },
+  {
+   "beat": "qualities",
+   "t0": 9.5,
+   "t1": 13.75
+  },
+  {
+   "beat": "end",
+   "t0": 13.75,
+   "t1": 15.1
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 2.25,
+   "beat": "hook",
+   "screen": "white: big chrome-blue 3D '2ND POSITION' with small caps stacked inside",
+   "technique": "3d-number title",
+   "text_anim": "parts slide together",
+   "camera": "static",
+   "transition_in": "from first frame",
+   "transition_out": "cut",
+   "colour": "white + blue",
+   "dur_ms": 2250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.046,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.255,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.36,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.522,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 2.5,
+   "t1": 3.0,
+   "beat": "claim",
+   "screen": "'Anyone' blue rounded caps on dark then light",
+   "technique": "word card",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "blue",
+   "dur_ms": 500,
+   "easing": "unclear",
+   "sfx": []
+  },
+  {
+   "t0": 3.0,
+   "t1": 4.1,
+   "beat": "claim",
+   "screen": "retro TV \"can generate an IMAGE\" with photo thumbnails flying out (hidden)",
+   "technique": "tv-burst",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "black + lime",
+   "dur_ms": 1100,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 3.042,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.111,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.611,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.843,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 4.25,
+   "t1": 6.0,
+   "beat": "point",
+   "screen": "red field: one hand holds up a black star card, grabbing hands around, italic 'Taste'",
+   "technique": "hand-card hero",
+   "text_anim": "word fades",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "red #e0201a",
+   "dur_ms": 1750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 4.795,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.946,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.108,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.341,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 6.0,
+   "t1": 6.75,
+   "beat": "point",
+   "screen": "pink retro desk PC showing a generating bar",
+   "technique": "retro-pc scene",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "pink + lime",
+   "dur_ms": 750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 6.13,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.734,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 6.75,
+   "t1": 7.0,
+   "beat": "point",
+   "screen": "comic burst",
+   "technique": "comic-burst",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "yellow",
+   "dur_ms": 250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 6.989,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 8.0,
+   "t1": 9.5,
+   "beat": "point",
+   "screen": "finger presses 'Download it' button",
+   "technique": "finger-press",
+   "text_anim": "-",
+   "camera": "macro",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "black",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 8.022,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.15,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.29,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.44,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 9.5,
+   "t1": 12.0,
+   "beat": "qualities",
+   "screen": "blue chessboard: glass king/pawn, italic 'Timing', 'Instinct', 'Feeling'",
+   "technique": "glass-chess",
+   "text_anim": "italic word swaps",
+   "camera": "slow orbit",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "blue #1a5cff",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 9.567,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.671,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.101,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.298,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 12.25,
+   "t1": 13.6,
+   "beat": "qualities",
+   "screen": "yellow field: glass pawn breaks in slow motion",
+   "technique": "object-break",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "yellow",
+   "dur_ms": 1350,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 12.666,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.41,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.479,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 13.75,
+   "t1": 15.1,
+   "beat": "end",
+   "screen": "pixel trophy 'Stay IRREPLACEABLE'",
+   "technique": "pixel-end",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "black + yellow",
+   "dur_ms": 1350,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 13.816,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.99,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.652,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.058,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "3d title assemble",
+   "t0": 0.0,
+   "t1": 1.0,
+   "mode": "settle",
+   "active_ms": 1040,
+   "curve": [
+    0.0,
+    0.16,
+    0.24,
+    0.32,
+    0.35,
+    0.41,
+    0.5,
+    0.62,
+    0.74,
+    0.87,
+    1.0
+   ],
+   "bezier": [
+    0.37,
+    0.59,
+    0.25,
+    -0.04
+   ],
+   "from_to": "closeness_to_end: [0.06, 0.97]",
+   "notes": "fit rmse 0.009"
+  },
+  {
+   "name": "pawn break",
+   "t0": 12.25,
+   "t1": 13.5,
+   "mode": "settle",
+   "active_ms": 1320,
+   "curve": [
+    0.0,
+    0.16,
+    0.3,
+    0.46,
+    0.58,
+    0.61,
+    0.69,
+    0.75,
+    0.86,
+    0.93,
+    1.0
+   ],
+   "bezier": [
+    0.57,
+    0.91,
+    0.23,
+    0.34
+   ],
+   "from_to": "closeness_to_end: [0.13, 0.99]",
+   "notes": "fit rmse 0.032"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "flat-colour-hero-object",
+   "name": "One hero object on a flat colour field",
+   "description": "Each idea is one 3D object (card, chess piece, trophy) on a single saturated field (red, blue, yellow) with one italic word.",
+   "numbers": "object 40-60% of frame; one word",
+   "sfx": "whoosh + soft hit"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 48,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 3,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 160,
+  "still_ratio": 0.296,
+  "shots": 10,
+  "hits_per_s": 3.31,
+  "cuts_per_s": 0.84,
+  "notes": "13 detected cuts; 33.3 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 48, 'click / tick / pop': 3}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "Flat colour + one 3D object per idea is premium and clear.",
+  "Change the field colour per idea.",
+  "15 s, 9 ideas: fast but readable because each has one word."
+ ],
+ "hidden_ranges": {
+  "why": "frames show women; never shown in sheets, strips, taste or frames.jpg",
+  "ranges": [
+   [
+    3.2,
+    4.1
+   ],
+   [
+    7.0,
+    8.0
+   ]
+  ]
+ }
+}

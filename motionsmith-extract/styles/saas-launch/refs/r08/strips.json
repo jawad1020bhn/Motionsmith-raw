@@ -1,0 +1,6 @@
+[{"label":"pill_expand 1.00-1.40","video":"D:/Motion-Graphics/References/saas-launch/r08.mp4","t0":1.0,"t1":1.4,"n":10,"crop":[0.15,0.2,0.7,0.45]},
+{"label":"toggle_slide 2.95-3.20","video":"D:/Motion-Graphics/References/saas-launch/r08.mp4","t0":2.95,"t1":3.2,"n":10,"crop":[0.25,0.55,0.5,0.35]},
+{"label":"enhance_scan 3.40-4.30","video":"D:/Motion-Graphics/References/saas-launch/r08.mp4","t0":3.4,"t1":4.3,"n":10,"crop":[0.25,0.0,0.5,1.0]},
+{"label":"card_to_pill 5.22-5.70","video":"D:/Motion-Graphics/References/saas-launch/r08.mp4","t0":5.22,"t1":5.7,"n":10},
+{"label":"mic_glow_morph 6.15-6.65","video":"D:/Motion-Graphics/References/saas-launch/r08.mp4","t0":6.15,"t1":6.65,"n":10},
+{"label":"widget_to_logo 8.30-8.75","video":"D:/Motion-Graphics/References/saas-launch/r08.mp4","t0":8.3,"t1":8.75,"n":10,"crop":[0.25,0.25,0.5,0.5]}]

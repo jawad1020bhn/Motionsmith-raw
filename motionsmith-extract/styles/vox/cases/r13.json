@@ -1,0 +1,398 @@
+{
+ "reel": "r13",
+ "format": {
+  "w": 716,
+  "h": 1274,
+  "aspect": "9:16",
+  "fps": 12.0,
+  "duration_s": 17.56,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "AI history explainer on a desk (9:16, 17 s)",
+ "sub_look": "paper-desk: sky + grass hero for the object, black textured title cards, dark wood desk with blueprints and polaroids, torn red paper band, sunburst",
+ "palette": [
+  {
+   "hex": "#201c1b",
+   "share": 0.326
+  },
+  {
+   "hex": "#44362d",
+   "share": 0.23
+  },
+  {
+   "hex": "#dcded5",
+   "share": 0.12
+  },
+  {
+   "hex": "#8abadd",
+   "share": 0.097
+  },
+  {
+   "hex": "#d2091e",
+   "share": 0.083
+  },
+  {
+   "hex": "#b1aaa4",
+   "share": 0.054
+  },
+  {
+   "hex": "#2f5289",
+   "share": 0.053
+  },
+  {
+   "hex": "#927d59",
+   "share": 0.038
+  }
+ ],
+ "fonts": [
+  {
+   "role": "title caps",
+   "look": "heavy block caps, yellow or white with black shadow/3D extrude",
+   "lookalike": "Anton / Archivo Black (OFL)"
+  },
+  {
+   "role": "labels",
+   "look": "white rounded box with black caps",
+   "lookalike": "Archivo Black (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 3.0
+  },
+  {
+   "beat": "when",
+   "t0": 3.0,
+   "t1": 5.0
+  },
+  {
+   "beat": "who",
+   "t0": 5.0,
+   "t1": 8.75
+  },
+  {
+   "beat": "twist",
+   "t0": 8.75,
+   "t1": 13.0
+  },
+  {
+   "beat": "result",
+   "t0": 13.0,
+   "t1": 17.3
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 2.75,
+   "beat": "hook",
+   "screen": "vintage camera object drops onto a grass hill under sky; 'FIRST DIGITAL CAMERA' red/yellow 3D caps",
+   "technique": "object-hero + 3d caps",
+   "text_anim": "caps stack in",
+   "camera": "static",
+   "transition_in": "from first frame",
+   "transition_out": "cut",
+   "colour": "sky blue + grass",
+   "dur_ms": 2750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.43,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.499,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.615,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.778,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 3.25,
+   "t1": 4.75,
+   "beat": "when",
+   "screen": "black textured: '1975' white boxed label",
+   "technique": "date-label",
+   "text_anim": "box pops",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "black",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 3.262,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.402,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.518,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.587,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 5.0,
+   "t1": 8.5,
+   "beat": "who",
+   "screen": "top-down dark wood desk: blueprint, polaroid of the inventor, notepad; hands move items",
+   "technique": "paper-desk-stage",
+   "text_anim": "-",
+   "camera": "top-down static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "wood + blue",
+   "dur_ms": 3500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 5.178,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.55,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.77,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.875,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 8.75,
+   "t1": 9.6,
+   "beat": "twist",
+   "screen": "film canister on a red/cream sunburst",
+   "technique": "sunburst-product",
+   "text_anim": "-",
+   "camera": "spin",
+   "transition_in": "cut",
+   "transition_out": "zoom",
+   "colour": "red + cream",
+   "dur_ms": 850,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 8.789,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.998,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 9.75,
+   "t1": 13.0,
+   "beat": "twist",
+   "screen": "torn red paper band across black: 'FOR 20 YEARS', 'THEY SAT ON THE FUTURE', 'THEN MARKET MOVED'",
+   "technique": "torn-paper band",
+   "text_anim": "words stack",
+   "camera": "static",
+   "transition_in": "zoom",
+   "transition_out": "cut",
+   "colour": "black + red",
+   "dur_ms": 3250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 9.834,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.938,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.054,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.588,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 13.0,
+   "t1": 17.3,
+   "beat": "result",
+   "screen": "desk: bankruptcy press release, '2012' tag, hand stamps SIGNED",
+   "technique": "document + stamp",
+   "text_anim": "stamp lands",
+   "camera": "top-down",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "wood + white",
+   "dur_ms": 4300,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 13.235,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.363,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.584,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.746,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "camera drop",
+   "t0": 0.0,
+   "t1": 0.6,
+   "mode": "enter",
+   "active_ms": 667,
+   "curve": [
+    0.0,
+    0.23,
+    0.45,
+    0.66,
+    0.79,
+    0.89,
+    0.93,
+    0.97,
+    0.98,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.37,
+    0.81,
+    0.3,
+    0.95
+   ],
+   "from_to": "y_pct: [33.46, 73.84]",
+   "notes": "fit rmse 0.002"
+  },
+  {
+   "name": "stamp",
+   "t0": 15.25,
+   "t1": 15.9,
+   "mode": "settle",
+   "active_ms": 750,
+   "curve": [
+    0.0,
+    0.1,
+    0.27,
+    0.46,
+    0.62,
+    0.69,
+    0.71,
+    0.73,
+    0.79,
+    0.89,
+    1.0
+   ],
+   "bezier": [
+    1.0,
+    1.53,
+    0.0,
+    0.05
+   ],
+   "from_to": "closeness_to_end: [0.05, 0.89]",
+   "notes": "fit rmse 0.028"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "torn-paper-band",
+   "name": "Torn red paper band",
+   "description": "A torn red paper strip runs across a black frame and carries the twist words in black caps.",
+   "numbers": "band ~25% height",
+   "sfx": "paper tear"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "cuts, slams, new worlds",
+   "type": "low impact / boom",
+   "count": 1,
+   "gain_db": -6,
+   "lead_s": 0.0
+  },
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 55,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 5,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 500,
+  "still_ratio": 0.258,
+  "shots": 6,
+  "hits_per_s": 3.47,
+  "cuts_per_s": 0.23,
+  "notes": "4 detected cuts; 35.0 sound onsets/10s ({'low impact / boom': 1, 'whoosh / swell': 55, 'click / tick / pop': 5}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "17 s is enough for a full history twist.",
+  "Object hero on sky/grass for the hook is very clear.",
+  "Hand-on-desk inserts make it feel handmade."
+ ]
+}

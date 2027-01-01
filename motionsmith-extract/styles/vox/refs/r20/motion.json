@@ -1,0 +1,115 @@
+{
+ "file": "D:\\Motion-Graphics\\References\\vox\\r20.mp4",
+ "fps": 30.0,
+ "frames": 451,
+ "duration": 15.03,
+ "mean_energy": 1.39,
+ "still_ratio": 0.545,
+ "bursts": [
+  {
+   "t": 1.067,
+   "frames": 10,
+   "ms": 333,
+   "peak": 2.5,
+   "rise_frames": 0,
+   "decay_frames": 9,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 2.7,
+   "frames": 20,
+   "ms": 667,
+   "peak": 3.1,
+   "rise_frames": 3,
+   "decay_frames": 16,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 4.567,
+   "frames": 77,
+   "ms": 2567,
+   "peak": 4.3,
+   "rise_frames": 21,
+   "decay_frames": 55,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 10.2,
+   "frames": 8,
+   "ms": 267,
+   "peak": 4.5,
+   "rise_frames": 0,
+   "decay_frames": 7,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 10.533,
+   "frames": 14,
+   "ms": 467,
+   "peak": 4.6,
+   "rise_frames": 7,
+   "decay_frames": 6,
+   "shape": "ease-in-out"
+  },
+  {
+   "t": 11.1,
+   "frames": 16,
+   "ms": 533,
+   "peak": 3.1,
+   "rise_frames": 1,
+   "decay_frames": 14,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 14.533,
+   "frames": 15,
+   "ms": 500,
+   "peak": 5.4,
+   "rise_frames": 2,
+   "decay_frames": 12,
+   "shape": "ease-out (fast start, long settle)"
+  }
+ ],
+ "burst_count": 7,
+ "bursts_per_10s": 4.66,
+ "median_burst_ms": 500,
+ "hard_cuts": 0,
+ "drift_px_per_s_while_calm": {
+  "x": 3.0,
+  "y": 1.7
+ },
+ "palette": [
+  {
+   "hex": "#030405",
+   "share": 0.488
+  },
+  {
+   "hex": "#9da2a7",
+   "share": 0.129
+  },
+  {
+   "hex": "#4e525d",
+   "share": 0.084
+  },
+  {
+   "hex": "#d2ccc8",
+   "share": 0.084
+  },
+  {
+   "hex": "#252938",
+   "share": 0.081
+  },
+  {
+   "hex": "#767b81",
+   "share": 0.08
+  },
+  {
+   "hex": "#1c6b9d",
+   "share": 0.034
+  },
+  {
+   "hex": "#549aca",
+   "share": 0.021
+  }
+ ]
+}

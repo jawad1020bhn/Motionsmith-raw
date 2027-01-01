@@ -1,0 +1,1000 @@
+{
+ "reel": "r05",
+ "format": {
+  "w": 960,
+  "h": 720,
+  "aspect": "4:3",
+  "fps": 24.0,
+  "duration_s": 33.25,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "creator manifesto edit, editorial poster style (4:3)",
+ "sub_look": "night city footage + editorial print pages: red cut-out silhouettes, comic BUT WHY?, white page with black condensed type, red/blue paper stars",
+ "palette": [
+  {
+   "hex": "#0c0b0b",
+   "share": 0.354
+  },
+  {
+   "hex": "#2d211e",
+   "share": 0.165
+  },
+  {
+   "hex": "#fbfafa",
+   "share": 0.124
+  },
+  {
+   "hex": "#574132",
+   "share": 0.106
+  },
+  {
+   "hex": "#736f65",
+   "share": 0.087
+  },
+  {
+   "hex": "#dad7c3",
+   "share": 0.069
+  },
+  {
+   "hex": "#a6a48d",
+   "share": 0.058
+  },
+  {
+   "hex": "#ac0a0b",
+   "share": 0.036
+  }
+ ],
+ "fonts": [
+  {
+   "role": "poster words",
+   "look": "heavy condensed/extended caps, red or black, overlapping the subject",
+   "lookalike": "Anton + Archivo Expanded (OFL)"
+  },
+  {
+   "role": "comic",
+   "look": "yellow comic bubble letters with black outline",
+   "lookalike": "Bangers (OFL)"
+  },
+  {
+   "role": "body",
+   "look": "small grotesk white",
+   "lookalike": "Inter (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 2.75
+  },
+  {
+   "beat": "story",
+   "t0": 2.75,
+   "t1": 7.25
+  },
+  {
+   "beat": "question",
+   "t0": 7.25,
+   "t1": 10.0
+  },
+  {
+   "beat": "memory",
+   "t0": 10.0,
+   "t1": 17.7
+  },
+  {
+   "beat": "confession",
+   "t0": 17.7,
+   "t1": 25.0
+  },
+  {
+   "beat": "decision",
+   "t0": 25.0,
+   "t1": 33.3
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 2.6,
+   "beat": "hook",
+   "screen": "night street; creator cut out and filled solid red; giant red words stack around him; torn-paper reveal from the left",
+   "technique": "red-silhouette-cutout + poster words",
+   "text_anim": "words slam and stack",
+   "camera": "static",
+   "transition_in": "torn-paper reveal",
+   "transition_out": "paper tear",
+   "colour": "night city + red",
+   "dur_ms": 2600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.151,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.975,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.068,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.498,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 2.75,
+   "t1": 4.0,
+   "beat": "story",
+   "screen": "low-angle city walk, small white captions",
+   "technique": "b-roll",
+   "text_anim": "small caption",
+   "camera": "handheld",
+   "transition_in": "paper",
+   "transition_out": "cut",
+   "colour": "grey city",
+   "dur_ms": 1250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 3.053,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.355,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.646,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.924,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 4.0,
+   "t1": 4.9,
+   "beat": "story",
+   "screen": "subway window, red silhouette; 'TWO YEARS now.' skewed white caps",
+   "technique": "perspective-words",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark + white",
+   "dur_ms": 900,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 4.203,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.423,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.632,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 5.5,
+   "t1": 6.25,
+   "beat": "story",
+   "screen": "creator with yellow/red outline stroke, \"TRENDS COME\" stencil caps",
+   "technique": "outline-stroke-subject",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "whip",
+   "transition_out": "paper",
+   "colour": "night + yellow outline",
+   "dur_ms": 750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 5.84,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 6.25,
+   "t1": 7.25,
+   "beat": "question",
+   "screen": "cream paper, comic 'BUT WHY?' yellow 3D letters with a white star",
+   "technique": "comic-words",
+   "text_anim": "letters bounce in",
+   "camera": "static",
+   "transition_in": "paper",
+   "transition_out": "shape wipe",
+   "colour": "cream + yellow",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 6.525,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.641,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.175,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 7.25,
+   "t1": 8.25,
+   "beat": "question",
+   "screen": "black stage, small white figure, drawn eyes all around",
+   "technique": "drawn-eyes stage",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "wipe",
+   "transition_out": "circle wipe",
+   "colour": "black + white",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 7.256,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.686,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.883,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.976,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 8.25,
+   "t1": 10.0,
+   "beat": "question",
+   "screen": "white page: b/w profile, giant black condensed letters stripe behind, red NEW stamp",
+   "technique": "editorial-page",
+   "text_anim": "stripes build",
+   "camera": "static",
+   "transition_in": "circle wipe",
+   "transition_out": "cut",
+   "colour": "white + black + red",
+   "dur_ms": 1750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 8.266,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.475,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.731,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.021,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 10.0,
+   "t1": 10.6,
+   "beat": "memory",
+   "screen": "extreme close-up through glasses lens, numbers reflected",
+   "technique": "macro insert",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark",
+   "dur_ms": 600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 10.066,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.205,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 10.75,
+   "t1": 12.0,
+   "beat": "memory",
+   "screen": "phone mockup on dark, 'I went back to when I first'",
+   "technique": "device + words",
+   "text_anim": "words skew",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "black + red",
+   "dur_ms": 1250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 11.169,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.459,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.645,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.749,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 12.0,
+   "t1": 14.0,
+   "beat": "memory",
+   "screen": "b/w filming BTS, red word",
+   "technique": "b/w b-roll + red word",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "b/w + red",
+   "dur_ms": 2000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 12.144,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.33,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.516,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.62,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 13.0,
+   "t1": 14.25,
+   "beat": "memory",
+   "screen": "warm fire-lit room, 'creators started putting out'",
+   "technique": "perspective-words",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "amber",
+   "dur_ms": 1250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 13.305,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.607,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.735,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.804,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 14.25,
+   "t1": 15.0,
+   "beat": "memory",
+   "screen": "TV screen in a room shows footage, 'insane edits' red",
+   "technique": "screen-in-room",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "teal",
+   "dur_ms": 750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 14.303,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.466,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.547,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 15.0,
+   "t1": 16.4,
+   "beat": "memory",
+   "screen": "talker close, red giant word behind",
+   "technique": "giant-word-behind",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 1400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 15.314,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.499,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.673,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.184,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 16.4,
+   "t1": 17.7,
+   "beat": "memory",
+   "screen": "city window, 'no brand deal behind it' white serif",
+   "technique": "b-roll + words",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "blue grey",
+   "dur_ms": 1300,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 16.567,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.684,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.811,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.939,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 18.4,
+   "t1": 19.6,
+   "beat": "confession",
+   "screen": "framed photo of the creator with yellow outline on a b/w print page",
+   "technique": "print-page cutout",
+   "text_anim": "red lines",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "b/w + yellow",
+   "dur_ms": 1200,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 18.483,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.588,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.982,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.574,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 19.75,
+   "t1": 21.6,
+   "beat": "confession",
+   "screen": "talker close, 'guilty of it too' red",
+   "technique": "talker + words",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 1850,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 19.853,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.981,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 20.19,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 20.643,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 21.75,
+   "t1": 23.6,
+   "beat": "confession",
+   "screen": "calendar with red X marks, 'months since I posted' words",
+   "technique": "type-in-scene",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 1850,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 21.85,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.291,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.477,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.756,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 23.6,
+   "t1": 25.0,
+   "beat": "confession",
+   "screen": "camera rig, small caption",
+   "technique": "b-roll",
+   "text_anim": "-",
+   "camera": "handheld",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark green",
+   "dur_ms": 1400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 24.59,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 24.938,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 25.25,
+   "t1": 26.2,
+   "beat": "decision",
+   "screen": "talker with film camera, 'for myself.'",
+   "technique": "b-roll",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "green",
+   "dur_ms": 950,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 25.345,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 25.763,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 25.913,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 26.18,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 26.25,
+   "t1": 29.4,
+   "beat": "decision",
+   "screen": "talker in warm room, words",
+   "technique": "talker + words",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 3150,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 26.807,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 26.935,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 27.492,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 28.05,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 29.5,
+   "t1": 31.0,
+   "beat": "decision",
+   "screen": "white page: b/w portrait, 'Not for VIEWS' huge black type bending",
+   "technique": "editorial-page",
+   "text_anim": "type warps",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white + black",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 29.652,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.058,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.523,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.604,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 31.25,
+   "t1": 33.3,
+   "beat": "decision",
+   "screen": "white page: thinking figure, red/blue paper stars, 'creativity alive.'",
+   "technique": "editorial-page + paper stars",
+   "text_anim": "stars pop",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "white + red + blue",
+   "dur_ms": 2050,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 31.451,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 31.556,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 32.009,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 32.09,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "torn paper reveal",
+   "t0": 1.6,
+   "t1": 2.5,
+   "mode": "wipe",
+   "active_ms": 958,
+   "curve": [
+    0.0,
+    0.15,
+    0.21,
+    0.76,
+    0.88,
+    1.04,
+    1.06,
+    1.1,
+    1.07,
+    1.04,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "reveal_area: [0.03, 0.39]",
+   "notes": "fit rmse 0.049; curve shape only, read the strip"
+  },
+  {
+   "name": "BUT WHY bounce",
+   "t0": 6.4,
+   "t1": 7.2,
+   "mode": "enter",
+   "active_ms": 833,
+   "curve": [
+    0.0,
+    0.02,
+    0.03,
+    0.05,
+    0.09,
+    0.12,
+    0.16,
+    0.23,
+    0.25,
+    0.3,
+    1.0
+   ],
+   "bezier": [
+    0.88,
+    0.2,
+    1.0,
+    0.2
+   ],
+   "from_to": "area_pct: [8.41, 49.74]",
+   "notes": "fit rmse 0.028"
+  },
+  {
+   "name": "paper stars pop",
+   "t0": 31.3,
+   "t1": 32.3,
+   "mode": "enter",
+   "active_ms": 1042,
+   "curve": [
+    0.0,
+    0.87,
+    0.9,
+    0.93,
+    0.95,
+    0.97,
+    1.01,
+    1.02,
+    1.05,
+    1.07,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "area_pct: [27.88, 37.05]",
+   "notes": "fit rmse 0.039; curve shape only, read the strip"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "red-silhouette-cutout",
+   "name": "Solid red cut-out figure",
+   "description": "The creator is rotoscoped and filled solid red over night footage; poster words stack around.",
+   "numbers": "1 figure, words 20-35% height",
+   "sfx": "hit per word"
+  },
+  {
+   "id": "editorial-page",
+   "name": "Editorial print page",
+   "description": "Clean white page with a b/w cut-out portrait, giant black condensed type and small body copy like a magazine spread; red/blue paper stars for joy.",
+   "numbers": "portrait 50-60% height; giant type warps",
+   "sfx": "paper rustle"
+  },
+  {
+   "id": "torn-paper-transition",
+   "name": "Torn paper reveal",
+   "description": "The next scene tears in from one side with a paper edge.",
+   "numbers": "~0.5 s",
+   "sfx": "paper tear"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 112,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 3,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 42,
+  "still_ratio": 0.058,
+  "shots": 22,
+  "hits_per_s": 3.46,
+  "cuts_per_s": 0.93,
+  "notes": "31 detected cuts; 34.7 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 112, 'click / tick / pop': 3}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "Editorial print pages give a talking edit a magazine identity.",
+  "Mix 3-4 worlds (night city, print page, comic, warm room) but keep red as the anchor.",
+  "Paper transitions tie the print look together.",
+  "Crowd shots risk showing bystanders; avoid or blur."
+ ],
+ "edit": {
+  "captions": {
+   "words_per_card": "1-4",
+   "highlight": "red",
+   "position": "integrated",
+   "entrance": "slam/warp"
+  },
+  "cuts_per_s": 0.75,
+  "punch_in_pct": "n/a",
+  "broll_share": "~75%",
+  "framing": "mixed",
+  "sound_on_cuts": "paper sounds and hits"
+ },
+ "hidden_ranges": {
+  "why": "frames show women; never shown in sheets, strips, taste or frames.jpg",
+  "ranges": [
+   [
+    1.9,
+    2.6
+   ],
+   [
+    4.9,
+    5.45
+   ],
+   [
+    17.7,
+    18.35
+   ]
+  ]
+ }
+}

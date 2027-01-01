@@ -1,0 +1,515 @@
+{
+ "reel": "r12",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16",
+  "fps": 30,
+  "duration_s": 9.12,
+  "audio": true,
+  "music": true,
+  "notes": "phone screen recording of a mobile motion app (Alight-Motion-like) playing a project: canvas is the top ~50% (approx y 165-795 px), layer timeline with named keyframe bars below (layer names visible: 'hand out', 'big press shrink', 'big rise back', 'Rectangle 3')"
+ },
+ "type": "effect breakdown (screen-recorded project playback of a Gemini-style ad recreation)",
+ "sub_look": "Gemini-ad dark-to-white: near-black navy stage with soft blue glow corner, white UI text + one blue accent word, a real photo card as hero object that travels through prompt UI, then flip to off-white 'results' scene and collapse into the 4-colour sparkle logo",
+ "palette": [
+  "#050409",
+  "#191927",
+  "#0f1a33",
+  "#395eb3",
+  "#4a7be0",
+  "#ececed",
+  "#f0f0f0",
+  "#58b6bc",
+  "#eaa655"
+ ],
+ "fonts": [
+  {
+   "role": "headline / UI",
+   "look": "Google Sans-like geometric grotesk, regular, sentence case, small (~4-5% canvas width cap height)",
+   "lookalike": "Google Sans is not OFL; use Plus Jakarta Sans or Inter (OFL)"
+  },
+  {
+   "role": "accent word",
+   "look": "same face, blue (#4a7be0-ish) on 'imagination' and 'results'",
+   "lookalike": "same"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0.0,
+   "t1": 1.1
+  },
+  {
+   "beat": "idea-photo",
+   "t0": 1.1,
+   "t1": 2.0
+  },
+  {
+   "beat": "asset-handle",
+   "t0": 2.0,
+   "t1": 3.6
+  },
+  {
+   "beat": "prompt",
+   "t0": 3.6,
+   "t1": 4.5
+  },
+  {
+   "beat": "send",
+   "t0": 4.5,
+   "t1": 6.33
+  },
+  {
+   "beat": "results",
+   "t0": 6.33,
+   "t1": 7.45
+  },
+  {
+   "beat": "logo",
+   "t0": 7.45,
+   "t1": 9.12
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 0.63,
+   "beat": "hook",
+   "screen": "black-navy canvas; blue square pixels assemble from 2-3 clusters into a blurred glowing ring; 'Use' below",
+   "technique": "pixel-orbit-ring",
+   "text_anim": "'U s e' starts letter-spaced, tracking collapses to normal while the word rises ~20% canvas height with overshoot (peak ~1.45x at 50%)",
+   "camera": "static",
+   "transition_in": "from near-black",
+   "transition_out": "ring blurs/expands to soft halo and fades",
+   "colour": "pixels #395eb3-#4a7be0 plus teal-grey; ring = blurred blue stroke",
+   "dur_ms": 633,
+   "easing": "cubic-bezier(0.31,-0.07,0.0,2.36) (overshoot, y)",
+   "sfx": [
+    {
+     "t": 0.09,
+     "type": "music intro (no distinct sfx)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 0.55,
+   "t1": 1.1,
+   "beat": "hook",
+   "screen": "'Use your imagination' one line centered, halo fading",
+   "technique": "blur-in-accent-word",
+   "text_anim": "'your' fades in; 'imagination' in blue blur-in 40px -> 0 over 500 ms, fast start long settle",
+   "camera": "static",
+   "transition_in": "overlap with ring",
+   "transition_out": "gap opens in line",
+   "colour": "white + blue accent word on #050409",
+   "dur_ms": 500,
+   "easing": "cubic-bezier(0.31,0.15,0.0,1.14)",
+   "sfx": []
+  },
+  {
+   "t0": 1.1,
+   "t1": 2.0,
+   "beat": "idea-photo",
+   "screen": "small rounded photo thumbnail inserted inline between 'your' and 'imagination'",
+   "technique": "inline-image-in-text",
+   "text_anim": "words slide apart to make room; thumb pops in (pixelated/pink fill first, then photo)",
+   "camera": "static",
+   "transition_in": "pop",
+   "transition_out": "text disappears, thumb stays",
+   "colour": "photo is the only warm/saturated element",
+   "dur_ms": 900,
+   "easing": "unclear (thumb-grow fit rmse 0.137, bouncy)",
+   "sfx": [
+    {
+     "t": 1.3,
+     "type": "music drop / beat return",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 2.0,
+   "t1": 2.5,
+   "beat": "asset-handle",
+   "screen": "thumb grows into centered hero card with soft outer glow; yellow emoji stickers pop at corners",
+   "technique": "thumb-to-hero-card",
+   "text_anim": "headline cut out instantly",
+   "camera": "static",
+   "transition_in": "text removed under the card (card holds position = match)",
+   "transition_out": "hold",
+   "colour": "card glow faint blue",
+   "dur_ms": 433,
+   "easing": "near-linear size grow; tilt eases out cubic-bezier(0.23,1.53,0,0.85)",
+   "sfx": []
+  },
+  {
+   "t0": 2.5,
+   "t1": 3.6,
+   "beat": "asset-handle",
+   "screen": "hand cursor icon grabs card and wiggles/tilts it (layer names 'hand out', 'big press shrink', 'big rise back')",
+   "technique": "hand-grab-tilt",
+   "text_anim": "none",
+   "camera": "static",
+   "transition_in": "hand enters",
+   "transition_out": "card shrinks into prompt box as attachment",
+   "colour": "same",
+   "dur_ms": 1100,
+   "easing": "unclear",
+   "sfx": []
+  },
+  {
+   "t0": 3.6,
+   "t1": 4.5,
+   "beat": "prompt",
+   "screen": "Gemini-like home: sparkle icon + 'Welcome back', 'Where do we start today?', prompt field with typed 'Add baddies next to me' and photo chip",
+   "technique": "prompt-ui-typing",
+   "text_anim": "UI fades in; prompt text typed with caret",
+   "camera": "slow drift",
+   "transition_in": "fade/blur-in of UI around the card",
+   "transition_out": "punch-in",
+   "colour": "dark card #191927 over navy, blue glow lower-left",
+   "dur_ms": 900,
+   "easing": "unclear",
+   "sfx": []
+  },
+  {
+   "t0": 4.5,
+   "t1": 5.1,
+   "beat": "send",
+   "screen": "punch-in on bottom-right of prompt card: 'Fast v' + send arrow; rainbow-gradient pointer glides to the send arrow",
+   "technique": "punch-in-cursor-glide",
+   "text_anim": "none",
+   "camera": "2D hard punch-in (scale ~2.5x) in ~70 ms with motion blur",
+   "transition_in": "punch/zoom cut",
+   "transition_out": "cursor becomes hand, press",
+   "colour": "gradient cursor = the only multicolour element until logo",
+   "dur_ms": 533,
+   "easing": "cubic-bezier(0.13,0.26,0.0,1.16) (slight overshoot, x)",
+   "sfx": []
+  },
+  {
+   "t0": 5.1,
+   "t1": 6.33,
+   "beat": "send",
+   "screen": "hand-click on send; card drifts and scales down/out, heading creeps back in from top",
+   "technique": "press-shrink",
+   "text_anim": "none",
+   "camera": "slow pull-out/drift up",
+   "transition_in": "-",
+   "transition_out": "whip down to white",
+   "colour": "dark",
+   "dur_ms": 1230,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 5.6,
+     "type": "music dips (pre-drop)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 6.33,
+   "t1": 6.9,
+   "beat": "results",
+   "screen": "off-white canvas; 'Get endless / results' (results blue) top; small cyan duotone card grows and develops into full-colour photo",
+   "technique": "whip-to-white-develop",
+   "text_anim": "headline enters with vertical motion blur from top and settles",
+   "camera": "whip pan down (vertical smear) 6.43-6.63",
+   "transition_in": "whip/flash to white, biggest motion burst (peak 86 vs ~12 typical)",
+   "transition_out": "fan",
+   "colour": "#f0f0f0 bg, cyan-tint duotone -> full colour",
+   "dur_ms": 570,
+   "easing": "card-drop ease-in cubic-bezier(1.0,-0.26,0.52,0.82)",
+   "sfx": [
+    {
+     "t": 6.5,
+     "type": "music drop returns",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 6.88,
+   "t1": 7.45,
+   "beat": "results",
+   "screen": "3 photo cards fan out from behind the hero (left/right rotated), each starts cyan-tinted then develops",
+   "technique": "card-fan-develop",
+   "text_anim": "none",
+   "camera": "static",
+   "transition_in": "-",
+   "transition_out": "squash",
+   "colour": "white card borders + soft shadows",
+   "dur_ms": 467,
+   "easing": "cubic-bezier(0.56,0.1,0.14,1.09)",
+   "sfx": []
+  },
+  {
+   "t0": 7.45,
+   "t1": 9.12,
+   "beat": "logo",
+   "screen": "cards squash horizontally to a tiny square, become the 4-colour Gemini sparkle; hold on off-white",
+   "technique": "squash-to-logo",
+   "text_anim": "headline vanishes",
+   "camera": "static",
+   "transition_in": "squash 300 ms ease-in",
+   "transition_out": "end hold ~1 s",
+   "colour": "logo blue/red/yellow/green gradient star on #f0f0f0",
+   "dur_ms": 1670,
+   "easing": "squash cubic-bezier(0.95,0.11,0.61,0.73); logo shrink near-linear 500 ms",
+   "sfx": []
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "use-rise",
+   "t0": 0.0,
+   "t1": 0.6,
+   "active_ms": 633,
+   "curve": [
+    0.0,
+    0.1,
+    0.71,
+    1.22,
+    1.4,
+    1.45,
+    1.4,
+    1.27,
+    1.26,
+    1.14,
+    1.0
+   ],
+   "bezier": [
+    0.31,
+    -0.07,
+    0.0,
+    2.36
+   ],
+   "from_to": "y 85.9% -> 65.2% of canvas, tracking wide -> normal",
+   "notes": "fit rmse 0.028; big overshoot spring on a single small word"
+  },
+  {
+   "name": "imagination-blur",
+   "t0": 0.55,
+   "t1": 1.0,
+   "active_ms": 500,
+   "curve": [
+    0.0,
+    0.07,
+    0.48,
+    0.81,
+    0.88,
+    0.93,
+    0.95,
+    0.96,
+    0.98,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.31,
+    0.15,
+    0.0,
+    1.14
+   ],
+   "from_to": "blur 40px -> 0",
+   "notes": "fit rmse 0.038 (slightly over 0.035, treat as approximate)"
+  },
+  {
+   "name": "cursor-glide",
+   "t0": 4.6,
+   "t1": 5.1,
+   "active_ms": 533,
+   "curve": [
+    0.0,
+    0.4,
+    0.71,
+    0.84,
+    0.91,
+    0.96,
+    1.02,
+    1.04,
+    1.01,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.13,
+    0.26,
+    0.0,
+    1.16
+   ],
+   "from_to": "x 53.8% -> 59.0%",
+   "notes": "fit rmse 0.014; tiny overshoot so the pointer 'lands'"
+  },
+  {
+   "name": "card-fan",
+   "t0": 6.88,
+   "t1": 7.3,
+   "active_ms": 467,
+   "curve": [
+    0.0,
+    0.06,
+    0.11,
+    0.29,
+    0.6,
+    0.82,
+    0.92,
+    0.98,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.56,
+    0.1,
+    0.14,
+    1.09
+   ],
+   "from_to": "group width 58% -> 87% of canvas",
+   "notes": "fit rmse 0.012"
+  },
+  {
+   "name": "cards-squash",
+   "t0": 7.45,
+   "t1": 7.7,
+   "active_ms": 300,
+   "curve": [
+    0.0,
+    0.01,
+    0.03,
+    0.07,
+    0.11,
+    0.16,
+    0.26,
+    0.45,
+    0.68,
+    0.9,
+    1.0
+   ],
+   "bezier": [
+    0.95,
+    0.11,
+    0.61,
+    0.73
+   ],
+   "from_to": "width 82.6% -> 41.7% then -> logo",
+   "notes": "fit rmse 0.001; pure ease-in so it slams into the logo"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "pixel-orbit-ring",
+   "name": "Pixel blocks resolve into a glow ring",
+   "description": "Blue square pixels appear in clusters, orbit/converge, then the shape becomes a heavily blurred ring halo behind the first word.",
+   "numbers": "~630 ms; pixels ~2-3% canvas each; ring diameter ~55% canvas",
+   "sfx": "music only in source; would take a granular/glitch shimmer"
+  },
+  {
+   "id": "blur-in-accent-word",
+   "name": "Blue accent word blur-in",
+   "description": "The key word arrives in the accent colour with a large blur (40px) that resolves fast then settles.",
+   "numbers": "500 ms, blur 40->0, 48% resolved by 20% of time",
+   "sfx": "none distinct"
+  },
+  {
+   "id": "inline-image-in-text",
+   "name": "Photo inserted in the sentence",
+   "description": "Words part and a rounded photo thumbnail sits inline in the headline; that thumb then becomes the hero object of the whole ad.",
+   "numbers": "thumb ~cap-height x1.3; in at ~1.1 s, becomes hero at 2.0 s",
+   "sfx": "unclear"
+  },
+  {
+   "id": "hero-object-through-ui",
+   "name": "One photo travels through the product",
+   "description": "Same photo: inline thumb -> hero card -> grabbed by hand -> attachment chip in prompt -> result cards. Gives continuity without a hard cut.",
+   "numbers": "5 states over 7.5 s, 0 hard cuts in canvas",
+   "sfx": "-"
+  },
+  {
+   "id": "punch-in-cursor-glide",
+   "name": "Punch-in + gradient cursor to send",
+   "description": "Hard zoom onto the send area, then a multicolour gradient pointer glides with small overshoot onto the send icon, becomes a hand, press.",
+   "numbers": "zoom ~70 ms; glide 533 ms overshoot 4%",
+   "sfx": "would take a click on press"
+  },
+  {
+   "id": "whip-to-white-develop",
+   "name": "Whip to white + photo develops from duotone",
+   "description": "Vertical whip smear flips dark scene to off-white; result card starts cyan-blue duotone and develops into colour as it lands.",
+   "numbers": "whip ~200 ms (motion peak 86 vs median 12); develop ~400 ms",
+   "sfx": "music drop lands here"
+  },
+  {
+   "id": "card-fan-develop",
+   "name": "Result cards fan out",
+   "description": "Two more cards rotate out from behind the hero, each developing duotone->colour.",
+   "numbers": "467 ms; spread 58%->87% width; tilt ~±15 deg (approx)",
+   "sfx": "-"
+  },
+  {
+   "id": "squash-to-logo",
+   "name": "Squash collapse into logo",
+   "description": "Card group squashes horizontally with pure ease-in into a small square that becomes the brand sparkle; long hold.",
+   "numbers": "300 ms squash, 500 ms logo settle, ~1 s hold",
+   "sfx": "-"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pixel-orbit-ring (if recreated)",
+   "type": "granular/glitch shimmer",
+   "gain_db": -12,
+   "lead_s": 0.1
+  },
+  {
+   "event": "word rise / accent word",
+   "type": "soft texter whoosh",
+   "gain_db": -12,
+   "lead_s": 0.19
+  },
+  {
+   "event": "thumb/emoji pops",
+   "type": "pop",
+   "gain_db": -10,
+   "lead_s": 0.08
+  },
+  {
+   "event": "send press",
+   "type": "click",
+   "gain_db": -8,
+   "lead_s": 0.01
+  },
+  {
+   "event": "whip to white",
+   "type": "whoosh + sparkle",
+   "gain_db": -9,
+   "lead_s": 0.22
+  },
+  {
+   "event": "logo land",
+   "type": "gleam",
+   "gain_db": -10,
+   "lead_s": 0.3
+  }
+ ],
+ "stats": {
+  "move_median_ms": 200,
+  "still_ratio": 0.39,
+  "shots": 11,
+  "hits_per_s": 0.3,
+  "notes": "source audio is a continuous music bed (onset detector labels 43 'whoosh/swell' = music); only picture-linked events are music dips/drops at ~1.3 s and ~6.5 s (white flip). No distinct SFX found; sfx_map is a proposal. Timeline UI makes it a breakdown, not a finished piece."
+ },
+ "lessons": [
+  "Pick one real photo and make it the hero object through every scene; continuity replaces cuts.",
+  "Put a thumbnail inside the headline sentence: it's the cheapest way to tie copy to product.",
+  "Big overshoot springs (1.4x) on a tiny single word read as playful; keep them for the hook only.",
+  "Save the one dark-to-white flip for the payoff beat and sync it to the music drop.",
+  "Develop result images from an accent-colour duotone to full colour: it reads as 'AI generating'.",
+  "End by squashing the content (pure ease-in) into the logo, then hold ~1 s.",
+  "Avoid: source is a phone screen recording with the editor timeline visible; only the top canvas is reference material."
+ ]
+}

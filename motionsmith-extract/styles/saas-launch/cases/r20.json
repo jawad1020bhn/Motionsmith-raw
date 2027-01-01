@@ -1,0 +1,466 @@
+{
+ "reel": "r20",
+ "format": {
+  "w": 720,
+  "h": 720,
+  "aspect": "1:1",
+  "fps": 30.0,
+  "duration_s": 20.52,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "finished piece (creator-made AI search promo, 1:1)",
+ "sub_look": "two-world: dark teal-glow hook, warm off-white product world, black type, one blue accent for the CTA",
+ "palette": [
+  {
+   "hex": "#fbfaf8",
+   "share": 0.616
+  },
+  {
+   "hex": "#cac9c6",
+   "share": 0.134
+  },
+  {
+   "hex": "#121418",
+   "share": 0.125
+  },
+  {
+   "hex": "#e6e4e1",
+   "share": 0.051
+  },
+  {
+   "hex": "#29383c",
+   "share": 0.033
+  },
+  {
+   "hex": "#9fa1a1",
+   "share": 0.024
+  },
+  {
+   "hex": "#446b6f",
+   "share": 0.014
+  },
+  {
+   "hex": "#2d5cf1",
+   "share": 0.003
+  }
+ ],
+ "fonts": [
+  {
+   "role": "hook collage",
+   "look": "ransom-note cut-paper letters, mixed serif/sans",
+   "lookalike": "mix of Inter + DM Serif (OFL)"
+  },
+  {
+   "role": "UI + lines",
+   "look": "neutral grotesk",
+   "lookalike": "Inter (OFL)"
+  },
+  {
+   "role": "mixed-font word build",
+   "look": "one word written with letters from 3-4 different fonts incl. script, then normalised",
+   "lookalike": "Inter + Caveat + DM Serif (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 1.9
+  },
+  {
+   "beat": "brand reveal",
+   "t0": 1.9,
+   "t1": 3.4
+  },
+  {
+   "beat": "prompt",
+   "t0": 3.4,
+   "t1": 8.0
+  },
+  {
+   "beat": "AI working",
+   "t0": 8.0,
+   "t1": 11.0
+  },
+  {
+   "beat": "result",
+   "t0": 11.0,
+   "t1": 16.0
+  },
+  {
+   "beat": "CTA",
+   "t0": 16.0,
+   "t1": 20.5
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 1.6,
+   "beat": "hook",
+   "screen": "torn-paper cutout words 'Launch is on Friday' / '47 tabs open' slam in over a dark scene",
+   "technique": "cutout-type-collage",
+   "text_anim": "paper strips snap in, slight rotation",
+   "camera": "shake + push",
+   "transition_in": "from first frame",
+   "transition_out": "zoom-through the word",
+   "colour": "white paper on dark teal",
+   "dur_ms": 1600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.639,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.219,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 1.6,
+   "t1": 3.4,
+   "beat": "brand reveal",
+   "screen": "logo mark on dark teal with light rays, wordmark slides out",
+   "technique": "logo-resolve",
+   "text_anim": "wordmark slides from behind mark",
+   "camera": "slow push",
+   "transition_in": "zoom-through",
+   "transition_out": "whip to light",
+   "colour": "teal glow on black",
+   "dur_ms": 1800,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 1.672,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.765,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.904,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.589,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 3.4,
+   "t1": 5.0,
+   "beat": "prompt",
+   "screen": "home screen 'What do you want to know?' with cards",
+   "technique": "device-card-entrance",
+   "text_anim": "-",
+   "camera": "push-in",
+   "transition_in": "whip",
+   "transition_out": "push",
+   "colour": "off-white #f3f1ea, teal card",
+   "dur_ms": 1600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 3.82,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.621,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.737,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.876,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 5.0,
+   "t1": 8.0,
+   "beat": "prompt",
+   "screen": "big prompt box, question typed, cursor clicks send",
+   "technique": "prompt-macro-type",
+   "text_anim": "char type-on, camera tracks caret",
+   "camera": "macro push + pan with caret",
+   "transition_in": "push",
+   "transition_out": "zoom out",
+   "colour": "white box, black send button",
+   "dur_ms": 3000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 5.097,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.224,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.341,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.48,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 8.0,
+   "t1": 11.0,
+   "beat": "AI working",
+   "screen": "question bubble, then answer cards fan out on a canvas and the centre card is picked",
+   "technique": "card-stack-fan",
+   "text_anim": "-",
+   "camera": "pull back then push",
+   "transition_in": "zoom out",
+   "transition_out": "push",
+   "colour": "off-white",
+   "dur_ms": 3000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 8.591,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.754,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.847,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.928,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 11.0,
+   "t1": 13.5,
+   "beat": "result",
+   "screen": "answer page in a small window; big type 'base fee plus usage' writes beside it with a mixed-font word",
+   "technique": "mixed-font-word-build",
+   "text_anim": "letters arrive in mixed fonts then settle",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "blur",
+   "colour": "black type on off-white",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 11.529,
+     "type": "low impact / boom",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.958,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.063,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.968,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 13.5,
+   "t1": 16.0,
+   "beat": "result",
+   "screen": "quote card from a newsletter slides up over grey",
+   "technique": "device-card-entrance",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "blur",
+   "transition_out": "cut",
+   "colour": "white card on grey",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 14.153,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.768,
+     "type": "low impact / boom",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.441,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 16.0,
+   "t1": 18.3,
+   "beat": "CTA",
+   "screen": "browser bar + 'pricing page ships friday.' written with mixed fonts",
+   "technique": "mixed-font-word-build",
+   "text_anim": "word assembles from scribbled fonts",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "black on white",
+   "dur_ms": 2300,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 16.138,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 18.3,
+   "t1": 20.5,
+   "beat": "CTA",
+   "screen": "'launching this quarter? DM me LAUNCH' with blue highlight box and a cartoon avatar",
+   "technique": "accent-word-marks",
+   "text_anim": "highlight box wipes on",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "black + blue #2b4bff",
+   "dur_ms": 2200,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 18.332,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.402,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.483,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "cutout type collage",
+   "t0": 0,
+   "t1": 1.6,
+   "active_ms": 500,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 1.467 s: ease-in (slow start, hard end), peak 233.1"
+  },
+  {
+   "name": "prompt macro type",
+   "t0": 5.0,
+   "t1": 8.0,
+   "active_ms": 33,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 4.933 s: ease-out (fast start, long settle), peak 34.0"
+  },
+  {
+   "name": "mixed-font word build",
+   "t0": 16.0,
+   "t1": 18.3,
+   "active_ms": 1067,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 18.1 s: ease-in-out, peak 16.2"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "cutout-type-collage",
+   "name": "Ransom-note paper type",
+   "description": "Hook words made of torn paper strips with mixed letter styles slam onto a dark scene. Instant creator energy, very different from clean UI.",
+   "numbers": "2-3 strips, each 30-50% width, 5-10 deg rotation, snap in < 150 ms",
+   "sfx": "paper slap / impact"
+  },
+  {
+   "id": "mixed-font-word-build",
+   "name": "Mixed-font word build",
+   "description": "A key word is written letter by letter where each letter uses a different font (script, serif, grotesk), then all letters settle into the clean house font. Makes a plain sentence feel hand-made.",
+   "numbers": "~60 ms per letter, settle ~300 ms",
+   "sfx": "small ticks per letter"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "hard cuts, slams, logo lands",
+   "type": "low impact / boom",
+   "count": 4,
+   "gain_db": -6,
+   "lead_s": 0.0
+  },
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 42,
+   "gain_db": -12,
+   "lead_s": 0.13
+  }
+ ],
+ "stats": {
+  "move_median_ms": 483,
+  "still_ratio": 0.204,
+  "shots": 9,
+  "hits_per_s": 2.24,
+  "notes": "6 detected cuts; 22.5 sound onsets/10s ({'low impact / boom': 4, 'whoosh / swell': 42, 'click / tick / pop': 0}); music likely masks SFX; shot times read from 2-4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "A paper-collage hook then a clean product world is a strong contrast.",
+  "Follow the caret with the camera while typing the prompt.",
+  "Mixed-font word build gives one plain line personality; use it once.",
+  "Square format: keep UI big; small answer text was unreadable.",
+  "End on a direct CTA with one accent box."
+ ]
+}

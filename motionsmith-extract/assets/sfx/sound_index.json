@@ -1,0 +1,485 @@
+[
+ {
+  "file": "starter\\ui-click\\ui-click-01-ui-click.mp3",
+  "role": "ui-click",
+  "duration_s": 0.6,
+  "tags": "UI click",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\ui-click\\ui-click-02-sfx-ui-button-click.mp3",
+  "role": "ui-click",
+  "duration_s": 0.16,
+  "tags": "SFX UI Button Click",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\ui-click\\ui-click-03-menu-scroll-selection-sound.mp3",
+  "role": "ui-click",
+  "duration_s": 0.21,
+  "tags": "Menu Scroll/ Selection Sound",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\ui-click\\ui-click-04-correct-blips.mp3",
+  "role": "ui-click",
+  "duration_s": 4.18,
+  "tags": "Correct Blips",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\ui-click\\ui-click-05-click-tick-wav.mp3",
+  "role": "ui-click",
+  "duration_s": 0.15,
+  "tags": "Click Tick.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\ui-click\\ui-click-06-ui-click-wav.mp3",
+  "role": "ui-click",
+  "duration_s": 0.34,
+  "tags": "UI_Click.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\pop\\pop-01-pop-made-by-duffybro.mp3",
+  "role": "pop",
+  "duration_s": 2.19,
+  "tags": "Pop (made by DuffyBro)",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\pop\\pop-02-pop-aif.mp3",
+  "role": "pop",
+  "duration_s": 3.09,
+  "tags": "Pop!.aif",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\pop\\pop-03-balloon-pop-christmas-cracker-confetti-c.mp3",
+  "role": "pop",
+  "duration_s": 0.35,
+  "tags": "Balloon Pop / Christmas cracker / Confetti Cannon",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\pop\\pop-04-pop-sound.mp3",
+  "role": "pop",
+  "duration_s": 0.24,
+  "tags": "Pop Sound",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\pop\\pop-05-3-popping-pops.mp3",
+  "role": "pop",
+  "duration_s": 3.52,
+  "tags": "3 Popping Pops",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\whoosh\\whoosh-01-deep-whoosh-1.mp3",
+  "role": "whoosh",
+  "duration_s": 3.15,
+  "tags": "Deep Whoosh #1",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\whoosh\\whoosh-02-swosh-swoosh-whoosh-air-sound-free-high-.mp3",
+  "role": "whoosh",
+  "duration_s": 0.49,
+  "tags": "Swosh swoosh whoosh air sound, free, high quality",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\whoosh\\whoosh-03-swipe-whoosh.mp3",
+  "role": "whoosh",
+  "duration_s": 0.45,
+  "tags": "Swipe Whoosh",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\whoosh\\whoosh-04-cartoony-whooshes.mp3",
+  "role": "whoosh",
+  "duration_s": 2.34,
+  "tags": "Cartoony whooshes",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\whoosh\\whoosh-05-processed-swish-swoosh-whoosh.mp3",
+  "role": "whoosh",
+  "duration_s": 5.8,
+  "tags": "processed swish, swoosh, whoosh",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\whoosh\\whoosh-06-13th-whoosh-swing-sound.mp3",
+  "role": "whoosh",
+  "duration_s": 0.52,
+  "tags": "13th Whoosh Swing Sound",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\impact\\impact-02-impact-hit-at-soft-but-big-material.mp3",
+  "role": "impact",
+  "duration_s": 1.34,
+  "tags": "Impact Hit at soft but big material",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\impact\\impact-04-hit-me-mp3.mp3",
+  "role": "impact",
+  "duration_s": 3.92,
+  "tags": "HIT me.mp3",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\impact\\impact-06-metal-impact.mp3",
+  "role": "impact",
+  "duration_s": 1.79,
+  "tags": "Metal Impact",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\sub-boom\\sub-boom-01-sub-bass-4-secondsssss-wav.mp3",
+  "role": "sub-boom",
+  "duration_s": 2.44,
+  "tags": "sub bass 4 secondsssss.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\sub-boom\\sub-boom-02-sub-bass-5-secondsssss-wav.mp3",
+  "role": "sub-boom",
+  "duration_s": 1.91,
+  "tags": "sub bass 5 secondsssss.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\sub-boom\\sub-boom-03-sub-bass-3-secondsssss-wav.mp3",
+  "role": "sub-boom",
+  "duration_s": 1.33,
+  "tags": "sub bass 3 secondsssss.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\sub-boom\\sub-boom-04-boom-wav.mp3",
+  "role": "sub-boom",
+  "duration_s": 1.62,
+  "tags": "Boom.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\sub-boom\\sub-boom-05-super-low-bass-hit-kick-drum-wav.mp3",
+  "role": "sub-boom",
+  "duration_s": 0.33,
+  "tags": "super low bass hit kick drum wAv",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\sub-boom\\sub-boom-06-sub-bass-2-secondsssss-wav.mp3",
+  "role": "sub-boom",
+  "duration_s": 0.79,
+  "tags": "sub bass 2 secondsssss.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\riser\\riser-01-riser.mp3",
+  "role": "riser",
+  "duration_s": 2.0,
+  "tags": "Riser",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\riser\\riser-02-energy-riser.mp3",
+  "role": "riser",
+  "duration_s": 1.93,
+  "tags": "Energy Riser",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\riser\\riser-03-metallic-horror-riser-fx-wav.mp3",
+  "role": "riser",
+  "duration_s": 4.25,
+  "tags": "Metallic Horror Riser FX.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\riser\\riser-06-sfx-thrilling-build-up-and-hit-4-made-at.mp3",
+  "role": "riser",
+  "duration_s": 3.83,
+  "tags": "SFX Thrilling Build-Up and Hit 4 (Made at Paradise AIR).wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\typing\\typing-01-keyboard-typing-tapping-wav.mp3",
+  "role": "typing",
+  "duration_s": 4.14,
+  "tags": "Keyboard Typing Tapping.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\typing\\typing-02-keyboard-typing-001-wav.mp3",
+  "role": "typing",
+  "duration_s": 3.65,
+  "tags": "Keyboard Typing 001.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\notification\\notification-01-notification-sound.mp3",
+  "role": "notification",
+  "duration_s": 0.69,
+  "tags": "Notification Sound",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\notification\\notification-02-chime-notification.mp3",
+  "role": "notification",
+  "duration_s": 0.32,
+  "tags": "Chime Notification",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\notification\\notification-03-doorbell-notification.mp3",
+  "role": "notification",
+  "duration_s": 2.67,
+  "tags": "Doorbell Notification",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\notification\\notification-04-phone-notification.mp3",
+  "role": "notification",
+  "duration_s": 1.89,
+  "tags": "Phone Notification",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\notification\\notification-05-notification-sound.mp3",
+  "role": "notification",
+  "duration_s": 0.41,
+  "tags": "Notification Sound",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\notification\\notification-06-scifi-inspect-sound-ui-or-in-game-notifi.mp3",
+  "role": "notification",
+  "duration_s": 2.47,
+  "tags": "SciFi Inspect Sound, UI, or In-Game Notification 02.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\glitch\\glitch-01-glitch-01.mp3",
+  "role": "glitch",
+  "duration_s": 0.4,
+  "tags": "Glitch 01",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\glitch\\glitch-02-vhs-glitch.mp3",
+  "role": "glitch",
+  "duration_s": 1.21,
+  "tags": "VHS Glitch",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\glitch\\glitch-03-glitch-corruption.mp3",
+  "role": "glitch",
+  "duration_s": 1.34,
+  "tags": "Glitch Corruption",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\glitch\\glitch-04-glitched-sound-1-wav.mp3",
+  "role": "glitch",
+  "duration_s": 0.64,
+  "tags": "glitched sound 1.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\glitch\\glitch-05-glitch-noise-1-electrical-transmission-p.mp3",
+  "role": "glitch",
+  "duration_s": 1.57,
+  "tags": "Glitch Noise 1 - (Electrical, Transmission, Perturbation...)",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\glitch\\glitch-06-odd-glitch-wav.mp3",
+  "role": "glitch",
+  "duration_s": 2.68,
+  "tags": "Odd glitch .wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\sparkle\\sparkle-01-sparkle-loop-wav.mp3",
+  "role": "sparkle",
+  "duration_s": 3.43,
+  "tags": "sparkle loop.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\sparkle\\sparkle-02-sparkling-star-01-wav.mp3",
+  "role": "sparkle",
+  "duration_s": 2.8,
+  "tags": "Sparkling Star 01.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\sparkle\\sparkle-03-sparkling-star-04-wav.mp3",
+  "role": "sparkle",
+  "duration_s": 4.04,
+  "tags": "Sparkling Star 04.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\sparkle\\sparkle-04-sparkling-star-05-wav.mp3",
+  "role": "sparkle",
+  "duration_s": 4.54,
+  "tags": "Sparkling Star 05.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\sparkle\\sparkle-05-sparkle.mp3",
+  "role": "sparkle",
+  "duration_s": 2.76,
+  "tags": "Sparkle",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\sparkle\\sparkle-06-ll-q1860-eng-arlo-barnes-sparkling.wav",
+  "role": "sparkle",
+  "duration_s": 0.94,
+  "tags": "LL-Q1860 (eng)-Arlo Barnes-sparkling",
+  "credit": "Wikimedia Commons (CC0/public domain)"
+ },
+ {
+  "file": "starter\\tick\\tick-01-ticking-clock.mp3",
+  "role": "tick",
+  "duration_s": 3.66,
+  "tags": "Ticking Clock",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\tick\\tick-02-clock-ticking.mp3",
+  "role": "tick",
+  "duration_s": 5.92,
+  "tags": "Clock ticking",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\tick\\tick-03-loopable-ticking-clock.mp3",
+  "role": "tick",
+  "duration_s": 3.99,
+  "tags": "Loopable Ticking Clock",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\tick\\tick-04-ticking-clock-wav.mp3",
+  "role": "tick",
+  "duration_s": 2.01,
+  "tags": "Ticking Clock.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\tick\\tick-05-metal-tick-1.mp3",
+  "role": "tick",
+  "duration_s": 0.15,
+  "tags": "Metal tick 1",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\slide\\slide-04-slide.mp3",
+  "role": "slide",
+  "duration_s": 4.14,
+  "tags": "Slide",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\slide\\slide-05-woosh-slide-in-2-longer.mp3",
+  "role": "slide",
+  "duration_s": 0.95,
+  "tags": "Woosh Slide-in 2 (longer)",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\shutter\\shutter-01-camera-shutter.mp3",
+  "role": "shutter",
+  "duration_s": 0.29,
+  "tags": "Camera Shutter",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\shutter\\shutter-02-camera-shutter-click.mp3",
+  "role": "shutter",
+  "duration_s": 1.56,
+  "tags": "Camera Shutter Click",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\shutter\\shutter-03-1-100-second-camera-shutter.mp3",
+  "role": "shutter",
+  "duration_s": 0.74,
+  "tags": "1/100 second camera shutter",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\shutter\\shutter-04-c220-camera-shutter-release-wav.mp3",
+  "role": "shutter",
+  "duration_s": 0.97,
+  "tags": "C220 camera shutter release.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\shutter\\shutter-05-camera-shutter-analogue-film-slr-1-4-01.mp3",
+  "role": "shutter",
+  "duration_s": 0.67,
+  "tags": "Camera shutter analogue film SLR 1/4 01",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\shutter\\shutter-06-camera-shutter-analogue-film-slr-1-4-02.mp3",
+  "role": "shutter",
+  "duration_s": 0.63,
+  "tags": "Camera shutter analogue film SLR 1/4 02",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\paper\\paper-01-paper-crumpled-001.mp3",
+  "role": "paper",
+  "duration_s": 3.14,
+  "tags": "Paper Crumpled 001",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\paper\\paper-02-paper-flip-3-wav.mp3",
+  "role": "paper",
+  "duration_s": 0.5,
+  "tags": "paper flip 3.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\paper\\paper-03-paper-flip-1-wav.mp3",
+  "role": "paper",
+  "duration_s": 0.44,
+  "tags": "paper flip 1.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\paper\\paper-04-paper-flip-2-wav.mp3",
+  "role": "paper",
+  "duration_s": 0.5,
+  "tags": "paper flip 2.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\paper\\paper-05-ripping-paper.mp3",
+  "role": "paper",
+  "duration_s": 1.96,
+  "tags": "Ripping Paper",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ },
+ {
+  "file": "starter\\paper\\paper-06-papers-flapping-intense-wav.mp3",
+  "role": "paper",
+  "duration_s": 3.67,
+  "tags": "Papers Flapping; Intense.wav",
+  "credit": "Freesound CC0 (see https://freesound.org)"
+ }
+]

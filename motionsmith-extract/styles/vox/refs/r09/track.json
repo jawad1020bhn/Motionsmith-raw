@@ -1,0 +1,80 @@
+[
+ {
+  "name": "key_unlock",
+  "mode": "settle",
+  "t": [
+   4.5,
+   5.75
+  ],
+  "fps": 30.0,
+  "frames": 39,
+  "duration_ms": 1300,
+  "channels": {
+   "closeness_to_end": [
+    0.06,
+    0.32
+   ]
+  },
+  "dominant": "closeness_to_end",
+  "curve": [
+   0.0,
+   0.28,
+   0.19,
+   0.28,
+   0.33,
+   0.07,
+   -0.28,
+   -0.48,
+   -0.6,
+   -0.43,
+   1.0
+  ],
+  "bezier": [
+   0.45,
+   1.29,
+   1.0,
+   -2.22
+  ],
+  "fit_rmse": 0.09,
+  "shape": "ease-in (slow start, fast end)"
+ },
+ {
+  "name": "tile_flip",
+  "mode": "settle",
+  "t": [
+   20.0,
+   21.0
+  ],
+  "fps": 30.0,
+  "frames": 31,
+  "duration_ms": 1033,
+  "channels": {
+   "closeness_to_end": [
+    0.0,
+    1.0
+   ]
+  },
+  "dominant": "closeness_to_end",
+  "curve": [
+   0.0,
+   0.01,
+   0.02,
+   0.04,
+   0.08,
+   0.14,
+   0.27,
+   0.4,
+   0.57,
+   0.8,
+   1.0
+  ],
+  "bezier": [
+   0.83,
+   -0.08,
+   0.97,
+   1.27
+  ],
+  "fit_rmse": 0.013,
+  "shape": "ease-in (slow start, fast end)"
+ }
+]

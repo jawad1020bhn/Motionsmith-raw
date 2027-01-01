@@ -1,0 +1,729 @@
+{
+ "reel": "r06",
+ "format": {
+  "w": 960,
+  "h": 720,
+  "aspect": "4:3",
+  "fps": 24.0,
+  "duration_s": 26.7,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "creator product edit with giant red words (4:3)",
+ "sub_look": "warm wood studio, red rug, green desk; huge red and white bold words that bend, overlap and wrap around the creator",
+ "palette": [
+  {
+   "hex": "#0d090d",
+   "share": 0.463
+  },
+  {
+   "hex": "#2b191c",
+   "share": 0.208
+  },
+  {
+   "hex": "#593124",
+   "share": 0.095
+  },
+  {
+   "hex": "#a8030d",
+   "share": 0.064
+  },
+  {
+   "hex": "#4a6564",
+   "share": 0.046
+  },
+  {
+   "hex": "#949f8e",
+   "share": 0.046
+  },
+  {
+   "hex": "#8e6340",
+   "share": 0.043
+  },
+  {
+   "hex": "#f0eeef",
+   "share": 0.036
+  }
+ ],
+ "fonts": [
+  {
+   "role": "words",
+   "look": "heavy rounded grotesk, red and white, warped/curved, overlapping",
+   "lookalike": "Inter Black (OFL)"
+  },
+  {
+   "role": "UI",
+   "look": "rounded pill button grotesk",
+   "lookalike": "Inter (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 4.0
+  },
+  {
+   "beat": "problem",
+   "t0": 4.0,
+   "t1": 6.7
+  },
+  {
+   "beat": "product",
+   "t0": 6.7,
+   "t1": 10.0
+  },
+  {
+   "beat": "how",
+   "t0": 10.0,
+   "t1": 17.5
+  },
+  {
+   "beat": "benefits",
+   "t0": 17.5,
+   "t1": 24.5
+  },
+  {
+   "beat": "CTA",
+   "t0": 24.5,
+   "t1": 26.7
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 0.5,
+   "beat": "hook",
+   "screen": "saturated red frame of a camera, glitch",
+   "technique": "colour-flash open",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "from first frame",
+   "transition_out": "cut",
+   "colour": "red",
+   "dur_ms": 500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.023,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 0.5,
+   "t1": 1.4,
+   "beat": "hook",
+   "screen": "camera close-up, 'Have you ever filmed something' red/white words",
+   "technique": "giant-words over b-roll",
+   "text_anim": "words pop",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark",
+   "dur_ms": 900,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.546,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.37,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 1.5,
+   "t1": 3.0,
+   "beat": "hook",
+   "screen": "top-down: creator lying on a red round rug; giant red 'EXTEND' letters around",
+   "technique": "giant-type-floor",
+   "text_anim": "letters drop",
+   "camera": "top-down",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "red rug",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 1.533,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.695,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.869,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.043,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 3.0,
+   "t1": 4.0,
+   "beat": "hook",
+   "screen": "creator seated; 'this shot was perfect,' giant red/white stack",
+   "technique": "giant-word stack",
+   "text_anim": "slam",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 3.146,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.518,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 4.0,
+   "t1": 5.4,
+   "beat": "problem",
+   "screen": "wide room with a yellow rug, words with drawn arrows",
+   "technique": "words + arrows",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 1400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 4.075,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.18,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.249,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.598,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 5.5,
+   "t1": 6.6,
+   "beat": "problem",
+   "screen": "creator at the editing desk, 'reshoot' red",
+   "technique": "giant-words",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 1100,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 6.095,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.304,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.432,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 6.75,
+   "t1": 7.2,
+   "beat": "product",
+   "screen": "mint UI pill 'Open editor ↑' then 'Processing…'",
+   "technique": "ui-pill macro",
+   "text_anim": "-",
+   "camera": "macro push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "mint + black",
+   "dur_ms": 450,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 7.175,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 7.25,
+   "t1": 7.75,
+   "beat": "product",
+   "screen": "dark monitors, 'Now I don't' red",
+   "technique": "giant-words",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark",
+   "dur_ms": 500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 7.303,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.5,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 7.75,
+   "t1": 10.0,
+   "beat": "product",
+   "screen": "hand presses an invisible button; product name with mascot icon in red bold",
+   "technique": "hand-touch + product name",
+   "text_anim": "letters slide",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark + red",
+   "dur_ms": 2250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 7.953,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.464,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.789,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.323,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 10.0,
+   "t1": 11.0,
+   "beat": "how",
+   "screen": "creator with a film camera, 'look at this Take'",
+   "technique": "b-roll + words",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "green",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 10.24,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.403,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 11.0,
+   "t1": 14.2,
+   "beat": "how",
+   "screen": "talker, words 'simply ask it to keep going' wrap around",
+   "technique": "wrap-words",
+   "text_anim": "words orbit",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm dark",
+   "dur_ms": 3200,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 11.169,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.343,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.796,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.97,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 14.25,
+   "t1": 17.5,
+   "beat": "how",
+   "screen": "lamp/clock scene, '30 seconds' red big",
+   "technique": "giant-number",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "orange",
+   "dur_ms": 3250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 14.582,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.907,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.058,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.232,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 17.5,
+   "t1": 20.0,
+   "beat": "benefits",
+   "screen": "podcast desk, 'same face, voice and motion' stack",
+   "technique": "giant-word stack",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 17.531,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 17.856,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.135,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.425,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 20.0,
+   "t1": 22.1,
+   "beat": "benefits",
+   "screen": "blue close-up, 'the dialogue, music, it all generated'",
+   "technique": "giant-words",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "blue",
+   "dur_ms": 2100,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 20.155,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 20.283,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 20.48,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 20.759,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 22.25,
+   "t1": 24.4,
+   "beat": "benefits",
+   "screen": "phone in hands, 'your scene doesn't have to'",
+   "technique": "giant-words",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark",
+   "dur_ms": 2150,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 22.465,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.639,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.767,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 23.081,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 24.5,
+   "t1": 26.7,
+   "beat": "CTA",
+   "screen": "talker close, comment CTA in small words",
+   "technique": "talker + words",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "warm",
+   "dur_ms": 2200,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 24.567,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 24.927,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 25.078,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 25.368,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "EXTEND letters",
+   "t0": 2.0,
+   "t1": 2.9,
+   "mode": "enter",
+   "active_ms": 958,
+   "curve": [
+    0.0,
+    0.01,
+    0.03,
+    0.05,
+    0.08,
+    0.09,
+    0.1,
+    0.12,
+    0.37,
+    0.46,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "area_pct: [3.54, 46.83]",
+   "notes": "fit rmse 0.096; curve shape only, read the strip"
+  },
+  {
+   "name": "shot was perfect stack",
+   "t0": 3.2,
+   "t1": 3.9,
+   "mode": "enter",
+   "active_ms": 750,
+   "curve": [
+    0.0,
+    1.17,
+    1.25,
+    1.23,
+    1.21,
+    1.13,
+    1.14,
+    1.12,
+    1.03,
+    0.93,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "height_pct: [70.83, 83.75]",
+   "notes": "fit rmse 0.045; curve shape only, read the strip"
+  },
+  {
+   "name": "30 seconds",
+   "t0": 14.7,
+   "t1": 15.4,
+   "mode": "enter",
+   "active_ms": 750,
+   "curve": [
+    0.0,
+    0.19,
+    0.38,
+    0.61,
+    0.74,
+    0.82,
+    0.89,
+    0.93,
+    0.96,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.36,
+    0.61,
+    0.22,
+    0.86
+   ],
+   "from_to": "height_pct: [63.89, 81.25]",
+   "notes": "fit rmse 0.008"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "giant-word-stack",
+   "name": "Giant word stacks",
+   "description": "Two-tone (red/white) heavy words stack and overlap across most of the frame, partly behind the subject.",
+   "numbers": "words 15-30% of frame height, 2-4 per stack",
+   "sfx": "slam per word"
+  },
+  {
+   "id": "wrap-words",
+   "name": "Words wrapping around the talker",
+   "description": "Words orbit in 3D around the head and pass behind it.",
+   "numbers": "arc ~1.2x head width",
+   "sfx": "swoosh"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 86,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 2,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 208,
+  "still_ratio": 0.009,
+  "shots": 16,
+  "hits_per_s": 3.3,
+  "cuts_per_s": 0.56,
+  "notes": "15 detected cuts; 33.1 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 86, 'click / tick / pop': 2}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "Two colours (red, white) are enough for all type.",
+  "Putting words partly behind the subject needs a clean cut-out.",
+  "The hand-touch product beat works without showing much UI."
+ ],
+ "edit": {
+  "captions": {
+   "words_per_card": "2-6 (stacks)",
+   "highlight": "red vs white",
+   "position": "everywhere, partly behind subject",
+   "entrance": "slam + warp"
+  },
+  "cuts_per_s": 0.6,
+  "punch_in_pct": "n/a",
+  "broll_share": "~60%",
+  "framing": "medium + top-down",
+  "sound_on_cuts": "hits"
+ }
+}

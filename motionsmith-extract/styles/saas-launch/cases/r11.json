@@ -1,0 +1,521 @@
+{
+ "reel": "r11",
+ "format": {
+  "w": 1280,
+  "h": 720,
+  "aspect": "16:9",
+  "fps": 30,
+  "duration_s": 10.35,
+  "audio": true,
+  "music": "yes (47 onsets, many on a ~313 ms grid e.g. 2.043/2.357/2.670/2.995 = beat; ignored)"
+ },
+ "type": "finished",
+ "sub_look": "object-journey micro-story: black open with 3D flock of poster cards, then pale sage UI stage (#dee3df) with a dotted grid; one physical object (a poster card) is picked, carried and dropped into a review field; green 'success' accent; ends on a 3-dot logo over a darkening background",
+ "palette": [
+  "#030203",
+  "#dee3df",
+  "#c2cbc0",
+  "#f4f7fb",
+  "#5f5f60",
+  "#232329",
+  "#42c5b3",
+  "#b08d6b"
+ ],
+ "fonts": [
+  {
+   "role": "hook + field text",
+   "look": "neutral grotesk, regular/medium, sentence case, white on black then black on sage; field text ~5% frame height",
+   "lookalike": "Inter or Geist (OFL)"
+  },
+  {
+   "role": "credit",
+   "look": "tiny grey grotesk under logo",
+   "lookalike": "Inter Regular (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0.0,
+   "t1": 1.13
+  },
+  {
+   "beat": "choose",
+   "t0": 1.13,
+   "t1": 3.2
+  },
+  {
+   "beat": "review",
+   "t0": 3.2,
+   "t1": 5.1
+  },
+  {
+   "beat": "share",
+   "t0": 5.1,
+   "t1": 7.35
+  },
+  {
+   "beat": "brand",
+   "t0": 7.35,
+   "t1": 10.35
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 0.45,
+   "beat": "hook",
+   "screen": "black; 'Can't choose a film?' white",
+   "technique": "blur-rise-words",
+   "text_anim": "word by word, each blur 40px->1px with slight rise, ~150 ms between words",
+   "camera": "none",
+   "transition_in": "from black",
+   "transition_out": "text slides left and shrinks as cards arrive",
+   "colour": "white on #030203",
+   "dur_ms": 400,
+   "easing": "cubic-bezier(0.60,0.01,0.26,0.85), rmse 0.004",
+   "sfx": [
+    {
+     "t": 0.15,
+     "type": "swell (music)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 0.43,
+   "t1": 1.13,
+   "beat": "hook",
+   "screen": "flock of rounded movie-poster cards with white backs tumbling in 3D on the right, emoji stickers (thinking face, '?') on cards",
+   "technique": "card-flock-3d",
+   "text_anim": "headline moves left, shrinks to ~40% and later blurs out",
+   "camera": "slight orbit",
+   "transition_in": "cards fly in from depth, white back flips to poster (image appears through a growing blob mask)",
+   "transition_out": "cluster blurs, hard cut to light",
+   "colour": "saturated posters on black, white card rims",
+   "dur_ms": 700,
+   "easing": "cubic-bezier(0.34,0.82,0.00,0.92) (fast arrival, rmse 0.015)",
+   "sfx": [
+    {
+     "t": 0.46,
+     "type": "swell (music)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 1.13,
+   "t1": 3.2,
+   "beat": "choose",
+   "screen": "light wall of poster cards in a tilted 3D grid; hand cursor picks Mulholland Dr. which lifts and tilts",
+   "technique": "poster-wall-pick",
+   "text_anim": "none",
+   "camera": "rotate 0->8 deg + zoom 1.00->1.13 over 1767 ms",
+   "transition_in": "two hard cuts 1.133/1.167 (1-frame flash)",
+   "transition_out": "cut to UI",
+   "colour": "white wall, posters full colour",
+   "dur_ms": 2070,
+   "easing": "zoom cubic-bezier(0.69,-0.25,0.04,1.19) (rmse 0.011), slight overshoot",
+   "sfx": [
+    {
+     "t": 1.04,
+     "type": "whoosh into cut",
+     "lead_ms": 90
+    }
+   ]
+  },
+  {
+   "t0": 3.2,
+   "t1": 4.4,
+   "beat": "review",
+   "screen": "sage UI with dotted grid, '+ Write your reviews all in one place' field; carried poster rises from bottom with hand cursor",
+   "technique": "carry-object + type-on-field",
+   "text_anim": "field types ~70-100 ms/char while card travels",
+   "camera": "static, slight drift",
+   "transition_in": "hard cut 3.2",
+   "transition_out": "drop",
+   "colour": "black text on #dee3df / white field",
+   "dur_ms": 1200,
+   "easing": "card y 86%->41%, cubic-bezier(0.08,0.24,0.57,0.88), 733 ms, rmse 0.009",
+   "sfx": [
+    {
+     "t": 3.16,
+     "type": "whoosh on cut",
+     "lead_ms": 40
+    }
+   ]
+  },
+  {
+   "t0": 4.4,
+   "t1": 5.1,
+   "beat": "review",
+   "screen": "card drops into the field: field flashes mint green, poster shrinks to a green-tinted thumbnail, then 5 green stars + title appear",
+   "technique": "drop-into-field",
+   "text_anim": "typing continues ('places'), stars fill L->R",
+   "camera": "static",
+   "transition_in": "card scales down into slot ~100 ms",
+   "transition_out": "whip right",
+   "colour": "mint field flash ~#bfeccb (approx), green thumbnail tint fades out over ~250 ms",
+   "dur_ms": 700,
+   "easing": "drop ~100 ms, tint fade ~250 ms (from frames)",
+   "sfx": [
+    {
+     "t": 4.53,
+     "type": "swell (music); drop not separately audible",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 5.1,
+   "t1": 6.1,
+   "beat": "share",
+   "screen": "whip pan to field's bottom-right: black round send button with green arrow; cursor clicks",
+   "technique": "whip-pan + cursor-click",
+   "text_anim": "-",
+   "camera": "pan_x -1.6%->-12.4% in 433 ms with motion blur",
+   "transition_in": "whip",
+   "transition_out": "button squash",
+   "colour": "black button, green arrow",
+   "dur_ms": 1000,
+   "easing": "cubic-bezier(0.45,0.99,0.00,1.07), rmse 0.028",
+   "sfx": [
+    {
+     "t": 5.2,
+     "type": "whoosh (music-masked)",
+     "lead_ms": -100
+    }
+   ]
+  },
+  {
+   "t0": 6.1,
+   "t1": 7.35,
+   "beat": "share",
+   "screen": "send button squashes into an egg-shaped blob and leaves; 3 friend avatars pop in from above and spread",
+   "technique": "squash-to-avatars",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "button squash 100 ms",
+   "transition_out": "avatars bump each other ~7.0 s",
+   "colour": "avatar circles with black/white rims on sage",
+   "dur_ms": 1250,
+   "easing": "spread width 26%->78%, cubic-bezier(0.12,0.08,0.00,0.70), 433 ms, rmse 0.003",
+   "sfx": [
+    {
+     "t": 6.47,
+     "type": "swell (music)",
+     "lead_ms": -230
+    }
+   ]
+  },
+  {
+   "t0": 7.35,
+   "t1": 8.35,
+   "beat": "brand",
+   "screen": "background darkens; avatars tint orange/green/blue and slide together into 3 overlapping dots = logo",
+   "technique": "avatars-to-logo-dots",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "-",
+   "transition_out": "zoom out",
+   "colour": "bg #dee3df -> #232329 linear 1167 ms; dots orange/green/cyan (approx #f47a1a/#2ee05a/#4cc4ef)",
+   "dur_ms": 1000,
+   "easing": "merge cubic-bezier(0.07,0.00,1.00,1.07) 467 ms (~linear, rmse 0.002)",
+   "sfx": [
+    {
+     "t": 7.73,
+     "type": "swell (music)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 8.35,
+   "t1": 10.35,
+   "beat": "brand",
+   "screen": "3-dot logo shrinks; tiny 'concept by ...' credit fades under it",
+   "technique": "logo-pull-back",
+   "text_anim": "credit fades in",
+   "camera": "zoom 1.00->0.76 in 667 ms",
+   "transition_in": "-",
+   "transition_out": "fade to black",
+   "colour": "dots on #232329",
+   "dur_ms": 2000,
+   "easing": "cubic-bezier(0.68,0.09,0.14,0.70), rmse 0.009",
+   "sfx": [
+    {
+     "t": 9.94,
+     "type": "click (low confidence)",
+     "lead_ms": 0
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "title-blur-rise",
+   "t0": 0.1,
+   "t1": 0.45,
+   "active_ms": 400,
+   "curve": [
+    0.0,
+    0.0,
+    0.05,
+    0.15,
+    0.33,
+    0.57,
+    0.75,
+    0.87,
+    0.93,
+    0.97,
+    1.0
+   ],
+   "bezier": [
+    0.6,
+    0.01,
+    0.26,
+    0.85
+   ],
+   "from_to": "blur 40px -> 1.25px",
+   "notes": "rmse 0.004"
+  },
+  {
+   "name": "card-flock-enter",
+   "t0": 0.43,
+   "t1": 0.9,
+   "active_ms": 500,
+   "curve": [
+    0.0,
+    0.26,
+    0.63,
+    0.84,
+    0.91,
+    0.93,
+    0.93,
+    0.95,
+    0.99,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.34,
+    0.82,
+    0.0,
+    0.92
+   ],
+   "from_to": "cluster size 14% -> 57%",
+   "notes": "rmse 0.015; white card backs, images grow in via blob mask"
+  },
+  {
+   "name": "card-rise-carry",
+   "t0": 3.2,
+   "t1": 3.9,
+   "active_ms": 733,
+   "curve": [
+    0.0,
+    0.2,
+    0.35,
+    0.45,
+    0.56,
+    0.68,
+    0.77,
+    0.84,
+    0.91,
+    0.96,
+    1.0
+   ],
+   "bezier": [
+    0.08,
+    0.24,
+    0.57,
+    0.88
+   ],
+   "from_to": "card y 86% -> 41%",
+   "notes": "rmse 0.009; cursor stays glued to card"
+  },
+  {
+   "name": "whip-to-send",
+   "t0": 5.1,
+   "t1": 5.5,
+   "active_ms": 433,
+   "curve": [
+    0.0,
+    0.19,
+    0.56,
+    0.92,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.45,
+    0.99,
+    0.0,
+    1.07
+   ],
+   "from_to": "pan_x -1.6% -> -12.4%",
+   "notes": "rmse 0.028; done in ~170 ms then still"
+  },
+  {
+   "name": "avatars-spread",
+   "t0": 6.2,
+   "t1": 6.6,
+   "active_ms": 433,
+   "curve": [
+    0.0,
+    0.25,
+    0.47,
+    0.6,
+    0.69,
+    0.77,
+    0.83,
+    0.89,
+    0.93,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.12,
+    0.08,
+    0.0,
+    0.7
+   ],
+   "from_to": "row width 26% -> 78% of crop",
+   "notes": "rmse 0.003"
+  },
+  {
+   "name": "logo-pull-back",
+   "t0": 8.35,
+   "t1": 8.95,
+   "active_ms": 667,
+   "curve": [
+    0.0,
+    0.03,
+    0.07,
+    0.11,
+    0.33,
+    0.59,
+    0.75,
+    0.85,
+    0.92,
+    0.97,
+    1.0
+   ],
+   "bezier": [
+    0.68,
+    0.09,
+    0.14,
+    0.7
+   ],
+   "from_to": "zoom 1.00 -> 0.76",
+   "notes": "rmse 0.009"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "card-flock-3d",
+   "name": "3D poster-card flock",
+   "description": "Rounded cards with white backs tumble in from depth; images grow inside them through a blob mask; emoji stickers on corners add personality.",
+   "numbers": "500 ms arrival, cubic-bezier(0.34,0.82,0.00,0.92), ~6 cards",
+   "sfx": "flutter / card whoosh with soft pops"
+  },
+  {
+   "id": "carry-object",
+   "name": "Carry one object through the story",
+   "description": "The picked poster is the hero: lifted from a wall, carried by the hand cursor into the next scene and dropped into the input field.",
+   "numbers": "rise 733 ms; drop ~100 ms",
+   "sfx": "lift whoosh, drop thud/pop"
+  },
+  {
+   "id": "drop-into-field",
+   "name": "Drop with success flash",
+   "description": "On drop the field flashes mint green and the item shrinks into a green-tinted thumbnail that fades to true colour; stars fill in.",
+   "numbers": "flash/tint ~250 ms; stars fill L->R",
+   "sfx": "soft pop + small sparkle"
+  },
+  {
+   "id": "whip-pan",
+   "name": "Fast whip to the next control",
+   "description": "Camera whips sideways with motion blur to the send button and stops dead.",
+   "numbers": "433 ms, ~92% done by 130 ms",
+   "sfx": "short whoosh"
+  },
+  {
+   "id": "squash-to-avatars",
+   "name": "Button squash becomes recipients",
+   "description": "Send button squashes like jelly and leaves; three avatar circles pop in and spread apart, then jostle.",
+   "numbers": "squash 100 ms, spread 433 ms",
+   "sfx": "squish + 3 staggered pops"
+  },
+  {
+   "id": "avatars-to-logo-dots",
+   "name": "People become the logo",
+   "description": "Background darkens while avatars tint to brand colours and slide together into the 3-dot logo.",
+   "numbers": "bg 1167 ms linear, merge 467 ms, logo zoom 1.00->0.76 667 ms",
+   "sfx": "tonal shimmer resolving into a soft hit"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "title-blur-rise",
+   "type": "soft swell / texter",
+   "gain_db": -12,
+   "lead_s": 0.07
+  },
+  {
+   "event": "card-flock-3d",
+   "type": "whoosh + pops",
+   "gain_db": -10,
+   "lead_s": 0.12
+  },
+  {
+   "event": "drop-into-field",
+   "type": "pop + sparkle",
+   "gain_db": -8,
+   "lead_s": 0.04
+  },
+  {
+   "event": "whip-pan",
+   "type": "short whoosh",
+   "gain_db": -12,
+   "lead_s": 0.12
+  },
+  {
+   "event": "send click",
+   "type": "click",
+   "gain_db": -10,
+   "lead_s": 0.05
+  },
+  {
+   "event": "squash-to-avatars",
+   "type": "staggered pops",
+   "gain_db": -10,
+   "lead_s": 0.05
+  },
+  {
+   "event": "avatars-to-logo-dots",
+   "type": "tonal shimmer into soft hit",
+   "gain_db": -10,
+   "lead_s": 0.11
+  }
+ ],
+ "stats": {
+  "move_median_ms": 667,
+  "still_ratio": 0.274,
+  "shots": 9,
+  "hits_per_s": null,
+  "notes": "music on a ~313 ms beat grid masks SFX; 3 cuts (1.133/1.167 double-cut flash, 3.2); only 5 motion bursts, but almost always something is moving"
+ },
+ "lessons": [
+  "Give the viewer ONE object to follow (the poster) across scenes; it explains the product flow without words.",
+  "Dark-to-light hook: black stage for the question, bright UI stage for the answer.",
+  "Small success feedback (mint flash, green-tinted thumbnail, stars) makes a plain input field feel alive.",
+  "Whip pans that finish in ~130 ms and stop dead feel snappy; avoid long eased pans between UI controls.",
+  "End by turning the people (avatars) into the logo dots: the brand literally is the community.",
+  "Avoid: the hook text is small and only on screen ~0.7 s; the 1-frame double cut at 1.13 s reads as a glitch."
+ ]
+}

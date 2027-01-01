@@ -1,0 +1,1343 @@
+[
+  {
+    "slug": "sound-design",
+    "name": "Sound Design",
+    "category": "sfx",
+    "version": 1,
+    "size": 17177,
+    "folder": "sound-design/v1",
+    "description": "Sound design kit: SFX skill (picture-locked sound rules, earshot checks required), sound guide (which sound fits which movement, timing, levels) and links to 69 free CC0 starter sounds."
+  },
+  {
+    "slug": "font-geist",
+    "name": "Geist",
+    "category": "fonts",
+    "version": 2,
+    "size": 181119,
+    "folder": "font-geist/v2",
+    "description": "Crisp Swiss-style product sans"
+  },
+  {
+    "slug": "res-paper-cardboard",
+    "name": "Paper and cardboard",
+    "category": "resources",
+    "version": 1,
+    "size": 890779,
+    "folder": "res-paper-cardboard/v1",
+    "description": "Scanned paper and cardboard surfaces for collage backgrounds."
+  },
+  {
+    "slug": "font-instrument-sans",
+    "name": "Instrument Sans",
+    "category": "fonts",
+    "version": 2,
+    "size": 234620,
+    "folder": "font-instrument-sans/v2",
+    "description": "Sharp, slightly condensed UI grotesk"
+  },
+  {
+    "slug": "res-vintage-newspapers",
+    "name": "Vintage newspapers",
+    "category": "resources",
+    "version": 1,
+    "size": 1855314,
+    "folder": "res-vintage-newspapers/v1",
+    "description": "Old front pages and clippings to cut up for headlines and evidence shots."
+  },
+  {
+    "slug": "font-bricolage-grotesque",
+    "name": "Bricolage Grotesque",
+    "category": "fonts",
+    "version": 2,
+    "size": 255232,
+    "folder": "font-bricolage-grotesque/v2",
+    "description": "Characterful grotesk for bold launch headlines"
+  },
+  {
+    "slug": "res-old-documents",
+    "name": "Old documents and letters",
+    "category": "resources",
+    "version": 1,
+    "size": 3203782,
+    "folder": "res-old-documents/v1",
+    "description": "Manuscripts, letters and old pages for document close-ups."
+  },
+  {
+    "slug": "font-onest",
+    "name": "Onest",
+    "category": "fonts",
+    "version": 2,
+    "size": 110455,
+    "folder": "font-onest/v2",
+    "description": "Warm, modern interface sans"
+  },
+  {
+    "slug": "res-vintage-maps",
+    "name": "Vintage maps",
+    "category": "resources",
+    "version": 1,
+    "size": 1880007,
+    "folder": "res-vintage-maps/v1",
+    "description": "Antique maps and charts for history and geography stories."
+  },
+  {
+    "slug": "res-archive-industry",
+    "name": "Archive: industry and cities",
+    "category": "resources",
+    "version": 1,
+    "size": 1592418,
+    "folder": "res-archive-industry/v1",
+    "description": "Historic factories, streets and skylines for cutouts and parallax."
+  },
+  {
+    "slug": "font-plus-jakarta-sans",
+    "name": "Plus Jakarta Sans",
+    "category": "fonts",
+    "version": 2,
+    "size": 168268,
+    "folder": "font-plus-jakarta-sans/v2",
+    "description": "Soft geometric startup headline face"
+  },
+  {
+    "slug": "res-archive-tech",
+    "name": "Archive: machines and transport",
+    "category": "resources",
+    "version": 1,
+    "size": 683889,
+    "folder": "res-archive-tech/v1",
+    "description": "Old planes, ships, cars and machines."
+  },
+  {
+    "slug": "font-manrope",
+    "name": "Manrope",
+    "category": "fonts",
+    "version": 2,
+    "size": 70285,
+    "folder": "font-manrope/v2",
+    "description": "Precise geometric sans for numbers and UI"
+  },
+  {
+    "slug": "res-space-earth",
+    "name": "Rockets and space",
+    "category": "resources",
+    "version": 1,
+    "size": 904266,
+    "folder": "res-space-earth/v1",
+    "description": "Rocket launches and spacecraft for science and tech stories."
+  },
+  {
+    "slug": "font-sora",
+    "name": "Sora",
+    "category": "fonts",
+    "version": 2,
+    "size": 62762,
+    "folder": "font-sora/v2",
+    "description": "Wide techy sans for futuristic products"
+  },
+  {
+    "slug": "font-hanken-grotesk",
+    "name": "Hanken Grotesk",
+    "category": "fonts",
+    "version": 2,
+    "size": 149000,
+    "folder": "font-hanken-grotesk/v2",
+    "description": "Neutral grotesk with a premium feel"
+  },
+  {
+    "slug": "res-world-maps",
+    "name": "World maps (vector)",
+    "category": "resources",
+    "version": 1,
+    "size": 396071,
+    "folder": "res-world-maps/v1",
+    "description": "Editable world maps: every country is its own shape, named by ISO code, ready to highlight and animate."
+  },
+  {
+    "slug": "res-icons-line",
+    "name": "Line icons (1,400+)",
+    "category": "resources",
+    "version": 1,
+    "size": 623860,
+    "folder": "res-icons-line/v1",
+    "description": "Lucide's full clean line icon set as editable SVG, for UI scenes and explainers."
+  },
+  {
+    "slug": "font-schibsted-grotesk",
+    "name": "Schibsted Grotesk",
+    "category": "fonts",
+    "version": 2,
+    "size": 184394,
+    "folder": "font-schibsted-grotesk/v2",
+    "description": "Confident newsroom-grade grotesk"
+  },
+  {
+    "slug": "font-funnel-display",
+    "name": "Funnel Display",
+    "category": "fonts",
+    "version": 2,
+    "size": 30789,
+    "folder": "font-funnel-display/v2",
+    "description": "Distinctive display sans for hero lines"
+  },
+  {
+    "slug": "res-halftone-print",
+    "name": "Halftone and print",
+    "category": "resources",
+    "version": 1,
+    "size": 147421,
+    "folder": "res-halftone-print/v1",
+    "description": "Transparent halftone gradients for that printed magazine look."
+  },
+  {
+    "slug": "res-grain-dust",
+    "name": "Film grain and dust",
+    "category": "resources",
+    "version": 1,
+    "size": 2474927,
+    "folder": "res-grain-dust/v1",
+    "description": "Transparent grain and scratch layers: loop them over a scene for a filmed feel."
+  },
+  {
+    "slug": "font-host-grotesk",
+    "name": "Host Grotesk",
+    "category": "fonts",
+    "version": 2,
+    "size": 90230,
+    "folder": "font-host-grotesk/v2",
+    "description": "Friendly tech grotesk"
+  },
+  {
+    "slug": "font-albert-sans",
+    "name": "Albert Sans",
+    "category": "fonts",
+    "version": 2,
+    "size": 136297,
+    "folder": "font-albert-sans/v2",
+    "description": "Clean geometric for dashboards"
+  },
+  {
+    "slug": "res-light-leaks",
+    "name": "Light leaks and vignette",
+    "category": "resources",
+    "version": 1,
+    "size": 213357,
+    "folder": "res-light-leaks/v1",
+    "description": "Warm and cool light leaks. Set to Screen blend for cuts and flashes."
+  },
+  {
+    "slug": "font-figtree",
+    "name": "Figtree",
+    "category": "fonts",
+    "version": 2,
+    "size": 73421,
+    "folder": "font-figtree/v2",
+    "description": "Light, friendly product sans"
+  },
+  {
+    "slug": "res-screen-overlays",
+    "name": "Scanlines and screens",
+    "category": "resources",
+    "version": 1,
+    "size": 1456,
+    "folder": "res-screen-overlays/v1",
+    "description": "CRT scanlines and a phone safe-area guide for vertical video."
+  },
+  {
+    "slug": "font-space-grotesk",
+    "name": "Space Grotesk",
+    "category": "fonts",
+    "version": 2,
+    "size": 66168,
+    "folder": "font-space-grotesk/v2",
+    "description": "Quirky developer-flavoured grotesk"
+  },
+  {
+    "slug": "res-torn-paper",
+    "name": "Torn paper edges",
+    "category": "resources",
+    "version": 1,
+    "size": 409340,
+    "folder": "res-torn-paper/v1",
+    "description": "Transparent torn strips to reveal or frame a scene."
+  },
+  {
+    "slug": "font-red-hat-display",
+    "name": "Red Hat Display",
+    "category": "fonts",
+    "version": 2,
+    "size": 106330,
+    "folder": "font-red-hat-display/v2",
+    "description": "Bold geometric brand headlines"
+  },
+  {
+    "slug": "res-tape-pins",
+    "name": "Tape, pins and string",
+    "category": "resources",
+    "version": 1,
+    "size": 112042,
+    "folder": "res-tape-pins/v1",
+    "description": "Masking tape, pushpins and red string for evidence-board scenes."
+  },
+  {
+    "slug": "font-geist-mono",
+    "name": "Geist Mono",
+    "category": "fonts",
+    "version": 2,
+    "size": 190200,
+    "folder": "font-geist-mono/v2",
+    "description": "Code and terminal scenes"
+  },
+  {
+    "slug": "res-marker-marks",
+    "name": "Marker circles and arrows",
+    "category": "resources",
+    "version": 1,
+    "size": 7100,
+    "folder": "res-marker-marks/v1",
+    "description": "Hand-drawn circles, underlines, arrows and strikes as SVG, so the AI can draw them on."
+  },
+  {
+    "slug": "res-gradient-mesh",
+    "name": "Gradient backgrounds",
+    "category": "resources",
+    "version": 1,
+    "size": 997286,
+    "folder": "res-gradient-mesh/v1",
+    "description": "Soft mesh gradients in dark and light moods for product scenes."
+  },
+  {
+    "slug": "font-jetbrains-mono",
+    "name": "JetBrains Mono",
+    "category": "fonts",
+    "version": 2,
+    "size": 190529,
+    "folder": "font-jetbrains-mono/v2",
+    "description": "Readable code on screen"
+  },
+  {
+    "slug": "res-grids-patterns",
+    "name": "Grids and dot patterns",
+    "category": "resources",
+    "version": 1,
+    "size": 3559,
+    "folder": "res-grids-patterns/v1",
+    "description": "Tile-ready grids and dots to sit behind UI cards."
+  },
+  {
+    "slug": "font-martian-mono",
+    "name": "Martian Mono",
+    "category": "fonts",
+    "version": 2,
+    "size": 79720,
+    "folder": "font-martian-mono/v2",
+    "description": "Wide mono for data and labels"
+  },
+  {
+    "slug": "font-dm-mono",
+    "name": "DM Mono",
+    "category": "fonts",
+    "version": 2,
+    "size": 166746,
+    "folder": "font-dm-mono/v2",
+    "description": "Elegant mono for small UI labels"
+  },
+  {
+    "slug": "res-ui-kit",
+    "name": "UI kit: frames, cursors and cards",
+    "category": "resources",
+    "version": 1,
+    "size": 3421,
+    "folder": "res-ui-kit/v1",
+    "description": "Browser, phone and laptop frames, cursors, toast and chart cards as editable SVG."
+  },
+  {
+    "slug": "font-be-vietnam-pro",
+    "name": "Be Vietnam Pro",
+    "category": "fonts",
+    "version": 1,
+    "size": 973264,
+    "folder": "font-be-vietnam-pro/v1",
+    "description": "Polished Vietnamese-designed product sans"
+  },
+  {
+    "slug": "res-lower-thirds-captions",
+    "name": "Lower thirds and caption plates",
+    "category": "resources",
+    "version": 1,
+    "size": 3503,
+    "folder": "res-lower-thirds-captions/v1",
+    "description": "Name bars, caption pills, stickers and a progress bar for talking-head edits."
+  },
+  {
+    "slug": "font-outfit",
+    "name": "Outfit",
+    "category": "fonts",
+    "version": 1,
+    "size": 58389,
+    "folder": "font-outfit/v1",
+    "description": "Clean geometric brand sans"
+  },
+  {
+    "slug": "font-space-mono",
+    "name": "Space Mono",
+    "category": "fonts",
+    "version": 1,
+    "size": 199777,
+    "folder": "font-space-mono/v1",
+    "description": "Retro-tech mono for labels"
+  },
+  {
+    "slug": "font-ibm-plex-sans",
+    "name": "IBM Plex Sans",
+    "category": "fonts",
+    "version": 1,
+    "size": 630940,
+    "folder": "font-ibm-plex-sans/v1",
+    "description": "Engineered enterprise sans"
+  },
+  {
+    "slug": "font-sometype-mono",
+    "name": "Sometype Mono",
+    "category": "fonts",
+    "version": 1,
+    "size": 73786,
+    "folder": "font-sometype-mono/v1",
+    "description": "Modern coding mono"
+  },
+  {
+    "slug": "font-readex-pro",
+    "name": "Readex Pro",
+    "category": "fonts",
+    "version": 1,
+    "size": 154406,
+    "folder": "font-readex-pro/v1",
+    "description": "Very legible interface sans"
+  },
+  {
+    "slug": "font-epilogue",
+    "name": "Epilogue",
+    "category": "fonts",
+    "version": 1,
+    "size": 215993,
+    "folder": "font-epilogue/v1",
+    "description": "Variable grotesk with character"
+  },
+  {
+    "slug": "font-wix-madefor-display",
+    "name": "Wix Madefor Display",
+    "category": "fonts",
+    "version": 1,
+    "size": 57286,
+    "folder": "font-wix-madefor-display/v1",
+    "description": "Crisp product headlines"
+  },
+  {
+    "slug": "font-dm-sans",
+    "name": "DM Sans",
+    "category": "fonts",
+    "version": 1,
+    "size": 252175,
+    "folder": "font-dm-sans/v1",
+    "description": "Low-contrast geometric UI face"
+  },
+  {
+    "slug": "font-mona-sans",
+    "name": "Mona Sans",
+    "category": "fonts",
+    "version": 1,
+    "size": 432034,
+    "folder": "font-mona-sans/v1",
+    "description": "GitHub-born strong grotesk"
+  },
+  {
+    "slug": "font-hubot-sans",
+    "name": "Hubot Sans",
+    "category": "fonts",
+    "version": 1,
+    "size": 416378,
+    "folder": "font-hubot-sans/v1",
+    "description": "Techy companion to Mona Sans"
+  },
+  {
+    "slug": "font-golos-text",
+    "name": "Golos Text",
+    "category": "fonts",
+    "version": 1,
+    "size": 96498,
+    "folder": "font-golos-text/v1",
+    "description": "Screen-first grotesk"
+  },
+  {
+    "slug": "font-afacad",
+    "name": "Afacad",
+    "category": "fonts",
+    "version": 1,
+    "size": 117268,
+    "folder": "font-afacad/v1",
+    "description": "Compact humanist labels"
+  },
+  {
+    "slug": "font-rethink-sans",
+    "name": "Rethink Sans",
+    "category": "fonts",
+    "version": 1,
+    "size": 125486,
+    "folder": "font-rethink-sans/v1",
+    "description": "Modernised geometric sans"
+  },
+  {
+    "slug": "font-red-hat-mono",
+    "name": "Red Hat Mono",
+    "category": "fonts",
+    "version": 1,
+    "size": 79487,
+    "folder": "font-red-hat-mono/v1",
+    "description": "Friendly code mono"
+  },
+  {
+    "slug": "font-lexend",
+    "name": "Lexend",
+    "category": "fonts",
+    "version": 1,
+    "size": 92539,
+    "folder": "font-lexend/v1",
+    "description": "Built for reading speed, perfect for on-screen teaching"
+  },
+  {
+    "slug": "font-gabarito",
+    "name": "Gabarito",
+    "category": "fonts",
+    "version": 2,
+    "size": 78090,
+    "folder": "font-gabarito/v2",
+    "description": "Bold, friendly geometric headlines"
+  },
+  {
+    "slug": "font-fredoka",
+    "name": "Fredoka",
+    "category": "fonts",
+    "version": 2,
+    "size": 104463,
+    "folder": "font-fredoka/v2",
+    "description": "Round, approachable titles"
+  },
+  {
+    "slug": "font-shantell-sans",
+    "name": "Shantell Sans",
+    "category": "fonts",
+    "version": 2,
+    "size": 1385379,
+    "folder": "font-shantell-sans/v2",
+    "description": "Marker-like handwriting that stays readable"
+  },
+  {
+    "slug": "font-fraunces",
+    "name": "Fraunces",
+    "category": "fonts",
+    "version": 2,
+    "size": 545136,
+    "folder": "font-fraunces/v2",
+    "description": "Warm soft serif with personality"
+  },
+  {
+    "slug": "font-young-serif",
+    "name": "Young Serif",
+    "category": "fonts",
+    "version": 2,
+    "size": 52405,
+    "folder": "font-young-serif/v2",
+    "description": "Heavy old-style serif for chapter titles"
+  },
+  {
+    "slug": "font-bagel-fat-one",
+    "name": "Bagel Fat One",
+    "category": "fonts",
+    "version": 2,
+    "size": 665161,
+    "folder": "font-bagel-fat-one/v2",
+    "description": "Chubby playful display"
+  },
+  {
+    "slug": "font-dynapuff",
+    "name": "DynaPuff",
+    "category": "fonts",
+    "version": 2,
+    "size": 121260,
+    "folder": "font-dynapuff/v2",
+    "description": "Bouncy puffy letters that animate well"
+  },
+  {
+    "slug": "font-kalam",
+    "name": "Kalam",
+    "category": "fonts",
+    "version": 2,
+    "size": 569786,
+    "folder": "font-kalam/v2",
+    "description": "Natural handwritten notes"
+  },
+  {
+    "slug": "font-patrick-hand",
+    "name": "Patrick Hand",
+    "category": "fonts",
+    "version": 2,
+    "size": 90402,
+    "folder": "font-patrick-hand/v2",
+    "description": "Whiteboard handwriting"
+  },
+  {
+    "slug": "font-caveat-brush",
+    "name": "Caveat Brush",
+    "category": "fonts",
+    "version": 2,
+    "size": 143133,
+    "folder": "font-caveat-brush/v2",
+    "description": "Brush annotations and callouts"
+  },
+  {
+    "slug": "font-mali",
+    "name": "Mali",
+    "category": "fonts",
+    "version": 2,
+    "size": 744310,
+    "folder": "font-mali/v2",
+    "description": "Friendly hand-drawn text"
+  },
+  {
+    "slug": "font-baloo-2",
+    "name": "Baloo 2",
+    "category": "fonts",
+    "version": 2,
+    "size": 256818,
+    "folder": "font-baloo-2/v2",
+    "description": "Round, heavy, cheerful headings"
+  },
+  {
+    "slug": "font-lilita-one",
+    "name": "Lilita One",
+    "category": "fonts",
+    "version": 1,
+    "size": 17545,
+    "folder": "font-lilita-one/v1",
+    "description": "Punchy rounded titles"
+  },
+  {
+    "slug": "font-titan-one",
+    "name": "Titan One",
+    "category": "fonts",
+    "version": 1,
+    "size": 27770,
+    "folder": "font-titan-one/v1",
+    "description": "Thick cartoon-style titles"
+  },
+  {
+    "slug": "font-sniglet",
+    "name": "Sniglet",
+    "category": "fonts",
+    "version": 2,
+    "size": 70232,
+    "folder": "font-sniglet/v2",
+    "description": "Soft rounded labels"
+  },
+  {
+    "slug": "font-gochi-hand",
+    "name": "Gochi Hand",
+    "category": "fonts",
+    "version": 1,
+    "size": 27109,
+    "folder": "font-gochi-hand/v1",
+    "description": "Casual doodle notes"
+  },
+  {
+    "slug": "font-quicksand",
+    "name": "Quicksand",
+    "category": "fonts",
+    "version": 1,
+    "size": 68475,
+    "folder": "font-quicksand/v1",
+    "description": "Rounded light titles"
+  },
+  {
+    "slug": "font-varela-round",
+    "name": "Varela Round",
+    "category": "fonts",
+    "version": 1,
+    "size": 60820,
+    "folder": "font-varela-round/v1",
+    "description": "Soft school-friendly sans"
+  },
+  {
+    "slug": "font-comic-neue",
+    "name": "Comic Neue",
+    "category": "fonts",
+    "version": 1,
+    "size": 186809,
+    "folder": "font-comic-neue/v1",
+    "description": "Clean take on casual comic lettering"
+  },
+  {
+    "slug": "font-nunito",
+    "name": "Nunito",
+    "category": "fonts",
+    "version": 1,
+    "size": 269144,
+    "folder": "font-nunito/v1",
+    "description": "Rounded reading sans"
+  },
+  {
+    "slug": "font-rubik",
+    "name": "Rubik",
+    "category": "fonts",
+    "version": 1,
+    "size": 299625,
+    "folder": "font-rubik/v1",
+    "description": "Slightly rounded sturdy sans"
+  },
+  {
+    "slug": "font-pangolin",
+    "name": "Pangolin",
+    "category": "fonts",
+    "version": 1,
+    "size": 235158,
+    "folder": "font-pangolin/v1",
+    "description": "Neat handwritten print"
+  },
+  {
+    "slug": "font-architects-daughter",
+    "name": "Architects Daughter",
+    "category": "fonts",
+    "version": 1,
+    "size": 26127,
+    "folder": "font-architects-daughter/v1",
+    "description": "Blueprint handwriting"
+  },
+  {
+    "slug": "font-indie-flower",
+    "name": "Indie Flower",
+    "category": "fonts",
+    "version": 1,
+    "size": 56894,
+    "folder": "font-indie-flower/v1",
+    "description": "Loose pen notes"
+  },
+  {
+    "slug": "font-handlee",
+    "name": "Handlee",
+    "category": "fonts",
+    "version": 1,
+    "size": 25086,
+    "folder": "font-handlee/v1",
+    "description": "Tidy hand lettering"
+  },
+  {
+    "slug": "font-grandstander",
+    "name": "Grandstander",
+    "category": "fonts",
+    "version": 1,
+    "size": 209885,
+    "folder": "font-grandstander/v1",
+    "description": "Bold comic titles"
+  },
+  {
+    "slug": "font-bubblegum-sans",
+    "name": "Bubblegum Sans",
+    "category": "fonts",
+    "version": 1,
+    "size": 22986,
+    "folder": "font-bubblegum-sans/v1",
+    "description": "Bouncy rounded labels"
+  },
+  {
+    "slug": "font-cherry-bomb-one",
+    "name": "Cherry Bomb One",
+    "category": "fonts",
+    "version": 1,
+    "size": 102536,
+    "folder": "font-cherry-bomb-one/v1",
+    "description": "Round glossy display"
+  },
+  {
+    "slug": "font-instrument-serif",
+    "name": "Instrument Serif",
+    "category": "fonts",
+    "version": 2,
+    "size": 74032,
+    "folder": "font-instrument-serif/v2",
+    "description": "Condensed editorial display serif"
+  },
+  {
+    "slug": "font-newsreader",
+    "name": "Newsreader",
+    "category": "fonts",
+    "version": 2,
+    "size": 574374,
+    "folder": "font-newsreader/v2",
+    "description": "Made for long on-screen reading, newspaper feel"
+  },
+  {
+    "slug": "font-gloock",
+    "name": "Gloock",
+    "category": "fonts",
+    "version": 2,
+    "size": 52841,
+    "folder": "font-gloock/v2",
+    "description": "High-contrast headline serif"
+  },
+  {
+    "slug": "font-bodoni-moda",
+    "name": "Bodoni Moda",
+    "category": "fonts",
+    "version": 2,
+    "size": 192769,
+    "folder": "font-bodoni-moda/v2",
+    "description": "Fashion-magazine Didone"
+  },
+  {
+    "slug": "font-abril-fatface",
+    "name": "Abril Fatface",
+    "category": "fonts",
+    "version": 1,
+    "size": 31472,
+    "folder": "font-abril-fatface/v1",
+    "description": "Heavy poster headline"
+  },
+  {
+    "slug": "font-libre-caslon-display",
+    "name": "Libre Caslon Display",
+    "category": "fonts",
+    "version": 2,
+    "size": 51604,
+    "folder": "font-libre-caslon-display/v2",
+    "description": "Classic bookish headlines"
+  },
+  {
+    "slug": "font-source-serif-4",
+    "name": "Source Serif 4",
+    "category": "fonts",
+    "version": 2,
+    "size": 1004149,
+    "folder": "font-source-serif-4/v2",
+    "description": "Sober, documentary body serif"
+  },
+  {
+    "slug": "font-zilla-slab",
+    "name": "Zilla Slab",
+    "category": "fonts",
+    "version": 2,
+    "size": 1093764,
+    "folder": "font-zilla-slab/v2",
+    "description": "Slab for archival cards"
+  },
+  {
+    "slug": "font-courier-prime",
+    "name": "Courier Prime",
+    "category": "fonts",
+    "version": 2,
+    "size": 152811,
+    "folder": "font-courier-prime/v2",
+    "description": "Typewritten documents and sources"
+  },
+  {
+    "slug": "font-cutive-mono",
+    "name": "Cutive Mono",
+    "category": "fonts",
+    "version": 2,
+    "size": 41055,
+    "folder": "font-cutive-mono/v2",
+    "description": "Old typewriter evidence labels"
+  },
+  {
+    "slug": "font-ibm-plex-mono",
+    "name": "IBM Plex Mono",
+    "category": "fonts",
+    "version": 1,
+    "size": 850560,
+    "folder": "font-ibm-plex-mono/v1",
+    "description": "Dates, data and map labels"
+  },
+  {
+    "slug": "font-ibm-plex-serif",
+    "name": "IBM Plex Serif",
+    "category": "fonts",
+    "version": 1,
+    "size": 1047516,
+    "folder": "font-ibm-plex-serif/v1",
+    "description": "Analytical reporting serif"
+  },
+  {
+    "slug": "font-league-gothic",
+    "name": "League Gothic",
+    "category": "fonts",
+    "version": 2,
+    "size": 36664,
+    "folder": "font-league-gothic/v2",
+    "description": "Tall condensed newspaper headlines"
+  },
+  {
+    "slug": "font-barlow-condensed",
+    "name": "Barlow Condensed",
+    "category": "fonts",
+    "version": 2,
+    "size": 950347,
+    "folder": "font-barlow-condensed/v2",
+    "description": "Map labels and chart captions"
+  },
+  {
+    "slug": "font-archivo-narrow",
+    "name": "Archivo Narrow",
+    "category": "fonts",
+    "version": 2,
+    "size": 99712,
+    "folder": "font-archivo-narrow/v2",
+    "description": "Compact chart annotation"
+  },
+  {
+    "slug": "font-alfa-slab-one",
+    "name": "Alfa Slab One",
+    "category": "fonts",
+    "version": 1,
+    "size": 47901,
+    "folder": "font-alfa-slab-one/v1",
+    "description": "Loud wood-type headlines"
+  },
+  {
+    "slug": "font-reenie-beanie",
+    "name": "Reenie Beanie",
+    "category": "fonts",
+    "version": 2,
+    "size": 66570,
+    "folder": "font-reenie-beanie/v2",
+    "description": "Scribbled margin notes"
+  },
+  {
+    "slug": "font-gaegu",
+    "name": "Gaegu",
+    "category": "fonts",
+    "version": 2,
+    "size": 2931084,
+    "folder": "font-gaegu/v2",
+    "description": "Hand-marked annotations"
+  },
+  {
+    "slug": "font-playfair-display",
+    "name": "Playfair Display",
+    "category": "fonts",
+    "version": 1,
+    "size": 270417,
+    "folder": "font-playfair-display/v1",
+    "description": "Classic transitional headlines"
+  },
+  {
+    "slug": "font-libre-baskerville",
+    "name": "Libre Baskerville",
+    "category": "fonts",
+    "version": 1,
+    "size": 164642,
+    "folder": "font-libre-baskerville/v1",
+    "description": "Bookish body serif"
+  },
+  {
+    "slug": "font-lora",
+    "name": "Lora",
+    "category": "fonts",
+    "version": 1,
+    "size": 224662,
+    "folder": "font-lora/v1",
+    "description": "Calligraphic reading serif"
+  },
+  {
+    "slug": "font-spectral",
+    "name": "Spectral",
+    "category": "fonts",
+    "version": 1,
+    "size": 1709632,
+    "folder": "font-spectral/v1",
+    "description": "Screen-first elegant serif"
+  },
+  {
+    "slug": "font-cormorant-garamond",
+    "name": "Cormorant Garamond",
+    "category": "fonts",
+    "version": 1,
+    "size": 540825,
+    "folder": "font-cormorant-garamond/v1",
+    "description": "Refined Garamond display"
+  },
+  {
+    "slug": "font-old-standard-tt",
+    "name": "Old Standard TT",
+    "category": "fonts",
+    "version": 1,
+    "size": 298687,
+    "folder": "font-old-standard-tt/v1",
+    "description": "Late-1800s print revival"
+  },
+  {
+    "slug": "font-crimson-pro",
+    "name": "Crimson Pro",
+    "category": "fonts",
+    "version": 1,
+    "size": 223616,
+    "folder": "font-crimson-pro/v1",
+    "description": "Book-style text serif"
+  },
+  {
+    "slug": "font-pt-serif",
+    "name": "PT Serif",
+    "category": "fonts",
+    "version": 1,
+    "size": 707086,
+    "folder": "font-pt-serif/v1",
+    "description": "Formal report serif"
+  },
+  {
+    "slug": "font-special-elite",
+    "name": "Special Elite",
+    "category": "fonts",
+    "version": 1,
+    "size": 96074,
+    "folder": "font-special-elite/v1",
+    "description": "Beaten-up typewriter evidence"
+  },
+  {
+    "slug": "font-permanent-marker",
+    "name": "Permanent Marker",
+    "category": "fonts",
+    "version": 1,
+    "size": 45801,
+    "folder": "font-permanent-marker/v1",
+    "description": "Bold marker annotations"
+  },
+  {
+    "slug": "font-rock-salt",
+    "name": "Rock Salt",
+    "category": "fonts",
+    "version": 1,
+    "size": 80496,
+    "folder": "font-rock-salt/v1",
+    "description": "Rough handwritten notes"
+  },
+  {
+    "slug": "font-oswald",
+    "name": "Oswald",
+    "category": "fonts",
+    "version": 1,
+    "size": 93305,
+    "folder": "font-oswald/v1",
+    "description": "Condensed gothic headlines"
+  },
+  {
+    "slug": "font-bebas-neue",
+    "name": "Bebas Neue",
+    "category": "fonts",
+    "version": 1,
+    "size": 30775,
+    "folder": "font-bebas-neue/v1",
+    "description": "Tall all-caps poster titles"
+  },
+  {
+    "slug": "font-fjalla-one",
+    "name": "Fjalla One",
+    "category": "fonts",
+    "version": 1,
+    "size": 111256,
+    "folder": "font-fjalla-one/v1",
+    "description": "Compact headline sans"
+  },
+  {
+    "slug": "font-staatliches",
+    "name": "Staatliches",
+    "category": "fonts",
+    "version": 1,
+    "size": 32647,
+    "folder": "font-staatliches/v1",
+    "description": "Stencilled poster caps"
+  },
+  {
+    "slug": "font-nanum-pen-script",
+    "name": "Nanum Pen Script",
+    "category": "fonts",
+    "version": 1,
+    "size": 1289061,
+    "folder": "font-nanum-pen-script/v1",
+    "description": "Natural pen margin notes"
+  },
+  {
+    "slug": "font-covered-by-your-grace",
+    "name": "Covered By Your Grace",
+    "category": "fonts",
+    "version": 1,
+    "size": 31293,
+    "folder": "font-covered-by-your-grace/v1",
+    "description": "Marker-pen scrawl"
+  },
+  {
+    "slug": "font-shadows-into-light",
+    "name": "Shadows Into Light",
+    "category": "fonts",
+    "version": 1,
+    "size": 30914,
+    "folder": "font-shadows-into-light/v1",
+    "description": "Thin pencil notes"
+  },
+  {
+    "slug": "font-anton",
+    "name": "Anton",
+    "category": "fonts",
+    "version": 2,
+    "size": 81771,
+    "folder": "font-anton/v2",
+    "description": "Tall, heavy viral caption face"
+  },
+  {
+    "slug": "font-archivo-black",
+    "name": "Archivo Black",
+    "category": "fonts",
+    "version": 2,
+    "size": 43307,
+    "folder": "font-archivo-black/v2",
+    "description": "Solid high-impact captions"
+  },
+  {
+    "slug": "font-archivo",
+    "name": "Archivo",
+    "category": "fonts",
+    "version": 2,
+    "size": 543587,
+    "folder": "font-archivo/v2",
+    "description": "Flexible caption family, many weights"
+  },
+  {
+    "slug": "font-league-spartan",
+    "name": "League Spartan",
+    "category": "fonts",
+    "version": 2,
+    "size": 53177,
+    "folder": "font-league-spartan/v2",
+    "description": "Bold geometric caption face"
+  },
+  {
+    "slug": "font-big-shoulders",
+    "name": "Big Shoulders",
+    "category": "fonts",
+    "version": 2,
+    "size": 161250,
+    "folder": "font-big-shoulders/v2",
+    "description": "Tall condensed for stacked lines"
+  },
+  {
+    "slug": "font-sofia-sans-extra-condensed",
+    "name": "Sofia Sans Extra Condensed",
+    "category": "fonts",
+    "version": 2,
+    "size": 282492,
+    "folder": "font-sofia-sans-extra-condensed/v2",
+    "description": "Fits long words on vertical video"
+  },
+  {
+    "slug": "font-saira-extra-condensed",
+    "name": "Saira Extra Condensed",
+    "category": "fonts",
+    "version": 1,
+    "size": 410999,
+    "folder": "font-saira-extra-condensed/v1",
+    "description": "Sporty condensed emphasis"
+  },
+  {
+    "slug": "font-kanit",
+    "name": "Kanit",
+    "category": "fonts",
+    "version": 2,
+    "size": 1278923,
+    "folder": "font-kanit/v2",
+    "description": "Punchy modern captions"
+  },
+  {
+    "slug": "font-paytone-one",
+    "name": "Paytone One",
+    "category": "fonts",
+    "version": 1,
+    "size": 55992,
+    "folder": "font-paytone-one/v1",
+    "description": "Round bold captions"
+  },
+  {
+    "slug": "font-passion-one",
+    "name": "Passion One",
+    "category": "fonts",
+    "version": 1,
+    "size": 44138,
+    "folder": "font-passion-one/v1",
+    "description": "Heavy energetic emphasis words"
+  },
+  {
+    "slug": "font-rubik-mono-one",
+    "name": "Rubik Mono One",
+    "category": "fonts",
+    "version": 2,
+    "size": 47742,
+    "folder": "font-rubik-mono-one/v2",
+    "description": "Blocky all-caps hooks"
+  },
+  {
+    "slug": "font-russo-one",
+    "name": "Russo One",
+    "category": "fonts",
+    "version": 1,
+    "size": 21495,
+    "folder": "font-russo-one/v1",
+    "description": "Strong techy captions"
+  },
+  {
+    "slug": "font-bowlby-one",
+    "name": "Bowlby One",
+    "category": "fonts",
+    "version": 1,
+    "size": 38512,
+    "folder": "font-bowlby-one/v1",
+    "description": "Extra fat poster hooks"
+  },
+  {
+    "slug": "font-unbounded",
+    "name": "Unbounded",
+    "category": "fonts",
+    "version": 2,
+    "size": 388547,
+    "folder": "font-unbounded/v2",
+    "description": "Wide rounded statement words"
+  },
+  {
+    "slug": "font-syne",
+    "name": "Syne",
+    "category": "fonts",
+    "version": 2,
+    "size": 77640,
+    "folder": "font-syne/v2",
+    "description": "Art-directed bold hooks"
+  },
+  {
+    "slug": "font-familjen-grotesk",
+    "name": "Familjen Grotesk",
+    "category": "fonts",
+    "version": 2,
+    "size": 91184,
+    "folder": "font-familjen-grotesk/v2",
+    "description": "Clean lower-thirds and names"
+  },
+  {
+    "slug": "font-teko",
+    "name": "Teko",
+    "category": "fonts",
+    "version": 2,
+    "size": 120632,
+    "folder": "font-teko/v2",
+    "description": "Compact sporty titles"
+  },
+  {
+    "slug": "font-days-one",
+    "name": "Days One",
+    "category": "fonts",
+    "version": 1,
+    "size": 32991,
+    "folder": "font-days-one/v1",
+    "description": "Friendly heavy captions"
+  },
+  {
+    "slug": "font-luckiest-guy",
+    "name": "Luckiest Guy",
+    "category": "fonts",
+    "version": 1,
+    "size": 44347,
+    "folder": "font-luckiest-guy/v1",
+    "description": "Fun all-caps comic captions"
+  },
+  {
+    "slug": "font-bangers",
+    "name": "Bangers",
+    "category": "fonts",
+    "version": 1,
+    "size": 48882,
+    "folder": "font-bangers/v1",
+    "description": "Comic-book punch words"
+  },
+  {
+    "slug": "font-barlow",
+    "name": "Barlow",
+    "category": "fonts",
+    "version": 1,
+    "size": 966078,
+    "folder": "font-barlow/v1",
+    "description": "Slightly rounded caption workhorse"
+  },
+  {
+    "slug": "font-exo-2",
+    "name": "Exo 2",
+    "category": "fonts",
+    "version": 1,
+    "size": 280979,
+    "folder": "font-exo-2/v1",
+    "description": "Tech-channel titles"
+  },
+  {
+    "slug": "font-chakra-petch",
+    "name": "Chakra Petch",
+    "category": "fonts",
+    "version": 1,
+    "size": 467068,
+    "folder": "font-chakra-petch/v1",
+    "description": "Squared gaming titles"
+  },
+  {
+    "slug": "font-orbitron",
+    "name": "Orbitron",
+    "category": "fonts",
+    "version": 1,
+    "size": 22120,
+    "folder": "font-orbitron/v1",
+    "description": "Sci-fi statement words"
+  },
+  {
+    "slug": "font-black-ops-one",
+    "name": "Black Ops One",
+    "category": "fonts",
+    "version": 1,
+    "size": 76476,
+    "folder": "font-black-ops-one/v1",
+    "description": "Stencil military hooks"
+  },
+  {
+    "slug": "font-fugaz-one",
+    "name": "Fugaz One",
+    "category": "fonts",
+    "version": 1,
+    "size": 19057,
+    "folder": "font-fugaz-one/v1",
+    "description": "Italic speed captions"
+  },
+  {
+    "slug": "font-righteous",
+    "name": "Righteous",
+    "category": "fonts",
+    "version": 1,
+    "size": 25752,
+    "folder": "font-righteous/v1",
+    "description": "Art-deco bold titles"
+  },
+  {
+    "slug": "font-lalezar",
+    "name": "Lalezar",
+    "category": "fonts",
+    "version": 1,
+    "size": 118743,
+    "folder": "font-lalezar/v1",
+    "description": "Heavy friendly display"
+  },
+  {
+    "slug": "font-sigmar-one",
+    "name": "Sigmar One",
+    "category": "fonts",
+    "version": 1,
+    "size": 89488,
+    "folder": "font-sigmar-one/v1",
+    "description": "Super fat comic emphasis"
+  }
+]

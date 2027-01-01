@@ -1,0 +1,441 @@
+{
+ "reel": "r18",
+ "format": {
+  "w": 716,
+  "h": 1274,
+  "aspect": "9:16",
+  "fps": 24.0,
+  "duration_s": 22.12,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "documentary portrait story (9:16)",
+ "sub_look": "news-doc/editorial: real portraits with giant orange/blue numbers, orange spark dark title cards, code close-ups, b/w archive conference footage; orange italic serif captions",
+ "palette": [
+  {
+   "hex": "#0d0a0c",
+   "share": 0.3
+  },
+  {
+   "hex": "#262425",
+   "share": 0.204
+  },
+  {
+   "hex": "#534545",
+   "share": 0.123
+  },
+  {
+   "hex": "#9f999a",
+   "share": 0.119
+  },
+  {
+   "hex": "#7d6c69",
+   "share": 0.1
+  },
+  {
+   "hex": "#c9c8cb",
+   "share": 0.088
+  },
+  {
+   "hex": "#4c1c06",
+   "share": 0.05
+  },
+  {
+   "hex": "#d9661c",
+   "share": 0.016
+  }
+ ],
+ "fonts": [
+  {
+   "role": "captions",
+   "look": "italic serif orange, small, centred",
+   "lookalike": "Playfair Italic (OFL)"
+  },
+  {
+   "role": "numbers",
+   "look": "heavy orange/blue grotesk numerals",
+   "lookalike": "Anton (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 2.5
+  },
+  {
+   "beat": "scale",
+   "t0": 2.5,
+   "t1": 6.0
+  },
+  {
+   "beat": "who",
+   "t0": 6.0,
+   "t1": 14.5
+  },
+  {
+   "beat": "what",
+   "t0": 14.5,
+   "t1": 21.7
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 2.4,
+   "beat": "hook",
+   "screen": "portrait of a man; giant orange word stands behind him; italic orange captions",
+   "technique": "giant-word-behind",
+   "text_anim": "word by word",
+   "camera": "push",
+   "transition_in": "from first frame",
+   "transition_out": "cut",
+   "colour": "cool + orange",
+   "dur_ms": 2400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.023,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.209,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.476,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.697,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 2.5,
+   "t1": 3.75,
+   "beat": "scale",
+   "screen": "dark HUD map with warnings",
+   "technique": "hud insert",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark + orange",
+   "dur_ms": 1250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 2.717,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.937,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.158,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.39,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 3.5,
+   "t1": 5.75,
+   "beat": "scale",
+   "screen": "giant orange '460' with 'billion Dollars' tag, then turns blue on white",
+   "technique": "number-over-footage",
+   "text_anim": "digit roll",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "orange -> blue",
+   "dur_ms": 2250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 3.587,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.68,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.82,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.959,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 7.0,
+   "t1": 8.4,
+   "beat": "who",
+   "screen": "orange sparks dark card, serif '2004'",
+   "technique": "date-on-texture",
+   "text_anim": "fade",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "orange-black",
+   "dur_ms": 1400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 7.198,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.43,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.651,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.872,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 12.75,
+   "t1": 14.5,
+   "beat": "who",
+   "screen": "logo wordmark slides behind a portrait (inverted flash)",
+   "technique": "logo-behind-subject",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "invert",
+   "transition_out": "cut",
+   "colour": "b/w",
+   "dur_ms": 1750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 12.794,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.968,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.479,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.7,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 14.75,
+   "t1": 16.0,
+   "beat": "what",
+   "screen": "code lines close-up, amber",
+   "technique": "code b-roll",
+   "text_anim": "-",
+   "camera": "drift",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "amber",
+   "dur_ms": 1250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 14.814,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.047,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.267,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.488,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 16.0,
+   "t1": 17.6,
+   "beat": "what",
+   "screen": "grid of faces with a scanning ring (hidden)",
+   "technique": "face-grid scan",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "b/w",
+   "dur_ms": 1600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 16.161,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.393,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.614,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.834,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 18.5,
+   "t1": 21.7,
+   "beat": "what",
+   "screen": "b/w archive: conference room with screens",
+   "technique": "archive footage",
+   "text_anim": "captions",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "b/w",
+   "dur_ms": 3200,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 18.541,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.611,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.704,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.773,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "460 roll",
+   "t0": 3.5,
+   "t1": 4.5,
+   "mode": "settle",
+   "active_ms": 1042,
+   "curve": [
+    0.0,
+    0.03,
+    0.02,
+    0.01,
+    0.0,
+    -0.1,
+    -0.03,
+    0.4,
+    0.6,
+    0.72,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "closeness_to_end: [-0.0, 0.86]",
+   "notes": "fit rmse 0.041; curve shape only, read the strip"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "number-over-footage",
+   "name": "Giant number over footage",
+   "description": "The scale beat is one giant number in the accent colour over dark footage, with a small tag for the unit.",
+   "numbers": "number 25-35% of height",
+   "sfx": "low hit"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 107,
+   "gain_db": -12,
+   "lead_s": 0.13
+  }
+ ],
+ "stats": {
+  "move_median_ms": 42,
+  "still_ratio": 0.682,
+  "shots": 8,
+  "hits_per_s": 4.84,
+  "cuts_per_s": 0.77,
+  "notes": "17 detected cuts; 48.6 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 107, 'click / tick / pop': 0}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "Orange italic serif captions read as premium documentary.",
+  "One giant number per scale beat.",
+  "Real people as subjects: use anonymous stand-ins in your own work."
+ ],
+ "hidden_ranges": {
+  "why": "frames show women; never shown in sheets, strips, taste or frames.jpg",
+  "ranges": [
+   [
+    16.0,
+    17.6
+   ],
+   [
+    17.7,
+    18.5
+   ]
+  ]
+ }
+}

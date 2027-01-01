@@ -1,0 +1,632 @@
+{
+ "reel": "r10",
+ "format": {
+  "w": 1280,
+  "h": 720,
+  "aspect": "16:9",
+  "fps": 30,
+  "duration_s": 19.18,
+  "audio": true,
+  "music": "likely (59 onsets, all whoosh/swell, 3.1/s, no clicks detected; ignored)"
+ },
+ "type": "finished",
+ "sub_look": "warm off-white minimal: #f1efed paper stage with soft peach haze, one red-orange accent (send button, dot, sun/orb, logo), small neutral grotesk type, thin corner-bracket 'selection' marks around text and UI; photo moments (sunset field, mountains) graded warm; prompt-to-app story for Base44",
+ "palette": [
+  "#f1efed",
+  "#e8dcd5",
+  "#eb4124",
+  "#e26b5c",
+  "#ecb299",
+  "#91a5b8",
+  "#5e6463",
+  "#060606"
+ ],
+ "fonts": [
+  {
+   "role": "headline / captions",
+   "look": "neutral grotesk, medium, sentence case, small (~4-8% frame height for hero lines, ~2% for captions)",
+   "lookalike": "Inter Medium or Geist (OFL)"
+  },
+  {
+   "role": "secondary words",
+   "look": "same family, regular, grey (#5e6463 / lighter) next to a black keyword ('Building' black + 'your app' grey)",
+   "lookalike": "Inter Regular (OFL)"
+  },
+  {
+   "role": "wordmark",
+   "look": "grotesk medium, black, orange half-sun mark at left",
+   "lookalike": "Inter SemiBold (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0.0,
+   "t1": 1.13
+  },
+  {
+   "beat": "prompt",
+   "t0": 1.13,
+   "t1": 3.3
+  },
+  {
+   "beat": "build",
+   "t0": 3.3,
+   "t1": 6.6
+  },
+  {
+   "beat": "result",
+   "t0": 6.6,
+   "t1": 9.87
+  },
+  {
+   "beat": "range",
+   "t0": 9.87,
+   "t1": 12.37
+  },
+  {
+   "beat": "tagline",
+   "t0": 12.37,
+   "t1": 15.5
+  },
+  {
+   "beat": "brand-cta",
+   "t0": 15.5,
+   "t1": 18.0
+  },
+  {
+   "beat": "credit",
+   "t0": 18.0,
+   "t1": 19.18
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 1.13,
+   "beat": "hook",
+   "screen": "sunset flower-field photo graded orange/violet, 'Got an idea?' small white centred",
+   "technique": "photo-open + blur-in-caption",
+   "text_anim": "caption blur 2.5px->0 + fade, 400 ms from 0.33 s",
+   "camera": "slow drift up ~1.5% over 1 s",
+   "transition_in": "from first frame",
+   "transition_out": "pixel stair-step wipe",
+   "colour": "warm photo, white text ~3% frame height",
+   "dur_ms": 1130,
+   "easing": "caption cubic-bezier(0.65,-0.04,0.19,0.14) (from track, rmse 0.017)",
+   "sfx": [
+    {
+     "t": 0.29,
+     "type": "swell (music, low confidence)",
+     "lead_ms": 40
+    }
+   ]
+  },
+  {
+   "t0": 1.13,
+   "t1": 2.07,
+   "beat": "prompt",
+   "screen": "white prompt box 'Just say it.' with corner-bracket marks; chips Apps / Websites / [Games] / Tools",
+   "technique": "pixel-wipe + type-on-prompt",
+   "text_anim": "prompt types ~32 chars in ~470 ms (~15 ms/char) with orange caret",
+   "camera": "static",
+   "transition_in": "photo dissolves away in 8-bit stair-step blocks (blocks ~2.5% frame) from top, last blocks sink at the bottom by 2.0 s",
+   "transition_out": "punch-in",
+   "colour": "white card on #f1efed, orange send button",
+   "dur_ms": 940,
+   "easing": "wipe cubic-bezier(0.59,-0.01,0.35,1.00), 567 ms, rmse 0.008",
+   "sfx": [
+    {
+     "t": 1.72,
+     "type": "whoosh/swell (music-masked; typing not audible)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 2.07,
+   "t1": 3.3,
+   "beat": "prompt",
+   "screen": "close-up of prompt box right side: Build menu, mic, orange send button, cursor",
+   "technique": "punch-in + cursor-hover-click",
+   "text_anim": "caret blinks",
+   "camera": "hard punch-in ~2.5x then pan_x -2% -> -13% in 500 ms",
+   "transition_in": "cut-zoom",
+   "transition_out": "blur to white",
+   "colour": "orange #eb4124 button only accent",
+   "dur_ms": 1230,
+   "easing": "pan cubic-bezier(0.08,0.00,0.04,0.91), rmse 0.000",
+   "sfx": [
+    {
+     "t": 2.4,
+     "type": "swell (music)",
+     "lead_ms": 0
+    },
+    {
+     "t": 3.17,
+     "type": "click implied at press (not separately detected)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 3.3,
+   "t1": 6.2,
+   "beat": "build",
+   "screen": "'Building your app' + 4-row checklist (Planning pages, Designing the UI, Database & bookings, Login & payments) with orange icons and 'Working...' shimmer",
+   "technique": "checklist-stagger + slow push",
+   "text_anim": "header fades in; each row fades/slides in ~450-500 ms apart; label black + grey detail text",
+   "camera": "push zoom 1.00->1.21 over 2533 ms",
+   "transition_in": "blur dissolve from button",
+   "transition_out": "everything collapses to one orange dot",
+   "colour": "black/grey text, orange icons",
+   "dur_ms": 2900,
+   "easing": "push cubic-bezier(0.64,0.23,0.21,1.08), rmse 0.008",
+   "sfx": []
+  },
+  {
+   "t0": 6.2,
+   "t1": 7.0,
+   "beat": "result",
+   "screen": "single orange dot on white",
+   "technique": "collapse-to-dot",
+   "text_anim": "-",
+   "camera": "-",
+   "transition_in": "UI shrinks to dot 433 ms",
+   "transition_out": "dot multiplies",
+   "colour": "#eb4124 dot",
+   "dur_ms": 800,
+   "easing": "cubic-bezier(0.74,0.24,0.57,1.03), rmse 0.001",
+   "sfx": [
+    {
+     "t": 6.46,
+     "type": "swell (music)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 7.0,
+   "t1": 7.9,
+   "beat": "result",
+   "screen": "dots scatter, fill into a dot grid tinted by the image, resolve into app screenshot",
+   "technique": "dot-grid-to-image",
+   "text_anim": "-",
+   "camera": "-",
+   "transition_in": "dot spawns more dots (ease-in, 600 ms)",
+   "transition_out": "grid resolves to image 433 ms",
+   "colour": "dots red/orange/sage sampled from image",
+   "dur_ms": 900,
+   "easing": "fill cubic-bezier(1.00,-0.01,0.91,0.90); resolve near-linear",
+   "sfx": [
+    {
+     "t": 7.27,
+     "type": "swell cluster (music)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 7.9,
+   "t1": 9.87,
+   "beat": "result",
+   "screen": "built hiking-booking app: mountain hero, 'Plan your sunrise hike' panel, map pins, weather chips, booking card",
+   "technique": "ui-panels-stagger",
+   "text_anim": "panels fade/scale in one by one ~250 ms apart",
+   "camera": "static",
+   "transition_in": "-",
+   "transition_out": "hard cut",
+   "colour": "lime-green chips + orange pins on photo",
+   "dur_ms": 1970,
+   "easing": "unclear",
+   "sfx": []
+  },
+  {
+   "t0": 9.87,
+   "t1": 12.37,
+   "beat": "range",
+   "screen": "two 3D ribbons of rounded photo cards flowing diagonally across a pastel peach/blue haze; 'Build anything' small centred",
+   "technique": "card-ribbon-flow",
+   "text_anim": "'anything' fades in first (10.4), then 'Build' (10.6), grey -> dark",
+   "camera": "cards travel R->L through depth, heavy depth-of-field blur on near cards",
+   "transition_in": "hard cut",
+   "transition_out": "cards exit right, haze fades to white",
+   "colour": "pastel gradient bg, saturated landscape photos",
+   "dur_ms": 2500,
+   "easing": "continuous (3567 ms burst)",
+   "sfx": [
+    {
+     "t": 9.87,
+     "type": "none detected on cut (sound 39 ms early, whoosh)",
+     "lead_ms": 39
+    }
+   ]
+  },
+  {
+   "t0": 12.37,
+   "t1": 15.0,
+   "beat": "tagline",
+   "screen": "huge soft red-orange orb rises from bottom; 'Every builder needs a base.' small white inside corner brackets",
+   "technique": "orb-rise + bracket-word-reveal",
+   "text_anim": "word by word ~100-130 ms/word, each word fades grey->white; the 4 bracket corners widen to hug the text as it grows",
+   "camera": "static",
+   "transition_in": "orb rises 667 ms",
+   "transition_out": "orb sinks/fades to white",
+   "colour": "#eb4124 orb with blurred edge on #f1efed",
+   "dur_ms": 2630,
+   "easing": "orb cubic-bezier(0.18,0.18,0.25,0.88), rmse 0.001",
+   "sfx": [
+    {
+     "t": 12.26,
+     "type": "swell (music)",
+     "lead_ms": 110
+    }
+   ]
+  },
+  {
+   "t0": 15.0,
+   "t1": 16.6,
+   "beat": "brand-cta",
+   "screen": "thin horizon line + brackets; small orange half-sun rises over the line, becomes logo mark; 'Base44' wipes out from it",
+   "technique": "sun-rise-logo",
+   "text_anim": "wordmark reveals L->R from the mark ~300 ms",
+   "camera": "none",
+   "transition_in": "white hold with brackets",
+   "transition_out": "hold",
+   "colour": "orange mark, black wordmark ~20% frame width",
+   "dur_ms": 1600,
+   "easing": "sun cubic-bezier(0.25,-0.02,0.30,0.56), 400 ms (rmse 0.012)",
+   "sfx": [
+    {
+     "t": 15.28,
+     "type": "swell (music)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 16.6,
+   "t1": 18.0,
+   "beat": "brand-cta",
+   "screen": "black 'Start building' pill button + small url under logo",
+   "technique": "cta-blur-in",
+   "text_anim": "button resolves from grey blurred blob to black pill (~300 ms)",
+   "camera": "none",
+   "transition_in": "blur-in",
+   "transition_out": "hard cut",
+   "colour": "black pill white text",
+   "dur_ms": 1400,
+   "easing": "unclear (fit rmse 0.047 rejected)",
+   "sfx": []
+  },
+  {
+   "t0": 18.0,
+   "t1": 19.18,
+   "beat": "credit",
+   "screen": "'aneesmotion' white on black",
+   "technique": "blur-resolve-credit",
+   "text_anim": "blur 51px->0.5 in 500 ms while shrinking",
+   "camera": "none",
+   "transition_in": "hard cut",
+   "transition_out": "end",
+   "colour": "white on black",
+   "dur_ms": 1180,
+   "easing": "cubic-bezier(0.49,0.09,0.50,0.84), rmse 0.004",
+   "sfx": [
+    {
+     "t": 17.96,
+     "type": "whoosh",
+     "lead_ms": 40
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "pixel-wipe",
+   "t0": 1.133,
+   "t1": 1.667,
+   "active_ms": 567,
+   "curve": [
+    0.0,
+    0.02,
+    0.05,
+    0.13,
+    0.32,
+    0.55,
+    0.76,
+    0.9,
+    0.96,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.59,
+    -0.01,
+    0.35,
+    1.0
+   ],
+   "from_to": "revealed area 0 -> 80% of frame",
+   "notes": "rmse 0.008; edge is a stair-step of square blocks, remaining blocks sink and clear by 2.0 s"
+  },
+  {
+   "name": "punch-in-settle",
+   "t0": 2.133,
+   "t1": 2.6,
+   "active_ms": 500,
+   "curve": [
+    0.0,
+    0.29,
+    0.52,
+    0.66,
+    0.76,
+    0.84,
+    0.89,
+    0.94,
+    0.97,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.08,
+    0.0,
+    0.04,
+    0.91
+   ],
+   "from_to": "pan_x -1.9% -> -13.2% after a hard zoom cut onto the send button",
+   "notes": "rmse 0.000"
+  },
+  {
+   "name": "list-push",
+   "t0": 3.6,
+   "t1": 6.1,
+   "active_ms": 2533,
+   "curve": [
+    0.0,
+    0.04,
+    0.13,
+    0.22,
+    0.48,
+    0.76,
+    0.91,
+    0.96,
+    1.01,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.64,
+    0.23,
+    0.21,
+    1.08
+   ],
+   "from_to": "zoom 1.00 -> 1.21",
+   "notes": "rmse 0.008; slow push while checklist builds"
+  },
+  {
+   "name": "collapse-to-dot",
+   "t0": 6.2,
+   "t1": 6.6,
+   "active_ms": 433,
+   "curve": [
+    0.0,
+    0.04,
+    0.09,
+    0.16,
+    0.26,
+    0.39,
+    0.57,
+    0.77,
+    0.92,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.74,
+    0.24,
+    0.57,
+    1.03
+   ],
+   "from_to": "full UI -> one orange dot",
+   "notes": "rmse 0.001"
+  },
+  {
+   "name": "dot-grid-fill",
+   "t0": 6.97,
+   "t1": 7.53,
+   "active_ms": 600,
+   "curve": [
+    0.0,
+    0.0,
+    0.01,
+    0.03,
+    0.05,
+    0.1,
+    0.16,
+    0.26,
+    0.39,
+    0.62,
+    1.0
+   ],
+   "bezier": [
+    1.0,
+    -0.01,
+    0.91,
+    0.9
+   ],
+   "from_to": "1 dot -> dot grid covering 25% frame",
+   "notes": "rmse 0.007; then resolves to image in 433 ms near-linear"
+  },
+  {
+   "name": "orb-rise",
+   "t0": 12.367,
+   "t1": 13.0,
+   "active_ms": 667,
+   "curve": [
+    0.0,
+    0.16,
+    0.37,
+    0.54,
+    0.67,
+    0.77,
+    0.85,
+    0.91,
+    0.95,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.18,
+    0.18,
+    0.25,
+    0.88
+   ],
+   "from_to": "orb area 2% -> 54% of frame",
+   "notes": "rmse 0.001"
+  },
+  {
+   "name": "sun-rise-logo",
+   "t0": 15.7,
+   "t1": 16.05,
+   "active_ms": 400,
+   "curve": [
+    0.0,
+    0.03,
+    0.13,
+    0.28,
+    0.44,
+    0.56,
+    0.65,
+    0.77,
+    0.88,
+    0.95,
+    1.0
+   ],
+   "bezier": [
+    0.25,
+    -0.02,
+    0.3,
+    0.56
+   ],
+   "from_to": "mark height 7% -> 38% of crop",
+   "notes": "rmse 0.012; echoes the big orb as the logo"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "pixel-wipe",
+   "name": "8-bit stair-step wipe",
+   "description": "Photo scene clears away in square blocks with a stepped edge, revealing the white UI stage; leftover blocks sink off the bottom.",
+   "numbers": "567 ms, blocks ~2.5% frame, cubic-bezier(0.59,-0.01,0.35,1.00)",
+   "sfx": "granular/glitch flicker during the wipe"
+  },
+  {
+   "id": "corner-brackets",
+   "name": "Selection-corner brackets",
+   "description": "Four tiny black squares mark the corners of the focused element (prompt box, tagline, logo line) like a design-tool selection; they widen as text is added.",
+   "numbers": "marks ~0.6% frame; widen per word ~100-130 ms",
+   "sfx": "tiny tick per word"
+  },
+  {
+   "id": "type-on-prompt",
+   "name": "Fast prompt typing",
+   "description": "Prompt text types into a chat box with an orange caret, then a hard punch-in on the send button with cursor; arrow icon turns from diagonal to up on hover.",
+   "numbers": "~15 ms/char; punch-in ~2.5x; pan settle 500 ms",
+   "sfx": "typing burst + click on press"
+  },
+  {
+   "id": "collapse-to-dot",
+   "name": "UI collapses to accent dot then explodes to dot grid",
+   "description": "All UI shrinks to one orange dot, which multiplies into a dot-matrix that takes the colours of the next image and resolves into it.",
+   "numbers": "433 ms collapse, 400 ms hold, 600 ms fill (ease-in), 433 ms resolve",
+   "sfx": "pop on dot, granular sparkle on grid, soft hit on resolve"
+  },
+  {
+   "id": "card-ribbon-flow",
+   "name": "3D ribbon of photo cards",
+   "description": "Two diagonal ribbons of rounded photo cards flow through depth with depth-of-field, caption sits in the empty centre.",
+   "numbers": "~2.5 s, near cards heavily blurred",
+   "sfx": "long airy whoosh"
+  },
+  {
+   "id": "orb-rise",
+   "name": "Sun-orb rise",
+   "description": "Huge soft-edged accent-colour orb rises from the bottom edge behind a small tagline; repeated in miniature as the logo mark rising over a line.",
+   "numbers": "orb 667 ms ease-out to 54% of frame; logo sun 400 ms",
+   "sfx": "low swell/riser into soft impact"
+  },
+  {
+   "id": "checklist-stagger",
+   "name": "Agent working checklist",
+   "description": "'Building your app' header with rows appearing one by one, keyword black + detail grey, under a slow push-in.",
+   "numbers": "4 rows ~450-500 ms apart; push 1.00->1.21 over 2.5 s",
+   "sfx": "soft tick per row"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pixel-wipe",
+   "type": "glitch / flicker",
+   "gain_db": -12,
+   "lead_s": 0.18
+  },
+  {
+   "event": "type-on-prompt",
+   "type": "typing burst",
+   "gain_db": -16,
+   "lead_s": 0.01
+  },
+  {
+   "event": "send click / punch-in",
+   "type": "click",
+   "gain_db": -10,
+   "lead_s": 0.05
+  },
+  {
+   "event": "checklist-stagger / bracket words",
+   "type": "tick",
+   "gain_db": -16,
+   "lead_s": 0.02
+  },
+  {
+   "event": "collapse-to-dot",
+   "type": "pop",
+   "gain_db": -8,
+   "lead_s": 0.19
+  },
+  {
+   "event": "dot-grid-to-image",
+   "type": "granular sparkle",
+   "gain_db": -12,
+   "lead_s": 0.07
+  },
+  {
+   "event": "card-ribbon-flow / hard cut",
+   "type": "whoosh",
+   "gain_db": -12,
+   "lead_s": 0.12
+  },
+  {
+   "event": "orb-rise / sun-rise-logo",
+   "type": "riser into soft hit",
+   "gain_db": -9,
+   "lead_s": 0.82
+  }
+ ],
+ "stats": {
+  "move_median_ms": 66,
+  "still_ratio": 0.559,
+  "shots": 12,
+  "hits_per_s": null,
+  "notes": "music bed (3.1 onsets/s, all swell) masks SFX; 2 hard cuts; 14 motion bursts in 19 s, mostly short with long calm holds"
+ },
+ "lessons": [
+  "Calm, small type on a warm off-white stage with ONE hot accent (#eb4124) reads premium; the accent appears as button -> dot -> orb -> logo sun, so colour itself becomes the through-line.",
+  "Corner-bracket selection marks are a cheap, very 'tool-like' framing device; let them widen with the text.",
+  "Prompt -> punch-in on send -> agent checklist -> result is the clearest AI-builder story in under 10 s.",
+  "Collapse-to-dot then dot-grid-to-image is a strong 'magic happens' transition without any glow.",
+  "Pixel stair-step wipe ties the 8-bit block idea to the dot grid later; reuse one geometric motif for all transitions.",
+  "Steal the long ease-out settles (bezier ~0.18,0.18,0.25,0.88) and slow push-ins during reading holds.",
+  "Avoid: captions at ~2-3% frame height are too small for mobile; the 'anything' before 'Build' order reads odd."
+ ]
+}

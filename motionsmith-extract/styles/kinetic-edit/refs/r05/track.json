@@ -1,0 +1,167 @@
+[
+ {
+  "name": "torn_paper_reveal",
+  "mode": "wipe",
+  "t": [
+   1.6,
+   2.5
+  ],
+  "fps": 24.0,
+  "frames": 23,
+  "duration_ms": 958,
+  "channels": {
+   "reveal_area": [
+    0.03,
+    0.39
+   ]
+  },
+  "dominant": "reveal_area",
+  "curve": [
+   0.0,
+   0.15,
+   0.21,
+   0.76,
+   0.88,
+   1.04,
+   1.06,
+   1.1,
+   1.07,
+   1.04,
+   1.0
+  ],
+  "bezier": [
+   0.45,
+   0.19,
+   0.02,
+   1.37
+  ],
+  "fit_rmse": 0.049,
+  "shape": "overshoot (goes past, settles back)"
+ },
+ {
+  "name": "BUT_WHY_bounce",
+  "mode": "enter",
+  "t": [
+   6.4,
+   7.2
+  ],
+  "fps": 24.0,
+  "frames": 20,
+  "duration_ms": 833,
+  "channels": {
+   "x_pct": [
+    80.23,
+    55.07
+   ],
+   "y_pct": [
+    55.48,
+    50.7
+   ],
+   "size_pct": [
+    29.01,
+    67.57
+   ],
+   "height_pct": [
+    87.22,
+    88.47
+   ],
+   "width_pct": [
+    39.35,
+    84.79
+   ],
+   "angle_deg": [
+    86.48,
+    7.78
+   ],
+   "area_pct": [
+    8.41,
+    49.74
+   ]
+  },
+  "dominant": "area_pct",
+  "curve": [
+   0.0,
+   0.02,
+   0.03,
+   0.05,
+   0.09,
+   0.12,
+   0.16,
+   0.23,
+   0.25,
+   0.3,
+   1.0
+  ],
+  "bezier": [
+   0.88,
+   0.2,
+   1.0,
+   0.2
+  ],
+  "fit_rmse": 0.028,
+  "shape": "ease-in (slow start, fast end)"
+ },
+ {
+  "name": "paper_stars_pop",
+  "mode": "enter",
+  "t": [
+   31.3,
+   32.3
+  ],
+  "fps": 24.0,
+  "frames": 25,
+  "duration_ms": 1042,
+  "channels": {
+   "x_pct": [
+    61.45,
+    50.92
+   ],
+   "y_pct": [
+    56.75,
+    60.66
+   ],
+   "size_pct": [
+    52.54,
+    60.87
+   ],
+   "height_pct": [
+    80.97,
+    80.0
+   ],
+   "width_pct": [
+    94.79,
+    94.9
+   ],
+   "angle_deg": [
+    9.32,
+    6.78
+   ],
+   "area_pct": [
+    27.88,
+    37.05
+   ]
+  },
+  "dominant": "area_pct",
+  "curve": [
+   0.0,
+   0.87,
+   0.9,
+   0.93,
+   0.95,
+   0.97,
+   1.01,
+   1.02,
+   1.05,
+   1.07,
+   1.0
+  ],
+  "bezier": [
+   0.08,
+   1.06,
+   0.0,
+   0.98
+  ],
+  "fit_rmse": 0.039,
+  "shape": "overshoot (goes past, settles back)"
+ }
+]

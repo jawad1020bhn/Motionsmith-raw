@@ -1,0 +1,119 @@
+[
+ {
+  "name": "floating_word",
+  "mode": "settle",
+  "t": [
+   4.0,
+   4.6
+  ],
+  "fps": 25.0,
+  "frames": 16,
+  "duration_ms": 640,
+  "channels": {
+   "closeness_to_end": [
+    0.0,
+    0.96
+   ]
+  },
+  "dominant": "closeness_to_end",
+  "curve": [
+   0.0,
+   0.04,
+   0.1,
+   0.21,
+   0.31,
+   0.37,
+   0.46,
+   0.55,
+   0.63,
+   0.81,
+   1.0
+  ],
+  "bezier": [
+   1.0,
+   0.67,
+   0.85,
+   0.79
+  ],
+  "fit_rmse": 0.02,
+  "shape": "near-linear"
+ },
+ {
+  "name": "caps_word_hits",
+  "mode": "settle",
+  "t": [
+   23.5,
+   25.0
+  ],
+  "fps": 25.0,
+  "frames": 39,
+  "duration_ms": 1560,
+  "channels": {
+   "closeness_to_end": [
+    0.47,
+    1.0
+   ]
+  },
+  "dominant": "closeness_to_end",
+  "curve": [
+   0.0,
+   0.95,
+   0.93,
+   0.94,
+   0.95,
+   0.95,
+   0.95,
+   0.96,
+   0.96,
+   0.99,
+   1.0
+  ],
+  "bezier": [
+   0.0,
+   1.43,
+   0.08,
+   0.77
+  ],
+  "fit_rmse": 0.027,
+  "shape": "ease-out (fast start, long settle)"
+ },
+ {
+  "name": "silhouette_word",
+  "mode": "settle",
+  "t": [
+   30.5,
+   31.8
+  ],
+  "fps": 25.0,
+  "frames": 34,
+  "duration_ms": 1360,
+  "channels": {
+   "closeness_to_end": [
+    -0.65,
+    0.91
+   ]
+  },
+  "dominant": "closeness_to_end",
+  "curve": [
+   0.0,
+   0.79,
+   0.82,
+   0.89,
+   0.9,
+   0.9,
+   0.87,
+   0.92,
+   0.94,
+   0.89,
+   1.0
+  ],
+  "bezier": [
+   0.2,
+   1.33,
+   0.0,
+   0.64
+  ],
+  "fit_rmse": 0.072,
+  "shape": "ease-out (fast start, long settle)"
+ }
+]

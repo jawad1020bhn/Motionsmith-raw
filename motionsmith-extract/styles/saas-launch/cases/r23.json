@@ -1,0 +1,997 @@
+{
+ "reel": "r23",
+ "format": {
+  "w": 1280,
+  "h": 720,
+  "aspect": "16:9",
+  "fps": 25.0,
+  "duration_s": 86.31,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "agency showreel (AI-built websites/products, 16:9, long)",
+ "sub_look": "mixed: misty white paper world with script logo, dark editor/code world, many client looks; fast portfolio cutting",
+ "palette": [
+  {
+   "hex": "#212222",
+   "share": 0.319
+  },
+  {
+   "hex": "#f5f6f6",
+   "share": 0.184
+  },
+  {
+   "hex": "#0b0c0d",
+   "share": 0.153
+  },
+  {
+   "hex": "#dfe0e0",
+   "share": 0.113
+  },
+  {
+   "hex": "#c3c0c2",
+   "share": 0.078
+  },
+  {
+   "hex": "#93919a",
+   "share": 0.064
+  },
+  {
+   "hex": "#4d545b",
+   "share": 0.061
+  },
+  {
+   "hex": "#ab643c",
+   "share": 0.029
+  }
+ ],
+ "fonts": [
+  {
+   "role": "logo",
+   "look": "grotesk + italic script combo",
+   "lookalike": "Inter + Caveat (OFL)"
+  },
+  {
+   "role": "lists",
+   "look": "monospace caps in a vertical scrolling list",
+   "lookalike": "IBM Plex Mono (OFL)"
+  },
+  {
+   "role": "prompt",
+   "look": "large grotesk with caret",
+   "lookalike": "Inter (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook / logo",
+   "t0": 0,
+   "t1": 2.5
+  },
+  {
+   "beat": "portfolio 1",
+   "t0": 2.5,
+   "t1": 13.3
+  },
+  {
+   "beat": "build process",
+   "t0": 13.3,
+   "t1": 27.0
+  },
+  {
+   "beat": "portfolio 2",
+   "t0": 27.0,
+   "t1": 57.3
+  },
+  {
+   "beat": "prompt -> result",
+   "t0": 57.3,
+   "t1": 70.0
+  },
+  {
+   "beat": "portfolio 3",
+   "t0": 70.0,
+   "t1": 83.0
+  },
+  {
+   "beat": "logo",
+   "t0": 83.0,
+   "t1": 86.3
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 2.5,
+   "beat": "hook / logo",
+   "screen": "big white script stroke wipes across grey mist, studio logo appears",
+   "technique": "logo-resolve (script stroke)",
+   "text_anim": "script writes on",
+   "camera": "slow push",
+   "transition_in": "from black",
+   "transition_out": "cut",
+   "colour": "misty white/grey",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.139,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.221,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.383,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.499,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 2.5,
+   "t1": 5.0,
+   "beat": "portfolio 1",
+   "screen": "car configurator page with grids of car shots in grey",
+   "technique": "website-scroll",
+   "text_anim": "-",
+   "camera": "pan",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "grey",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 2.566,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.717,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.1,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.193,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 5.0,
+   "t1": 7.0,
+   "beat": "portfolio 1",
+   "screen": "vertical mono list of car parts scrolls, active item bold with a marker",
+   "technique": "scroll-list-highlight",
+   "text_anim": "list rolls like a drum",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "grey on grey",
+   "dur_ms": 2000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 5.294,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.782,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 7.0,
+   "t1": 9.5,
+   "beat": "portfolio 1",
+   "screen": "blurred car silhouette sharpens into a car on a mountain road",
+   "technique": "colour-develop / focus pull",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "grey -> natural",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 7.001,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.117,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.616,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.185,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 9.5,
+   "t1": 13.3,
+   "beat": "portfolio 1",
+   "screen": "white canvas with scattered small product thumbnails, cursor rearranges",
+   "technique": "scatter-grid",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white",
+   "dur_ms": 3800,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 9.81,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.892,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.6,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.716,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 13.3,
+   "t1": 18.3,
+   "beat": "build process",
+   "screen": "code editor panels and a dashboard menu, cursor clicks Export",
+   "technique": "camera-ride over UI",
+   "text_anim": "code",
+   "camera": "macro push/pan",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark editor",
+   "dur_ms": 5000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 13.572,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.642,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.781,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.629,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 18.3,
+   "t1": 21.0,
+   "beat": "build process",
+   "screen": "laptop on light grey with a site on screen, then prompt page",
+   "technique": "pull-back-to-device",
+   "text_anim": "-",
+   "camera": "pull back",
+   "transition_in": "cut",
+   "transition_out": "push into screen",
+   "colour": "light grey",
+   "dur_ms": 2700,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 18.355,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.611,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.739,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.855,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 21.0,
+   "t1": 26.0,
+   "beat": "build process",
+   "screen": "dark prompt UI, then big blue Generate button pressed",
+   "technique": "prompt-macro-type",
+   "text_anim": "type-on",
+   "camera": "push to button",
+   "transition_in": "push",
+   "transition_out": "flash",
+   "colour": "dark + blue #3b5bff",
+   "dur_ms": 5000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 21.351,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 21.444,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.523,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 23.069,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 26.0,
+   "t1": 27.0,
+   "beat": "build process",
+   "screen": "button turns black on press",
+   "technique": "pill-toggle",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "-",
+   "transition_out": "cut",
+   "colour": "black/white",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 26.018,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 26.215,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 26.645,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 27.0,
+   "t1": 30.5,
+   "beat": "portfolio 2",
+   "screen": "fashion e-commerce page with models (women: excluded)",
+   "technique": "website-scroll",
+   "text_anim": "-",
+   "camera": "pan",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white + lime",
+   "dur_ms": 3500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 27.098,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 27.225,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 27.423,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 27.55,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 30.5,
+   "t1": 32.5,
+   "beat": "portfolio 2",
+   "screen": "script logo over white with thumbnails flying past",
+   "technique": "logo + thumbnails",
+   "text_anim": "-",
+   "camera": "pan",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white",
+   "dur_ms": 2000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 30.523,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.743,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 31.289,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 31.393,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 32.5,
+   "t1": 35.0,
+   "beat": "portfolio 2",
+   "screen": "chat prompt beside a website preview in a frame",
+   "technique": "split UI",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "blue + white",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 32.543,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 33.483,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 33.913,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 34.029,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 37.0,
+   "t1": 40.3,
+   "beat": "portfolio 2",
+   "screen": "music-app UI with colour wheel and gradient picker; cursor drags hue",
+   "technique": "ui-control-drag",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "peach-pink gradient",
+   "dur_ms": 3300,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 37.129,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 37.535,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 37.663,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 37.79,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 40.3,
+   "t1": 52.6,
+   "beat": "portfolio 2",
+   "screen": "music and fashion pages with people (women: excluded), glitch bars between",
+   "technique": "website-scroll + glitch",
+   "text_anim": "-",
+   "camera": "pan",
+   "transition_in": "glitch",
+   "transition_out": "cut",
+   "colour": "mixed",
+   "dur_ms": 12300,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 40.414,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 40.542,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 40.635,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 40.705,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 53.0,
+   "t1": 55.5,
+   "beat": "portfolio 2",
+   "screen": "big countdown timer over landscape, digits roll",
+   "technique": "counter-data",
+   "text_anim": "digit roll",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "navy + white",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 53.162,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 53.29,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 53.418,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 53.661,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 56.5,
+   "t1": 57.5,
+   "beat": "portfolio 2",
+   "screen": "product phone + pen object on gradient",
+   "technique": "device hero",
+   "text_anim": "-",
+   "camera": "orbit",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "grey gradient",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 56.529,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 56.668,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 56.784,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 56.912,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 57.5,
+   "t1": 59.0,
+   "beat": "prompt -> result",
+   "screen": "giant 'Create an' typed with a caret on dark",
+   "technique": "type-on (giant)",
+   "text_anim": "char type-on, huge",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "shrink into prompt box",
+   "colour": "white on black",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 57.667,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 57.853,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 58.015,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 58.166,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 59.0,
+   "t1": 63.5,
+   "beat": "prompt -> result",
+   "screen": "prompt card, send, agent planning list",
+   "technique": "prompt-macro-type + checklist-agent",
+   "text_anim": "lines type",
+   "camera": "push",
+   "transition_in": "morph",
+   "transition_out": "cut",
+   "colour": "dark",
+   "dur_ms": 4500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 59.153,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 59.675,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 59.977,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 60.058,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 63.5,
+   "t1": 66.0,
+   "beat": "prompt -> result",
+   "screen": "generated car page with blurred car and yellow dot hotspot",
+   "technique": "result reveal",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white + yellow dot",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 63.843,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 63.959,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 64.83,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 65.213,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 66.0,
+   "t1": 70.0,
+   "beat": "prompt -> result",
+   "screen": "Design/Code toggle, then code next to car close-ups",
+   "technique": "pill-toggle + split",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark",
+   "dur_ms": 4000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 66.049,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 66.525,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 66.595,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 66.955,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 71.5,
+   "t1": 77.0,
+   "beat": "portfolio 3",
+   "screen": "product grid, brand cards in big round brackets, grid of 30 thumbnails",
+   "technique": "bracket-frame + grid",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white/black",
+   "dur_ms": 5500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 71.831,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 71.993,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 72.574,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 72.644,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 77.0,
+   "t1": 82.5,
+   "beat": "portfolio 3",
+   "screen": "architecture, art and photo-grid sites in quick cuts",
+   "technique": "website-scroll",
+   "text_anim": "-",
+   "camera": "pan",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "mixed",
+   "dur_ms": 5500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 77.195,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 78.077,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 78.379,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 78.588,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 83.0,
+   "t1": 86.3,
+   "beat": "logo",
+   "screen": "studio logo on white, then on black",
+   "technique": "logo-resolve",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "white/black",
+   "dur_ms": 3300,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 83.011,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 83.255,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 83.789,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "script stroke logo",
+   "t0": 0,
+   "t1": 2.5,
+   "active_ms": 240,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 1.08 s: ease-out (fast start, long settle), peak 149.5"
+  },
+  {
+   "name": "drum list scroll",
+   "t0": 5.0,
+   "t1": 7.0,
+   "active_ms": 280,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 6.76 s: ease-in-out, peak 25.3"
+  },
+  {
+   "name": "giant type -> prompt box",
+   "t0": 57.5,
+   "t1": 59.5,
+   "active_ms": 40,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 58.24 s: ease-out (fast start, long settle), peak 32.8"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "scroll-list-highlight",
+   "name": "Drum-roll list",
+   "description": "A vertical list of feature names rolls like a drum; the item at centre is bold with a marker, others fade by distance. Shows breadth without a grid.",
+   "numbers": "item height ~7% frame; ~250 ms per step; fade 30-100%",
+   "sfx": "tick per step"
+  },
+  {
+   "id": "bracket-frame",
+   "name": "Giant round brackets",
+   "description": "Product shots sit between two huge round brackets that frame the frame; swapping the inside keeps the brackets still.",
+   "numbers": "brackets ~90% frame height",
+   "sfx": "soft swap whoosh"
+  },
+  {
+   "id": "giant-type-to-prompt",
+   "name": "Giant typed words shrink into the prompt",
+   "description": "The prompt is first typed huge, filling the frame, then shrinks into the real prompt box.",
+   "numbers": "type ~25% frame height -> box text ~3%",
+   "sfx": "keys then a swoosh"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 256,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pills, type",
+   "type": "click / tick / pop",
+   "count": 13,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 80,
+  "still_ratio": 0.489,
+  "shots": 23,
+  "hits_per_s": 3.12,
+  "notes": "48 detected cuts; 31.2 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 256, 'click / tick / pop': 13}); music likely masks SFX; shot times read from 2-4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "Showreels are too long (86 s) for a launch; take single moves, not the structure.",
+  "Drum-roll list is a strong way to show many features in 2 s.",
+  "Giant typed prompt that shrinks into the box is a great turn.",
+  "Avoid people-heavy portfolio shots; show product UI.",
+  "A single script logo stroke gives the brand a signature."
+ ]
+}

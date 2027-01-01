@@ -1,0 +1,456 @@
+{
+ "reel": "r05",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16 (16:9 render letterboxed in a centre band)",
+  "fps": 30,
+  "duration_s": 12.95,
+  "audio": true,
+  "music": true
+ },
+ "type": "filmed-screen POV hook + finished piece (creator showcase)",
+ "sub_look": "airy travel-app promo: soft blue sky and white canvas, rounded photo cards and a boarding-pass ticket, one strong brand blue (#4594ca / plane blue), black grotesk headline vs light serif secondary text; opened by a phone-filmed laptop running the project in a dark room",
+ "palette": [
+  "#f9f8fc",
+  "#ced9df",
+  "#a3b6c3",
+  "#4594ca",
+  "#2a8be6",
+  "#151719",
+  "#000002",
+  "#7a7c7b"
+ ],
+ "fonts": [
+  {
+   "role": "headline 'Go Anywhere'",
+   "look": "bold neutral grotesk, title case, ~6% of band height",
+   "lookalike": "Inter SemiBold/Bold (OFL)"
+  },
+  {
+   "role": "'to spain', 'Travel anywhere', logo 'g.motion.fx'",
+   "look": "light/regular transitional serif, lower/sentence case",
+   "lookalike": "Source Serif 4 or Newsreader (OFL)"
+  },
+  {
+   "role": "creator caption bar",
+   "look": "condensed serif in white rounded label",
+   "lookalike": "unclear"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "pov-hook",
+   "t0": 0.0,
+   "t1": 3.83
+  },
+  {
+   "beat": "destination",
+   "t0": 3.83,
+   "t1": 5.2
+  },
+  {
+   "beat": "ticket",
+   "t0": 5.2,
+   "t1": 6.6
+  },
+  {
+   "beat": "options",
+   "t0": 6.6,
+   "t1": 8.33
+  },
+  {
+   "beat": "world",
+   "t0": 8.33,
+   "t1": 10.5
+  },
+  {
+   "beat": "logo",
+   "t0": 10.5,
+   "t1": 12.95
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 3.83,
+   "beat": "pov-hook",
+   "screen": "phone-filmed laptop in a dark room, After Effects open, preview plays the animation; white caption label at top ('Day .. learning motion graphic')",
+   "technique": "screen-pov-hook",
+   "text_anim": "static caption",
+   "camera": "handheld, near static",
+   "transition_in": "cold open",
+   "transition_out": "hard cut 3.833 to the clean render",
+   "colour": "near-black room, bright laptop screen",
+   "dur_ms": 3830,
+   "easing": "none",
+   "sfx": [
+    {
+     "t": 3.64,
+     "type": "short bright click (40 ms), ~190 ms before the cut (unclear)",
+     "lead_ms": 190
+    }
+   ]
+  },
+  {
+   "t0": 3.83,
+   "t1": 5.2,
+   "beat": "destination",
+   "screen": "full-band clouds; Spain flag emoji above serif 'to spain'",
+   "technique": "blur-type",
+   "text_anim": "letters appear left to right from blur, flag pops above",
+   "camera": "zoom out 1.00->0.41 + pan ~44% while clouds drift",
+   "transition_in": "cut",
+   "transition_out": "frame shrinks into ticket",
+   "colour": "sky blue, white clouds, blue-white serif",
+   "dur_ms": 1370,
+   "easing": "near-linear zoom (rmse 0.027); reveal ease-in-out (bezier 0.44,0.06,0.07,0.58)",
+   "sfx": [
+    {
+     "t": 4.11,
+     "type": "bright swell/whoosh (+12 dB, ~1.2 s)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 5.2,
+   "t1": 6.6,
+   "beat": "ticket",
+   "screen": "the cloud frame shrinks into a rounded boarding-pass card ('18 September', '2:00 PM', plane on dashed path) on white; then shrinks again to a small square icon",
+   "technique": "frame-to-ticket",
+   "text_anim": "ticket labels appear with the card",
+   "camera": "zoom 0.98->0.30 + pan 58%",
+   "transition_in": "continuous (the shot becomes a UI card)",
+   "transition_out": "icon blooms into cards",
+   "colour": "#2a8be6-ish card on #f9f8fc",
+   "dur_ms": 1400,
+   "easing": "ease-out (bezier 0.49,0.71,0.38,0.96; rmse 0.003)",
+   "sfx": [
+    {
+     "t": 5.14,
+     "type": "low hit (+10 dB)",
+     "lead_ms": 60
+    }
+   ]
+  },
+  {
+   "t0": 6.6,
+   "t1": 8.33,
+   "beat": "options",
+   "screen": "small card blooms into a fanned stack of 3 photo cards (stadium, coast, cathedral) with tiny sticker icons; 'Go' then 'Anywhere' above",
+   "technique": "card-bloom-fan",
+   "text_anim": "'Go' appears, 'Anywhere' slides in from right in blue then turns black (433 ms, overshoot); later text turns blue again and cards sink",
+   "camera": "none; soft sky bg drifts",
+   "transition_in": "bloom from icon",
+   "transition_out": "1-frame black flash 8.33",
+   "colour": "#ced9df sky, black/blue headline",
+   "dur_ms": 1730,
+   "easing": "text overshoot (bezier 0.24,1.17,0.07,1.09; rmse 0.01); card angle fit rough (rmse 0.3)",
+   "sfx": [
+    {
+     "t": 6.47,
+     "type": "bright pop/whoosh (+21.8 dB, 230 ms)",
+     "lead_ms": 130
+    },
+    {
+     "t": 7.15,
+     "type": "low hit",
+     "lead_ms": 150
+    }
+   ]
+  },
+  {
+   "t0": 8.33,
+   "t1": 10.5,
+   "beat": "world",
+   "screen": "colour-negative mountain lake that settles to real colour; many rounded photo cards fly in from depth and hang around serif 'Travel anywhere'",
+   "technique": "invert-flash-settle",
+   "text_anim": "'Travel anywhere' serif, small, centre",
+   "camera": "dolly zoom 0.99->0.89 with 9% overshoot over 1.83 s; cards fly in 533 ms",
+   "transition_in": "black flash then inverted frame",
+   "transition_out": "plane wipe",
+   "colour": "inverted pastel -> natural greens/teal",
+   "dur_ms": 2170,
+   "easing": "invert settle near-linear 967 ms (rmse 0.035); dolly overshoot (bezier 0.31,1.62,0.62,0.95)",
+   "sfx": [
+    {
+     "t": 8.15,
+     "type": "low hit (+15.7 dB, 70 ms) ~180 ms before the flash",
+     "lead_ms": 180
+    }
+   ]
+  },
+  {
+   "t0": 10.5,
+   "t1": 11.0,
+   "beat": "logo",
+   "screen": "huge blue plane silhouette flies through right to left with heavy motion blur, leaves pure white",
+   "technique": "object-wipe",
+   "text_anim": "none",
+   "camera": "none",
+   "transition_in": "plane enters frame right",
+   "transition_out": "white canvas with logo",
+   "colour": "plane blue on white",
+   "dur_ms": 467,
+   "easing": "ease-in-out (bezier 0.49,0.2,0.39,0.98; rmse 0.013)",
+   "sfx": [
+    {
+     "t": 10.85,
+     "type": "bright whoosh (+21.5 dB, ~1.16 s)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 10.75,
+   "t1": 12.95,
+   "beat": "logo",
+   "screen": "'g.motion.fx' serif wordmark on white",
+   "technique": "blur-type",
+   "text_anim": "letters write in left to right behind the plane, each from blur with slight upward drift",
+   "camera": "none",
+   "transition_in": "revealed by plane",
+   "transition_out": "end",
+   "colour": "#151719 on #f9f8fc",
+   "dur_ms": 2200,
+   "easing": "ease-out (bezier 0,0.67,1,1.09; rmse 0.017)",
+   "sfx": [
+    {
+     "t": 11.15,
+     "type": "low hit (music?) unclear",
+     "lead_ms": 0
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "frame-to-ticket",
+   "t0": 5.2,
+   "t1": 5.95,
+   "active_ms": 800,
+   "curve": [
+    0.0,
+    0.15,
+    0.32,
+    0.5,
+    0.67,
+    0.81,
+    0.9,
+    0.95,
+    0.97,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.49,
+    0.71,
+    0.38,
+    0.96
+   ],
+   "from_to": "zoom 0.98->0.30, pan 1%->58%",
+   "notes": "camera mode, rmse 0.003; the whole shot becomes the UI card"
+  },
+  {
+   "name": "go-anywhere",
+   "t0": 7.3,
+   "t1": 7.7,
+   "active_ms": 433,
+   "curve": [
+    0.0,
+    0.52,
+    0.89,
+    1.0,
+    1.05,
+    1.07,
+    1.05,
+    1.02,
+    1.01,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.24,
+    1.17,
+    0.07,
+    1.09
+   ],
+   "from_to": "text area 5%->17%",
+   "notes": "rmse 0.01; 7% overshoot"
+  },
+  {
+   "name": "bg-dolly",
+   "t0": 8.7,
+   "t1": 10.5,
+   "active_ms": 1833,
+   "curve": [
+    0.0,
+    0.45,
+    0.76,
+    0.95,
+    1.05,
+    1.09,
+    1.09,
+    1.06,
+    1.02,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.31,
+    1.62,
+    0.62,
+    0.95
+   ],
+   "from_to": "zoom 0.99->0.89, pan 6% x / 10% y",
+   "notes": "camera mode, rmse 0.003; 9% overshoot then settle"
+  },
+  {
+   "name": "plane-wipe",
+   "t0": 10.55,
+   "t1": 10.95,
+   "active_ms": 467,
+   "curve": [
+    0.0,
+    0.08,
+    0.14,
+    0.26,
+    0.47,
+    0.65,
+    0.79,
+    0.9,
+    0.96,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.49,
+    0.2,
+    0.39,
+    0.98
+   ],
+   "from_to": "white revealed 4%->92%",
+   "notes": "rmse 0.013"
+  },
+  {
+   "name": "spain-zoom-out",
+   "t0": 3.87,
+   "t1": 5.2,
+   "active_ms": 1367,
+   "curve": [
+    0.0,
+    0.06,
+    0.21,
+    0.39,
+    0.51,
+    0.57,
+    0.62,
+    0.69,
+    0.78,
+    0.88,
+    1.0
+   ],
+   "bezier": [
+    1.0,
+    1.23,
+    0.12,
+    0.05
+   ],
+   "from_to": "zoom 1.00->0.41, pan 44%",
+   "notes": "rmse 0.027; flows straight into frame-to-ticket"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "screen-pov-hook",
+   "name": "Filmed laptop POV hook",
+   "description": "Open on a phone-filmed laptop in a dark room playing the animation in the editor, then hard-cut to the clean render. Builds trust and curiosity for creator content.",
+   "numbers": "3.83 s POV, then 9.1 s render",
+   "sfx": "click before the cut (unclear)"
+  },
+  {
+   "id": "frame-to-ticket",
+   "name": "Shot shrinks into a UI card",
+   "description": "The full-frame scene zooms out until it is the image inside a boarding-pass card, then the card shrinks to an icon that blooms into the next scene.",
+   "numbers": "zoom 0.98->0.30 in 800 ms ease-out",
+   "sfx": "low hit / transform"
+  },
+  {
+   "id": "card-bloom-fan",
+   "name": "Icon blooms into fanned card stack",
+   "description": "A small square blooms into 3 overlapping rounded photo cards with tiny sticker icons; headline arrives word by word with overshoot and a blue-to-black colour change.",
+   "numbers": "bloom ~600 ms; text 433 ms, 7% overshoot",
+   "sfx": "bright pop/whoosh +21.8 dB"
+  },
+  {
+   "id": "invert-flash-settle",
+   "name": "Black flash into colour-negative settle",
+   "description": "1-frame black, then the next scene appears colour-inverted and settles to real colour while cards fly in from depth.",
+   "numbers": "invert settle 967 ms; dolly 1.83 s with 9% overshoot",
+   "sfx": "low hit just before the flash"
+  },
+  {
+   "id": "object-wipe",
+   "name": "Brand-object wipe",
+   "description": "A huge motion-blurred plane silhouette crosses the frame and leaves a clean white canvas with the logo writing in behind it.",
+   "numbers": "467 ms ease-in-out",
+   "sfx": "bright whoosh ~1.2 s"
+  },
+  {
+   "id": "blur-type",
+   "name": "Blur-in serif type",
+   "description": "Serif words write in left to right, each letter from blur, used for destinations and the logo.",
+   "numbers": "~0.7-0.9 s per word",
+   "sfx": "swell"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "plane-wipe / big transitions",
+   "type": "bright whoosh",
+   "gain_db": -8,
+   "lead_s": 0.7
+  },
+  {
+   "event": "card-bloom-fan",
+   "type": "pop + short transform",
+   "gain_db": -10,
+   "lead_s": 0.12
+  },
+  {
+   "event": "frame-to-ticket / invert flash",
+   "type": "low hit",
+   "gain_db": -10,
+   "lead_s": 0.38
+  },
+  {
+   "event": "blur-type ('to spain', logo)",
+   "type": "airy swell / sparkle",
+   "gain_db": -14,
+   "lead_s": 0.35
+  },
+  {
+   "event": "headline word pops",
+   "type": "small pop",
+   "gain_db": -14,
+   "lead_s": 0.03
+  }
+ ],
+ "stats": {
+  "move_median_ms": 233,
+  "still_ratio": 0.58,
+  "shots": 7,
+  "hits_per_s": 0.6,
+  "notes": "2 hard cuts (3.833, 8.333); music beat ~4 onsets/s ignored; clear picture-linked sound lifts at 4.11, 5.14, 6.47, 8.15, 10.85 (+ unclear 3.64, 7.15) = ~6-7 in 12.95 s"
+ },
+ "lessons": [
+  "Make the scene become the UI: zoom the whole shot out until it is the image on a ticket card (800 ms ease-out).",
+  "Chain scenes through one object (frame -> ticket -> icon -> card fan) so there are almost no cuts.",
+  "Use a brand object (plane) as the final wipe and let the logo write in behind it.",
+  "Pair a bold grotesk headline with a light serif for places/logo: friendly and premium.",
+  "A 1-frame black flash plus a colour-negative settle gives a punchy reset in the middle.",
+  "Creator hook: filmed laptop POV first, clean render second. Optional for product launches.",
+  "Avoid: the 16:9 render sits small in a 9:16 frame; for vertical, design full-frame."
+ ]
+}

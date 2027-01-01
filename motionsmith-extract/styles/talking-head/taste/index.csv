@@ -1,0 +1,44 @@
+id,family,reel,time_s,description
+t001,stage,r01,0.67,"cut-out presenter on white and navy stages, neon-yellow sticker labels, light/heavy word mix"
+t002,stage,r01,2.5,presenter on white with money figure and small icon chips; black stage beat beside
+t003,stage,r01,4.58,radial line burst on black next to presenter with AI agent icon row
+t004,hook-word,r02,0.67,glass phone card 'You are Growing' behind seated presenter on deep navy
+t005,graphic-insert,r02,2.92,red down-arrow app tile on black with red light streak
+t006,graphic-insert,r02,4.25,"moss sphere in a ring on green, one line of copy"
+t007,graphic-insert,r02,5.67,task chips burst around the green sphere
+t008,stage,r02,6.58,"presenter full body on deep navy stage, one small word"
+t009,split-layout,r03,0.67,"split board: pawns card on top, interview card below, grey textured backdrop, brand pill"
+t010,split-layout,r03,4.42,split board with two angles of the speaker
+t011,split-layout,r03,12.67,top card: single pawn on green stage; talker below
+t012,split-layout,r03,13.92,top card: green pawns branching like a tree
+t013,hook-word,r04,0.5,"giant cream 'WHAT' behind presenter at a desk, red brick set, mixed-font caption"
+t014,graphic-insert,r04,3.42,"AI insert: contract on a desk with red stamp, words skidding in"
+t015,caption,r04,6.0,mixed-font keyword 'ABILITY' at chest height
+t016,graphic-insert,r04,9.58,house exterior insert with text curving around the presenter
+t017,caption,r04,13.33,white label tags around the presenter (list)
+t018,hook-word,r05,0.67,dark word card 'Why' behind seated presenter on maroon
+t019,hook-word,r05,1.92,"word card 'work' behind presenter, white corner dots"
+t020,graphic-insert,r05,4.08,graphic beat: white squares scatter on maroon-black
+t021,stage,r05,6.58,'Handle the rest' with corner brackets over seated presenter
+t022,podcast,r06,1.17,"wide dark podcast set, two tiny people at a lit table, title 'pure psychology' in red serif"
+t023,location,r07,0.58,"walk-and-talk in a white kitchen, colourful pop captions"
+t024,hook-word,r07,2.5,giant orange '2026' behind the presenter in the kitchen
+t025,location,r07,5.08,"photo cards pop around presenter, yellow/cyan caption"
+t026,location,r07,6.92,"wordmark logo above head, yellow 'owner' caption at wood door"
+t027,location,r07,12.67,"presenter in sage-green panelled room, small sign card"
+t028,caption,r07,15.58,'everything is built' big yellow keyword in green room
+t029,location,r07,19.5,porch walk with red/yellow captions
+t030,location,r07,21.58,drone shot over new-build house with spaced address type
+t031,location,r07,26.17,"finished living room b-roll with fireplace, small caption"
+t032,caption,r07,29.75,"outdoor walk, 'market' cyan keyword caption"
+t033,caption,r08,0.42,"studio talker at mic with glowing neon mic icon, dark slatted wood and plant"
+t034,caption,r08,3.25,big white 'ADMIRE' caption over the mic
+t035,caption,r08,6.0,'which one is it?' two-weight caption
+t036,graphic-insert,r08,11.92,"glowing 3D key on the mic, 'The Secrets' caption"
+t037,graphic-insert,r08,14.92,dark luxury insert: thin orbit arc with glowing dot
+t038,graphic-insert,r08,19.75,"glowing 3D brain on the mic, 'The Execution'"
+t039,graphic-insert,r08,27.67,"app icon on navy satin, 'Advanced Visuals' two-line type"
+t040,graphic-insert,r09,6.58,"AI cold-open still: noir figure in a leather chair, blinds light"
+t041,split-layout,r09,9.25,"screen demo split: peach app UI on top, talker below"
+t042,split-layout,r09,17.58,"demo split: model list UI zoomed, talker below"
+t043,split-layout,r09,22.25,"demo split: prompt box with uploaded image, talker below"

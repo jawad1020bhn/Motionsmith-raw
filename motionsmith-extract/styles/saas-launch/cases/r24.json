@@ -1,0 +1,295 @@
+{
+ "reel": "r24",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16",
+  "fps": 30.0,
+  "duration_s": 8.22,
+  "audio": true,
+  "music": "unclear"
+ },
+ "type": "finished piece (presenter cut-out explainer, 9:16, short)",
+ "sub_look": "deep navy studio with a cut-out seated presenter; red alert stage and green organic stage for contrast",
+ "palette": [
+  {
+   "hex": "#0a1b38",
+   "share": 0.372
+  },
+  {
+   "hex": "#150a0d",
+   "share": 0.17
+  },
+  {
+   "hex": "#a4bc60",
+   "share": 0.104
+  },
+  {
+   "hex": "#535a38",
+   "share": 0.103
+  },
+  {
+   "hex": "#7d894b",
+   "share": 0.078
+  },
+  {
+   "hex": "#dae0b5",
+   "share": 0.074
+  },
+  {
+   "hex": "#306ab2",
+   "share": 0.062
+  },
+  {
+   "hex": "#9e9ea5",
+   "share": 0.037
+  }
+ ],
+ "fonts": [
+  {
+   "role": "lines",
+   "look": "grotesk light lowercase with one heavy black keyword",
+   "lookalike": "Inter Light + Inter Black (OFL)"
+  },
+  {
+   "role": "accent word",
+   "look": "neon-yellow italic script",
+   "lookalike": "Caveat (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 2.0
+  },
+  {
+   "beat": "problem",
+   "t0": 2.0,
+   "t1": 3.4
+  },
+  {
+   "beat": "promise",
+   "t0": 3.4,
+   "t1": 6.0
+  },
+  {
+   "beat": "problem 2",
+   "t0": 6.0,
+   "t1": 8.2
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 2.0,
+   "beat": "hook",
+   "screen": "presenter seated on navy; a phone-shaped glass card behind him reads 'You are Growing', round icon buttons float",
+   "technique": "presenter-cutout-kinetic + glass card",
+   "text_anim": "words rise in",
+   "camera": "slow push",
+   "transition_in": "from first frame",
+   "transition_out": "whip",
+   "colour": "navy #0b2a6b, glass blue",
+   "dur_ms": 2000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.058,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.163,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.29,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.418,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 2.0,
+   "t1": 3.4,
+   "beat": "problem",
+   "screen": "app-icon tile with an arrow that turns red and points down: 'Your profits aren't'",
+   "technique": "icon-morph (arrow turns)",
+   "text_anim": "small line under tile",
+   "camera": "static",
+   "transition_in": "whip",
+   "transition_out": "cut",
+   "colour": "black + red #e01020 light streak",
+   "dur_ms": 1400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 2.159,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.287,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.392,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.332,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 3.4,
+   "t1": 6.0,
+   "beat": "promise",
+   "screen": "3D moss sphere in a ring on green; 'More customers mean more tasks'; task chips burst out around it",
+   "technique": "orb-ring-bloom + chip burst",
+   "text_anim": "keyword in yellow script",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "green #8fb83a + yellow",
+   "dur_ms": 2600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 3.959,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.11,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.226,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.354,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 6.0,
+   "t1": 8.2,
+   "beat": "problem 2",
+   "screen": "presenter blurs in, 'more operational costs' heavy word with a small thought bubble",
+   "technique": "presenter-cutout-kinetic",
+   "text_anim": "heavy word punches in",
+   "camera": "rack focus",
+   "transition_in": "blur",
+   "transition_out": "end",
+   "colour": "navy + white",
+   "dur_ms": 2200,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 6.142,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.258,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.385,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.56,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "arrow icon turns red",
+   "t0": 2.0,
+   "t1": 3.4,
+   "active_ms": 567,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 1.733 s: ease-in-out, peak 61.9"
+  },
+  {
+   "name": "chip burst around sphere",
+   "t0": 4.5,
+   "t1": 6.0,
+   "active_ms": 100,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 5.533 s: ease-in (slow start, hard end), peak 95.2"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "chip-burst",
+   "name": "Task chips burst around an object",
+   "description": "Small rounded task chips (with priority tags) pop out radially around a central object to show \"lots of work\".",
+   "numbers": "8-12 chips, stagger ~40 ms",
+   "sfx": "pop cluster"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "hard cuts, slams, logo lands",
+   "type": "low impact / boom",
+   "count": 8,
+   "gain_db": -6,
+   "lead_s": 0.0
+  },
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 19,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pills, type",
+   "type": "click / tick / pop",
+   "count": 6,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 183,
+  "still_ratio": 0.305,
+  "shots": 4,
+  "hits_per_s": 4.01,
+  "notes": "7 detected cuts; 40.7 sound onsets/10s ({'low impact / boom': 8, 'whoosh / swell': 19, 'click / tick / pop': 6}); music unclear; shot times read from 2-4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "A cut-out presenter on a deep colour stage reads premium.",
+  "One heavy keyword per line in black weight; rest light.",
+  "The arrow-turning-red icon is a clear 1-s problem beat.",
+  "Short pieces still need a clear end; this one stops mid-thought."
+ ]
+}

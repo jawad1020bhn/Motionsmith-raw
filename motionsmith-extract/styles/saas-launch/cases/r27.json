@@ -1,0 +1,497 @@
+{
+ "reel": "r27",
+ "format": {
+  "w": 720,
+  "h": 720,
+  "aspect": "1:1",
+  "fps": 30.0,
+  "duration_s": 20.29,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "concept piece (fitness-tracking app concept, 1:1)",
+ "sub_look": "warm white + brand orange-red (#fc4c02-like) accent; dark map world in the middle",
+ "palette": [
+  {
+   "hex": "#1f2023",
+   "share": 0.296
+  },
+  {
+   "hex": "#fdfbfb",
+   "share": 0.222
+  },
+  {
+   "hex": "#eed9d2",
+   "share": 0.195
+  },
+  {
+   "hex": "#2b3646",
+   "share": 0.155
+  },
+  {
+   "hex": "#3f526d",
+   "share": 0.056
+  },
+  {
+   "hex": "#a3533b",
+   "share": 0.03
+  },
+  {
+   "hex": "#83190d",
+   "share": 0.023
+  },
+  {
+   "hex": "#bf968a",
+   "share": 0.022
+  }
+ ],
+ "fonts": [
+  {
+   "role": "lines",
+   "look": "grotesk bold, letter-spaced kicker",
+   "lookalike": "Inter Bold (OFL)"
+  },
+  {
+   "role": "kicker",
+   "look": "very wide-tracked lowercase",
+   "lookalike": "Inter (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 1.5
+  },
+  {
+   "beat": "feature",
+   "t0": 1.5,
+   "t1": 10.0
+  },
+  {
+   "beat": "brand reveal",
+   "t0": 10.0,
+   "t1": 12.0
+  },
+  {
+   "beat": "result",
+   "t0": 12.0,
+   "t1": 16.0
+  },
+  {
+   "beat": "end",
+   "t0": 16.0,
+   "t1": 20.3
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 1.0,
+   "beat": "hook",
+   "screen": "orange letters fly in with motion blur to 'Going for a'",
+   "technique": "letter-fly-in",
+   "text_anim": "letters rush in from right",
+   "camera": "static",
+   "transition_in": "from first frame",
+   "transition_out": "blur",
+   "colour": "black/orange on white",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.337,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.43,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.557,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.662,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 1.0,
+   "t1": 4.5,
+   "beat": "feature",
+   "screen": "dark carousel of activity buttons (Walk/Run/Ride); cursor taps Run, orange ring ripple",
+   "technique": "carousel-select + ripple",
+   "text_anim": "-",
+   "camera": "pan with carousel",
+   "transition_in": "blur",
+   "transition_out": "ripple flash",
+   "colour": "dark grey + orange",
+   "dur_ms": 3500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 1.324,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.393,
+     "type": "low impact / boom",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.474,
+     "type": "low impact / boom",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.171,
+     "type": "low impact / boom",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 4.5,
+   "t1": 8.0,
+   "beat": "feature",
+   "screen": "map view, location dot, timer counts 05:31, route line draws",
+   "technique": "counter-data + route-draw",
+   "text_anim": "timer ticks",
+   "camera": "slow push",
+   "transition_in": "ripple",
+   "transition_out": "continuous",
+   "colour": "navy map + blue route",
+   "dur_ms": 3500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 4.679,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.911,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.016,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.143,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 8.0,
+   "t1": 10.0,
+   "beat": "feature",
+   "screen": "route line turns red over a segment, achievement badges pop on the map",
+   "technique": "route-draw + badge-pop",
+   "text_anim": "-",
+   "camera": "pan along route",
+   "transition_in": "-",
+   "transition_out": "whip",
+   "colour": "blue -> red",
+   "dur_ms": 2000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 8.197,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.429,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.661,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.893,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 10.0,
+   "t1": 12.0,
+   "beat": "brand reveal",
+   "screen": "orange ball drops and becomes the logo tile, wordmark slides out",
+   "technique": "logo-resolve (object becomes logo)",
+   "text_anim": "tagline letter-spaced types",
+   "camera": "static",
+   "transition_in": "whip",
+   "transition_out": "cut",
+   "colour": "white + orange",
+   "dur_ms": 2000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 10.066,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.298,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.53,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.774,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 12.0,
+   "t1": 13.5,
+   "beat": "result",
+   "screen": "phone on orange with photo cards behind",
+   "technique": "device-card-entrance",
+   "text_anim": "-",
+   "camera": "orbit",
+   "transition_in": "cut",
+   "transition_out": "blur",
+   "colour": "orange",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 12.063,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.179,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.411,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.643,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 13.5,
+   "t1": 16.0,
+   "beat": "result",
+   "screen": "phone with map screen, 'you can share it', an orange light ring orbits around the phone",
+   "technique": "orbit-light-ring",
+   "text_anim": "words blur in",
+   "camera": "slow orbit",
+   "transition_in": "blur",
+   "transition_out": "cut",
+   "colour": "navy + orange ring",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 13.584,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.746,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.816,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.048,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 16.0,
+   "t1": 17.5,
+   "beat": "end",
+   "screen": "'Start your story' with words fading in and out",
+   "technique": "word-blur-in",
+   "text_anim": "word swap",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "black on white",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 16.161,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.393,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.625,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.858,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 17.5,
+   "t1": 20.3,
+   "beat": "end",
+   "screen": "logo icon on pale orange with small credit",
+   "technique": "logo-resolve",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "orange on pale peach",
+   "dur_ms": 2800,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 17.566,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 17.798,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.03,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.1,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "carousel select ripple",
+   "t0": 3.0,
+   "t1": 4.5,
+   "active_ms": 500,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 2.833 s: ease-out (fast start, long settle), peak 5.8"
+  },
+  {
+   "name": "ball -> logo",
+   "t0": 10.0,
+   "t1": 11.5,
+   "active_ms": 333,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 11.133 s: ease-in-out, peak 8.3"
+  },
+  {
+   "name": "orbit light ring",
+   "t0": 14.5,
+   "t1": 16.0,
+   "active_ms": 367,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 15.667 s: ease-in-out, peak 112.3"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "orbit-light-ring",
+   "name": "Light ring orbits the device",
+   "description": "A glowing accent ellipse orbits the phone in 3D (passes behind then in front), giving a static phone shot energy and a brand colour.",
+   "numbers": "ring ~1.4x phone width, one orbit ~1.2 s",
+   "sfx": "whoosh per pass"
+  },
+  {
+   "id": "carousel-select-ripple",
+   "name": "Carousel select with ripple",
+   "description": "Option buttons slide in a carousel; the chosen one grows, gets the accent, and sends a ripple ring outward.",
+   "numbers": "selected scale 1.0 -> 1.25, ripple ~400 ms",
+   "sfx": "click + soft pop"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "hard cuts, slams, logo lands",
+   "type": "low impact / boom",
+   "count": 4,
+   "gain_db": -6,
+   "lead_s": 0.0
+  },
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 79,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pills, type",
+   "type": "click / tick / pop",
+   "count": 3,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 367,
+  "still_ratio": 0.21,
+  "shots": 9,
+  "hits_per_s": 4.24,
+  "notes": "1 detected cuts; 42.6 sound onsets/10s ({'low impact / boom': 4, 'whoosh / swell': 79, 'click / tick / pop': 3}); music likely masks SFX; shot times read from 2-4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "A falling accent ball that becomes the logo tile is a clean earned logo.",
+  "Light ring orbit keeps a phone shot alive.",
+  "Map + timer + route draw tells a fitness story without copy.",
+  "Keep the brand accent for active states only."
+ ]
+}

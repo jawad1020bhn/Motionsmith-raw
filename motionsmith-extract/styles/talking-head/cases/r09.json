@@ -1,0 +1,494 @@
+{
+ "reel": "r09",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16",
+  "fps": 30.0,
+  "duration_s": 33.44,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "talking head + screen demo split with AI-cinematic intro (9:16)",
+ "sub_look": "intro: warm AI period scenes (1931 city bridge, gilded portrait, noir chair); body: top half app UI, bottom half talker in a warm room",
+ "palette": [
+  {
+   "hex": "#100606",
+   "share": 0.266
+  },
+  {
+   "hex": "#faf8f6",
+   "share": 0.189
+  },
+  {
+   "hex": "#e9d2c8",
+   "share": 0.141
+  },
+  {
+   "hex": "#382727",
+   "share": 0.127
+  },
+  {
+   "hex": "#938278",
+   "share": 0.087
+  },
+  {
+   "hex": "#bfa99f",
+   "share": 0.082
+  },
+  {
+   "hex": "#555458",
+   "share": 0.071
+  },
+  {
+   "hex": "#8c4b2d",
+   "share": 0.036
+  }
+ ],
+ "fonts": [
+  {
+   "role": "intro titles",
+   "look": "serif caps + italic serif title in gold",
+   "lookalike": "Cormorant Garamond (OFL)"
+  },
+  {
+   "role": "captions",
+   "look": "tiny white grotesk under the talker",
+   "lookalike": "Inter (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 7.7
+  },
+  {
+   "beat": "intro talk",
+   "t0": 7.7,
+   "t1": 9.0
+  },
+  {
+   "beat": "demo",
+   "t0": 9.0,
+   "t1": 26.0
+  },
+  {
+   "beat": "result",
+   "t0": 26.0,
+   "t1": 30.0
+  },
+  {
+   "beat": "CTA",
+   "t0": 30.0,
+   "t1": 33.4
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 1.0,
+   "beat": "hook",
+   "screen": "AI scene: 1931 bridge at dusk, big serif 'IN 1931' set in the sky behind the towers",
+   "technique": "type-in-scene",
+   "text_anim": "title fades in depth",
+   "camera": "slow push",
+   "transition_in": "from first frame",
+   "transition_out": "cut",
+   "colour": "warm dusk",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.023,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.441,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.534,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.72,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 1.0,
+   "t1": 4.0,
+   "beat": "hook",
+   "screen": "man in a 1930s suit stands on the waterfront",
+   "technique": "ai-period-scene",
+   "text_anim": "small caption",
+   "camera": "slow push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm dusk",
+   "dur_ms": 3000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 1.277,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.463,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.649,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.834,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 4.0,
+   "t1": 6.25,
+   "beat": "hook",
+   "screen": "gilded framed portrait on a red wall with a gold italic title",
+   "technique": "framed-portrait",
+   "text_anim": "title writes on",
+   "camera": "push-in",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "deep red + gold",
+   "dur_ms": 2250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 4.063,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.156,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.644,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.608,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 6.25,
+   "t1": 7.6,
+   "beat": "hook",
+   "screen": "noir man with hat in a leather chair, blinds light",
+   "technique": "ai-period-scene",
+   "text_anim": "-",
+   "camera": "slow push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "teal + amber",
+   "dur_ms": 1350,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 6.304,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.56,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.861,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.117,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 7.7,
+   "t1": 9.0,
+   "beat": "intro talk",
+   "screen": "talker full frame, white jacket, warm room",
+   "technique": "talker",
+   "text_anim": "captions",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 1300,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 7.79,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.976,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.127,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.533,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 9.0,
+   "t1": 26.0,
+   "beat": "demo",
+   "screen": "split: top = app UI on warm peach (cursor clicks, typing a prompt), bottom = talker",
+   "technique": "screen-demo-split",
+   "text_anim": "tiny captions under the talker",
+   "camera": "static (UI zooms on focus)",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "peach UI + warm room",
+   "dur_ms": 17000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 9.276,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.648,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.729,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.368,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 26.0,
+   "t1": 30.0,
+   "beat": "result",
+   "screen": "top = vintage newspaper collage result animating; bottom = talker",
+   "technique": "screen-demo-split",
+   "text_anim": "-",
+   "camera": "slow push on result",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "sepia + red",
+   "dur_ms": 4000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 26.076,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 26.715,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 26.9,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 27.191,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 30.0,
+   "t1": 33.4,
+   "beat": "CTA",
+   "screen": "result + 'Comment …' yellow CTA (creator self-promo)",
+   "technique": "cta",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "sepia",
+   "dur_ms": 3400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 30.314,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.418,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.499,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.871,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "IN 1931 title",
+   "t0": 0.0,
+   "t1": 0.8,
+   "mode": "settle",
+   "active_ms": 833,
+   "curve": [
+    0.0,
+    -0.0,
+    0.0,
+    0.01,
+    -0.0,
+    -0.05,
+    -0.09,
+    -0.06,
+    0.09,
+    0.43,
+    1.0
+   ],
+   "bezier": [
+    0.64,
+    0.15,
+    0.75,
+    -0.69
+   ],
+   "from_to": "closeness_to_end: [0.0, 0.77]",
+   "notes": "fit rmse 0.013"
+  },
+  {
+   "name": "prompt typing",
+   "t0": 22.5,
+   "t1": 24.5,
+   "mode": "settle",
+   "active_ms": 2033,
+   "curve": [
+    0.0,
+    0.15,
+    0.21,
+    0.23,
+    0.25,
+    0.39,
+    0.38,
+    0.54,
+    0.7,
+    0.85,
+    1.0
+   ],
+   "bezier": [
+    0.23,
+    0.45,
+    0.31,
+    -0.15
+   ],
+   "from_to": "closeness_to_end: [0.0, 0.95]",
+   "notes": "fit rmse 0.028"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "screen-demo-split",
+   "name": "Screen-demo split",
+   "description": "Top half shows the product UI (zoomed on the cursor), bottom half keeps the talker. The face stays, the demo is big enough to read.",
+   "numbers": "UI ~50% of height, zoom 110-140% on focus; talker ~45%",
+   "sfx": "clicks on clicks"
+  },
+  {
+   "id": "cinematic-cold-open",
+   "name": "AI-cinematic cold open",
+   "description": "Open with 3-4 period AI scenes that show the result before explaining how; then cut to the talker.",
+   "numbers": "4 scenes in ~7 s",
+   "sfx": "low swell, cinematic hit on the cut to the talker"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 115,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 13,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 100,
+  "still_ratio": 0.289,
+  "shots": 8,
+  "hits_per_s": 3.83,
+  "cuts_per_s": 0.12,
+  "notes": "4 detected cuts; 38.4 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 115, 'click / tick / pop': 13}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "Show the finished result first (cold open), then the how.",
+  "Split screen keeps a demo personal.",
+  "Captions are far too small; use the style minimum.",
+  "Never reuse famous film characters or real people; end on your own result."
+ ],
+ "edit": {
+  "captions": {
+   "words_per_card": "2-4",
+   "highlight": "none",
+   "position": "under the talker, small",
+   "entrance": "cut"
+  },
+  "cuts_per_s": 0.35,
+  "punch_in_pct": "UI zooms instead",
+  "broll_share": "~75% (UI + scenes)",
+  "framing": "medium, lower half",
+  "sound_on_cuts": "UI clicks"
+ }
+}

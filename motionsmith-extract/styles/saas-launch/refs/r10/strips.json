@@ -1,0 +1,5 @@
+[{"label":"pixel-wipe 1.13-1.67","video":"D:/Motion-Graphics/References/saas-launch/r10.mp4","t0":1.133,"t1":1.667,"n":10},
+ {"label":"collapse-to-dot 6.2-6.6","video":"D:/Motion-Graphics/References/saas-launch/r10.mp4","t0":6.2,"t1":6.6,"n":10},
+ {"label":"dot-grid-to-image 6.97-7.9","video":"D:/Motion-Graphics/References/saas-launch/r10.mp4","t0":6.97,"t1":7.9,"n":10},
+ {"label":"orb-rise + box text 12.37-13.5","video":"D:/Motion-Graphics/References/saas-launch/r10.mp4","t0":12.367,"t1":13.5,"n":10},
+ {"label":"sun-rise logo 15.5-16.6","video":"D:/Motion-Graphics/References/saas-launch/r10.mp4","t0":15.5,"t1":16.6,"n":10,"crop":[0.15,0.25,0.7,0.5]}]

@@ -1,0 +1,528 @@
+{
+ "reel": "r01",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16",
+  "fps": 30,
+  "duration_s": 11.72,
+  "audio": true,
+  "music": "likely (onsets every ~110-230 ms all reel, all classed whoosh/swell); unclear"
+ },
+ "type": "filmed-screen POV",
+ "sub_look": "phone filming an After Effects comp playing on a monitor ('Day 2 on after effects' caption sticker); Discord-blurple brand promo: white type card -> pixel-iris logo -> blurple hero -> dark menu list -> 3D card carousel -> iris-close to end title",
+ "palette": [
+  "#4111e3",
+  "#6a64f0",
+  "#e9e4e4",
+  "#afaeb0",
+  "#201c1d",
+  "#424149",
+  "#040305"
+ ],
+ "fonts": [
+  {
+   "role": "headline",
+   "look": "humanist sans semibold, sentence case, line 1 navy, line 2 blurple",
+   "lookalike": "Noto Sans / Open Sans SemiBold (OFL)"
+  },
+  {
+   "role": "wordmark",
+   "look": "heavy rounded geometric display",
+   "lookalike": "unclear (Discord Ginto); Unbounded Black as stand-in"
+  },
+  {
+   "role": "UI list",
+   "look": "neutral sans regular, white on dark, icons left",
+   "lookalike": "Noto Sans / Inter"
+  },
+  {
+   "role": "end title",
+   "look": "bold grotesk caps 'HAX', white on charcoal",
+   "lookalike": "Inter Bold"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook-question",
+   "t0": 0.0,
+   "t1": 1.9
+  },
+  {
+   "beat": "logo-reveal",
+   "t0": 1.9,
+   "t1": 3.65
+  },
+  {
+   "beat": "hero",
+   "t0": 3.65,
+   "t1": 5.45
+  },
+  {
+   "beat": "categories",
+   "t0": 5.45,
+   "t1": 7.2
+  },
+  {
+   "beat": "communities-carousel",
+   "t0": 7.2,
+   "t1": 9.45
+  },
+  {
+   "beat": "end-title",
+   "t0": 9.45,
+   "t1": 11.72
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 0.82,
+   "beat": "hook-question",
+   "screen": "white comp, 'Ready to' line 1",
+   "technique": "word-rise + highlight-jump",
+   "text_anim": "'Ready to' rises from below with vertical motion blur (~0.2-0.5 s); blurple box highlights 'Ready' then jumps to 'to' (size +35% in 200 ms, overshoot bezier)",
+   "camera": "handheld phone, slight drift",
+   "transition_in": "from blank white",
+   "transition_out": "none, line 2 adds",
+   "colour": "white bg, navy type, blurple box",
+   "dur_ms": 820,
+   "easing": "cubic-bezier(0.5,1.16,0.11,0.98) on highlight",
+   "sfx": [
+    {
+     "t": 0.453,
+     "type": "onset (music or SFX unclear)",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 0.82,
+   "t1": 1.75,
+   "beat": "hook-question",
+   "screen": "'Ready to / find your crew?'",
+   "technique": "word-blur-in",
+   "text_anim": "line 2 per-word blur-in 13px->0 over 800 ms, words tinted blurple with slight RGB fringe; highlight box fades out",
+   "camera": "handheld",
+   "transition_in": "-",
+   "transition_out": "text shrinks + chromatic blur out ~1.75-1.95",
+   "colour": "navy line1, blurple line2",
+   "dur_ms": 930,
+   "easing": "ease-in-out (fit rmse 0.077, approx)",
+   "sfx": []
+  },
+  {
+   "t0": 1.9,
+   "t1": 2.4,
+   "beat": "logo-reveal",
+   "screen": "Discord logo in blurple disc",
+   "technique": "pixel-iris",
+   "text_anim": "none",
+   "camera": "handheld",
+   "transition_in": "text collapses to a small pixel-mosaic blob that iris-expands (radius 0.10->0.97 in 467 ms) with pixelated soft edge, cyan/pink fringes",
+   "transition_out": "-",
+   "colour": "blurple fill eats white bg",
+   "dur_ms": 500,
+   "easing": "bezier(0.16,0.14,0.11,1.01)",
+   "sfx": [
+    {
+     "t": 1.916,
+     "type": "whoosh/swell onset",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 2.4,
+   "t1": 3.65,
+   "beat": "logo-reveal",
+   "screen": "logo -> 'Discord' wordmark",
+   "technique": "logo-to-wordmark blur resolve",
+   "text_anim": "logo shrinks, wordmark resolves from blur 4px->0 in 367 ms, then hold ~0.7 s",
+   "camera": "handheld",
+   "transition_in": "-",
+   "transition_out": "quick push/slide into hero ~3.7 (67 ms burst)",
+   "colour": "full blurple",
+   "dur_ms": 1250,
+   "easing": "unclear (fit rmse 0.067)",
+   "sfx": [
+    {
+     "t": 2.659,
+     "type": "onset",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 3.65,
+   "t1": 5.45,
+   "beat": "hero",
+   "screen": "blurple hero with 3D-ish illustration (islands, characters), 'Find your community'",
+   "technique": "word-type-on over illustration",
+   "text_anim": "'Find your' then 'community' appear word by word ~4.3-4.75",
+   "camera": "handheld",
+   "transition_in": "quick slide/cut ~3.7",
+   "transition_out": "cut to dark menu 5.5",
+   "colour": "blurple + white type, colourful illustration",
+   "dur_ms": 1800,
+   "easing": "unclear",
+   "sfx": []
+  },
+  {
+   "t0": 5.45,
+   "t1": 6.45,
+   "beat": "categories",
+   "screen": "dark panel menu: Home, Gaming, Music...",
+   "technique": "pill-slide-in",
+   "text_anim": "selection pill slides/grows in from lower-right (x 60->49%, w 60->79%, rotation -6 -> 0 deg) in 400 ms, list items fade in under it",
+   "camera": "handheld",
+   "transition_in": "cut from dark",
+   "transition_out": "-",
+   "colour": "#201c1d panel, blurple pill, white text",
+   "dur_ms": 1000,
+   "easing": "bezier(0.29,0.51,0,1.11) slight overshoot",
+   "sfx": [
+    {
+     "t": 5.503,
+     "type": "onset",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 6.45,
+   "t1": 7.2,
+   "beat": "categories",
+   "screen": "menu scrolls Home->Gaming->Music->Education",
+   "technique": "slot-scroll",
+   "text_anim": "list scrolls up 55% of frame with strong vertical motion blur + zoom 1.00->1.11 in 467 ms; pill stays centred so each item lights as it passes; ends on 'Education'",
+   "camera": "handheld",
+   "transition_in": "-",
+   "transition_out": "RGB-split glitch on list ~7.1 then zoom-through",
+   "colour": "dark + blurple",
+   "dur_ms": 750,
+   "easing": "bezier(0.31,0.18,0.18,0.8)",
+   "sfx": [
+    {
+     "t": 6.467,
+     "type": "onset",
+     "lead_ms": 0
+    },
+    {
+     "t": 7.105,
+     "type": "onset",
+     "lead_ms": 100
+    }
+   ]
+  },
+  {
+   "t0": 7.2,
+   "t1": 9.45,
+   "beat": "communities-carousel",
+   "screen": "3D cylinder of server cards (Valorant, Apex, Midjourney, Minecraft, Wan's Creator Lab) over blurple",
+   "technique": "carousel-spin",
+   "text_anim": "cards carry title + 2-line desc + green online dot + member count",
+   "camera": "zoom-through in, then ring rotates: pan_x -109%, roll -10.8 deg over 1233 ms, settles on the white-header hero card; light streak sweeps the cards",
+   "transition_in": "blurred zoom-through with RGB split ~7.2-7.35",
+   "transition_out": "iris close",
+   "colour": "blurple bg, dark cards, saturated art",
+   "dur_ms": 2250,
+   "easing": "bezier(0.46,-0.06,0.35,0.87)",
+   "sfx": [
+    {
+     "t": 7.291,
+     "type": "onset",
+     "lead_ms": 0
+    },
+    {
+     "t": 8.44,
+     "type": "onset",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 9.45,
+   "t1": 11.72,
+   "beat": "end-title",
+   "screen": "'HAX' white on charcoal",
+   "technique": "iris-close + blur resolve",
+   "text_anim": "hero card shrinks inside a soft circular mask to a glowing blob; 'HAX' resolves from blur at the same centre ~9.95-10.3, then long hold",
+   "camera": "handheld",
+   "transition_in": "iris close 500 ms",
+   "transition_out": "end",
+   "colour": "charcoal, white type",
+   "dur_ms": 2270,
+   "easing": "bezier(0.56,0.93,0,0.29) approx (rmse 0.036)",
+   "sfx": [
+    {
+     "t": 9.648,
+     "type": "onset",
+     "lead_ms": 0
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "highlight-jump",
+   "t0": 0.62,
+   "t1": 0.8,
+   "active_ms": 200,
+   "curve": [
+    0.0,
+    0.26,
+    0.53,
+    0.73,
+    0.86,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.5,
+    1.16,
+    0.11,
+    0.98
+   ],
+   "from_to": "box size 32.4%->43.9% (word 'Ready' -> 'to')",
+   "notes": "fit rmse 0.0; 6 frames"
+  },
+  {
+   "name": "pixel-iris-logo",
+   "t0": 1.92,
+   "t1": 2.35,
+   "active_ms": 467,
+   "curve": [
+    0.0,
+    0.22,
+    0.5,
+    0.68,
+    0.78,
+    0.87,
+    0.93,
+    0.97,
+    0.99,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.16,
+    0.14,
+    0.11,
+    1.01
+   ],
+   "from_to": "reveal radius 0.10->0.97",
+   "notes": "rmse 0.007; mosaic-pixel soft edge with cyan/pink chroma"
+  },
+  {
+   "name": "home-pill-slide",
+   "t0": 5.55,
+   "t1": 5.9,
+   "active_ms": 400,
+   "curve": [
+    0.0,
+    0.22,
+    0.66,
+    0.87,
+    0.9,
+    0.97,
+    1.01,
+    1.01,
+    1.01,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.29,
+    0.51,
+    0.0,
+    1.11
+   ],
+   "from_to": "x 60->49%, y 78->64%, rotation -6.2->-0.3 deg",
+   "notes": "rmse 0.014; 1% overshoot"
+  },
+  {
+   "name": "menu-scroll",
+   "t0": 6.45,
+   "t1": 6.85,
+   "active_ms": 467,
+   "curve": [
+    0.0,
+    0.09,
+    0.26,
+    0.47,
+    0.63,
+    0.75,
+    0.83,
+    0.89,
+    0.94,
+    0.97,
+    1.0
+   ],
+   "bezier": [
+    0.31,
+    0.18,
+    0.18,
+    0.8
+   ],
+   "from_to": "pan_y -1.8%->-55.3%, zoom 1.00->1.11",
+   "notes": "rmse 0.001; heavy motion blur"
+  },
+  {
+   "name": "carousel-spin",
+   "t0": 7.4,
+   "t1": 8.6,
+   "active_ms": 1233,
+   "curve": [
+    0.0,
+    0.0,
+    0.05,
+    0.16,
+    0.37,
+    0.57,
+    0.74,
+    0.84,
+    0.92,
+    0.96,
+    1.0
+   ],
+   "bezier": [
+    0.46,
+    -0.06,
+    0.35,
+    0.87
+   ],
+   "from_to": "pan_x 0->-109%, roll 0->-10.8 deg",
+   "notes": "rmse 0.012"
+  },
+  {
+   "name": "iris-close-hax",
+   "t0": 9.5,
+   "t1": 9.95,
+   "active_ms": 500,
+   "curve": [
+    0.0,
+    0.11,
+    0.35,
+    0.56,
+    0.64,
+    0.67,
+    0.69,
+    0.78,
+    0.91,
+    0.97,
+    1.0
+   ],
+   "bezier": [
+    0.56,
+    0.93,
+    0.0,
+    0.29
+   ],
+   "from_to": "full frame -> end title",
+   "notes": "rmse 0.036 (borderline); two-stage: circle shrink, pause, resolve"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "highlight-jump",
+   "name": "Word highlight box jump",
+   "description": "Solid accent box sits behind one word, then snaps to the next word with overshoot while the text stays put.",
+   "numbers": "200 ms, size +35%, bezier(0.5,1.16,0.11,0.98)",
+   "sfx": "soft pop (unclear in source)"
+  },
+  {
+   "id": "word-blur-in",
+   "name": "Per-word blur-in second line",
+   "description": "Second line resolves word by word from heavy blur with a slight RGB fringe, in the accent colour.",
+   "numbers": "blur 13px->0 over ~800 ms; word stagger unclear (~100-150 ms by eye)",
+   "sfx": "granular swell"
+  },
+  {
+   "id": "pixel-iris",
+   "name": "Pixel-mosaic iris reveal",
+   "description": "Previous scene collapses into a small pixelated blob that expands as a circular mask with mosaic edges, revealing the logo disc.",
+   "numbers": "467 ms, radius 0.10->0.97, ease-out",
+   "sfx": "glitch/granular whoosh"
+  },
+  {
+   "id": "slot-scroll",
+   "name": "Menu scroll under fixed selection pill",
+   "description": "Selection pill stays at centre; list scrolls through it with motion blur so items light up in turn; stops on the target item.",
+   "numbers": "467 ms, 55% frame travel, zoom +11%",
+   "sfx": "short whoosh + tick on stop"
+  },
+  {
+   "id": "carousel-spin",
+   "name": "3D card cylinder spin",
+   "description": "Product cards on a curved ring spin past camera with light streaks, decelerating onto the hero card.",
+   "numbers": "1233 ms, ~1.1 frame-widths travel, roll -10.8 deg",
+   "sfx": "long whoosh, tick on settle"
+  },
+  {
+   "id": "iris-close",
+   "name": "Iris close to end title",
+   "description": "Soft circular mask closes on the hero card; the end title resolves from blur in the same spot.",
+   "numbers": "500 ms close + ~350 ms blur resolve, then 1.4 s hold",
+   "sfx": "whoosh + soft hit"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "highlight-jump / pill-slide",
+   "type": "pop",
+   "gain_db": -12,
+   "lead_s": 0.04
+  },
+  {
+   "event": "word-blur-in",
+   "type": "granular swell",
+   "gain_db": -14,
+   "lead_s": 0.1
+  },
+  {
+   "event": "pixel-iris",
+   "type": "glitch",
+   "gain_db": -12,
+   "lead_s": 0.02
+  },
+  {
+   "event": "menu-scroll / zoom-through / carousel",
+   "type": "whoosh",
+   "gain_db": -10,
+   "lead_s": 0.15
+  },
+  {
+   "event": "menu item stop",
+   "type": "click",
+   "gain_db": -16,
+   "lead_s": 0.0
+  },
+  {
+   "event": "end title resolve",
+   "type": "impact",
+   "gain_db": -12,
+   "lead_s": 0.06
+  }
+ ],
+ "lessons": [
+  "Steal: a highlight box jumping between words animates a static line cheaply and stays readable.",
+  "Steal: collapse a scene into a small blob, then iris it open as the next scene; same centre = continuity without a cut.",
+  "Steal: fixed selection pill + scrolling list sells 'lots of categories' in under half a second.",
+  "Steal: bookend with circular masks (pixel-iris open, iris close at the end).",
+  "Avoid: copying the capture; it is a phone filming a monitor (moire, glare, tilt) - study the comp only.",
+  "Avoid: the 1.4 s dead hold on the end title and the 1.8 s hero with tiny text; trim both.",
+  "Why it works: every move is ease-out 200-500 ms with motion blur, one accent colour throughout, and every hand-off happens at frame centre."
+ ],
+ "stats": {
+  "move_median_ms": 300,
+  "still_ratio": 0.175,
+  "shots": 9,
+  "hits_per_s": "unclear",
+  "notes": "0 hard cuts detected (filmed screen); 11 motion bursts; 40 audio onsets (3.4/s) look like music, so the picture-linked SFX count is unclear"
+ }
+}

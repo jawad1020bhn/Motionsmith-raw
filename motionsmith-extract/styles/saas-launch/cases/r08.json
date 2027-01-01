@@ -1,0 +1,752 @@
+{
+ "reel": "r08",
+ "format": {
+  "w": 1916,
+  "h": 1078,
+  "aspect": "16:9",
+  "fps": 60,
+  "duration_s": 10.84,
+  "audio": true,
+  "music": true
+ },
+ "type": "finished",
+ "sub_look": "dark-glass UI chain: warm near-black UI on dark stage, lime accent only for product activity, red once for end-call, serif note titles, bloom on anything live; one hero shape morphs through every scene, no hard cuts until the credit",
+ "palette": [
+  "#151216",
+  "#070508",
+  "#262423",
+  "#272526",
+  "#444240",
+  "#5e5a5f",
+  "#f4f0f5",
+  "#a4b539",
+  "#cbe86c",
+  "#e24a29",
+  "#28321e"
+ ],
+ "fonts": [
+  {
+   "role": "note title",
+   "look": "transitional/editorial serif, regular, sentence case",
+   "lookalike": "Newsreader or Source Serif 4 (OFL)"
+  },
+  {
+   "role": "UI text",
+   "look": "SF Pro-like neutral grotesk, regular/medium, small",
+   "lookalike": "Inter (OFL)"
+  },
+  {
+   "role": "wordmark",
+   "look": "bold rounded geometric sans, lowercase",
+   "lookalike": "Manrope ExtraBold or Plus Jakarta Sans Bold (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0.0,
+   "t1": 0.95
+  },
+  {
+   "beat": "trigger",
+   "t0": 0.95,
+   "t1": 1.7
+  },
+  {
+   "beat": "capture",
+   "t0": 1.7,
+   "t1": 3.3
+  },
+  {
+   "beat": "ai-magic",
+   "t0": 3.3,
+   "t1": 4.55
+  },
+  {
+   "beat": "action",
+   "t0": 4.55,
+   "t1": 5.22
+  },
+  {
+   "beat": "record",
+   "t0": 5.22,
+   "t1": 6.15
+  },
+  {
+   "beat": "meeting",
+   "t0": 6.15,
+   "t1": 7.7
+  },
+  {
+   "beat": "brand",
+   "t0": 7.7,
+   "t1": 9.25
+  },
+  {
+   "beat": "credit",
+   "t0": 9.25,
+   "t1": 10.84
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 0.95,
+   "beat": "hook",
+   "screen": "iPhone dock (Granola lime icon, Clock, Safari, Messages) over hills wallpaper",
+   "technique": "dock-push",
+   "text_anim": "none",
+   "camera": "2D pan up 1.6%->52% frame height, zoom 1.00->0.93, motion blur first 330 ms",
+   "transition_in": "from black, blurred",
+   "transition_out": "blur-dissolve 0.93-1.03 with lime icon held in place (match morph)",
+   "colour": "warm dark stage, lime icon brightest saturated element",
+   "dur_ms": 717,
+   "easing": "cubic-bezier(0.23,0.45,0.39,0.90)",
+   "sfx": [
+    {
+     "t": 0.19,
+     "type": "swell (music intro, low confidence)",
+     "lead_ms": -90
+    }
+   ]
+  },
+  {
+   "t0": 0.95,
+   "t1": 1.45,
+   "beat": "trigger",
+   "screen": "Mac menu bar; lime icon becomes dark notification pill 'Team stand up 10:00-10:30 / Join & take notes'",
+   "technique": "icon-to-pill",
+   "text_anim": "labels blur-wipe in left->right 133-356 ms after pill start",
+   "camera": "slight drift, menu bar focuses 0.95-1.20",
+   "transition_in": "match morph from dock icon",
+   "transition_out": "text blurs, pill grows into dark card",
+   "colour": "dark pill #272526 on bright sky",
+   "dur_ms": 467,
+   "easing": "fast ease-out: ~87% area by 90 ms, slow settle (fit rmse 0.04 rejected)",
+   "sfx": [
+    {
+     "t": 1.15,
+     "type": "bright swell into pop + low hit",
+     "lead_ms": -150
+    }
+   ]
+  },
+  {
+   "t0": 1.45,
+   "t1": 1.7,
+   "beat": "trigger",
+   "screen": "notification pill hold",
+   "technique": "hold",
+   "text_anim": "none",
+   "camera": "drift",
+   "transition_in": "-",
+   "transition_out": "dark rect scales up into phone silhouette 1.62-1.73",
+   "colour": "-",
+   "dur_ms": 250,
+   "easing": "-",
+   "sfx": []
+  },
+  {
+   "t0": 1.7,
+   "t1": 2.4,
+   "beat": "capture",
+   "screen": "iPhone note 'Design catch up with Maya', date + person chips",
+   "technique": "blur-in-ui + type-on-serif",
+   "text_anim": "char by char ~18 ms/char, each char fades in ~50 ms; serif white, line ~8% frame height",
+   "camera": "slow 2D push-in",
+   "transition_in": "blur 90px->0 in 300 ms",
+   "transition_out": "continuous",
+   "colour": "screen #110f10-#151216, text #f4f0f5",
+   "dur_ms": 700,
+   "easing": "blur ease-in-out (fit rmse 0.049, from strips)",
+   "sfx": [
+    {
+     "t": 2.0,
+     "type": "typing (implied, masked by music)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 2.4,
+   "t1": 2.95,
+   "beat": "capture",
+   "screen": "rough notes lines",
+   "technique": "type-on-glow",
+   "text_anim": "each line types in and blooms white ~150 ms then cools to grey, ~1 line per 80-100 ms",
+   "camera": "push-in + tilt down toward toggle",
+   "transition_in": "-",
+   "transition_out": "-",
+   "colour": "newest line brightest",
+   "dur_ms": 550,
+   "easing": "-",
+   "sfx": []
+  },
+  {
+   "t0": 2.95,
+   "t1": 3.3,
+   "beat": "capture",
+   "screen": "segmented toggle My notes / Enhanced",
+   "technique": "toggle-liquid-slide",
+   "text_anim": "label colour swap on arrival",
+   "camera": "pan up, toggle at ~60% height",
+   "transition_in": "-",
+   "transition_out": "toggle morphs into loader pill",
+   "colour": "thumb #5e5a5f on dark track",
+   "dur_ms": 267,
+   "easing": "cubic-bezier(0.64,1.54,0.20,0.87), 4% overshoot",
+   "sfx": [
+    {
+     "t": 3.0,
+     "type": "click",
+     "lead_ms": -50
+    }
+   ]
+  },
+  {
+   "t0": 3.3,
+   "t1": 4.3,
+   "beat": "ai-magic",
+   "screen": "'Enhancing notes' pill with lime spinner scans over notes; structured notes (Launch direction / Design system / Next steps) replace rough lines",
+   "technique": "enhance-scan",
+   "text_anim": "lines behind the pill glow + blur, then resolve as new headings/bullets top->bottom",
+   "camera": "slight push, pull back 4.2-4.4",
+   "transition_in": "morph from toggle",
+   "transition_out": "scroll whip",
+   "colour": "lime spinner only accent, white bloom on rewritten text",
+   "dur_ms": 900,
+   "easing": "from strips",
+   "sfx": [
+    {
+     "t": 3.33,
+     "type": "granular/tonal shimmer (low confidence)",
+     "lead_ms": 0
+    },
+    {
+     "t": 4.0,
+     "type": "low impact / boom (loudest, -3.4 dB)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 4.55,
+   "t1": 5.22,
+   "beat": "action",
+   "screen": "action card: lime chips List actions / Write follow-up email / Draft project plan, 'Ask anything' field, lime send button",
+   "technique": "scroll-whip + ui-card",
+   "text_anim": "none",
+   "camera": "vertical scroll with motion blur 4.63-4.73, hold ~0.5 s",
+   "transition_in": "scroll whip ~100 ms",
+   "transition_out": "card-to-pill",
+   "colour": "lime chip cluster",
+   "dur_ms": 100,
+   "easing": "-",
+   "sfx": [
+    {
+     "t": 4.68,
+     "type": "short whoosh (hats)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 5.22,
+   "t1": 5.7,
+   "beat": "record",
+   "screen": "card squeezes into floating recorder capsule; chips -> lime waveform, send -> white dot -> stop square",
+   "technique": "card-to-pill",
+   "text_anim": "text blurs out",
+   "camera": "centres on pill",
+   "transition_in": "shape morph with heavy blur, peak +160 ms",
+   "transition_out": "-",
+   "colour": "lime bars bloom #cbe86c, capsule #272526 light rim",
+   "dur_ms": 480,
+   "easing": "big change 0-160 ms, settle to 480 ms (fit rmse 0.089 rejected)",
+   "sfx": [
+    {
+     "t": 5.45,
+     "type": "whoosh-hit, then low-pass close 5.50-5.70",
+     "lead_ms": -100
+    }
+   ]
+  },
+  {
+   "t0": 5.7,
+   "t1": 6.15,
+   "beat": "record",
+   "screen": "recorder pill hold, live waveform",
+   "technique": "live-waveform",
+   "text_anim": "none",
+   "camera": "static",
+   "transition_in": "-",
+   "transition_out": "bloom",
+   "colour": "lime only",
+   "dur_ms": 450,
+   "easing": "-",
+   "sfx": [
+    {
+     "t": 5.7,
+     "type": "music muffled (low-pass bed)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 6.15,
+   "t1": 6.7,
+   "beat": "meeting",
+   "screen": "pill blooms white, collapses to mic button; camera + red end-call slide in from right",
+   "technique": "pill-bloom-to-buttons + stagger-pop",
+   "text_anim": "none",
+   "camera": "static",
+   "transition_in": "bloom flash ~110 ms",
+   "transition_out": "hold",
+   "colour": "red #e24a29 first and only time; grey buttons #444240",
+   "dur_ms": 317,
+   "easing": "settle samples 0,-.04,-.12,-.23,-.25,-.12,.05,.25,.48,.74,1; button stagger ~55 ms with overshoot",
+   "sfx": [
+    {
+     "t": 6.15,
+     "type": "low-pass opening sweep",
+     "lead_ms": 0
+    },
+    {
+     "t": 6.4,
+     "type": "bright transient / pops",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 6.7,
+   "t1": 7.0,
+   "beat": "meeting",
+   "screen": "call controls hold",
+   "technique": "hold",
+   "text_anim": "none",
+   "camera": "slow drift down",
+   "transition_in": "-",
+   "transition_out": "blur pull",
+   "colour": "-",
+   "dur_ms": 300,
+   "easing": "-",
+   "sfx": []
+  },
+  {
+   "t0": 7.0,
+   "t1": 7.7,
+   "beat": "meeting",
+   "screen": "6-person video call grid",
+   "technique": "blur-pull-reveal",
+   "text_anim": "none",
+   "camera": "pull-back, blur 35px->1",
+   "transition_in": "blur reveal 367 ms",
+   "transition_out": "collapse to widget",
+   "colour": "green ambient wash #28321e behind",
+   "dur_ms": 367,
+   "easing": "fit rmse 0.052 rejected",
+   "sfx": [
+    {
+     "t": 7.06,
+     "type": "soft whoosh (hats)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 7.7,
+   "t1": 8.3,
+   "beat": "brand",
+   "screen": "vertical widget capsule: spiral icon top, lime waveform bottom",
+   "technique": "window-to-widget",
+   "text_anim": "none",
+   "camera": "static",
+   "transition_in": "blur shape morph 7.73-7.95",
+   "transition_out": "logo resolve",
+   "colour": "green halo",
+   "dur_ms": 250,
+   "easing": "-",
+   "sfx": [
+    {
+     "t": 8.0,
+     "type": "low hit (beat)",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 8.3,
+   "t1": 8.75,
+   "beat": "brand",
+   "screen": "spiral slides down, 'granola' wordmark blooms out of it",
+   "technique": "logo-blur-resolve",
+   "text_anim": "wordmark bloom + blur 90px->0, ~25% frame width, white lowercase",
+   "camera": "static",
+   "transition_in": "waveform spike, capsule dissolve",
+   "transition_out": "hold",
+   "colour": "white on #100d11",
+   "dur_ms": 367,
+   "easing": "cubic-bezier(0.22,-0.05,0.19,1.06)",
+   "sfx": [
+    {
+     "t": 8.45,
+     "type": "bright hit then low-pass close 8.55",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 8.75,
+   "t1": 9.25,
+   "beat": "brand",
+   "screen": "logo hold",
+   "technique": "hold",
+   "text_anim": "none",
+   "camera": "none",
+   "transition_in": "-",
+   "transition_out": "hard cut",
+   "colour": "-",
+   "dur_ms": 500,
+   "easing": "-",
+   "sfx": []
+  },
+  {
+   "t0": 9.25,
+   "t1": 10.84,
+   "beat": "credit",
+   "screen": "'mc-visuals.com' tiny grey credit",
+   "technique": "hard-cut-credit",
+   "text_anim": "none",
+   "camera": "none",
+   "transition_in": "hard cut 9.27",
+   "transition_out": "fade to black 10.2-10.8",
+   "colour": "grey on near-black",
+   "dur_ms": 1590,
+   "easing": "-",
+   "sfx": [
+    {
+     "t": 9.22,
+     "type": "tick",
+     "lead_ms": 45
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "dock-push",
+   "t0": 0.1,
+   "t1": 0.8,
+   "active_ms": 717,
+   "curve": [
+    0.0,
+    0.2,
+    0.4,
+    0.56,
+    0.68,
+    0.78,
+    0.85,
+    0.91,
+    0.95,
+    0.98,
+    1.0
+   ],
+   "bezier": [
+    0.23,
+    0.45,
+    0.39,
+    0.9
+   ],
+   "from_to": "pan_y 1.55%->52.35% of frame, zoom 1.00->0.93",
+   "notes": "camera mode, fit rmse 0.002; opens on motion from black with motion blur"
+  },
+  {
+   "name": "icon-to-pill",
+   "t0": 1.0,
+   "t1": 1.45,
+   "active_ms": 467,
+   "curve": [
+    0.0,
+    0.46,
+    0.87,
+    0.92,
+    0.91,
+    0.9,
+    0.92,
+    0.93,
+    0.96,
+    0.99,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "area 14.7%->59.3% of ROI",
+   "notes": "fit rmse 0.04 rejected; samples are raw measurement. Match morph: icon stays in place while dock dissolves; labels blur-wipe in L->R at +133..+356 ms"
+  },
+  {
+   "name": "toggle-liquid-slide",
+   "t0": 2.95,
+   "t1": 3.2,
+   "active_ms": 267,
+   "curve": [
+    0.0,
+    0.28,
+    0.47,
+    0.76,
+    0.98,
+    1.04,
+    1.0,
+    0.98,
+    0.98,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.64,
+    1.54,
+    0.2,
+    0.87
+   ],
+   "from_to": "thumb area 25.2%->45.3% of ROI (stretches across then contracts)",
+   "notes": "fit rmse 0.018; click lands ~50 ms after start"
+  },
+  {
+   "name": "enhance-scan",
+   "t0": 3.3,
+   "t1": 4.3,
+   "active_ms": 900,
+   "curve": null,
+   "bezier": null,
+   "from_to": "toggle -> 'Enhancing notes' pill; rough notes -> structured notes",
+   "notes": "described from strips; pill rides up then scans down, lines glow+blur and resolve; reveal 4.00-4.27 on the loudest low hit"
+  },
+  {
+   "name": "pill-bloom-to-buttons",
+   "t0": 6.15,
+   "t1": 6.45,
+   "active_ms": 317,
+   "curve": [
+    0.0,
+    -0.04,
+    -0.12,
+    -0.23,
+    -0.25,
+    -0.12,
+    0.05,
+    0.25,
+    0.48,
+    0.74,
+    1.0
+   ],
+   "bezier": [
+    0.37,
+    -0.01,
+    0.24,
+    -1.0
+   ],
+   "from_to": "recorder pill -> white bloom -> mic + cam + red end-call buttons",
+   "notes": "settle mode fit rmse 0.007; negative dip = bloom moves away from final look; bezier is a fitting artefact, use samples. Buttons stagger ~55 ms with overshoot (x fit rmse 0.098 rejected)"
+  },
+  {
+   "name": "logo-blur-resolve",
+   "t0": 8.4,
+   "t1": 8.75,
+   "active_ms": 367,
+   "curve": [
+    0.0,
+    0.07,
+    0.32,
+    0.54,
+    0.71,
+    0.87,
+    0.92,
+    0.95,
+    0.97,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.22,
+    -0.05,
+    0.19,
+    1.06
+   ],
+   "from_to": "blur 90px -> 0, wordmark grows out of icon",
+   "notes": "fit rmse 0.015; bright hit then music low-passed for the outro"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "match-morph-chain",
+   "name": "Hero shape morph chain",
+   "description": "One hero element (lime icon/pill) keeps its screen position while the scene changes under it; every scene change is a morph of that element (icon -> notification pill -> toggle -> loader pill -> recorder pill -> mic button -> widget -> logo).",
+   "numbers": "8 scene changes, 0 hard cuts in 9.25 s; morphs 250-480 ms with blur peak at ~1/3",
+   "sfx": "soft whoosh/transform per morph, peak at the shape's widest/brightest frame"
+  },
+  {
+   "id": "icon-to-pill",
+   "name": "Icon snaps open into a pill",
+   "description": "App icon becomes the left end of a dark capsule that snaps open; labels blur-wipe in left to right after the shape.",
+   "numbers": "467 ms; ~87% area within 90 ms; labels +133..+356 ms",
+   "sfx": "pop at full width (+90 ms) over a short swell"
+  },
+  {
+   "id": "type-on-serif",
+   "name": "Serif title type-on",
+   "description": "Note title types per character, each char fading in, serif white on dark UI.",
+   "numbers": "~18 ms/char, per-char fade ~50 ms, line ~8% frame height",
+   "sfx": "light typing ticks every 2-3 chars, -16 dB"
+  },
+  {
+   "id": "type-on-glow",
+   "name": "Fresh line glows then cools",
+   "description": "Each newly typed line blooms white then settles to body grey.",
+   "numbers": "glow ~150 ms per line, ~1 line per 80-100 ms",
+   "sfx": "none needed (music hats carry it)"
+  },
+  {
+   "id": "toggle-liquid-slide",
+   "name": "Liquid toggle thumb",
+   "description": "Segmented control thumb stretches across, then contracts with small overshoot.",
+   "numbers": "267 ms, cubic-bezier(0.64,1.54,0.20,0.87), overshoot 4%",
+   "sfx": "click, peak 50 ms after start"
+  },
+  {
+   "id": "enhance-scan",
+   "name": "AI scanner pill rewrites content",
+   "description": "A loader pill with lime spinner passes over rough text; text behind it glows, blurs and resolves into structured content.",
+   "numbers": "~900 ms; reveal 270 ms",
+   "sfx": "granular shimmer during scan, low impact on reveal"
+  },
+  {
+   "id": "scroll-whip",
+   "name": "Motion-blur scroll",
+   "description": "Content scrolls with vertical motion blur to the next section.",
+   "numbers": "~100 ms",
+   "sfx": "short whoosh"
+  },
+  {
+   "id": "card-to-pill",
+   "name": "Card collapses into floating capsule",
+   "description": "UI card squeezes into a capsule; its lime chips merge into waveform bars and the send button becomes a glowing dot then stop square.",
+   "numbers": "~480 ms, blur peak +160 ms",
+   "sfx": "transform/power-down, peak at blur peak; low-pass the bed 200 ms"
+  },
+  {
+   "id": "bloom-flash",
+   "name": "Overexposed bloom morph",
+   "description": "Element brightens to near-white with bloom, then shrinks into its next form.",
+   "numbers": "~110 ms to white, 317 ms total",
+   "sfx": "power-up / filter opening sweep"
+  },
+  {
+   "id": "stagger-pop",
+   "name": "Staggered button push-in",
+   "description": "Call buttons slide in from the right one after another with overshoot.",
+   "numbers": "stagger ~55 ms, settle by +390 ms",
+   "sfx": "3 pops at 0/55/110 ms"
+  },
+  {
+   "id": "blur-pull-reveal",
+   "name": "Blur pull-back reveal",
+   "description": "Next scene appears through heavy blur while the camera pulls back.",
+   "numbers": "blur 35 px -> 1 px, 367 ms",
+   "sfx": "soft whoosh"
+  },
+  {
+   "id": "filter-state-sweep",
+   "name": "Low-pass to mark a state",
+   "description": "Bed audio is low-passed when the story enters 'recording' and opened again when the call UI arrives; closed again for the logo outro.",
+   "numbers": "close 200 ms (5.50-5.70), open 250 ms (6.15-6.40), close at 8.55",
+   "sfx": "apply to an SFX ambience/room-tone bed since we use no music"
+  },
+  {
+   "id": "logo-blur-resolve",
+   "name": "Wordmark blooms out of icon",
+   "description": "Widget dissolves, icon slides down and the wordmark grows out of it through blur and bloom.",
+   "numbers": "367 ms, blur 90 px -> 0, cubic-bezier(0.22,-0.05,0.19,1.06), wordmark ~25% frame width, hold 500 ms",
+   "sfx": "bright hit on bloom start + gleam"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "dock-push",
+   "type": "soft whoosh",
+   "gain_db": -10,
+   "lead_s": 0.1
+  },
+  {
+   "event": "icon-to-pill",
+   "type": "pop over short swell",
+   "gain_db": -6,
+   "lead_s": 0.04
+  },
+  {
+   "event": "title type-on",
+   "type": "typing",
+   "gain_db": -16,
+   "lead_s": 0.0
+  },
+  {
+   "event": "toggle-liquid-slide",
+   "type": "click",
+   "gain_db": -8,
+   "lead_s": -0.05
+  },
+  {
+   "event": "enhance-scan",
+   "type": "granular/tonal shimmer",
+   "gain_db": -14,
+   "lead_s": 0.0
+  },
+  {
+   "event": "enhance reveal",
+   "type": "low impact + sparkle",
+   "gain_db": -6,
+   "lead_s": 0.38
+  },
+  {
+   "event": "scroll-whip",
+   "type": "short whoosh",
+   "gain_db": -12,
+   "lead_s": 0.12
+  },
+  {
+   "event": "card-to-pill",
+   "type": "transform / power-down + low-pass bed",
+   "gain_db": -8,
+   "lead_s": 0.26
+  },
+  {
+   "event": "pill-bloom-to-buttons",
+   "type": "power-up sweep + 3 staggered pops",
+   "gain_db": -9,
+   "lead_s": 0.1
+  },
+  {
+   "event": "blur-pull-reveal",
+   "type": "soft whoosh",
+   "gain_db": -14,
+   "lead_s": 0.19
+  },
+  {
+   "event": "logo-blur-resolve",
+   "type": "bright hit + gleam",
+   "gain_db": -6,
+   "lead_s": 0.06
+  },
+  {
+   "event": "hard-cut-credit",
+   "type": "tick",
+   "gain_db": -14,
+   "lead_s": 0.05
+  }
+ ],
+ "stats": {
+  "move_median_ms": 291,
+  "still_ratio": 0.42,
+  "shots": 17,
+  "hits_per_s": 1.2,
+  "notes": "17 shot rows / 9 beats / 0 hard cuts before the credit; music onsets 5.6/s (mostly hi-hats) ignored; ~13 picture-linked sound events = 1.2/s"
+ }
+}

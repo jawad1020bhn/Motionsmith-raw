@@ -1,0 +1,151 @@
+{
+ "file": "D:\\Motion-Graphics\\References\\saas-launch\\r01.mp4",
+ "fps": 30.0,
+ "frames": 348,
+ "duration": 11.6,
+ "mean_energy": 2.87,
+ "still_ratio": 0.175,
+ "bursts": [
+  {
+   "t": 0.7,
+   "frames": 1,
+   "ms": 33,
+   "peak": 7.6,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 2.033,
+   "frames": 10,
+   "ms": 333,
+   "peak": 11.3,
+   "rise_frames": 3,
+   "decay_frames": 6,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 3.733,
+   "frames": 2,
+   "ms": 67,
+   "peak": 5.5,
+   "rise_frames": 0,
+   "decay_frames": 1,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 5.5,
+   "frames": 2,
+   "ms": 67,
+   "peak": 9.8,
+   "rise_frames": 1,
+   "decay_frames": 0,
+   "shape": "ease-in-out"
+  },
+  {
+   "t": 5.633,
+   "frames": 4,
+   "ms": 133,
+   "peak": 9.7,
+   "rise_frames": 0,
+   "decay_frames": 3,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 6.533,
+   "frames": 13,
+   "ms": 433,
+   "peak": 7.0,
+   "rise_frames": 0,
+   "decay_frames": 12,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 7.333,
+   "frames": 19,
+   "ms": 633,
+   "peak": 14.1,
+   "rise_frames": 3,
+   "decay_frames": 15,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 8.0,
+   "frames": 15,
+   "ms": 500,
+   "peak": 9.2,
+   "rise_frames": 0,
+   "decay_frames": 14,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 9.6,
+   "frames": 3,
+   "ms": 100,
+   "peak": 10.4,
+   "rise_frames": 0,
+   "decay_frames": 2,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 10.033,
+   "frames": 8,
+   "ms": 267,
+   "peak": 4.9,
+   "rise_frames": 2,
+   "decay_frames": 5,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 11.0,
+   "frames": 1,
+   "ms": 33,
+   "peak": 6.9,
+   "rise_frames": 0,
+   "decay_frames": 0,
+   "shape": "ease-out (fast start, long settle)"
+  }
+ ],
+ "burst_count": 11,
+ "bursts_per_10s": 9.48,
+ "median_burst_ms": 133,
+ "hard_cuts": 0,
+ "drift_px_per_s_while_calm": {
+  "x": 2.8,
+  "y": 3.2
+ },
+ "palette": [
+  {
+   "hex": "#040305",
+   "share": 0.34
+  },
+  {
+   "hex": "#201c1d",
+   "share": 0.212
+  },
+  {
+   "hex": "#424149",
+   "share": 0.142
+  },
+  {
+   "hex": "#afaeb0",
+   "share": 0.134
+  },
+  {
+   "hex": "#4111e3",
+   "share": 0.079
+  },
+  {
+   "hex": "#6a64f0",
+   "share": 0.042
+  },
+  {
+   "hex": "#7e7778",
+   "share": 0.027
+  },
+  {
+   "hex": "#e9e4e4",
+   "share": 0.024
+  }
+ ]
+}

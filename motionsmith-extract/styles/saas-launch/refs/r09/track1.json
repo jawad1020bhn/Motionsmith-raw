@@ -1,0 +1,470 @@
+[
+ {
+  "name": "you-grow",
+  "mode": "enter",
+  "t": [
+   0.0,
+   0.7
+  ],
+  "fps": 30.0,
+  "frames": 22,
+  "duration_ms": 733,
+  "channels": {
+   "x_pct": [
+    NaN,
+    61.19
+   ],
+   "y_pct": [
+    NaN,
+    54.65
+   ],
+   "size_pct": [
+    NaN,
+    41.19
+   ],
+   "height_pct": [
+    NaN,
+    62.78
+   ],
+   "width_pct": [
+    NaN,
+    65.1
+   ],
+   "angle_deg": [
+    NaN,
+    11.33
+   ],
+   "area_pct": [
+    NaN,
+    16.98
+   ]
+  },
+  "dominant": "width_pct",
+  "curve": [
+   0.0,
+   0.0,
+   0.02,
+   0.27,
+   0.42,
+   0.53,
+   0.67,
+   0.85,
+   0.98,
+   1.08,
+   1.0
+  ],
+  "bezier": [
+   0.17,
+   -0.27,
+   0.86,
+   1.44
+  ],
+  "fit_rmse": 0.033,
+  "shape": "overshoot (goes past, settles back)"
+ },
+ {
+  "name": "now-grow",
+  "mode": "enter",
+  "t": [
+   7.0,
+   7.8
+  ],
+  "fps": 30.0,
+  "frames": 25,
+  "duration_ms": 833,
+  "channels": {
+   "x_pct": [
+    52.59,
+    47.15
+   ],
+   "y_pct": [
+    52.32,
+    49.4
+   ],
+   "size_pct": [
+    47.19,
+    63.62
+   ],
+   "height_pct": [
+    86.48,
+    88.15
+   ],
+   "width_pct": [
+    74.48,
+    78.23
+   ],
+   "angle_deg": [
+    -5.36,
+    -4.13
+   ],
+   "area_pct": [
+    22.37,
+    40.48
+   ]
+  },
+  "dominant": "area_pct",
+  "curve": [
+   0.0,
+   0.7,
+   0.48,
+   0.6,
+   0.73,
+   0.81,
+   0.86,
+   0.9,
+   0.94,
+   0.98,
+   1.0
+  ],
+  "bezier": [
+   0.1,
+   0.76,
+   0.0,
+   0.51
+  ],
+  "fit_rmse": 0.085,
+  "shape": "ease-out (fast start, long settle)"
+ },
+ {
+  "name": "pill-shrink",
+  "mode": "exit",
+  "t": [
+   2.0,
+   2.75
+  ],
+  "fps": 30.0,
+  "frames": 24,
+  "duration_ms": 800,
+  "channels": {
+   "x_pct": [
+    49.47,
+    49.05
+   ],
+   "y_pct": [
+    31.39,
+    25.39
+   ],
+   "size_pct": [
+    67.21,
+    45.42
+   ],
+   "height_pct": [
+    76.48,
+    77.41
+   ],
+   "width_pct": [
+    94.79,
+    96.04
+   ],
+   "angle_deg": [
+    -0.25,
+    0.91
+   ],
+   "area_pct": [
+    45.17,
+    20.63
+   ]
+  },
+  "dominant": "area_pct",
+  "curve": [
+   -0.0,
+   0.03,
+   0.05,
+   0.08,
+   0.11,
+   0.17,
+   0.29,
+   0.43,
+   0.55,
+   0.73,
+   1.0
+  ],
+  "bezier": [
+   0.1,
+   0.08,
+   0.61,
+   -0.1
+  ],
+  "fit_rmse": 0.019,
+  "shape": "ease-in (slow start, fast end)"
+ },
+ {
+  "name": "robot-fly",
+  "mode": "enter",
+  "t": [
+   13.0,
+   14.3
+  ],
+  "fps": 30.0,
+  "frames": 40,
+  "duration_ms": 1333,
+  "channels": {
+   "x_pct": [
+    57.74,
+    48.17
+   ],
+   "y_pct": [
+    34.12,
+    47.38
+   ],
+   "size_pct": [
+    32.95,
+    75.58
+   ],
+   "height_pct": [
+    81.15,
+    94.81
+   ],
+   "width_pct": [
+    62.8,
+    73.85
+   ],
+   "angle_deg": [
+    22.76,
+    3.75
+   ],
+   "area_pct": [
+    10.94,
+    57.12
+   ]
+  },
+  "dominant": "area_pct",
+  "curve": [
+   0.0,
+   0.15,
+   0.24,
+   0.43,
+   0.58,
+   0.66,
+   0.78,
+   0.84,
+   0.93,
+   0.97,
+   1.0
+  ],
+  "bezier": [
+   0.33,
+   0.42,
+   0.46,
+   0.82
+  ],
+  "fit_rmse": 0.016,
+  "shape": "near-linear"
+ },
+ {
+  "name": "autopilot-pullback",
+  "mode": "camera",
+  "t": [
+   23.45,
+   24.4
+  ],
+  "fps": 30.0,
+  "frames": 30,
+  "duration_ms": 1000,
+  "channels": {
+   "zoom": [
+    0.99,
+    0.24
+   ],
+   "rotate_deg": [
+    0.31,
+    9.01
+   ],
+   "pan_x_pct": [
+    0.5,
+    70.51
+   ],
+   "pan_y_pct": [
+    -0.12,
+    50.26
+   ]
+  },
+  "dominant": "zoom",
+  "curve": [
+   -0.0,
+   0.05,
+   0.17,
+   0.67,
+   0.86,
+   0.92,
+   0.95,
+   0.97,
+   0.98,
+   0.99,
+   1.0
+  ],
+  "bezier": [
+   0.44,
+   0.11,
+   0.0,
+   1.12
+  ],
+  "fit_rmse": 0.027,
+  "shape": "ease-out (fast start, long settle)"
+ },
+ {
+  "name": "day-night",
+  "mode": "settle",
+  "t": [
+   24.6,
+   25.6
+  ],
+  "fps": 30.0,
+  "frames": 31,
+  "duration_ms": 1033,
+  "channels": {
+   "closeness_to_end": [
+    0.02,
+    0.98
+   ]
+  },
+  "dominant": "closeness_to_end",
+  "curve": [
+   0.0,
+   0.09,
+   0.19,
+   0.29,
+   0.39,
+   0.49,
+   0.6,
+   0.71,
+   0.81,
+   0.91,
+   1.0
+  ],
+  "bezier": [
+   0.76,
+   0.71,
+   0.43,
+   0.48
+  ],
+  "fit_rmse": 0.002,
+  "shape": "near-linear"
+ },
+ {
+  "name": "card-to-dot",
+  "mode": "exit",
+  "t": [
+   25.85,
+   26.45
+  ],
+  "fps": 30.0,
+  "frames": 19,
+  "duration_ms": 633,
+  "channels": {
+   "x_pct": [
+    50.21,
+    74.12
+   ],
+   "y_pct": [
+    49.89,
+    51.5
+   ],
+   "size_pct": [
+    79.78,
+    22.72
+   ],
+   "height_pct": [
+    82.04,
+    33.33
+   ],
+   "width_pct": [
+    81.46,
+    46.88
+   ],
+   "angle_deg": [
+    -0.0,
+    -0.27
+   ],
+   "area_pct": [
+    63.66,
+    5.16
+   ]
+  },
+  "dominant": "area_pct",
+  "curve": [
+   -0.0,
+   0.07,
+   0.18,
+   0.35,
+   0.59,
+   0.89,
+   0.97,
+   0.96,
+   0.97,
+   1.0,
+   1.0
+  ],
+  "bezier": [
+   0.73,
+   0.6,
+   0.11,
+   1.03
+  ],
+  "fit_rmse": 0.017,
+  "shape": "ease-out (fast start, long settle)"
+ },
+ {
+  "name": "bars-rise",
+  "mode": "enter",
+  "t": [
+   39.65,
+   40.4
+  ],
+  "fps": 30.0,
+  "frames": 24,
+  "duration_ms": 800,
+  "channels": {
+   "x_pct": [
+    41.86,
+    59.63
+   ],
+   "y_pct": [
+    77.96,
+    71.42
+   ],
+   "size_pct": [
+    22.96,
+    67.51
+   ],
+   "height_pct": [
+    49.63,
+    61.11
+   ],
+   "width_pct": [
+    68.33,
+    88.23
+   ],
+   "angle_deg": [
+    19.23,
+    -4.11
+   ],
+   "area_pct": [
+    5.45,
+    45.58
+   ]
+  },
+  "dominant": "size_pct",
+  "curve": [
+   0.0,
+   0.32,
+   0.56,
+   0.71,
+   0.81,
+   0.87,
+   0.91,
+   0.94,
+   0.97,
+   0.99,
+   1.0
+  ],
+  "bezier": [
+   0.21,
+   0.65,
+   0.24,
+   0.9
+  ],
+  "fit_rmse": 0.003,
+  "shape": "ease-out (fast start, long settle)"
+ }
+]

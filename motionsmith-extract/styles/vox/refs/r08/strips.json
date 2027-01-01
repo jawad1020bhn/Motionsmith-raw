@@ -1,0 +1,16 @@
+[
+{
+"label": "frame tilt down 3.0-4.5",
+"video": "D:/Motion-Graphics/References/vox/r08.mp4",
+"t0": 3.0,
+"t1": 4.5,
+"n": 10
+},
+{
+"label": "card swap 6.75-7.5",
+"video": "D:/Motion-Graphics/References/vox/r08.mp4",
+"t0": 6.75,
+"t1": 7.5,
+"n": 10
+}
+]

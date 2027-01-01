@@ -1,0 +1,325 @@
+{
+ "reel": "r01",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16",
+  "fps": 30.0,
+  "duration_s": 6.89,
+  "audio": true,
+  "music": "unclear"
+ },
+ "type": "finished piece (presenter cut-out explainer, 9:16, short teaser)",
+ "sub_look": "bright-flat alternating with deep red/navy studio stages; filmed presenter cut out and placed into designed stages",
+ "palette": [
+  {
+   "hex": "#180409",
+   "share": 0.241
+  },
+  {
+   "hex": "#fcfcfc",
+   "share": 0.231
+  },
+  {
+   "hex": "#eceaed",
+   "share": 0.222
+  },
+  {
+   "hex": "#0f1e38",
+   "share": 0.109
+  },
+  {
+   "hex": "#674b3d",
+   "share": 0.067
+  },
+  {
+   "hex": "#9da460",
+   "share": 0.058
+  },
+  {
+   "hex": "#c3c1af",
+   "share": 0.05
+  },
+  {
+   "hex": "#346baf",
+   "share": 0.022
+  }
+ ],
+ "fonts": [
+  {
+   "role": "kinetic words",
+   "look": "grotesk light/regular + heavy black weights mixed, lowercase",
+   "lookalike": "Inter Light + Inter Black (OFL)"
+  },
+  {
+   "role": "stickers",
+   "look": "small grotesk on neon-yellow labels",
+   "lookalike": "Inter SemiBold (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 1.0
+  },
+  {
+   "beat": "problem",
+   "t0": 1.0,
+   "t1": 3.0
+  },
+  {
+   "beat": "promise",
+   "t0": 3.0,
+   "t1": 5.0
+  },
+  {
+   "beat": "brand / CTA",
+   "t0": 5.0,
+   "t1": 6.9
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 1.0,
+   "beat": "hook",
+   "screen": "presenter seated on white, 'Congrats! You built a product' with yellow sticker labels",
+   "technique": "presenter-cutout-kinetic",
+   "text_anim": "words pop with stagger, sticker tags slide in",
+   "camera": "static",
+   "transition_in": "from first frame",
+   "transition_out": "cut",
+   "colour": "white + neon yellow #e6ff3a",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.07,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.395,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.522,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.673,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 1.0,
+   "t1": 2.0,
+   "beat": "problem",
+   "screen": "money figure '$1,000,000' types on next to presenter, then a red stage 'Why' / 'hours' / 'work'",
+   "technique": "presenter-cutout-kinetic",
+   "text_anim": "number counts up, word swaps on beat",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "red #c0102a stage / white",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 1.115,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.265,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.567,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.869,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 2.0,
+   "t1": 3.5,
+   "beat": "problem",
+   "screen": "black stage with a single dot that explodes into a radial line burst (\"what matters\")",
+   "technique": "radial-line-burst",
+   "text_anim": "word centre, lines shoot out",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "black + red",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 2.241,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.322,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.146,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 3.5,
+   "t1": 5.0,
+   "beat": "promise",
+   "screen": "presenter tiny on white with icon row 'AI agents' and emoji-like app icons",
+   "technique": "icon-row-pop",
+   "text_anim": "icons pop in sequence",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white, colourful icons",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 4.725,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 5.0,
+   "t1": 6.9,
+   "beat": "brand / CTA",
+   "screen": "'Handle the rest' big on red stage with corner brackets, presenter alternates",
+   "technique": "accent-word-marks",
+   "text_anim": "bracket corners snap around word",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "red + white",
+   "dur_ms": 1900,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 5.294,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.828,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.921,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.026,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "presenter kinetic word swap",
+   "t0": 1.0,
+   "t1": 2.0,
+   "active_ms": 1000,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "no single burst measured"
+  },
+  {
+   "name": "radial line burst",
+   "t0": 2.0,
+   "t1": 3.5,
+   "active_ms": 433,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 2.033 s: ease-out (fast start, long settle), peak 18.0"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "presenter-cutout-kinetic",
+   "name": "Cut-out presenter in designed stages",
+   "description": "A filmed presenter is cut out and placed on flat designed stages that switch colour on every beat; words, numbers and sticker labels animate around them. Gives talking-head content the finish of a motion piece.",
+   "numbers": "stage switch every 0.3-0.6 s; words 8-15% frame height; presenter 50-70% height",
+   "sfx": "pop per word, whoosh per stage switch"
+  },
+  {
+   "id": "radial-line-burst",
+   "name": "Radial line burst",
+   "description": "A single dot on black shoots thin lines outward like a firework, with one word at the centre. A fast emphasis beat.",
+   "numbers": "12-20 lines, ~300 ms",
+   "sfx": "short burst/whoosh"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 17,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pills, type",
+   "type": "click / tick / pop",
+   "count": 3,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 233,
+  "still_ratio": 0.025,
+  "shots": 5,
+  "hits_per_s": 2.9,
+  "notes": "1 detected cuts; 29.5 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 17, 'click / tick / pop': 3}); music unclear; shot times read from 2-4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "Hard stage colour switches on every beat give talking content rhythm.",
+  "Neon-yellow sticker labels are a quick hierarchy tool.",
+  "Faces were blurred by the source; for your own work use the client presenter or no person.",
+  "7 s is a teaser; each word gets only ~0.3 s, readable only because words are huge."
+ ],
+ "also_in": "saas-launch r21 (same reel)",
+ "edit": {
+  "captions": {
+   "words_per_card": "1-3",
+   "highlight": "one heavy black-weight word, rest light",
+   "position": "around the presenter, top half",
+   "entrance": "pop/scale with stagger"
+  },
+  "cuts_per_s": "stage switch every 0.3-0.6 s",
+  "punch_in_pct": "none (graphic beats instead)",
+  "broll_share": "~40% pure graphic beats",
+  "framing": "full body seated, centred, 50-70% of frame height",
+  "sound_on_cuts": "whoosh per stage switch"
+ }
+}

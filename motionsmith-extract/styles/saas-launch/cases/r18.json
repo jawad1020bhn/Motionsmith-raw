@@ -1,0 +1,822 @@
+{
+ "reel": "r18",
+ "format": {
+  "w": 1276,
+  "h": 718,
+  "aspect": "16:9",
+  "fps": 30.0,
+  "duration_s": 46.77,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "finished piece (AI security agent launch, 16:9, long)",
+ "sub_look": "dark-keynote: near-black stage, white mono/grotesk UI, one red alert accent in the hook only",
+ "palette": [
+  {
+   "hex": "#0e0b0f",
+   "share": 0.426
+  },
+  {
+   "hex": "#020002",
+   "share": 0.369
+  },
+  {
+   "hex": "#1b181c",
+   "share": 0.123
+  },
+  {
+   "hex": "#2a272a",
+   "share": 0.044
+  },
+  {
+   "hex": "#3f3c40",
+   "share": 0.021
+  },
+  {
+   "hex": "#5b565b",
+   "share": 0.011
+  },
+  {
+   "hex": "#827e82",
+   "share": 0.005
+  },
+  {
+   "hex": "#c2bfc2",
+   "share": 0.002
+  }
+ ],
+ "fonts": [
+  {
+   "role": "HUD + terminal",
+   "look": "small monospace, white/grey on black",
+   "lookalike": "JetBrains Mono / IBM Plex Mono (OFL)"
+  },
+  {
+   "role": "prompt + tagline",
+   "look": "neutral grotesk regular, sentence case",
+   "lookalike": "Inter (OFL)"
+  },
+  {
+   "role": "wordmark",
+   "look": "wide geometric caps, letter-spaced",
+   "lookalike": "Michroma (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 8.1
+  },
+  {
+   "beat": "prompt",
+   "t0": 8.1,
+   "t1": 11.9
+  },
+  {
+   "beat": "AI working",
+   "t0": 11.9,
+   "t1": 27
+  },
+  {
+   "beat": "features",
+   "t0": 27,
+   "t1": 38.3
+  },
+  {
+   "beat": "brand reveal",
+   "t0": 38.3,
+   "t1": 40
+  },
+  {
+   "beat": "tagline + logo",
+   "t0": 40,
+   "t1": 46.5
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 4.0,
+   "beat": "hook",
+   "screen": "dense HUD collage: dozens of tiny mono panels, tables, timers, crosshair cursors drifting on black",
+   "technique": "hud-data-storm",
+   "text_anim": "mono labels flicker/scramble in",
+   "camera": "slow push-in + parallax layers",
+   "transition_in": "from black",
+   "transition_out": "continuous",
+   "colour": "white/grey on #050505",
+   "dur_ms": 4000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.035,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.627,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.126,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.183,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 4.0,
+   "t1": 8.1,
+   "beat": "hook",
+   "screen": "same HUD, red alert squares light up and pulse behind numbers, cursor clicks",
+   "technique": "hud-data-storm + alert-accent",
+   "text_anim": "counters tick",
+   "camera": "push toward one panel",
+   "transition_in": "-",
+   "transition_out": "collapse to a single dot",
+   "colour": "red #d0101a as the only colour",
+   "dur_ms": 4100,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 4.516,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.586,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.016,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.132,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 8.1,
+   "t1": 9.6,
+   "beat": "prompt",
+   "screen": "one soft white dot on dark vignette grows into a prompt bar",
+   "technique": "dot-to-prompt-bar",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "match from HUD",
+   "transition_out": "morph",
+   "colour": "grey vignette",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 8.104,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.707,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.882,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.172,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 9.6,
+   "t1": 11.0,
+   "beat": "prompt",
+   "screen": "prompt bar: 'Need you to pentest this app.' typed with caret",
+   "technique": "prompt-macro-type",
+   "text_anim": "char type-on ~55 ms/char, caret",
+   "camera": "slow push",
+   "transition_in": "morph",
+   "transition_out": "continuous",
+   "colour": "dark grey bar, white text",
+   "dur_ms": 1400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 9.799,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.379,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.553,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.89,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 11.0,
+   "t1": 12.1,
+   "beat": "prompt",
+   "screen": "model pill + send button; send glows white then the bar shrinks to a session pill",
+   "technique": "send-glow + pill-shrink",
+   "text_anim": "-",
+   "camera": "push-in on button",
+   "transition_in": "-",
+   "transition_out": "morph",
+   "colour": "white glow",
+   "dur_ms": 1100,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 11.099,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.436,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.505,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.749,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 12.1,
+   "t1": 13.2,
+   "beat": "AI working",
+   "screen": "session pill 'SESSION 1 - PEN...' floats, then opens into a panel",
+   "technique": "pill-to-panel morph",
+   "text_anim": "label type-on",
+   "camera": "static",
+   "transition_in": "morph",
+   "transition_out": "morph",
+   "colour": "grey on black",
+   "dur_ms": 1100,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 12.295,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.945,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.038,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.131,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 13.2,
+   "t1": 17.7,
+   "beat": "AI working",
+   "screen": "agent log panel fills with lines; side panel splits off with a findings list",
+   "technique": "log-stream + split-panel",
+   "text_anim": "line-by-line type-on",
+   "camera": "slow push / pan down",
+   "transition_in": "morph",
+   "transition_out": "cut",
+   "colour": "grey UI",
+   "dur_ms": 4500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 13.421,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.502,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.408,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.547,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 17.7,
+   "t1": 18.8,
+   "beat": "brand reveal",
+   "screen": "dot-grid icon slides left and the word SESSIONS writes in beside it",
+   "technique": "dot-grid-wordmark",
+   "text_anim": "word slides out from behind the icon",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "pan",
+   "colour": "grey on black",
+   "dur_ms": 1100,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 18.123,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.204,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.367,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.588,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 18.8,
+   "t1": 20.6,
+   "beat": "AI working",
+   "screen": "tree list of sessions with status chips expands row by row",
+   "technique": "list-stagger",
+   "text_anim": "rows stagger ~80 ms",
+   "camera": "pan right",
+   "transition_in": "pan",
+   "transition_out": "cut",
+   "colour": "grey, green status chips",
+   "dur_ms": 1800,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 18.866,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.389,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.702,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.853,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 20.6,
+   "t1": 23.4,
+   "beat": "AI working",
+   "screen": "three, then four parallel agent columns streaming text",
+   "technique": "parallel-agent-columns",
+   "text_anim": "columns scroll",
+   "camera": "slow pull back",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "grey on black",
+   "dur_ms": 2800,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 20.712,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 20.886,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 21.084,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 21.281,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 23.4,
+   "t1": 26.8,
+   "beat": "features",
+   "screen": "report paragraph with highlighted file paths, cursor scrolls",
+   "technique": "type-on + highlight",
+   "text_anim": "paragraph reveal, accent on paths",
+   "camera": "drift",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white text, blue path links",
+   "dur_ms": 3400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 23.522,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 23.893,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 24.114,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 24.265,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 26.8,
+   "t1": 28.0,
+   "beat": "features",
+   "screen": "chat card with a green diff block slides up",
+   "technique": "device-card-entrance",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark green diff",
+   "dur_ms": 1200,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 27.156,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 27.388,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 27.597,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 28.0,
+   "t1": 31.0,
+   "beat": "features",
+   "screen": "thin horizontal light streak runs across black; a menu card rides on the line and unfolds",
+   "technique": "light-streak-reveal",
+   "text_anim": "menu items stagger in",
+   "camera": "track along the line",
+   "transition_in": "cut",
+   "transition_out": "continuous",
+   "colour": "white streak, grey card",
+   "dur_ms": 3000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 28.166,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 28.421,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 28.735,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 29.722,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 31.0,
+   "t1": 32.5,
+   "beat": "features",
+   "screen": "menu branches into a grid of option cards",
+   "technique": "card-branch",
+   "text_anim": "-",
+   "camera": "pull back",
+   "transition_in": "-",
+   "transition_out": "cut",
+   "colour": "grey",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 31.231,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 31.428,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 32.5,
+   "t1": 38.3,
+   "beat": "features",
+   "screen": "full dark IDE-like product screen, findings list and code",
+   "technique": "camera-ride over UI",
+   "text_anim": "small text",
+   "camera": "slow pan/zoom",
+   "transition_in": "cut",
+   "transition_out": "fade to black",
+   "colour": "grey UI, faint red/green",
+   "dur_ms": 5800,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 32.531,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 32.705,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 32.879,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 33.437,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 38.3,
+   "t1": 40.0,
+   "beat": "brand reveal",
+   "screen": "wide spaced wordmark writes on from the left in grey then settles white",
+   "technique": "logo-resolve (wipe-on)",
+   "text_anim": "left-to-right wipe",
+   "camera": "static",
+   "transition_in": "from black",
+   "transition_out": "cut",
+   "colour": "white on black",
+   "dur_ms": 1700,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 38.522,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 38.603,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 40.0,
+   "t1": 43.0,
+   "beat": "tagline",
+   "screen": "tagline builds word by word in the centre, small",
+   "technique": "word-blur-in",
+   "text_anim": "word by word ~250 ms each",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "shrink to dot",
+   "colour": "white on soft vignette",
+   "dur_ms": 3000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 40.112,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 40.426,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 40.879,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 41.018,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 43.0,
+   "t1": 46.5,
+   "beat": "logo",
+   "screen": "small logo icon resolves from a dot and holds",
+   "technique": "logo-resolve",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "dot",
+   "transition_out": "end",
+   "colour": "white icon on black",
+   "dur_ms": 3500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 43.212,
+     "type": "low impact / boom",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 43.572,
+     "type": "low impact / boom",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 44.756,
+     "type": "low impact / boom",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 46.243,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "hud-data-storm push",
+   "t0": 0,
+   "t1": 4.0,
+   "active_ms": 7767,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 0.067 s: ease-out (fast start, long settle), peak 30.6"
+  },
+  {
+   "name": "dot -> prompt bar",
+   "t0": 8.1,
+   "t1": 9.6,
+   "active_ms": 333,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 8.033 s: ease-in-out, peak 10.5"
+  },
+  {
+   "name": "light-streak menu reveal",
+   "t0": 28.0,
+   "t1": 31.0,
+   "active_ms": 167,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 29.967 s: ease-in-out, peak 14.6"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "hud-data-storm",
+   "name": "HUD data storm hook",
+   "description": "Open on a dense collage of tiny monospace panels (tables, timers, coordinates) drifting in parallax; one alert colour lights up a few cells. Reads as \"serious technical power\" in 1 s before any copy.",
+   "numbers": "20-40 panels, each < 6% frame width; one red accent on 3-5 cells; 4 s push-in",
+   "sfx": "soft data ticks, low hum"
+  },
+  {
+   "id": "dot-to-prompt-bar",
+   "name": "Dot grows into the prompt bar",
+   "description": "After the busy hook everything collapses to one glowing dot, which stretches into the prompt bar: a calm reset that makes the prompt the turning point.",
+   "numbers": "dot ~1.5% frame, grows to a bar ~60% width in ~0.6 s",
+   "sfx": "soft swell into a click"
+  },
+  {
+   "id": "light-streak-reveal",
+   "name": "Light streak carries the UI",
+   "description": "A thin horizontal light line crosses the black frame; a menu or card rides on it and unfolds. Works as a transition and a feature reveal in one move.",
+   "numbers": "line 2 px with a wide glow, full width; card unfolds over ~0.5 s",
+   "sfx": "whoosh along the line"
+  },
+  {
+   "id": "parallel-agent-columns",
+   "name": "Parallel agent columns",
+   "description": "Show many agents working by tiling 3-4 streaming text columns side by side; the camera pulls back as columns are added.",
+   "numbers": "3 -> 4 columns in ~2.5 s",
+   "sfx": "typing texture"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "hard cuts, slams, logo lands",
+   "type": "low impact / boom",
+   "count": 6,
+   "gain_db": -6,
+   "lead_s": 0.0
+  },
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 115,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pills, type",
+   "type": "click / tick / pop",
+   "count": 6,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 33,
+  "still_ratio": 0.534,
+  "shots": 18,
+  "hits_per_s": 2.72,
+  "notes": "0 detected cuts; 27.2 sound onsets/10s ({'low impact / boom': 6, 'whoosh / swell': 115, 'click / tick / pop': 6}); music likely masks SFX; shot times read from 2-4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "A dense HUD hook earns attention, then one dot resets the eye before the prompt.",
+  "Keep the alert colour (red) for the hook only; the rest stays monochrome.",
+  "Long AI-working stretches (15 s) drag; cut them to 3-5 s for social.",
+  "Light streak + riding card is a strong dark-keynote feature transition.",
+  "The end tagline is tiny; type should be bigger for phones.",
+  "Wordmark wipes on from the left; logo icon resolves last from a dot."
+ ]
+}

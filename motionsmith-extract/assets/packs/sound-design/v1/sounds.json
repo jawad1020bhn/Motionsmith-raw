@@ -1,0 +1,1265 @@
+[
+ {
+  "file": "starter/ui-click/ui-click-01-ui-click.mp3",
+  "role": "ui-click",
+  "title": "UI click",
+  "duration_s": 0.6,
+  "tags": [
+   "UI",
+   "button",
+   "click",
+   "interface",
+   "tap"
+  ],
+  "creator": "Ranner",
+  "source": "https://freesound.org/people/Ranner/sounds/488534",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/488/488534_5382295-hq.mp3"
+ },
+ {
+  "file": "starter/ui-click/ui-click-02-sfx-ui-button-click.mp3",
+  "role": "ui-click",
+  "title": "SFX UI Button Click",
+  "duration_s": 0.16,
+  "tags": [
+   "button",
+   "click",
+   "game",
+   "gui",
+   "menu",
+   "procedural",
+   "sfx",
+   "synth"
+  ],
+  "creator": "suntemple",
+  "source": "https://freesound.org/people/suntemple/sounds/253168",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/253/253168_4404552-hq.mp3"
+ },
+ {
+  "file": "starter/ui-click/ui-click-03-menu-scroll-selection-sound.mp3",
+  "role": "ui-click",
+  "title": "Menu Scroll/ Selection Sound",
+  "duration_s": 0.21,
+  "tags": [
+   "callum-sharp",
+   "click",
+   "design",
+   "down",
+   "fx7wx",
+   "game",
+   "go",
+   "gui"
+  ],
+  "creator": "CS279",
+  "source": "https://freesound.org/people/CS279/sounds/200469",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/200/200469_3293865-hq.mp3"
+ },
+ {
+  "file": "starter/ui-click/ui-click-04-correct-blips.mp3",
+  "role": "ui-click",
+  "title": "Correct Blips",
+  "duration_s": 4.18,
+  "tags": [
+   "achievement",
+   "application",
+   "beep",
+   "bleep",
+   "blip",
+   "bootup",
+   "click",
+   "clicks"
+  ],
+  "creator": "CogFireStudios",
+  "source": "https://freesound.org/people/CogFireStudios/sounds/531510",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/531/531510_7614679-hq.mp3"
+ },
+ {
+  "file": "starter/ui-click/ui-click-05-click-tick-wav.mp3",
+  "role": "ui-click",
+  "title": "Click Tick.wav",
+  "duration_s": 0.15,
+  "tags": [
+   "app",
+   "button",
+   "click",
+   "gui",
+   "interface",
+   "menu",
+   "select",
+   "selection"
+  ],
+  "creator": "malle99",
+  "source": "https://freesound.org/people/malle99/sounds/384187",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/384/384187_6712901-hq.mp3"
+ },
+ {
+  "file": "starter/ui-click/ui-click-06-ui-click-wav.mp3",
+  "role": "ui-click",
+  "title": "UI_Click.wav",
+  "duration_s": 0.34,
+  "tags": [
+   "Ding",
+   "Button",
+   "UI",
+   "Click"
+  ],
+  "creator": "finix473",
+  "source": "https://freesound.org/people/finix473/sounds/546974",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/546/546974_12153167-hq.mp3"
+ },
+ {
+  "file": "starter/pop/pop-01-pop-made-by-duffybro.mp3",
+  "role": "pop",
+  "title": "Pop (made by DuffyBro)",
+  "duration_s": 2.19,
+  "tags": [
+   "Bubble",
+   "Pop",
+   "bubble",
+   "poping",
+   "poppingbubble",
+   "poppy"
+  ],
+  "creator": "DuffyBro",
+  "source": "https://freesound.org/people/DuffyBro/sounds/319107",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/319/319107_5422458-hq.mp3"
+ },
+ {
+  "file": "starter/pop/pop-02-pop-aif.mp3",
+  "role": "pop",
+  "title": "Pop!.aif",
+  "duration_s": 3.09,
+  "tags": [
+   "bubble",
+   "cartoon",
+   "cheek-pop",
+   "cork",
+   "pop",
+   "pop-in",
+   "pop-out"
+  ],
+  "creator": "oldedgar",
+  "source": "https://freesound.org/people/oldedgar/sounds/97978",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/97/97978_1490788-hq.mp3"
+ },
+ {
+  "file": "starter/pop/pop-03-balloon-pop-christmas-cracker-confetti-c.mp3",
+  "role": "pop",
+  "title": "Balloon Pop / Christmas cracker / Confetti Cannon",
+  "duration_s": 0.35,
+  "tags": [
+   "balloon",
+   "burst",
+   "cannon",
+   "confetti",
+   "cracker",
+   "needle",
+   "pop",
+   "popping"
+  ],
+  "creator": "Breviceps",
+  "source": "https://freesound.org/people/Breviceps/sounds/458398",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/458/458398_9159316-hq.mp3"
+ },
+ {
+  "file": "starter/pop/pop-04-pop-sound.mp3",
+  "role": "pop",
+  "title": "Pop Sound",
+  "duration_s": 0.24,
+  "tags": [
+   "blip",
+   "cartoon",
+   "disappear",
+   "pop"
+  ],
+  "creator": "ConarB13",
+  "source": "https://freesound.org/people/ConarB13/sounds/401542",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/401/401542_2331641-hq.mp3"
+ },
+ {
+  "file": "starter/pop/pop-05-3-popping-pops.mp3",
+  "role": "pop",
+  "title": "3 Popping Pops",
+  "duration_s": 3.52,
+  "tags": [
+   "balloon",
+   "bubble",
+   "game",
+   "game-sound",
+   "gentle",
+   "mouth",
+   "pop",
+   "popping"
+  ],
+  "creator": "wubitog",
+  "source": "https://freesound.org/people/wubitog/sounds/188381",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/188/188381_3501487-hq.mp3"
+ },
+ {
+  "file": "starter/whoosh/whoosh-01-deep-whoosh-1.mp3",
+  "role": "whoosh",
+  "title": "Deep Whoosh #1",
+  "duration_s": 3.15,
+  "tags": [
+   "air",
+   "sfx",
+   "sound-design",
+   "soundeffect",
+   "sweeping",
+   "swish",
+   "swoosh",
+   "swosh"
+  ],
+  "creator": "Kinoton",
+  "source": "https://freesound.org/people/Kinoton/sounds/351256",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/351/351256_2247456-hq.mp3"
+ },
+ {
+  "file": "starter/whoosh/whoosh-02-swosh-swoosh-whoosh-air-sound-free-high-.mp3",
+  "role": "whoosh",
+  "title": "Swosh swoosh whoosh air sound, free, high quality",
+  "duration_s": 0.49,
+  "tags": [
+   "air",
+   "attack",
+   "bamboo",
+   "cut",
+   "domain",
+   "flup",
+   "h2",
+   "luft"
+  ],
+  "creator": "qubodup",
+  "source": "https://freesound.org/people/qubodup/sounds/60026",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/60/60026_71257-hq.mp3"
+ },
+ {
+  "file": "starter/whoosh/whoosh-03-swipe-whoosh.mp3",
+  "role": "whoosh",
+  "title": "Swipe Whoosh",
+  "duration_s": 0.45,
+  "tags": [
+   "air",
+   "attack",
+   "bamboo",
+   "cut",
+   "domain",
+   "flup",
+   "h2",
+   "luft"
+  ],
+  "creator": "qubodup",
+  "source": "https://freesound.org/people/qubodup/sounds/60007",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/60/60007_71257-hq.mp3"
+ },
+ {
+  "file": "starter/whoosh/whoosh-04-cartoony-whooshes.mp3",
+  "role": "whoosh",
+  "title": "Cartoony whooshes",
+  "duration_s": 2.34,
+  "tags": [
+   "cartoon",
+   "smack",
+   "swish",
+   "whip",
+   "whoosh"
+  ],
+  "creator": "BranRainey",
+  "source": "https://freesound.org/people/BranRainey/sounds/142348",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/142/142348_757844-hq.mp3"
+ },
+ {
+  "file": "starter/whoosh/whoosh-05-processed-swish-swoosh-whoosh.mp3",
+  "role": "whoosh",
+  "title": "processed swish, swoosh, whoosh",
+  "duration_s": 5.8,
+  "tags": [
+   "swish",
+   "swoosh",
+   "swosh",
+   "whoosh",
+   "woosh"
+  ],
+  "creator": "MadMaxSFX",
+  "source": "https://freesound.org/people/MadMaxSFX/sounds/327990",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/327/327990_4799665-hq.mp3"
+ },
+ {
+  "file": "starter/whoosh/whoosh-06-13th-whoosh-swing-sound.mp3",
+  "role": "whoosh",
+  "title": "13th Whoosh Swing Sound",
+  "duration_s": 0.52,
+  "tags": [
+   "air",
+   "attack",
+   "bamboo",
+   "cut",
+   "domain",
+   "flup",
+   "h2",
+   "luft"
+  ],
+  "creator": "qubodup",
+  "source": "https://freesound.org/people/qubodup/sounds/60000",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/60/60000_71257-hq.mp3"
+ },
+ {
+  "file": "starter/impact/impact-02-impact-hit-at-soft-but-big-material.mp3",
+  "role": "impact",
+  "title": "Impact Hit at soft but big material",
+  "duration_s": 1.34,
+  "tags": [
+   "boom",
+   "cinematic",
+   "hit",
+   "impact",
+   "raw",
+   "shot",
+   "trailer",
+   "variations"
+  ],
+  "creator": "doudar41",
+  "source": "https://freesound.org/people/doudar41/sounds/728515",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/728/728515_2393492-hq.mp3"
+ },
+ {
+  "file": "starter/impact/impact-04-hit-me-mp3.mp3",
+  "role": "impact",
+  "title": "HIT me.mp3",
+  "duration_s": 3.92,
+  "tags": [
+   "hit",
+   "hits",
+   "impact"
+  ],
+  "creator": "Link-Boy",
+  "source": "https://freesound.org/people/Link-Boy/sounds/414834",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/414/414834_2785350-hq.mp3"
+ },
+ {
+  "file": "starter/impact/impact-06-metal-impact.mp3",
+  "role": "impact",
+  "title": "Metal Impact",
+  "duration_s": 1.79,
+  "tags": [
+   "Impact",
+   "Metal",
+   "Metallic",
+   "Scrape",
+   "barrel",
+   "hit",
+   "metal",
+   "noise"
+  ],
+  "creator": "Rickplayer",
+  "source": "https://freesound.org/people/Rickplayer/sounds/530486",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/530/530486_2532248-hq.mp3"
+ },
+ {
+  "file": "starter/sub-boom/sub-boom-01-sub-bass-4-secondsssss-wav.mp3",
+  "role": "sub-boom",
+  "title": "sub bass 4 secondsssss.wav",
+  "duration_s": 2.44,
+  "tags": [
+   "bass",
+   "bomb",
+   "boom",
+   "drop",
+   "hit",
+   "sub"
+  ],
+  "creator": "uzerx",
+  "source": "https://freesound.org/people/uzerx/sounds/59540",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/59/59540_704648-hq.mp3"
+ },
+ {
+  "file": "starter/sub-boom/sub-boom-02-sub-bass-5-secondsssss-wav.mp3",
+  "role": "sub-boom",
+  "title": "sub bass 5 secondsssss.wav",
+  "duration_s": 1.91,
+  "tags": [
+   "bass",
+   "bomb",
+   "boom",
+   "drop",
+   "hit",
+   "sub"
+  ],
+  "creator": "uzerx",
+  "source": "https://freesound.org/people/uzerx/sounds/59541",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/59/59541_704648-hq.mp3"
+ },
+ {
+  "file": "starter/sub-boom/sub-boom-03-sub-bass-3-secondsssss-wav.mp3",
+  "role": "sub-boom",
+  "title": "sub bass 3 secondsssss.wav",
+  "duration_s": 1.33,
+  "tags": [
+   "bass",
+   "bomb",
+   "boom",
+   "drop",
+   "hit",
+   "sub"
+  ],
+  "creator": "uzerx",
+  "source": "https://freesound.org/people/uzerx/sounds/59539",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/59/59539_704648-hq.mp3"
+ },
+ {
+  "file": "starter/sub-boom/sub-boom-04-boom-wav.mp3",
+  "role": "sub-boom",
+  "title": "Boom.wav",
+  "duration_s": 1.62,
+  "tags": [
+   "bass",
+   "big",
+   "boom",
+   "kick",
+   "low",
+   "thump"
+  ],
+  "creator": "breo2012",
+  "source": "https://freesound.org/people/breo2012/sounds/269099",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/269/269099_5021819-hq.mp3"
+ },
+ {
+  "file": "starter/sub-boom/sub-boom-05-super-low-bass-hit-kick-drum-wav.mp3",
+  "role": "sub-boom",
+  "title": "super low bass hit kick drum wAv",
+  "duration_s": 0.33,
+  "tags": [
+   "base-drum",
+   "bass",
+   "bass-drum",
+   "boom",
+   "deep",
+   "drum",
+   "hit",
+   "kick"
+  ],
+  "creator": "phluidbox",
+  "source": "https://freesound.org/people/phluidbox/sounds/339437",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/339/339437_2908654-hq.mp3"
+ },
+ {
+  "file": "starter/sub-boom/sub-boom-06-sub-bass-2-secondsssss-wav.mp3",
+  "role": "sub-boom",
+  "title": "sub bass 2 secondsssss.wav",
+  "duration_s": 0.79,
+  "tags": [
+   "bass",
+   "bomb",
+   "boom",
+   "drop",
+   "hit",
+   "sub"
+  ],
+  "creator": "uzerx",
+  "source": "https://freesound.org/people/uzerx/sounds/59538",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/59/59538_704648-hq.mp3"
+ },
+ {
+  "file": "starter/riser/riser-01-riser.mp3",
+  "role": "riser",
+  "title": "Riser",
+  "duration_s": 2.0,
+  "tags": [
+   "FX",
+   "abstract",
+   "effect",
+   "fx",
+   "movement",
+   "riser",
+   "sfx",
+   "sound"
+  ],
+  "creator": "Rizzard",
+  "source": "https://freesound.org/people/Rizzard/sounds/561207",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/561/561207_10825267-hq.mp3"
+ },
+ {
+  "file": "starter/riser/riser-02-energy-riser.mp3",
+  "role": "riser",
+  "title": "Energy Riser",
+  "duration_s": 1.93,
+  "tags": [
+   "alien",
+   "sci-fi",
+   "sfx",
+   "hit",
+   "energy",
+   "riser"
+  ],
+  "creator": "magnuswaker",
+  "source": "https://freesound.org/people/magnuswaker/sounds/522095",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/522/522095_11537497-hq.mp3"
+ },
+ {
+  "file": "starter/riser/riser-03-metallic-horror-riser-fx-wav.mp3",
+  "role": "riser",
+  "title": "Metallic Horror Riser FX.wav",
+  "duration_s": 4.25,
+  "tags": [
+   "Cinematic",
+   "Effect",
+   "FX",
+   "Horror",
+   "Metallic",
+   "Riser",
+   "SFX",
+   "Thriller"
+  ],
+  "creator": "eldiariosonoro_",
+  "source": "https://freesound.org/people/eldiariosonoro_/sounds/545798",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/545/545798_11961848-hq.mp3"
+ },
+ {
+  "file": "starter/riser/riser-06-sfx-thrilling-build-up-and-hit-4-made-at.mp3",
+  "role": "riser",
+  "title": "SFX Thrilling Build-Up and Hit 4 (Made at Paradise AIR).wav",
+  "duration_s": 3.83,
+  "tags": [
+   "SFX",
+   "action",
+   "appearing",
+   "approaching",
+   "build-up",
+   "buildup",
+   "cinema",
+   "cinematic"
+  ],
+  "creator": "RutgerMuller",
+  "source": "https://freesound.org/people/RutgerMuller/sounds/367667",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/367/367667_179538-hq.mp3"
+ },
+ {
+  "file": "starter/typing/typing-01-keyboard-typing-tapping-wav.mp3",
+  "role": "typing",
+  "title": "Keyboard Typing Tapping.wav",
+  "duration_s": 4.14,
+  "tags": [
+   "Clicks",
+   "Computer",
+   "Enter",
+   "Keyboard",
+   "Keys",
+   "Tapping",
+   "Typing"
+  ],
+  "creator": "Psykophobia",
+  "source": "https://freesound.org/people/Psykophobia/sounds/250390",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/250/250390_10476-hq.mp3"
+ },
+ {
+  "file": "starter/typing/typing-02-keyboard-typing-001-wav.mp3",
+  "role": "typing",
+  "title": "Keyboard Typing 001.wav",
+  "duration_s": 3.65,
+  "tags": [
+   "computer",
+   "internet",
+   "key",
+   "keyboard",
+   "keys",
+   "keystroke",
+   "laptop",
+   "mac"
+  ],
+  "creator": "ristooooo1",
+  "source": "https://freesound.org/people/ristooooo1/sounds/539146",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/539/539146_6205597-hq.mp3"
+ },
+ {
+  "file": "starter/notification/notification-01-notification-sound.mp3",
+  "role": "notification",
+  "title": "Notification Sound",
+  "duration_s": 0.69,
+  "tags": [
+   "chat",
+   "facebook",
+   "gmail",
+   "notification",
+   "notify",
+   "pop-up"
+  ],
+  "creator": "yfjesse",
+  "source": "https://freesound.org/people/yfjesse/sounds/235911",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/235/235911_2391840-hq.mp3"
+ },
+ {
+  "file": "starter/notification/notification-02-chime-notification.mp3",
+  "role": "notification",
+  "title": "Chime Notification",
+  "duration_s": 0.32,
+  "tags": [
+   "alert",
+   "audio",
+   "call",
+   "cell",
+   "cell-phone",
+   "chime",
+   "effect",
+   "high"
+  ],
+  "creator": "Jofae",
+  "source": "https://freesound.org/people/Jofae/sounds/380482",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/380/380482_6512973-hq.mp3"
+ },
+ {
+  "file": "starter/notification/notification-03-doorbell-notification.mp3",
+  "role": "notification",
+  "title": "Doorbell Notification",
+  "duration_s": 2.67,
+  "tags": [
+   "alert",
+   "cellphone",
+   "doorbell",
+   "notification",
+   "pop",
+   "up"
+  ],
+  "creator": "TheBuilder15",
+  "source": "https://freesound.org/people/TheBuilder15/sounds/415763",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/415/415763_6090639-hq.mp3"
+ },
+ {
+  "file": "starter/notification/notification-04-phone-notification.mp3",
+  "role": "notification",
+  "title": "Phone Notification",
+  "duration_s": 1.89,
+  "tags": [
+   "Notification",
+   "Phone",
+   "Tone"
+  ],
+  "creator": "PearceWilsonKing",
+  "source": "https://freesound.org/people/PearceWilsonKing/sounds/413691",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/413/413691_3906011-hq.mp3"
+ },
+ {
+  "file": "starter/notification/notification-05-notification-sound.mp3",
+  "role": "notification",
+  "title": "Notification Sound",
+  "duration_s": 0.41,
+  "tags": [
+   "alert",
+   "bottle",
+   "cell",
+   "clank",
+   "computer",
+   "glank",
+   "mobile",
+   "notification"
+  ],
+  "creator": "thehorriblejoke",
+  "source": "https://freesound.org/people/thehorriblejoke/sounds/583554",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/583/583554_2463454-hq.mp3"
+ },
+ {
+  "file": "starter/notification/notification-06-scifi-inspect-sound-ui-or-in-game-notifi.mp3",
+  "role": "notification",
+  "title": "SciFi Inspect Sound, UI, or In-Game Notification 02.wav",
+  "duration_s": 2.47,
+  "tags": [
+   "App",
+   "Beep",
+   "Blip",
+   "Button",
+   "Casino",
+   "Click",
+   "Film",
+   "Game"
+  ],
+  "creator": "MATRIXXX_",
+  "source": "https://freesound.org/people/MATRIXXX_/sounds/657950",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/657/657950_6142149-hq.mp3"
+ },
+ {
+  "file": "starter/glitch/glitch-01-glitch-01.mp3",
+  "role": "glitch",
+  "title": "Glitch 01",
+  "duration_s": 0.4,
+  "tags": [
+   "Massive",
+   "glitch",
+   "glitched",
+   "glitchy",
+   "harsh",
+   "sample",
+   "technologic-noise"
+  ],
+  "creator": "JacksonMiller0",
+  "source": "https://freesound.org/people/JacksonMiller0/sounds/237607",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/237/237607_3717478-hq.mp3"
+ },
+ {
+  "file": "starter/glitch/glitch-02-vhs-glitch.mp3",
+  "role": "glitch",
+  "title": "VHS Glitch",
+  "duration_s": 1.21,
+  "tags": [
+   "electrical",
+   "glitch",
+   "machine",
+   "tape",
+   "vhs",
+   "video"
+  ],
+  "creator": "Sassaby",
+  "source": "https://freesound.org/people/Sassaby/sounds/264935",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/264/264935_2771755-hq.mp3"
+ },
+ {
+  "file": "starter/glitch/glitch-03-glitch-corruption.mp3",
+  "role": "glitch",
+  "title": "Glitch Corruption",
+  "duration_s": 1.34,
+  "tags": [
+   "abstract",
+   "computer",
+   "corruption",
+   "digital",
+   "electric",
+   "electronic",
+   "error",
+   "freaky"
+  ],
+  "creator": "dotY21",
+  "source": "https://freesound.org/people/dotY21/sounds/348585",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/348/348585_5048136-hq.mp3"
+ },
+ {
+  "file": "starter/glitch/glitch-04-glitched-sound-1-wav.mp3",
+  "role": "glitch",
+  "title": "glitched sound 1.wav",
+  "duration_s": 0.64,
+  "tags": [
+   "drumloops",
+   "glitch",
+   "idm"
+  ],
+  "creator": "Elnosos",
+  "source": "https://freesound.org/people/Elnosos/sounds/424375",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/424/424375_7099958-hq.mp3"
+ },
+ {
+  "file": "starter/glitch/glitch-05-glitch-noise-1-electrical-transmission-p.mp3",
+  "role": "glitch",
+  "title": "Glitch Noise 1 - (Electrical, Transmission, Perturbation...)",
+  "duration_s": 1.57,
+  "tags": [
+   "Disturbed",
+   "Electrical",
+   "Electronic",
+   "Glitch",
+   "Glitches",
+   "Magnetic",
+   "Noise",
+   "Noises"
+  ],
+  "creator": "Flying_Deer_Fx",
+  "source": "https://freesound.org/people/Flying_Deer_Fx/sounds/369145",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/369/369145_6812364-hq.mp3"
+ },
+ {
+  "file": "starter/glitch/glitch-06-odd-glitch-wav.mp3",
+  "role": "glitch",
+  "title": "Odd glitch .wav",
+  "duration_s": 2.68,
+  "tags": [
+   "computer-glitch",
+   "digital",
+   "error",
+   "glitch",
+   "noise",
+   "remixed",
+   "sound-design"
+  ],
+  "creator": "JacksonMiller0",
+  "source": "https://freesound.org/people/JacksonMiller0/sounds/371603",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/371/371603_3717478-hq.mp3"
+ },
+ {
+  "file": "starter/sparkle/sparkle-01-sparkle-loop-wav.mp3",
+  "role": "sparkle",
+  "title": "sparkle loop.wav",
+  "duration_s": 3.43,
+  "tags": [
+   "bell",
+   "loop",
+   "sparkle",
+   "synth"
+  ],
+  "creator": "DiamondSoul",
+  "source": "https://freesound.org/people/DiamondSoul/sounds/165834",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/165/165834_3025022-hq.mp3"
+ },
+ {
+  "file": "starter/sparkle/sparkle-02-sparkling-star-01-wav.mp3",
+  "role": "sparkle",
+  "title": "Sparkling Star 01.wav",
+  "duration_s": 2.8,
+  "tags": [
+   "Fairy",
+   "Fantasy",
+   "Flash",
+   "Gem",
+   "Gems",
+   "Magic",
+   "Saga",
+   "Shining"
+  ],
+  "creator": "MATRIXXX_",
+  "source": "https://freesound.org/people/MATRIXXX_/sounds/462095",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/462/462095_6142149-hq.mp3"
+ },
+ {
+  "file": "starter/sparkle/sparkle-03-sparkling-star-04-wav.mp3",
+  "role": "sparkle",
+  "title": "Sparkling Star 04.wav",
+  "duration_s": 4.04,
+  "tags": [
+   "Fairy",
+   "Fantasy",
+   "Flash",
+   "Gem",
+   "Gems",
+   "Magic",
+   "Saga",
+   "Shining"
+  ],
+  "creator": "MATRIXXX_",
+  "source": "https://freesound.org/people/MATRIXXX_/sounds/462092",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/462/462092_6142149-hq.mp3"
+ },
+ {
+  "file": "starter/sparkle/sparkle-04-sparkling-star-05-wav.mp3",
+  "role": "sparkle",
+  "title": "Sparkling Star 05.wav",
+  "duration_s": 4.54,
+  "tags": [
+   "Fairy",
+   "Fantasy",
+   "Flash",
+   "Gem",
+   "Gems",
+   "Magic",
+   "Saga",
+   "Shining"
+  ],
+  "creator": "MATRIXXX_",
+  "source": "https://freesound.org/people/MATRIXXX_/sounds/462096",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/462/462096_6142149-hq.mp3"
+ },
+ {
+  "file": "starter/sparkle/sparkle-05-sparkle.mp3",
+  "role": "sparkle",
+  "title": "Sparkle",
+  "duration_s": 2.76,
+  "tags": [
+   "cute",
+   "digital",
+   "effect",
+   "electronic",
+   "fx",
+   "magic",
+   "melodic",
+   "music"
+  ],
+  "creator": "nomiqbomi",
+  "source": "https://freesound.org/people/nomiqbomi/sounds/578803",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/578/578803_10522382-hq.mp3"
+ },
+ {
+  "file": "starter/sparkle/sparkle-06-ll-q1860-eng-arlo-barnes-sparkling.wav",
+  "role": "sparkle",
+  "title": "LL-Q1860 (eng)-Arlo Barnes-sparkling",
+  "duration_s": 0.94,
+  "tags": [],
+  "creator": "Speaker: Arlo Barnes Recorder: Arlo Barnes",
+  "source": "https://commons.wikimedia.org/w/index.php?curid=105081021",
+  "license": "CC0 1.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/LL-Q1860_%28eng%29-Arlo_Barnes-sparkling.wav"
+ },
+ {
+  "file": "starter/tick/tick-01-ticking-clock.mp3",
+  "role": "tick",
+  "title": "Ticking Clock",
+  "duration_s": 3.66,
+  "tags": [
+   "clicking",
+   "clock",
+   "tick",
+   "ticking",
+   "time",
+   "tock"
+  ],
+  "creator": "AntumDeluge",
+  "source": "https://freesound.org/people/AntumDeluge/sounds/188033",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/188/188033_3403708-hq.mp3"
+ },
+ {
+  "file": "starter/tick/tick-02-clock-ticking.mp3",
+  "role": "tick",
+  "title": "Clock ticking",
+  "duration_s": 5.92,
+  "tags": [
+   "Clock",
+   "tic",
+   "ticking",
+   "toc"
+  ],
+  "creator": "olver",
+  "source": "https://freesound.org/people/olver/sounds/130388",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/130/130388_2037384-hq.mp3"
+ },
+ {
+  "file": "starter/tick/tick-03-loopable-ticking-clock.mp3",
+  "role": "tick",
+  "title": "Loopable Ticking Clock",
+  "duration_s": 3.99,
+  "tags": [
+   "clock",
+   "clockwork",
+   "loop",
+   "tick",
+   "tick-tock",
+   "ticking",
+   "ticks",
+   "time"
+  ],
+  "creator": "OwlStorm",
+  "source": "https://freesound.org/people/OwlStorm/sounds/212181",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/212/212181_140737-hq.mp3"
+ },
+ {
+  "file": "starter/tick/tick-04-ticking-clock-wav.mp3",
+  "role": "tick",
+  "title": "Ticking Clock.wav",
+  "duration_s": 2.01,
+  "tags": [
+   "clok",
+   "tick",
+   "ticking"
+  ],
+  "creator": "Izkhanilov",
+  "source": "https://freesound.org/people/Izkhanilov/sounds/54848",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/54/54848_673516-hq.mp3"
+ },
+ {
+  "file": "starter/tick/tick-05-metal-tick-1.mp3",
+  "role": "tick",
+  "title": "Metal tick 1",
+  "duration_s": 0.15,
+  "tags": [
+   "chirp",
+   "cut",
+   "metal",
+   "metalic",
+   "noise",
+   "one",
+   "shot",
+   "tick"
+  ],
+  "creator": "kubawolanin",
+  "source": "https://freesound.org/people/kubawolanin/sounds/185611",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/185/185611_349289-hq.mp3"
+ },
+ {
+  "file": "starter/slide/slide-04-slide.mp3",
+  "role": "slide",
+  "title": "Slide",
+  "duration_s": 4.14,
+  "tags": [
+   "chair",
+   "slide",
+   "wood"
+  ],
+  "creator": "Mokozuz",
+  "source": "https://freesound.org/people/Mokozuz/sounds/370737",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/370/370737_6827920-hq.mp3"
+ },
+ {
+  "file": "starter/slide/slide-05-woosh-slide-in-2-longer.mp3",
+  "role": "slide",
+  "title": "Woosh Slide-in 2 (longer)",
+  "duration_s": 0.95,
+  "tags": [
+   "slide",
+   "slide-in",
+   "swing",
+   "swish",
+   "swoosh",
+   "whoosh",
+   "woosh",
+   "wooshhhh"
+  ],
+  "creator": "XDWX",
+  "source": "https://freesound.org/people/XDWX/sounds/212957",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/212/212957_3985970-hq.mp3"
+ },
+ {
+  "file": "starter/shutter/shutter-01-camera-shutter.mp3",
+  "role": "shutter",
+  "title": "Camera Shutter",
+  "duration_s": 0.29,
+  "tags": [
+   "Camera",
+   "Camera-Shutter",
+   "Shutter"
+  ],
+  "creator": "roachpowder",
+  "source": "https://freesound.org/people/roachpowder/sounds/170229",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/170/170229_3133582-hq.mp3"
+ },
+ {
+  "file": "starter/shutter/shutter-02-camera-shutter-click.mp3",
+  "role": "shutter",
+  "title": "Camera Shutter Click",
+  "duration_s": 1.56,
+  "tags": [
+   "camera",
+   "canon",
+   "click",
+   "dslr",
+   "nikon",
+   "olympus",
+   "photo",
+   "shutter"
+  ],
+  "creator": "Kodack",
+  "source": "https://freesound.org/people/Kodack/sounds/271010",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/271/271010_2276808-hq.mp3"
+ },
+ {
+  "file": "starter/shutter/shutter-03-1-100-second-camera-shutter.mp3",
+  "role": "shutter",
+  "title": "1/100 second camera shutter",
+  "duration_s": 0.74,
+  "tags": [
+   "camera",
+   "camera-click",
+   "canon",
+   "dslr",
+   "shutter"
+  ],
+  "creator": "FenrirFangs",
+  "source": "https://freesound.org/people/FenrirFangs/sounds/213180",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/213/213180_3635427-hq.mp3"
+ },
+ {
+  "file": "starter/shutter/shutter-04-c220-camera-shutter-release-wav.mp3",
+  "role": "shutter",
+  "title": "C220 camera shutter release.wav",
+  "duration_s": 0.97,
+  "tags": [
+   "camera",
+   "release",
+   "shutter",
+   "spring"
+  ],
+  "creator": "adeluc4",
+  "source": "https://freesound.org/people/adeluc4/sounds/125318",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/125/125318_2266204-hq.mp3"
+ },
+ {
+  "file": "starter/shutter/shutter-05-camera-shutter-analogue-film-slr-1-4-01.mp3",
+  "role": "shutter",
+  "title": "Camera shutter analogue film SLR 1/4 01",
+  "duration_s": 0.67,
+  "tags": [
+   "35mm",
+   "60s",
+   "70s",
+   "80s",
+   "SLR",
+   "analog",
+   "analogue",
+   "cam"
+  ],
+  "creator": "cabled_mess",
+  "source": "https://freesound.org/people/cabled_mess/sounds/338220",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/338/338220_5450487-hq.mp3"
+ },
+ {
+  "file": "starter/shutter/shutter-06-camera-shutter-analogue-film-slr-1-4-02.mp3",
+  "role": "shutter",
+  "title": "Camera shutter analogue film SLR 1/4 02",
+  "duration_s": 0.63,
+  "tags": [
+   "35mm",
+   "60s",
+   "70s",
+   "80s",
+   "SLR",
+   "analog",
+   "analogue",
+   "cam"
+  ],
+  "creator": "cabled_mess",
+  "source": "https://freesound.org/people/cabled_mess/sounds/338219",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/338/338219_5450487-hq.mp3"
+ },
+ {
+  "file": "starter/paper/paper-01-paper-crumpled-001.mp3",
+  "role": "paper",
+  "title": "Paper Crumpled 001",
+  "duration_s": 3.14,
+  "tags": [
+   "Paper",
+   "crumpled",
+   "crunch-paper",
+   "high",
+   "paper",
+   "paper-ball",
+   "quality",
+   "sounds"
+  ],
+  "creator": "razrox",
+  "source": "https://freesound.org/people/razrox/sounds/197179",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/197/197179_127497-hq.mp3"
+ },
+ {
+  "file": "starter/paper/paper-02-paper-flip-3-wav.mp3",
+  "role": "paper",
+  "title": "paper flip 3.wav",
+  "duration_s": 0.5,
+  "tags": [
+   "flip",
+   "paper"
+  ],
+  "creator": "gynation",
+  "source": "https://freesound.org/people/gynation/sounds/82379",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/82/82379_605154-hq.mp3"
+ },
+ {
+  "file": "starter/paper/paper-03-paper-flip-1-wav.mp3",
+  "role": "paper",
+  "title": "paper flip 1.wav",
+  "duration_s": 0.44,
+  "tags": [
+   "flip",
+   "paper"
+  ],
+  "creator": "gynation",
+  "source": "https://freesound.org/people/gynation/sounds/82377",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/82/82377_605154-hq.mp3"
+ },
+ {
+  "file": "starter/paper/paper-04-paper-flip-2-wav.mp3",
+  "role": "paper",
+  "title": "paper flip 2.wav",
+  "duration_s": 0.5,
+  "tags": [
+   "flip",
+   "paper"
+  ],
+  "creator": "gynation",
+  "source": "https://freesound.org/people/gynation/sounds/82378",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/82/82378_605154-hq.mp3"
+ },
+ {
+  "file": "starter/paper/paper-05-ripping-paper.mp3",
+  "role": "paper",
+  "title": "Ripping Paper",
+  "duration_s": 1.96,
+  "tags": [
+   "paper",
+   "r-09hr",
+   "rip",
+   "ripping",
+   "tear",
+   "tearing"
+  ],
+  "creator": "aldenroth2",
+  "source": "https://freesound.org/people/aldenroth2/sounds/272028",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/272/272028_5165013-hq.mp3"
+ },
+ {
+  "file": "starter/paper/paper-06-papers-flapping-intense-wav.mp3",
+  "role": "paper",
+  "title": "Papers Flapping; Intense.wav",
+  "duration_s": 3.67,
+  "tags": [
+   "flapping",
+   "intense",
+   "page",
+   "pages",
+   "paper",
+   "papers",
+   "rustle",
+   "rustling"
+  ],
+  "creator": "RossBell",
+  "source": "https://freesound.org/people/RossBell/sounds/389440",
+  "license": "CC0 1.0",
+  "url": "https://cdn.freesound.org/previews/389/389440_5103176-hq.mp3"
+ }
+]

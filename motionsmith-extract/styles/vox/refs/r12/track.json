@@ -1,0 +1,80 @@
+[
+ {
+  "name": "newspaper_settle",
+  "mode": "settle",
+  "t": [
+   23.0,
+   24.5
+  ],
+  "fps": 30.0,
+  "frames": 46,
+  "duration_ms": 1533,
+  "channels": {
+   "closeness_to_end": [
+    -0.0,
+    0.9
+   ]
+  },
+  "dominant": "closeness_to_end",
+  "curve": [
+   0.0,
+   0.01,
+   0.03,
+   0.01,
+   -0.02,
+   0.01,
+   0.11,
+   0.22,
+   0.37,
+   0.59,
+   1.0
+  ],
+  "bezier": [
+   0.13,
+   0.11,
+   0.74,
+   -0.39
+  ],
+  "fit_rmse": 0.02,
+  "shape": "ease-in (slow start, fast end)"
+ },
+ {
+  "name": "missile_flash",
+  "mode": "settle",
+  "t": [
+   16.5,
+   17.5
+  ],
+  "fps": 30.0,
+  "frames": 31,
+  "duration_ms": 1033,
+  "channels": {
+   "closeness_to_end": [
+    0.01,
+    0.95
+   ]
+  },
+  "dominant": "closeness_to_end",
+  "curve": [
+   0.0,
+   0.09,
+   0.11,
+   0.23,
+   0.6,
+   0.74,
+   0.79,
+   0.82,
+   0.83,
+   0.86,
+   1.0
+  ],
+  "bezier": [
+   0.61,
+   0.3,
+   0.0,
+   0.57
+  ],
+  "fit_rmse": 0.048,
+  "shape": "ease-out (fast start, long settle)"
+ }
+]

@@ -1,0 +1,678 @@
+{
+ "reel": "r19",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16",
+  "fps": 16.0,
+  "duration_s": 40.52,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "AI cinematic brand history (9:16)",
+ "sub_look": "warm workshop: AI-3D character of an old craftsman, toy blocks, parchment logo sketch, fire, yellow 3D titles with glow",
+ "palette": [
+  {
+   "hex": "#110d0c",
+   "share": 0.364
+  },
+  {
+   "hex": "#302620",
+   "share": 0.238
+  },
+  {
+   "hex": "#5b4231",
+   "share": 0.147
+  },
+  {
+   "hex": "#856755",
+   "share": 0.08
+  },
+  {
+   "hex": "#a3978f",
+   "share": 0.058
+  },
+  {
+   "hex": "#cccdc7",
+   "share": 0.044
+  },
+  {
+   "hex": "#486a80",
+   "share": 0.036
+  },
+  {
+   "hex": "#cd971a",
+   "share": 0.033
+  }
+ ],
+ "fonts": [
+  {
+   "role": "titles",
+   "look": "yellow 3D bevelled caps with glow",
+   "lookalike": "Archivo Black (OFL) bevel"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 5.0
+  },
+  {
+   "beat": "who",
+   "t0": 5.0,
+   "t1": 14.0
+  },
+  {
+   "beat": "setback",
+   "t0": 14.0,
+   "t1": 20.5
+  },
+  {
+   "beat": "rebuild",
+   "t0": 20.5,
+   "t1": 29.0
+  },
+  {
+   "beat": "today",
+   "t0": 29.0,
+   "t1": 35.0
+  },
+  {
+   "beat": "promo",
+   "t0": 35.0,
+   "t1": 40.5
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 2.5,
+   "beat": "hook",
+   "screen": "brand HQ building with 'BILLION' 3D caps",
+   "technique": "3d-title over scene",
+   "text_anim": "caps rise",
+   "camera": "push",
+   "transition_in": "from first frame",
+   "transition_out": "cut",
+   "colour": "sky + red",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.023,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.476,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.615,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.952,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 2.75,
+   "t1": 5.0,
+   "beat": "hook",
+   "screen": "dusty small workshop shed, 'STARTED IN A WORKSHOP'",
+   "technique": "block-caps over scene",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "beige",
+   "dur_ms": 2250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 2.798,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.972,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.088,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.39,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 5.25,
+   "t1": 10.5,
+   "beat": "who",
+   "screen": "3D-styled old craftsman character at a bench, 'IN 1932', name caps",
+   "technique": "character scene",
+   "text_anim": "caps",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm wood",
+   "dur_ms": 5250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 5.294,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.468,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.933,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.153,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 10.75,
+   "t1": 12.0,
+   "beat": "who",
+   "screen": "hand sketches the logo on parchment",
+   "technique": "hand-draw insert",
+   "text_anim": "write-on",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "parchment",
+   "dur_ms": 1250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 10.82,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.018,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.134,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.865,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 12.25,
+   "t1": 13.75,
+   "beat": "who",
+   "screen": "craftsman by a window",
+   "technique": "character scene",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 12.33,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.469,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.725,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.05,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 14.0,
+   "t1": 15.0,
+   "beat": "setback",
+   "screen": "golden glow card, 'PLAY WELL'",
+   "technique": "glow card",
+   "text_anim": "caps",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "gold",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 14.28,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.431,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.547,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.617,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 15.25,
+   "t1": 18.5,
+   "beat": "setback",
+   "screen": "workshop burns at night",
+   "technique": "ai-scene",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "fire orange",
+   "dur_ms": 3250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 15.29,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.406,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.546,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.882,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 19.0,
+   "t1": 20.5,
+   "beat": "setback",
+   "screen": "'FACED DIFFICULT TIMES' glowing caps on dark",
+   "technique": "glow-title",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark + yellow",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 19.168,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.47,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.807,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.911,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 20.75,
+   "t1": 24.6,
+   "beat": "rebuild",
+   "screen": "wooden toys tumble on a table, \"IN 1958\"",
+   "technique": "object-tumble",
+   "text_anim": "-",
+   "camera": "top-down",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "wood",
+   "dur_ms": 3850,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 21.931,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.419,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.883,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 23.011,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 25.0,
+   "t1": 28.6,
+   "beat": "rebuild",
+   "screen": "paper patent sheets fold out on a wall",
+   "technique": "paper-fold",
+   "text_anim": "caps",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "cream",
+   "dur_ms": 3600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 25.043,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 25.124,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 25.588,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 25.681,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 29.0,
+   "t1": 31.0,
+   "beat": "today",
+   "screen": "colourful toy brick wall builds, 'MODERN BUILDING SYSTEM'",
+   "technique": "brick-build",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "primary colours",
+   "dur_ms": 2000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 29.013,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 29.176,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 29.722,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.163,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 31.2,
+   "t1": 34.0,
+   "beat": "today",
+   "screen": "store interiors with visitors (hidden)",
+   "technique": "b-roll",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "bright",
+   "dur_ms": 2800,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 32.253,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 32.334,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 32.833,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 33.205,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 34.25,
+   "t1": 35.0,
+   "beat": "today",
+   "screen": "toy figure poster",
+   "technique": "poster",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "yellow",
+   "dur_ms": 750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 34.389,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 35.0,
+   "t1": 40.5,
+   "beat": "promo",
+   "screen": "editors promo (self-promo)",
+   "technique": "promo",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "purple",
+   "dur_ms": 5500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 35.155,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 35.41,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 36.095,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 36.188,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "logo sketch",
+   "t0": 10.75,
+   "t1": 11.75,
+   "mode": "wipe",
+   "active_ms": 1062,
+   "curve": [
+    0.0,
+    0.52,
+    0.93,
+    0.89,
+    0.8,
+    0.83,
+    0.83,
+    0.81,
+    0.86,
+    0.91,
+    1.0
+   ],
+   "bezier": [
+    0.37,
+    1.94,
+    0.0,
+    0.25
+   ],
+   "from_to": "reveal_area: [0.04, 0.16]",
+   "notes": "fit rmse 0.021"
+  },
+  {
+   "name": "brick build",
+   "t0": 29.0,
+   "t1": 30.0,
+   "mode": "enter",
+   "active_ms": 1062,
+   "curve": [
+    -0.0,
+    1.02,
+    2.15,
+    2.03,
+    1.28,
+    0.98,
+    1.07,
+    1.18,
+    1.25,
+    1.13,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "angle_deg: [6.44, -7.31]",
+   "notes": "fit rmse 0.126; curve shape only, read the strip"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "character-history",
+   "name": "Stylised character as the narrator of history",
+   "description": "The founder is shown as a stylised 3D-like character (not a photoreal person) in each era scene; keeps continuity without real likeness.",
+   "numbers": "one character, 3-4 scenes",
+   "sfx": "room tone"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 129,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 1,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 375,
+  "still_ratio": 0.1,
+  "shots": 14,
+  "hits_per_s": 3.21,
+  "cuts_per_s": 0.22,
+  "notes": "9 detected cuts; 32.2 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 129, 'click / tick / pop': 1}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "A stylised character avoids real-person likeness and stays consistent.",
+  "Glowing yellow 3D titles fit warm nostalgia.",
+  "Setback beat: fire + dark title card."
+ ],
+ "hidden_ranges": {
+  "why": "frames show women; never shown in sheets, strips, taste or frames.jpg",
+  "ranges": [
+   [
+    31.2,
+    34.0
+   ]
+  ]
+ }
+}

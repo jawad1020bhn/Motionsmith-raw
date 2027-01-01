@@ -1,0 +1,602 @@
+{
+ "reel": "r09",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16",
+  "fps": 30.0,
+  "duration_s": 44.44,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "pixel-voxel world community promo (9:16)",
+ "sub_look": "blocky voxel/pixel game world: brick and dirt walls, grass, lava light, pixel heroes; gold lock/key icons; chunky pixel caps",
+ "palette": [
+  {
+   "hex": "#100d09",
+   "share": 0.342
+  },
+  {
+   "hex": "#312618",
+   "share": 0.312
+  },
+  {
+   "hex": "#5d4a29",
+   "share": 0.108
+  },
+  {
+   "hex": "#c1cfd7",
+   "share": 0.062
+  },
+  {
+   "hex": "#3d4d8a",
+   "share": 0.052
+  },
+  {
+   "hex": "#958692",
+   "share": 0.048
+  },
+  {
+   "hex": "#6896d4",
+   "share": 0.042
+  },
+  {
+   "hex": "#9e922c",
+   "share": 0.035
+  }
+ ],
+ "fonts": [
+  {
+   "role": "titles",
+   "look": "pixel/blocky caps white or yellow with dark outline",
+   "lookalike": "Press Start 2P / Silkscreen (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 6.75
+  },
+  {
+   "beat": "reveal",
+   "t0": 6.75,
+   "t1": 10.0
+  },
+  {
+   "beat": "features",
+   "t0": 10.0,
+   "t1": 33.5
+  },
+  {
+   "beat": "benefit",
+   "t0": 33.5,
+   "t1": 37.75
+  },
+  {
+   "beat": "CTA",
+   "t0": 37.75,
+   "t1": 44.4
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 1.25,
+   "beat": "hook",
+   "screen": "brick wall, small pixel character, 'IMAGINE having ACCESS' blocky caps",
+   "technique": "pixel-title",
+   "text_anim": "letters pop",
+   "camera": "static",
+   "transition_in": "from first frame",
+   "transition_out": "cut",
+   "colour": "brown brick",
+   "dur_ms": 1250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.023,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.325,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.488,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.801,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 1.25,
+   "t1": 3.0,
+   "beat": "hook",
+   "screen": "pixel hero standing on grass under blue sky",
+   "technique": "voxel-scene",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "green + blue",
+   "dur_ms": 1750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 1.451,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.055,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.426,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 3.0,
+   "t1": 6.0,
+   "beat": "hook",
+   "screen": "chained padlock with app icons; gold key spins and unlocks",
+   "technique": "lock-key unlock",
+   "text_anim": "-",
+   "camera": "push-in",
+   "transition_in": "cut",
+   "transition_out": "flash",
+   "colour": "black + gold",
+   "dur_ms": 3000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 3.158,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.715,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.261,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.702,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 6.75,
+   "t1": 10.0,
+   "beat": "reveal",
+   "screen": "laptop on an anvil-like block, 'we are bringing SOMETHING NEW', community name",
+   "technique": "pixel-title",
+   "text_anim": "caps stack",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark + yellow",
+   "dur_ms": 3250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 6.873,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.396,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.29,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.545,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 10.0,
+   "t1": 14.25,
+   "beat": "features",
+   "screen": "'LIVE' red pixel badge + mic + chat bubble",
+   "technique": "pixel-badge",
+   "text_anim": "badge blinks",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "brick + red",
+   "dur_ms": 4250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 10.124,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.205,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.53,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.693,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 14.25,
+   "t1": 17.0,
+   "beat": "features",
+   "screen": "two pixel characters in a mossy dungeon",
+   "technique": "voxel-scene",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "green moss",
+   "dur_ms": 2750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 14.431,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.559,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.139,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.314,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 17.0,
+   "t1": 19.0,
+   "beat": "features",
+   "screen": "timer icons '30:00'",
+   "technique": "pixel-icons",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark",
+   "dur_ms": 2000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 17.322,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 17.519,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 17.589,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.286,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 19.0,
+   "t1": 27.0,
+   "beat": "features",
+   "screen": "grass field with floating pixel tiles that flip to reveal icons (questions, tutorials, mentors)",
+   "technique": "tile-flip grid",
+   "text_anim": "labels",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "sky + grass",
+   "dur_ms": 8000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 19.017,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.505,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.807,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.9,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 27.25,
+   "t1": 33.5,
+   "beat": "features",
+   "screen": "dirt/brick wall: 'STRUGGLING WITH ANIMATION', 'IMPROVE YOUR WORKFLOW', 'CREATIVE DIRECTION' with pixel tools",
+   "technique": "pixel-title + props",
+   "text_anim": "stack",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "brown",
+   "dur_ms": 6250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 27.469,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 28.026,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 28.108,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 28.212,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 33.5,
+   "t1": 35.25,
+   "beat": "benefit",
+   "screen": "night sky: 'YOU'LL HAVE PEOPLE READY TO HELP'",
+   "technique": "pixel-title",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "night blue",
+   "dur_ms": 1750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 33.936,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 34.435,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 34.691,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 34.958,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 35.5,
+   "t1": 37.75,
+   "beat": "benefit",
+   "screen": "'NO MORE FIGURING IT OUT ALONE'",
+   "technique": "pixel-title",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark",
+   "dur_ms": 2250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 35.701,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 36.978,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 37.198,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 37.338,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 37.75,
+   "t1": 44.4,
+   "beat": "CTA",
+   "screen": "sunset hill, join + comment CTA (self-promo)",
+   "technique": "cta",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "orange sky",
+   "dur_ms": 6650,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 37.814,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 37.953,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 38.313,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 38.417,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "key unlock",
+   "t0": 4.5,
+   "t1": 5.75,
+   "mode": "settle",
+   "active_ms": 1300,
+   "curve": [
+    0.0,
+    0.28,
+    0.19,
+    0.28,
+    0.33,
+    0.07,
+    -0.28,
+    -0.48,
+    -0.6,
+    -0.43,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "closeness_to_end: [0.06, 0.32]",
+   "notes": "fit rmse 0.09; curve shape only, read the strip"
+  },
+  {
+   "name": "tile flip",
+   "t0": 20.0,
+   "t1": 21.0,
+   "mode": "settle",
+   "active_ms": 1033,
+   "curve": [
+    0.0,
+    0.01,
+    0.02,
+    0.04,
+    0.08,
+    0.14,
+    0.27,
+    0.4,
+    0.57,
+    0.8,
+    1.0
+   ],
+   "bezier": [
+    0.83,
+    -0.08,
+    0.97,
+    1.27
+   ],
+   "from_to": "closeness_to_end: [0.0, 1.0]",
+   "notes": "fit rmse 0.013"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "voxel-world",
+   "name": "Voxel/pixel game world",
+   "description": "The whole explainer lives in a blocky game world: brick, grass, lava light, pixel characters and pixel caps. Fits communities, games and youth brands.",
+   "numbers": "chunky caps 6-10% height; one world per chapter",
+   "sfx": "pixel blips, 8-bit hits (no music)"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 141,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 7,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 33,
+  "still_ratio": 0.62,
+  "shots": 12,
+  "hits_per_s": 3.33,
+  "cuts_per_s": 0.23,
+  "notes": "10 detected cuts; 33.4 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 141, 'click / tick / pop': 7}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "A consistent game world makes a list of features fun.",
+  "Lock-and-key is a clear \"access\" metaphor.",
+  "Long CTA tail (7 s) should be cut."
+ ]
+}

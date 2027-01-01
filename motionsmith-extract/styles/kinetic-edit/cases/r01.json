@@ -1,0 +1,715 @@
+{
+ "reel": "r01",
+ "format": {
+  "w": 960,
+  "h": 720,
+  "aspect": "4:3",
+  "fps": 24.0,
+  "duration_s": 32.62,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "creator kinetic edit (16:9 / 4:3), voice-led story with giant type",
+ "sub_look": "bold red + yellow + black poster world mixed with moody warm footage; red condensed caps that fly and bend",
+ "palette": [
+  {
+   "hex": "#0e0c13",
+   "share": 0.342
+  },
+  {
+   "hex": "#481f1d",
+   "share": 0.17
+  },
+  {
+   "hex": "#8c9590",
+   "share": 0.104
+  },
+  {
+   "hex": "#b4030a",
+   "share": 0.102
+  },
+  {
+   "hex": "#8d643b",
+   "share": 0.1
+  },
+  {
+   "hex": "#465e6a",
+   "share": 0.091
+  },
+  {
+   "hex": "#cfd1c8",
+   "share": 0.066
+  },
+  {
+   "hex": "#e3c243",
+   "share": 0.025
+  }
+ ],
+ "fonts": [
+  {
+   "role": "giant words",
+   "look": "heavy condensed caps red/white, often skewed or bent along a curve",
+   "lookalike": "Anton (OFL)"
+  },
+  {
+   "role": "small words",
+   "look": "grotesk regular white",
+   "lookalike": "Inter (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 2.7
+  },
+  {
+   "beat": "problem",
+   "t0": 2.7,
+   "t1": 16.6
+  },
+  {
+   "beat": "turn",
+   "t0": 16.6,
+   "t1": 21.9
+  },
+  {
+   "beat": "solution",
+   "t0": 21.9,
+   "t1": 29.0
+  },
+  {
+   "beat": "CTA",
+   "t0": 29.0,
+   "t1": 32.3
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 2.6,
+   "beat": "hook",
+   "screen": "top-down: creator on a white floor; huge red diagonal caps 'I HAVE OVER 10 TERABYTES OF FOOTAGE' fill the frame around him",
+   "technique": "giant-type-floor",
+   "text_anim": "lines slam in diagonally, stacking",
+   "camera": "static top-down",
+   "transition_in": "from first frame",
+   "transition_out": "cut",
+   "colour": "white + red",
+   "dur_ms": 2600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.464,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.627,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.871,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.254,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 2.6,
+   "t1": 3.7,
+   "beat": "problem",
+   "screen": "hard drives pop one by one on a red patterned field",
+   "technique": "product-pop on colour field",
+   "text_anim": "small caption",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "deep red",
+   "dur_ms": 1100,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 3.03,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.251,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 3.7,
+   "t1": 4.7,
+   "beat": "problem",
+   "screen": "dark room, giant white 'see' over the creator at a desk",
+   "technique": "giant-word over footage",
+   "text_anim": "word scale-in",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark warm",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 3.878,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.063,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.133,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.203,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 4.7,
+   "t1": 7.0,
+   "beat": "problem",
+   "screen": "silhouette on yellow, then red: 'NOT BECAUSE IT'S BAD, BECAUSE I NEVER HAVE ENOUGH TIME.' stacks",
+   "technique": "silhouette-poster",
+   "text_anim": "words stack in poster layout, one per beat",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "yellow #f2d21b / red #e01010 / black",
+   "dur_ms": 2300,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 4.772,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.05,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.294,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.642,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 7.0,
+   "t1": 10.2,
+   "beat": "problem",
+   "screen": "creator lying on a patterned rug, red curved words wrap around him",
+   "technique": "curved-text-around-subject",
+   "text_anim": "words follow arcs",
+   "camera": "slow drift",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm red",
+   "dur_ms": 3200,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 7.152,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.396,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.558,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.022,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 10.2,
+   "t1": 12.0,
+   "beat": "problem",
+   "screen": "blue-lit creator on phone, DM bubbles + red bent words",
+   "technique": "ui-bubbles + bent words",
+   "text_anim": "pop",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "blue",
+   "dur_ms": 1800,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 10.228,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.519,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.588,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.751,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 12.0,
+   "t1": 14.1,
+   "beat": "problem",
+   "screen": "rooftop, giant red 'TIME' then 'IDEA' behind/over the creator",
+   "technique": "giant-word-behind",
+   "text_anim": "word slides up",
+   "camera": "tilt",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "grey sky + red",
+   "dur_ms": 2100,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 12.167,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.481,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.899,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.398,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 14.1,
+   "t1": 16.6,
+   "beat": "problem",
+   "screen": "calendar close-up, 'DEADLINE' yellow block caps, '1 DUE yesterday'",
+   "technique": "type-in-scene",
+   "text_anim": "caps stamp",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "tan paper + yellow",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 14.489,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.768,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.151,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.348,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 16.6,
+   "t1": 18.4,
+   "beat": "turn",
+   "screen": "silhouette at a big window, 'I stopped being a CREATOR' red",
+   "technique": "silhouette-poster",
+   "text_anim": "curved word",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "whip",
+   "colour": "teal + red",
+   "dur_ms": 1800,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 16.788,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.858,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 17.101,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 17.287,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 18.4,
+   "t1": 21.9,
+   "beat": "turn",
+   "screen": "fast montage of phone scrolling, then phone thrown: \"I threw my PHONE AWAY.\"",
+   "technique": "speed-ramp montage",
+   "text_anim": "word with phone inside the letters",
+   "camera": "handheld",
+   "transition_in": "whip",
+   "transition_out": "cut",
+   "colour": "mixed",
+   "dur_ms": 3500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 18.483,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.727,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.075,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.818,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 21.9,
+   "t1": 25.0,
+   "beat": "solution",
+   "screen": "desk at night, \"Many chat came in\" bent red words, \"to do all the DIRTY work\"",
+   "technique": "bent words over footage",
+   "text_anim": "pop",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark blue",
+   "dur_ms": 3100,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 22.059,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.198,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.547,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.744,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 25.0,
+   "t1": 27.2,
+   "beat": "solution",
+   "screen": "creator to camera, red bent word \"COMMENTS\" across his chest",
+   "technique": "talking + bent word",
+   "text_anim": "word wraps",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 2200,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 25.159,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 25.774,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 26.169,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 27.2,
+   "t1": 29.0,
+   "beat": "solution",
+   "screen": "silhouette in a jungle, \"TIME PROBLEM\"",
+   "technique": "silhouette-poster",
+   "text_anim": "stack",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "green + red",
+   "dur_ms": 1800,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 27.225,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 27.318,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 27.4,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 27.852,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 29.0,
+   "t1": 32.3,
+   "beat": "CTA",
+   "screen": "creator on phone; clouds; \"comment TIME\" and \"send you the EXACT SETUP\" red words",
+   "technique": "cta words on sky",
+   "text_anim": "pop",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "sky + red",
+   "dur_ms": 3300,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 29.141,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 29.234,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 29.698,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 29.884,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "diagonal caps stack",
+   "t0": 0.4,
+   "t1": 1.6,
+   "mode": "wipe",
+   "active_ms": 1208,
+   "curve": [
+    0.0,
+    0.26,
+    0.37,
+    0.55,
+    0.92,
+    0.78,
+    0.72,
+    0.95,
+    0.99,
+    1.0,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "reveal_area: [0.09, 0.6]",
+   "notes": "fit rmse 0.071; curve shape only, read the strip"
+  },
+  {
+   "name": "poster word stack",
+   "t0": 4.7,
+   "t1": 5.6,
+   "mode": "enter",
+   "active_ms": 917,
+   "curve": [
+    0.0,
+    0.5,
+    0.54,
+    0.54,
+    0.9,
+    1.01,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "width_pct: [47.91, 97.71]",
+   "notes": "fit rmse 0.076; curve shape only, read the strip"
+  },
+  {
+   "name": "phone throw word",
+   "t0": 21.1,
+   "t1": 21.8,
+   "mode": "settle",
+   "active_ms": 750,
+   "curve": [
+    0.0,
+    -0.12,
+    -0.45,
+    -0.3,
+    0.24,
+    0.53,
+    0.62,
+    0.66,
+    0.71,
+    0.84,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "closeness_to_end: [-0.03, 0.94]",
+   "notes": "fit rmse 0.071; curve shape only, read the strip"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "giant-type-floor",
+   "name": "Giant type on the floor",
+   "description": "Top-down shot of the creator on a plain floor; giant diagonal caps lines stack around them like a poster.",
+   "numbers": "3-5 lines, each 20-30% frame height, slam ~120 ms apart",
+   "sfx": "impact per line"
+  },
+  {
+   "id": "silhouette-poster",
+   "name": "Silhouette on flat colour",
+   "description": "The creator is reduced to a black silhouette on a flat yellow or red field; poster type stacks next to them one word per beat.",
+   "numbers": "1 word per ~0.3 s; field switches colour on the turn",
+   "sfx": "low hit per word"
+  },
+  {
+   "id": "bent-words",
+   "name": "Bent and curved words",
+   "description": "Red condensed words bend along arcs and wrap around the body or objects in the footage.",
+   "numbers": "arc radius ~0.5-1.2x frame width",
+   "sfx": "swoosh"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 105,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 5,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 187,
+  "still_ratio": 0.112,
+  "shots": 14,
+  "hits_per_s": 3.37,
+  "cuts_per_s": 0.37,
+  "notes": "12 detected cuts; 33.8 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 105, 'click / tick / pop': 5}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "Every caption is designed into the picture; none sits in a subtitle bar.",
+  "Flat colour silhouettes give a premium poster feel cheaply.",
+  "One palette (red, yellow, black, white) across all scenes holds it together.",
+  "Too many words on screen at once in the hook; trim."
+ ],
+ "edit": {
+  "captions": {
+   "words_per_card": "1-6 (stacked)",
+   "highlight": "size + red",
+   "position": "anywhere: integrated into the picture",
+   "entrance": "slam, slide, bend"
+  },
+  "cuts_per_s": 0.7,
+  "punch_in_pct": "speed ramps instead",
+  "broll_share": "~80%",
+  "framing": "mostly b-roll, creator in silhouette or wide",
+  "sound_on_cuts": "hits and whooshes on every word slam"
+ }
+}

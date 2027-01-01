@@ -1,0 +1,575 @@
+{
+ "reel": "r07",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16",
+  "fps": 30.0,
+  "duration_s": 35.69,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "walk-and-talk on location with kinetic captions (9:16, real estate)",
+ "sub_look": "bright new-build house interiors, presenter in black walking to camera, colourful bold captions (yellow, red, cyan)",
+ "palette": [
+  {
+   "hex": "#999691",
+   "share": 0.211
+  },
+  {
+   "hex": "#b4b1ac",
+   "share": 0.193
+  },
+  {
+   "hex": "#756e64",
+   "share": 0.142
+  },
+  {
+   "hex": "#f9f9f9",
+   "share": 0.124
+  },
+  {
+   "hex": "#4c483f",
+   "share": 0.121
+  },
+  {
+   "hex": "#1a1b18",
+   "share": 0.115
+  },
+  {
+   "hex": "#cfdad8",
+   "share": 0.085
+  },
+  {
+   "hex": "#d58a1f",
+   "share": 0.008
+  }
+ ],
+ "fonts": [
+  {
+   "role": "captions",
+   "look": "rounded heavy sans, mixed colours per word, outline/shadow",
+   "lookalike": "Poppins ExtraBold (OFL)"
+  },
+  {
+   "role": "logo",
+   "look": "chrome/3D wordmark",
+   "lookalike": "unclear"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 4.5
+  },
+  {
+   "beat": "brand",
+   "t0": 4.5,
+   "t1": 9.0
+  },
+  {
+   "beat": "point",
+   "t0": 9.0,
+   "t1": 18.0
+  },
+  {
+   "beat": "b-roll",
+   "t0": 18.0,
+   "t1": 28.4
+  },
+  {
+   "beat": "CTA",
+   "t0": 28.4,
+   "t1": 32.0
+  },
+  {
+   "beat": "logo",
+   "t0": 32.0,
+   "t1": 35.7
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 4.5,
+   "beat": "hook",
+   "screen": "presenter walks toward camera in a white kitchen; captions 'If you're a Real Estate Agent', big red '2026' behind him",
+   "technique": "walk-and-talk + giant word behind",
+   "text_anim": "words pop in colours",
+   "camera": "handheld follow / push",
+   "transition_in": "from first frame",
+   "transition_out": "whip",
+   "colour": "white kitchen, red/cyan type",
+   "dur_ms": 4500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.046,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.151,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.708,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.242,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 4.5,
+   "t1": 9.0,
+   "beat": "brand",
+   "screen": "doorway, 'I'm the owner of' + chrome wordmark logo pops above his head",
+   "technique": "logo-pop over talker",
+   "text_anim": "logo scales in with overshoot",
+   "camera": "push-in",
+   "transition_in": "whip",
+   "transition_out": "cut",
+   "colour": "warm wood",
+   "dur_ms": 4500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 4.598,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.818,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.433,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.677,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 9.0,
+   "t1": 12.0,
+   "beat": "point",
+   "screen": "hallway, small white captions word by word",
+   "technique": "captions",
+   "text_anim": "one word at a time",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "whip-blur",
+   "colour": "white",
+   "dur_ms": 3000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 9.021,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.543,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.787,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.089,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 12.0,
+   "t1": 18.0,
+   "beat": "point",
+   "screen": "green-panelled room, 'everything built for your…' with big yellow keyword",
+   "technique": "walk-and-talk",
+   "text_anim": "keyword big yellow with shadow",
+   "camera": "push",
+   "transition_in": "whip-blur",
+   "transition_out": "cut",
+   "colour": "sage green",
+   "dur_ms": 6000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 12.458,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.468,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.584,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.617,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 18.0,
+   "t1": 21.0,
+   "beat": "point",
+   "screen": "porch, 'the goal isn't the shoot' red/yellow words",
+   "technique": "walk-and-talk",
+   "text_anim": "pop",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white",
+   "dur_ms": 3000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 18.367,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.064,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.331,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 21.0,
+   "t1": 22.0,
+   "beat": "b-roll",
+   "screen": "drone flying over the house lot, address text spaced out",
+   "technique": "drone b-roll + spaced type",
+   "text_anim": "letters spaced across",
+   "camera": "drone push",
+   "transition_in": "whip",
+   "transition_out": "cut",
+   "colour": "green",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 21.002,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 21.467,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 21.618,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 21.711,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 22.0,
+   "t1": 26.0,
+   "beat": "b-roll",
+   "screen": "BTS of a shoot with people (contains women: excluded)",
+   "technique": "bts b-roll",
+   "text_anim": "captions",
+   "camera": "handheld",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 4000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 22.372,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.825,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 23.092,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 23.777,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 26.0,
+   "t1": 28.4,
+   "beat": "b-roll",
+   "screen": "finished interiors: living room, fireplace",
+   "technique": "b-roll",
+   "text_anim": "captions",
+   "camera": "gimbal",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm white",
+   "dur_ms": 2400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 26.285,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 26.424,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 26.517,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 26.912,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 28.4,
+   "t1": 32.0,
+   "beat": "CTA",
+   "screen": "presenter outside, 'If you're ready to market…' cyan keyword",
+   "technique": "walk-and-talk",
+   "text_anim": "pop",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "fade to white",
+   "colour": "sky + cyan",
+   "dur_ms": 3600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 29.861,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 29.954,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.256,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.407,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 32.0,
+   "t1": 35.7,
+   "beat": "logo",
+   "screen": "logo on white, fades",
+   "technique": "logo card",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "fade",
+   "transition_out": "end",
+   "colour": "white",
+   "dur_ms": 3700,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 32.334,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 32.578,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 32.729,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 32.821,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "walk push",
+   "t0": 0.5,
+   "t1": 3.5,
+   "mode": "camera",
+   "active_ms": 3033,
+   "curve": [
+    0.0,
+    0.07,
+    0.16,
+    0.29,
+    0.49,
+    0.62,
+    0.73,
+    0.81,
+    0.97,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.22,
+    0.02,
+    0.65,
+    1.07
+   ],
+   "from_to": "pan_x_pct: [0.23, 37.22]",
+   "notes": "fit rmse 0.025"
+  },
+  {
+   "name": "logo pop",
+   "t0": 6.6,
+   "t1": 7.4,
+   "mode": "enter",
+   "active_ms": 833,
+   "curve": [
+    0.0,
+    0.28,
+    0.59,
+    0.79,
+    0.96,
+    1.07,
+    1.12,
+    1.16,
+    1.15,
+    1.08,
+    1.0
+   ],
+   "bezier": [
+    0.0,
+    -0.25,
+    0.3,
+    1.71
+   ],
+   "from_to": "size_pct: [34.16, 56.48]",
+   "notes": "fit rmse 0.009"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "walk-and-talk",
+   "name": "Walk-and-talk",
+   "description": "The presenter walks toward a slowly retreating camera through the location; each sentence gets a new room, cut on a whip or blur.",
+   "numbers": "one room per 3-6 s; presenter full body to knees",
+   "sfx": "whoosh on whips"
+  },
+  {
+   "id": "logo-pop-over-talker",
+   "name": "Logo pops over the talker",
+   "description": "The brand wordmark scales in above the head on \"I am the owner of\", then hangs while he talks.",
+   "numbers": "logo ~70% width, overshoot ~1.1",
+   "sfx": "pop + shimmer"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 90,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 6,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 800,
+  "still_ratio": 0.113,
+  "shots": 10,
+  "hits_per_s": 2.69,
+  "cuts_per_s": 0.17,
+  "notes": "6 detected cuts; 27.0 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 90, 'click / tick / pop': 6}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "Walk-and-talk through the product (the house) proves the service.",
+  "Colourful pop captions fit friendly local businesses, not premium brands.",
+  "Logo card at the end is too long (3.7 s).",
+  "Show results b-roll, not people, for the proof beat."
+ ],
+ "edit": {
+  "captions": {
+   "words_per_card": "1-4",
+   "highlight": "keyword big in yellow/red/cyan",
+   "position": "mid-frame over the body",
+   "entrance": "pop scale"
+  },
+  "cuts_per_s": 0.35,
+  "punch_in_pct": "none (moving camera)",
+  "broll_share": "~30%",
+  "framing": "full body walking",
+  "sound_on_cuts": "whooshes"
+ },
+ "hidden_ranges": {
+  "why": "frames show women; never shown in sheets, strips, taste or frames.jpg",
+  "ranges": [
+   [
+    21.9,
+    26.0
+   ]
+  ]
+ }
+}

@@ -1,0 +1,316 @@
+{
+ "reel": "r20",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16",
+  "fps": 30.0,
+  "duration_s": 15.09,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "paper diorama on a laptop screen (9:16, 15 s)",
+ "sub_look": "filmed laptop screen in a dark room showing a paper-cut diorama: torn blue sea paper, red coral, ship, iceberg, yellow tag date",
+ "palette": [
+  {
+   "hex": "#030405",
+   "share": 0.488
+  },
+  {
+   "hex": "#9da2a7",
+   "share": 0.129
+  },
+  {
+   "hex": "#4e525d",
+   "share": 0.084
+  },
+  {
+   "hex": "#d2ccc8",
+   "share": 0.084
+  },
+  {
+   "hex": "#252938",
+   "share": 0.081
+  },
+  {
+   "hex": "#767b81",
+   "share": 0.08
+  },
+  {
+   "hex": "#1c6b9d",
+   "share": 0.034
+  },
+  {
+   "hex": "#549aca",
+   "share": 0.021
+  }
+ ],
+ "fonts": [
+  {
+   "role": "title",
+   "look": "serif bold blue / black",
+   "lookalike": "DM Serif Display (OFL)"
+  },
+  {
+   "role": "tag",
+   "look": "yellow label with serif",
+   "lookalike": "DM Serif (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 1.0
+  },
+  {
+   "beat": "scene",
+   "t0": 1.0,
+   "t1": 7.5
+  },
+  {
+   "beat": "when",
+   "t0": 7.5,
+   "t1": 12.0
+  },
+  {
+   "beat": "event",
+   "t0": 12.0,
+   "t1": 15.1
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 1.0,
+   "beat": "hook",
+   "screen": "laptop screen: 'The Sinking' serif types",
+   "technique": "screen-pov + type",
+   "text_anim": "type-on",
+   "camera": "static",
+   "transition_in": "from first frame",
+   "transition_out": "paper slide",
+   "colour": "white screen",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.29,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 1.0,
+   "t1": 7.25,
+   "beat": "scene",
+   "screen": "torn blue sea paper slides in with a ship from above, red coral cut-outs, then slides out",
+   "technique": "paper-cut diorama",
+   "text_anim": "-",
+   "camera": "slight push",
+   "transition_in": "paper",
+   "transition_out": "paper",
+   "colour": "blue + red",
+   "dur_ms": 6250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 2.264,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.752,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.796,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.959,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 7.5,
+   "t1": 12.0,
+   "beat": "when",
+   "screen": "side view: ship on a paper sea, iceberg, moon, light beam; yellow tag 'April 15th' + big '1912'",
+   "technique": "paper-cut diorama + date",
+   "text_anim": "date builds",
+   "camera": "static",
+   "transition_in": "paper",
+   "transition_out": "cut",
+   "colour": "white + blue + yellow",
+   "dur_ms": 4500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 7.581,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.825,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.719,
+     "type": "low impact / boom",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.114,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 12.0,
+   "t1": 15.1,
+   "beat": "event",
+   "screen": "ship sinks behind paper waves, '1500' with skull icon",
+   "technique": "sink + number",
+   "text_anim": "number rises",
+   "camera": "static",
+   "transition_in": "-",
+   "transition_out": "end",
+   "colour": "blue",
+   "dur_ms": 3100,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 12.295,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.038,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.305,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.897,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "paper slide",
+   "t0": 1.0,
+   "t1": 2.0,
+   "mode": "enter",
+   "active_ms": 1033,
+   "curve": [
+    -0.0,
+    0.2,
+    0.64,
+    0.82,
+    0.88,
+    0.9,
+    0.93,
+    0.96,
+    0.99,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.33,
+    0.77,
+    0.0,
+    0.89
+   ],
+   "from_to": "angle_deg: [43.03, -2.41]",
+   "notes": "fit rmse 0.024"
+  },
+  {
+   "name": "ship sink",
+   "t0": 12.5,
+   "t1": 14.5,
+   "mode": "settle",
+   "active_ms": 2033,
+   "curve": [
+    0.0,
+    0.04,
+    0.15,
+    0.27,
+    0.35,
+    0.4,
+    0.41,
+    0.43,
+    0.46,
+    0.58,
+    1.0
+   ],
+   "bezier": [
+    0.83,
+    0.82,
+    0.85,
+    0.06
+   ],
+   "from_to": "closeness_to_end: [-0.0, 0.92]",
+   "notes": "fit rmse 0.025"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "paper-cut-diorama",
+   "name": "Paper-cut diorama",
+   "description": "Layers of torn paper (sea, ice, sky) slide in like a pop-up book; objects are cut-outs. Gentle, handmade, perfect for tragic history.",
+   "numbers": "layers slide ~0.5 s, 3-5 layers",
+   "sfx": "paper slides"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "cuts, slams, new worlds",
+   "type": "low impact / boom",
+   "count": 1,
+   "gain_db": -6,
+   "lead_s": 0.0
+  },
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 25,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 5,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 500,
+  "still_ratio": 0.545,
+  "shots": 4,
+  "hits_per_s": 2.05,
+  "cuts_per_s": 0.0,
+  "notes": "0 detected cuts; 20.7 sound onsets/10s ({'low impact / boom': 1, 'whoosh / swell': 25, 'click / tick / pop': 5}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "Paper-cut layers make a hard topic gentle.",
+  "Filming it on a laptop gives creator authenticity (optional).",
+  "Short (15 s) and one idea."
+ ]
+}

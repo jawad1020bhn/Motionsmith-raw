@@ -1,0 +1,133 @@
+{
+ "file": "D:\\Motion-Graphics\\References\\saas-launch\\r19.mp4",
+ "fps": 30.0,
+ "frames": 1166,
+ "duration": 38.87,
+ "mean_energy": 6.45,
+ "still_ratio": 0.407,
+ "bursts": [
+  {
+   "t": 0.033,
+   "frames": 81,
+   "ms": 2700,
+   "peak": 54.9,
+   "rise_frames": 2,
+   "decay_frames": 78,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 4.467,
+   "frames": 56,
+   "ms": 1867,
+   "peak": 175.2,
+   "rise_frames": 1,
+   "decay_frames": 54,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 6.567,
+   "frames": 60,
+   "ms": 2000,
+   "peak": 175.8,
+   "rise_frames": 0,
+   "decay_frames": 59,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 9.067,
+   "frames": 19,
+   "ms": 633,
+   "peak": 8.2,
+   "rise_frames": 1,
+   "decay_frames": 17,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 10.067,
+   "frames": 19,
+   "ms": 633,
+   "peak": 13.3,
+   "rise_frames": 7,
+   "decay_frames": 11,
+   "shape": "ease-in-out"
+  },
+  {
+   "t": 11.267,
+   "frames": 33,
+   "ms": 1100,
+   "peak": 17.0,
+   "rise_frames": 27,
+   "decay_frames": 5,
+   "shape": "ease-in (slow start, hard end)"
+  },
+  {
+   "t": 13.6,
+   "frames": 4,
+   "ms": 133,
+   "peak": 6.4,
+   "rise_frames": 0,
+   "decay_frames": 3,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 13.8,
+   "frames": 17,
+   "ms": 567,
+   "peak": 14.5,
+   "rise_frames": 5,
+   "decay_frames": 11,
+   "shape": "ease-out (fast start, long settle)"
+  },
+  {
+   "t": 14.7,
+   "frames": 135,
+   "ms": 4500,
+   "peak": 28.4,
+   "rise_frames": 45,
+   "decay_frames": 89,
+   "shape": "ease-out (fast start, long settle)"
+  }
+ ],
+ "burst_count": 9,
+ "bursts_per_10s": 2.32,
+ "median_burst_ms": 1100,
+ "hard_cuts": 0,
+ "drift_px_per_s_while_calm": {
+  "x": 6.6,
+  "y": 18.7
+ },
+ "palette": [
+  {
+   "hex": "#010101",
+   "share": 0.332
+  },
+  {
+   "hex": "#ecebeb",
+   "share": 0.267
+  },
+  {
+   "hex": "#5b4324",
+   "share": 0.14
+  },
+  {
+   "hex": "#29211a",
+   "share": 0.128
+  },
+  {
+   "hex": "#c0b2ac",
+   "share": 0.046
+  },
+  {
+   "hex": "#767979",
+   "share": 0.045
+  },
+  {
+   "hex": "#b67d3b",
+   "share": 0.024
+  },
+  {
+   "hex": "#35a6ee",
+   "share": 0.018
+  }
+ ]
+}

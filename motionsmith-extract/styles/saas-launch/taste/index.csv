@@ -1,0 +1,240 @@
+id,family,reel,time_s,description
+s001,type,r01,1.38,"'Ready to / find your crew?'; word-blur-in; navy line1, blurple line2"
+s002,logo-end,r01,3.15,logo -> 'Discord' wordmark; logo-to-wordmark blur resolve; full blurple
+s003,3d-camera,r01,5.2,"blurple hero with 3D-ish illustration (islands, characters), 'Find your community'; word-type-on over illustration; blurple + white type, colourful illustration"
+s004,ui,r01,6.05,"dark panel menu: Home, Gaming, Music...; pill-slide-in; #201c1d panel, blurple pill, white text"
+s005,3d-camera,r01,8.92,"3D cylinder of server cards (Valorant, Apex, Midjourney, Minecraft, Wan's Creator Lab) over blurple; carousel-spin; blurple bg, dark cards, saturated art"
+s006,transition,r01,10.81,"'HAX' white on charcoal; iris-close + blur resolve; charcoal, white type"
+s007,ui,r02,0.78,"tiny phone emerges from black and rises/flips to fill frame; upload UI with pink Upload button; pink/black diagonal satin background; phone-rise-flip; satin #e6276c / #0c0107, white phone UI"
+s008,ui,r02,3.58,"second phone screen (views/likes/comments, Share/Done), near-greyscale with vignette; phone-push; grey/white, pink Done button"
+s009,other,r02,6.75,"'Selected' + 'creatives' boxes; dot on a curved line runs right; small arrow particle blinks; connect-flash; pink + black blobs, white boxes"
+s010,ui,r02,10.5,"cards settle into a vertical collage at top centre, then fade/blur out; card-collage-settle; lime/blue/white cards on pink"
+s011,logo-end,r02,14.49,"'aova.studio/' centred, small, on drifting blob bg; label-type-in; #e6276c bg, dark box, white/pink text"
+s012,logo-end,r02,16.81,"'hello@aova.studio' in dark box, hold, black at the end; slot-roll; pink domain text in dark box"
+s013,type,r03,5.04,"'{ we can turn }' grows word by word inside curly braces; four small black squares jump to new corner positions on each word; then '{ ideas [thumbs] real }' in pink with arrows sliding outward, tiny thumbnails cycling inside the gap; bracket-sentence; #151215 text, #c96e81 pink words, black corner s"
+s014,logo-end,r03,10.25,"halftone sky with ghost 'DoableStudio' wordmark and a small prompt bar; zoom into the bar: huge 'create an motion launch |' typing; caret-follow-type; #83b8cf sky, white halftone, black type"
+s015,logo-end,r03,22.67,"single card replaced every 2-4 frames (logos, websites, renders); replaced cards leave a thin edge stack on the left; then many website thumbnails cascade into an overlapping pile; card-flipbook-stack; mixed thumbnails on #e5e2e6"
+s016,other,r03,26.67,red/yellow/magenta gradient rises from bottom; 'quality launch video for clients.' tiny with corner squares; bracket-sentence; #f94041 / #f6cc3d / magenta on grey
+s017,ui,r03,37.83,"dark product UI cards (sparkle light trail, 'Hypertune' dashboard) on gradient; ui-card-push; dark UI, green glow"
+s018,logo-end,r03,41.98,"gradient-map blobs again; small white 'DoableStudio' wordmark centred; bookend-wordmark; lavender/coral blobs, white text"
+s019,data,r04,1.04,"dark dashboard panel tilted back in 3D; bars grow in stagger, Thursday bar fills cyan with amber cap; stacked mini-chart scrolls up; 3d-tilt-dashboard + bar-grow-stagger + highlight-bar-fill; bars #464449 on #19161b, highlight #4fcde3->#85f3fe, cap #fdaa11, mini-bars #2099fc"
+s020,3d-camera,r04,2.71,"Sleep pill (to 67) slides left, Focus pill enters right counting 35->42; carousel-pan; same"
+s021,other,r04,4.8,"stubs grow from each pill and join into one bracket with centre stem; 'Score' + ghosted 64 sharpens while counting to 69 with small up-triangle; connector-bracket-merge + score-count-sharpen; white strokes, score #faf9fa, 'Score' grey"
+s022,ui,r04,7.34,"hold on locked icon; 'Blocked apps', 'Unblock', 'Rules >' fade in from 7.3; text-fade-stagger; white title, grey 'Unblock'"
+s023,transition,r04,8.15,"zoom-out to full layout; outlined locked icon, dark glass rules card rises (calendar->shield, '7h left', 'Work Time', 'Block'); zoom-out-reveal + ui-card-rise; glass card #242226 with lighter top edge"
+s024,logo-end,r04,10.92,'Opal' wordmark at centre; logo-blur-in; white on #080508 with lavender top glow
+s025,data,r05,2.3,"phone-filmed laptop in a dark room, After Effects open, preview plays the animation; white caption label at top ('Day .. learning motion graphic'); screen-pov-hook; near-black room, bright laptop screen"
+s026,type,r05,4.73,"full-band clouds; Spain flag emoji above serif 'to spain'; blur-type; sky blue, white clouds, blue-white serif"
+s027,ui,r05,6.04,"the cloud frame shrinks into a rounded boarding-pass card ('18 September', '2:00 PM', plane on dashed path) on white; then shrinks again to a small square icon; frame-to-ticket; #2a8be6-ish card on #f9f8fc"
+s028,ui,r05,7.64,"small card blooms into a fanned stack of 3 photo cards (stadium, coast, cathedral) with tiny sticker icons; 'Go' then 'Anywhere' above; card-bloom-fan; #ced9df sky, black/blue headline"
+s029,3d-camera,r05,9.63,colour-negative mountain lake that settles to real colour; many rounded photo cards fly in from depth and hang around serif 'Travel anywhere'; invert-flash-settle; inverted pastel -> natural greens/teal
+s030,logo-end,r05,12.07,'g.motion.fx' serif wordmark on white; blur-type; #151719 on #f9f8fc
+s031,transition,r06,1.18,"close on keyboard/dock pulling back to full laptop; static caption 'What if your product could sell in 30 seconds'; handheld-reveal; dark keys, cyan wall #11a6cd"
+s032,transition,r06,5.33,"sparkle dots multiply into full-screen LED dot grid, resolve to coral mountain wallpaper; led-dot-dissolve; blue dots #0341fa/#086ce9 -> coral"
+s033,ui,r06,7.17,"click Gmail -> email window blooms in from lower right, blurred and tilted, settles; app-window-bloom; white window on navy, blue corner blob"
+s034,3d-camera,r06,11.63,"pill drops/shrinks, dark code window swings up in 3D from behind, two more windows fan out behind; window-fan-3d; dark window with lime highlights over pink sky"
+s035,type,r06,13.34,"demo shrinks into laptop mockup on glowing planet rim; headline above; zoom-out-to-device; navy, arc #0155f2, white text"
+s036,logo-end,r06,17.2,"logo hold over blue aurora wave; hold; #11152d, #008dd1"
+s037,transition,r07,22.92,check dot opens into a full-frame radial purple gradient with thin rings; 'one tap' centred with small echo copies drifting around; check-iris; #4d1fd6 -> #b47dee radial
+s038,transition,r07,12.18,"outlined 'yours' box morphs into a purple message bubble; 'Did you get the tickets for tonight?' types in; time stamp; bubble slides up out; word-to-bubble; #802cec bubble, white text, soft glow"
+s039,other,r07,28.97,"reply bubble 'Yep! Row B!' with avatar; bubble blurs as an emoji tray pops above; fire emoji picked, flies down with glow onto the bubble; emoji-tray-pop; dark bubble, colour emoji, orange glow"
+s040,logo-end,r07,38.68,'say it with a tap.' small white centre on black; caret-type; white on black
+s041,ui,r08,0.57,"iPhone dock (Granola lime icon, Clock, Safari, Messages) over hills wallpaper; dock-push; warm dark stage, lime icon brightest saturated element"
+s042,other,r08,5.92,"recorder pill hold, live waveform; live-waveform; lime only"
+s043,other,r08,3.9,"'Enhancing notes' pill with lime spinner scans over notes; structured notes (Launch direction / Design system / Next steps) replace rough lines; enhance-scan; lime spinner only accent, white bloom on rewritten text"
+s044,transition,r08,4.95,"action card: lime chips List actions / Write follow-up email / Draft project plan, 'Ask anything' field, lime send button; scroll-whip + ui-card; lime chip cluster"
+s045,other,r08,6.75,call controls hold; hold; -
+s046,data,r09,18.78,"left list Ads / Socials / Emails / SEO; right: UI card (ad, Instagram profile, email inbox, Google results) with holographic glow border; list-highlight-swap; grey #d7d3dc inactive, black active, glow border on card"
+s047,ui,r09,24.89,frame becomes a monitor on a desk: 'All Day' -> lights dim -> 'All Night'; screen-pullback + day-night; photo desk grey; darkens linearly
+s048,map-archive,r09,28.83,"product photos pop in, build into a collage grid; photo-grid-build; product reds"
+s049,3d-camera,r09,33.85,many generated creatives scattered in 3D space around a person shot; image-burst-flythrough; white stage + creative colours
+s050,data,r09,36.71,"phone lying on a grey table (photo/3D), static; hold; cool grey"
+s051,data,r10,5.04,"'Building your app' + 4-row checklist (Planning pages, Designing the UI, Database & bookings, Login & payments) with orange icons and 'Working...' shimmer; checklist-stagger + slow push; black/grey text, orange icons"
+s052,ui,r10,9.08,"built hiking-booking app: mountain hero, 'Plan your sunrise hike' panel, map pins, weather chips, booking card; ui-panels-stagger; lime-green chips + orange pins on photo"
+s053,3d-camera,r10,11.37,"two 3D ribbons of rounded photo cards flowing diagonally across a pastel peach/blue haze; 'Build anything' small centred; card-ribbon-flow; pastel gradient bg, saturated landscape photos"
+s054,transition,r10,13.95,huge soft red-orange orb rises from bottom; 'Every builder needs a base.' small white inside corner brackets; orb-rise + bracket-word-reveal; #eb4124 orb with blurred edge on #f1efed
+s055,logo-end,r10,17.44,black 'Start building' pill button + small url under logo; cta-blur-in; black pill white text
+s056,ui,r11,4.58,"card drops into the field: field flashes mint green, poster shrinks to a green-tinted thumbnail, then 5 green stars + title appear; drop-into-field; mint field flash ~#bfeccb (approx), green thumbnail tint fades out over ~250 ms"
+s057,logo-end,r11,9.58,3-dot logo shrinks; tiny 'concept by ...' credit fades under it; logo-pull-back; dots on #232329
+s058,ui,r11,6.85,send button squashes into an egg-shaped blob and leaves; 3 friend avatars pop in from above and spread; squash-to-avatars; avatar circles with black/white rims on sage
+s059,3d-camera,r12,0.38,black-navy canvas; blue square pixels assemble from 2-3 clusters into a blurred glowing ring; 'Use' below; pixel-orbit-ring; pixels #395eb3-#4a7be0 plus teal-grey; ring = blurred blue stroke
+s061,ui,r12,4.92,punch-in on bottom-right of prompt card: 'Fast v' + send arrow; rainbow-gradient pointer glides to the send arrow; punch-in-cursor-glide; gradient cursor = the only multicolour element until logo
+s063,ui,r12,5.84,"hand-click on send; card drifts and scales down/out, heading creeps back in from top; press-shrink; dark"
+s064,logo-end,r12,8.45,"cards squash horizontally to a tiny square, become the 4-colour Gemini sparkle; hold on off-white; squash-to-logo; logo blue/red/yellow/green gradient star on #f0f0f0"
+s065,ui,r13,8.92,"dark glass prompt panel 'CLIFFSY, WHAT ARE WE CREATING TODAY?'; cursor drags a product image chip into the field; 'Make a dynamic short ad for my product' types; glass-panel-assemble + drag-chip; dark glass, lime glow from below"
+s066,transition,r13,11.12,"3D-tilted video editor with spinning soda can product shot (output); editor-reveal; dark UI, product colour"
+s067,data,r13,13.75,"extreme close-up glass prompt bar: 'Create a Character for a Product Review' + green 'Generate' button with sparkles; macro-prompt-track; white light type on grey glass, bright green #3cc31a-ish button (approx)"
+s068,ui,r13,19.17,'Generating' on blurred frosted glass card; generating-blur; lime text on dark glass
+s069,data,r13,22.81,"frosted lime-glass card; 'Visual Styles' pill types, list Retro / Cyberpunk / Brutalist / Anime / Hyper realism appears with lime bar; glass-card-list; lime glass on white"
+s070,logo-end,r13,24.42,"'Generate content for' + glowing YouTube/TikTok icons, line slides left; word-bounce-rise + logo-glow; black on white, red glow"
+s071,type,r14,3.46,"'from motion design people actually remember?' beside 3x3 lime glass folder cluster; word-by-word blur-in; lime smear left, white bg"
+s072,ui,r14,6.14,"grey blurred stage; 'Motion Designer' checklist panel; photo card whose colour grade cycles (green, blue, cyan); ui-checklist + photo-grade-cycle; grey #6b696a-#b2b1b3 blur, lime folders"
+s073,data,r14,8.69,"checklist back on white + lime smear; items Depth, Bounce, Typography, Smooth Animations add; list-build; white + lime"
+s074,ui,r14,11.68,"'EVERY ... Product' with collage of chair posters, red chair on lime card; card-collage-throw; b/w posters + one red/lime card"
+s075,other,r14,23.33,"result: lime squiggle animating on white comp, full frame; result-punch-in; lime on white"
+s076,ui,r14,29.14,AE screen recording scaled inside a lime border; bright green frame flashes ~26.5-30 s; framed-screen-rec; dark UI inside lime frame
+s077,logo-end,r15,1.35,"'> Running a business is often <' then '> chaotic and unpredictable. <' centred, code-chevron brackets; scattered glyphs (#, ?, brackets) appear on 'chaotic'; orange horizon glow at bottom; word-type-on + glyph-scatter; cream #fbf8f2, orange glow, black text, orange accent word"
+s078,type,r15,6.67,giant 'Automate' (~70% frame height) slides right-to-left across the frame; giant-word-pan; white-to-peach gradient type on #1d0f14
+s079,other,r15,12.08,"'Automate [orange pill]' with faint arrows; pill label changes (project management, customer management, Email and communication, Social media and marketing, AI-assisted workflows); previous labels stack above in grey; slot-list-swap; cream, orange pill, grey stack #a6979b, orange dot glow"
+s080,type,r15,16.24,giant '9000+' pans across; giant-word-pan; white-peach gradient digits on orange
+s081,ui,r15,18.32,"diagram: '9000+ Supported apps' --- Zapier pill --- dashed boxes Slack, Asana, GitHub, Stripe; dashed-diagram; orange bg, white dashed strokes"
+s082,map-archive,r15,20.28,"photo of sunny hills; frosted prompt box 'Make an automation for my business. Make it for my stripe email...' typing; prompt-box-type; warm photo, glass box with orange outline"
+s083,transition,r16,2.56,"3D phone (cyan screen) swings in; 'open instamart' huge text whips in from left with motion blur; 'fresh fruit' whip; phone-swing-3d, whip-text; #004efe, #00c4fe, white text"
+s084,data,r16,4.42,"step counter '13,101 -> 13,138 Steps', soft halo ring, two small blue data chips pop under; number-ticker; blue numerals on pale"
+s085,transition,r16,9.15,white: thin pink circle outlines expand; 'pick your seat •' small text in circle; ring-ripple-reveal; #e62020 thin lines on white
+s086,data,r16,5.67,"ring loader: arc draws round '7'->'753' (score), stats row '4h 18m / 54%'; ring-loader, number-ticker; #0b57fa ring, grey labels"
+s087,transition,r16,11.58,map closes into a circle -> dot; rider marker escapes the mask upward; iris-to-dot; map inside white disc on #0b57fa
+s088,transition,r16,12.8,"dot -> blurred map grid; scooter pin travels to red destination pin; iris-to-dot; #f0eef0 map, red pins"
+s089,type,r17,4.67,"promo plays: 'You just got [green pill]' then 'Organic Content' with thumbnails, 'But...'; word-blur-in + pill-word; white type on #0b060d, green pill"
+s090,data,r17,15.8,"light-grey dashboard: 'It lets you [track conversions]', Overview stat bar $30,797, chart; 'from your organic content'; 'Everything is in [dot] Pulse'; ui-pullback + split text/ui; #f7f6f5-#b8b2af UI, black type, green pills"
+s091,ui,r17,27.48,"'And that's it!', 'You're ready to go.', 'Stop making content for [views]', 'Double down on the content', '$29,897' cards, 'that actually [made you money]' with green-highlighted row; kinetic-line + ui-callout; light UI, dark card #1d1c21, green"
+s092,ui,r17,36.9,green gradient floods UI corner; 'See every single step they took before deciding to reach out'; leads table; green-flood; green bottom-right gradient on light UI
+s093,data,r17,13.25,"light-grey dashboard: 'It lets you [track conversions]', Overview stat bar $30,797, chart; 'from your organic content'; 'Everything is in [dot] Pulse'; ui-pullback + split text/ui; #f7f6f5-#b8b2af UI, black type, green pills"
+s094,logo-end,r17,51.74,"green orb blur-in, ring spin, dot shoots left with light streak and 'Pulse' + 'intelligent tracking for content funnels.'; 'Start your [Free trial] today.'; fades out; orb-streak-logo + cta-pill; green on black"
+s095,data,r18,2.4,"dense HUD collage: dozens of tiny mono panels, tables, timers, crosshair cursors drifting on black; hud-data-storm; white/grey on #050505"
+s096,data,r18,6.46,"same HUD, red alert squares light up and pulse behind numbers, cursor clicks; hud-data-storm + alert-accent; red #d0101a as the only colour"
+s097,other,r18,15.9,agent log panel fills with lines; side panel splits off with a findings list; log-stream + split-panel; grey UI
+s098,data,r18,25.44,"report paragraph with highlighted file paths, cursor scrolls; type-on + highlight; white text, blue path links"
+s099,3d-camera,r18,35.98,"full dark IDE-like product screen, findings list and code; camera-ride over UI; grey UI, faint red/green"
+s100,type,r19,1.42,"feed post with a giant bold headline sticker and a hand-drawn red scribble ""save"" arrow; post-zoom + scribble; white UI, blue photo"
+s101,type,r19,3.56,"posts blur past, then dark gradient stage 'And just like that...' / 'You lose'; word-blur-in on dark gradient; near-black to magenta gradient"
+s102,ui,r19,16.92,"post card with a big button word, then a tutorial post on a white feed; device-card-entrance; white"
+s104,transition,r19,10.92,"cursor presses bookmark, a reminder sheet morphs out of the icon, toggle switches on, apply button; morph-from-icon + pill-toggle; white sheet, blue button, green toggle"
+s105,ui,r20,6.8,"big prompt box, question typed, cursor clicks send; prompt-macro-type; white box, black send button"
+s106,ui,r20,9.8,"question bubble, then answer cards fan out on a canvas and the centre card is picked; card-stack-fan; off-white"
+s107,ui,r20,13.25,answer page in a small window; big type 'base fee plus usage' writes beside it with a mixed-font word; mixed-font-word-build; black type on off-white
+s108,ui,r20,15.0,quote card from a newsletter slides up over grey; device-card-entrance; white card on grey
+s109,logo-end,r20,18.0,browser bar + 'pricing page ships friday.' written with mixed fonts; mixed-font-word-build; black on white
+s110,logo-end,r20,19.62,'launching this quarter? DM me LAUNCH' with blue highlight box and a cartoon avatar; accent-word-marks; black + blue #2b4bff
+s111,type,r21,0.6,"presenter seated on white, 'Congrats! You built a product' with yellow sticker labels; presenter-cutout-kinetic; white + neon yellow #e6ff3a"
+s112,type,r21,1.6,"money figure '$1,000,000' types on next to presenter, then a red stage 'Why' / 'hours' / 'work'; presenter-cutout-kinetic; red #c0102a stage / white"
+s113,other,r21,2.9,"black stage with a single dot that explodes into a radial line burst (""what matters""); radial-line-burst; black + red"
+s114,ui,r21,4.4,"presenter tiny on white with icon row 'AI agents' and emoji-like app icons; icon-row-pop; white, colourful icons"
+s115,logo-end,r21,6.14,"'Handle the rest' big on red stage with corner brackets, presenter alternates; accent-word-marks; red + white"
+s116,transition,r22,13.5,"'Meet [mascot cards] Goose' with 3D mascot tiles, then 'Goose is an AI coworker'; card-stack-fan + mascot; iridescent gradient -> light grey"
+s117,ui,r22,16.0,retro CRT computer on a grassy hill showing UI; object-in-landscape; sky + green
+s119,ui,r22,29.4,"send button, email draft card next to filmed man on a bench; device-card-entrance; navy"
+s120,logo-end,r22,33.16,'Book a call today' and URL on a purple light leak sweeping across black; accent-flood (light sweep); purple #7b2bff glow on black
+s121,3d-camera,r23,16.3,"code editor panels and a dashboard menu, cursor clicks Export; camera-ride over UI; dark editor"
+s122,ui,r23,24.0,"dark prompt UI, then big blue Generate button pressed; prompt-macro-type; dark + blue #3b5bff"
+s124,ui,r23,61.7,"prompt card, send, agent planning list; prompt-macro-type + checklist-agent; dark"
+s125,ui,r23,74.8,"product grid, brand cards in big round brackets, grid of 30 thumbnails; bracket-frame + grid; white/black"
+s127,ui,r24,1.2,"presenter seated on navy; a phone-shaped glass card behind him reads 'You are Growing', round icon buttons float; presenter-cutout-kinetic + glass card; navy #0b2a6b, glass blue"
+s128,transition,r24,2.84,app-icon tile with an arrow that turns red and points down: 'Your profits aren't'; icon-morph (arrow turns); black + red #e01020 light streak
+s129,3d-camera,r24,4.96,3D moss sphere in a ring on green; 'More customers mean more tasks'; task chips burst out around it; orb-ring-bloom + chip burst; green #8fb83a + yellow
+s130,type,r24,7.32,"presenter blurs in, 'more operational costs' heavy word with a small thought bubble; presenter-cutout-kinetic; navy + white"
+s131,map-archive,r25,9.2,conveyor belt of document folders rolls left; a glass frame holds still and swaps labels 'Thousands of guidelines / Endless documents / Spreadsheets / Manual calculations'; conveyor-frame-swap; grey folders on black
+s132,type,r25,16.1,"small mono kicker 'sometimes days of work', 'What if AI didn't just read income' with a green arrow, 'but actually understood it?'; type-on + arrow draw; white + green arrow"
+s133,map-archive,r25,24.6,"list of income types with small photo chips beside each, rows stagger in; list-stagger with photo chips; white on black"
+s134,other,r25,47.92,line-art house with an AI chip builds stroke by stroke; 'AI-native Mortgage Platform'; line-icon-draw; white lines on black
+s135,ui,r25,57.5,'Not AI bolted onto decades-old software' then a big green prohibition sign slams over old UI windows; stamp-slam; grey UI + green sign
+s136,3d-camera,r25,62.5,3D chip layers stack up with a green glow: 'AI at the core. Intelligence at every step.'; layer-stack-3d; dark + green
+s137,transition,r26,2.4,"silky fabric-like light background, a blue stroke swipes, a question builds word by word with the keyword in blue; word-blur-in; pale blue-white + blue #1a3cff"
+s138,transition,r26,5.5,four black dots morph into app icons on a dock over a mountain landscape; dots-to-icons morph; landscape + icons
+s139,data,r26,9.2,app button pulses inside concentric blue rings with 'Listening' and a bar meter; orb-ring-bloom (pulse); blue rings on black
+s140,ui,r26,11.6,result card with album-like art pops in; device-card-entrance; white card on black
+s141,transition,r26,4.42,four black dots morph into app icons on a dock over a mountain landscape; dots-to-icons morph; landscape + icons
+s142,3d-camera,r27,3.1,"dark carousel of activity buttons (Walk/Run/Ride); cursor taps Run, orange ring ripple; carousel-select + ripple; dark grey + orange"
+s143,data,r27,6.6,"map view, location dot, timer counts 05:31, route line draws; counter-data + route-draw; navy map + blue route"
+s144,map-archive,r27,9.2,"route line turns red over a segment, achievement badges pop on the map; route-draw + badge-pop; blue -> red"
+s145,logo-end,r27,10.83,"orange ball drops and becomes the logo tile, wordmark slides out; logo-resolve (object becomes logo); white + orange"
+s146,3d-camera,r27,15.0,"phone with map screen, 'you can share it', an orange light ring orbits around the phone; orbit-light-ring; navy + orange ring"
+s147,logo-end,r27,19.18,logo icon on pale orange with small credit; logo-resolve; orange on pale peach
+s148,ui,r28,7.9,"filmed man in a blue jacket climbs past a waterfall, phone shows a chat bubble overlay; live-action + ui-overlay; green, teal water, blue jacket"
+s149,logo-end,r28,26.5,"dark editor UI: a logo badge builds with glowing rings, mascot badge with speech bubble, timeline; editor-window ui; dark UI + jungle"
+s150,ui,r28,39.8,"man crosses a rope bridge over rapids, line chat overlay; live-action + ui-overlay; green/white water"
+s151,ui,r28,46.78,"cartoon trail map on green; pins, photo cards and route animate in; map-build; bright green map"
+s152,ui,r28,52.8,"man falls into a temple, opens laptop, prompt overlay; live-action + ui-overlay; stone grey"
+s153,ui,r28,67.8,"man reads a reply on phone, mascot reappears; live-action + mascot; jungle"
+s154,type,r01,0.75,"white comp, 'Ready to' line 1; word-rise + highlight-jump; white bg, navy type, blurple box"
+s155,ui,r01,6.92,menu scrolls Home->Gaming->Music->Education; slot-scroll; dark + blurple
+s156,data,r02,2.08,"upload screen close, progress bar filling, slight tilt; ui-hold-drift; white UI, pink accent button"
+s157,logo-end,r02,4.67,"frosted glass tile grid refracting pink liquid; black logo mark on a glass card with sound-wave arcs; tiny squares float; glass-grid-shatter; #e6276c, white frosted glass, black mark"
+s158,logo-end,r02,11.67,"blueprint construction: black hairlines, dimension dots, arc of the logo curve, counting numbers, halftone dots on pink; blueprint-construct; pink/pale pink, black hairlines"
+s159,logo-end,r02,12.67,Instagram-profile phone mock close; then two tilted phones with the logo between; phone-mock-tumble; white/pink phones on black blobs
+s160,data,r03,1.42,"full-frame gradient-map blobs (lavender/coral/peach) drifting; 'If you can imagine it.' small, centred; text-colour-sweep; #a387e7 / #e9968a / #f9b492, white text"
+s161,transition,r03,6.83,gradient-mapped (purple/peach) render of a designer room with monitor; grade wipes away to real colour photo; grade-reveal; gradient map -> natural daylight
+s162,ui,r03,9.08,"closer room shot, monitor shows clouds; push-to-screen; natural"
+s163,ui,r03,38.42,"website cards each grow bigger than the last (portrait, forest site, mountain), cuts every 120-360 ms; cards-grow-cut; mixed"
+s164,ui,r03,39.08,"website cards each grow bigger than the last (portrait, forest site, mountain), cuts every 120-360 ms; cards-grow-cut; mixed"
+s165,ui,r06,10.17,"hub again, cursor to Upwork, click ~10.5; hub-return; coral"
+s166,transition,r06,14.5,"giant 'Meet' (~80% video width) whips in with horizontal motion blur over blue gradient sweep, slow drift; word-whip-in; white on #0138f7 -> #0f1732"
+s167,transition,r07,24.58,check dot opens into a full-frame radial purple gradient with thin rings; 'one tap' centred with small echo copies drifting around; check-iris; #4d1fd6 -> #b47dee radial
+s168,transition,r07,32.75,"zoom out to whole dark chat thread; camera descends to a dark moon horizon; the input bar morphs into the purple orb icon; chat-pullback; dark UI, grey moon, purple orb"
+s169,data,r08,1.42,Mac menu bar; lime icon becomes dark notification pill 'Team stand up 10:00-10:30 / Join & take notes'; icon-to-pill; dark pill #272526 on bright sky
+s170,ui,r08,8.17,"vertical widget capsule: spiral icon top, lime waveform bottom; window-to-widget; green halo"
+s171,3d-camera,r09,4.5,"'A business' over gradient field; phone-in-hand UI with floating 3D app icons (Slack, Gmail, Instagram, Facebook, $); pixel-assemble; full-bleed gradient, white headline"
+s172,transition,r09,7.92,"'Now' hero word, holographic fill; letter-rise-grow; gradient fill"
+s173,transition,r09,10.33,"glossy holographic sphere (globe) with tiny city/flag chips orbiting; letter-to-globe; sphere gradient, white highlight"
+s174,logo-end,r09,11.17,'Meet' (gradient-filled) -> 'holo' logo black on white; word-to-logo; black on white
+s175,3d-camera,r09,14.75,3D white robot mascot with jetpack flies in carrying 'domain.com' chip; mascot-fly-in; white robot over gradient smoke
+s176,data,r09,17.42,"left list Ads / Socials / Emails / SEO; right: UI card (ad, Instagram profile, email inbox, Google results) with holographic glow border; list-highlight-swap; grey #d7d3dc inactive, black active, glow border on card"
+s177,map-archive,r09,22.92,'Autopilot' + green toggle framed by a ring of ad creatives; collage-frame-build; red/yellow/green creatives around white centre
+s178,ui,r09,25.5,frame becomes a monitor on a desk: 'All Day' -> lights dim -> 'All Night'; screen-pullback + day-night; photo desk grey; darkens linearly
+s179,data,r09,40.42,"counter '45 691' -> '45 708$' over rising gradient bar chart; counter-roll + bars-rise; black digits, bars gradient"
+s180,map-archive,r10,0.58,"sunset flower-field photo graded orange/violet, 'Got an idea?' small white centred; photo-open + blur-in-caption; warm photo, white text ~3% frame height"
+s181,ui,r10,2.75,"close-up of prompt box right side: Build menu, mic, orange send button, cursor; punch-in + cursor-hover-click; orange #eb4124 button only accent"
+s182,3d-camera,r10,11.58,"two 3D ribbons of rounded photo cards flowing diagonally across a pastel peach/blue haze; 'Build anything' small centred; card-ribbon-flow; pastel gradient bg, saturated landscape photos"
+s183,type,r13,0.92,"white stage with drifting lime liquid blobs; 'What if you could create'; words-blur-in + words-collapse; black/grey on #efeff0, lime blobs"
+s184,type,r13,4.08,"'Filming Anything' normal size, lime 'Anything'; hold; black + lime"
+s185,logo-end,r13,5.25,black dot grows into a thick squiggle stroke (logo glyph); lime circle iris with LED dot-matrix halo; squiggle-draw + led-iris; black stroke on lime; outer ring of lime LED dots on black
+s186,logo-end,r13,6.33,lime logo badge on dark with faint green matrix grid; 'Higgsfield' wordmark slides out from badge; logo-pullback + wordmark-wipe; #a6e50f on #080f0c
+s187,type,r13,20.25,white blobs; 'You can also transform'; words-blur-in + words-collapse; black/grey on white
+s188,ui,r14,10.5,"'EVERY ... Product' with collage of chair posters, red chair on lime card; card-collage-throw; b/w posters + one red/lime card"
+s189,transition,r14,16.75,"full lime frame, dark toggle grows, 'Different' appears as knob slides right; toggle-reveal; lime #c5f623 bg, dark #272528 toggle"
+s190,logo-end,r14,17.67,"Higgsfield wordmark over giant logo-mark texture, black->lime vertical gradient; letter-scramble-in; black->lime gradient, lime type"
+s191,3d-camera,r14,34.17,"3D tilted phone, 'Just drop and' on screen, purple light rays on black; viewer-push; black, purple rays, white phone"
+s194,logo-end,r15,5.42,"halftone orange dot field blooms; dark blob grows from the bar; bar becomes Zapier's dash; 'Zapier' letters reveal right-to-left out of the dash; blob-iris + dash-to-logo; aubergine #1d0f14 blob, white wordmark, orange dash"
+s195,data,r16,2.92,"step counter '13,101 -> 13,138 Steps', soft halo ring, two small blue data chips pop under; number-ticker; blue numerals on pale"
+s196,ui,r16,7.75,"phone hero '1644' (label under it unreadable) on white; giant pale ghost '1644' behind; ghost-type; white, pale-blue phone UI"
+s197,type,r17,3.25,"promo plays: 'You just got [green pill]' then 'Organic Content' with thumbnails, 'But...'; word-blur-in + pill-word; white type on #0b060d, green pill"
+s198,data,r18,3.0,"dense HUD collage: dozens of tiny mono panels, tables, timers, crosshair cursors drifting on black; hud-data-storm; white/grey on #050505"
+s199,data,r18,20.25,"tree list of sessions with status chips expands row by row; list-stagger; grey, green status chips"
+s200,ui,r18,27.92,chat card with a green diff block slides up; device-card-entrance; dark green diff
+s201,type,r19,6.33,"giant blurred caps words slide through the frame, then a row of thumbnails scrolls with a big arrow; giant-word-pan; white + magenta"
+s202,ui,r19,7.75,"'But, what if' + app icon on a dark dotted LED-grid stage; word-blur-in + icon pop; black dot grid, magenta glow"
+s203,other,r19,14.42,"notification banners stack and slide in; notification-stack; white, app gradient icon"
+s204,ui,r19,15.58,"post card with a big button word, then a tutorial post on a white feed; device-card-entrance; white"
+s205,map-archive,r20,1.5,torn-paper cutout words 'Launch is on Friday' / '47 tabs open' slam in over a dark scene; cutout-type-collage; white paper on dark teal
+s206,logo-end,r20,2.92,"logo mark on dark teal with light rays, wordmark slides out; logo-resolve; teal glow on black"
+s207,ui,r20,5.25,"big prompt box, question typed, cursor clicks send; prompt-macro-type; white box, black send button"
+s208,logo-end,r22,4.42,wordmark big; a blue '+ New doc' pill is dragged by a cursor across it; pill-toggle + cursor drag; blue pill
+s209,ui,r22,5.92,document card on aerial road footage; device-card-entrance; green aerial + white card
+s210,data,r22,10.92,coloured timeline bars slide past like an editor timeline; timeline-bars-slide; purple/blue/yellow bars on black
+s211,transition,r22,12.58,"'Meet [mascot cards] Goose' with 3D mascot tiles, then 'Goose is an AI coworker'; card-stack-fan + mascot; iridescent gradient -> light grey"
+s212,ui,r22,23.92,"kanban board columns, cursor drags a green card; pill drag; navy + green"
+s213,ui,r22,25.42,brand-board collage cards fly into a stack; card-stack-fan; cream + blue + purple
+s214,other,r23,3.17,car configurator page with grids of car shots in grey; website-scroll; grey
+s215,other,r23,5.5,"vertical mono list of car parts scrolls, active item bold with a marker; scroll-list-highlight; grey on grey"
+s216,other,r23,8.75,blurred car silhouette sharpens into a car on a mountain road; colour-develop / focus pull; grey -> natural
+s217,ui,r23,26.58,button turns black on press; pill-toggle; black/white
+s218,logo-end,r23,30.67,script logo over white with thumbnails flying past; logo + thumbnails; white
+s219,ui,r23,37.83,music-app UI with colour wheel and gradient picker; cursor drags hue; ui-control-drag; peach-pink gradient
+s220,ui,r23,39.75,music-app UI with colour wheel and gradient picker; cursor drags hue; ui-control-drag; peach-pink gradient
+s221,data,r23,53.83,"big countdown timer over landscape, digits roll; counter-data; navy + white"
+s222,data,r23,54.83,"big countdown timer over landscape, digits roll; counter-data; navy + white"
+s223,transition,r23,64.42,generated car page with blurred car and yellow dot hotspot; result reveal; white + yellow dot
+s224,other,r23,67.33,"Design/Code toggle, then code next to car close-ups; pill-toggle + split; dark"
+s225,ui,r23,74.92,"product grid, brand cards in big round brackets, grid of 30 thumbnails; bracket-frame + grid; white/black"
+s226,map-archive,r23,78.67,"architecture, art and photo-grid sites in quick cuts; website-scroll; mixed"
+s227,logo-end,r23,83.83,"studio logo on white, then on black; logo-resolve; white/black"
+s228,3d-camera,r24,5.67,3D moss sphere in a ring on green; 'More customers mean more tasks'; task chips burst out around it; orb-ring-bloom + chip burst; green #8fb83a + yellow
+s229,type,r25,3.67,"dot-matrix dollar sign becomes a green coin pushed into a slot, pixel hand drops a coin into a pixel house; pixel-dot-resolve + object-journey; black + green"
+s230,type,r25,28.58,chips connect with green lines into one node: 'Every income type.'; connector-lines merge; green lines
+s231,data,r25,35.25,'Hours of work.' then a rolling time counter 00:02:23 with green mins; counter-data; white + green
+s232,data,r25,42.75,"line chart draws, steps 'analyze -> calculate -> understand income' chain; line-chart-draw + step-chain; green on black"
+s233,other,r25,43.58,glowing green horizon of a dotted globe; 'just getting started'; globe-horizon; green glow
+s234,logo-end,r25,66.25,'We're not upgrading mortgage technology. We're reinventing it.' then huge name sweeps; type-on + giant-word-pan; white
+s235,data,r26,7.42,app button pulses inside concentric blue rings with 'Listening' and a bar meter; orb-ring-bloom (pulse); blue rings on black
+s236,logo-end,r27,10.08,"orange ball drops and becomes the logo tile, wordmark slides out; logo-resolve (object becomes logo); white + orange"
+s237,3d-camera,r27,14.08,"phone with map screen, 'you can share it', an orange light ring orbits around the phone; orbit-light-ring; navy + orange ring"
+s238,3d-camera,r27,15.42,"phone with map screen, 'you can share it', an orange light ring orbits around the phone; orbit-light-ring; navy + orange ring"
+s239,logo-end,r28,1.42,"title card over jungle: partner logos and big serif product title with a purple tag, then the title blurs to fly through; title-zoom-through; jungle green + white title"
+s240,ui,r28,9.08,"filmed man in a blue jacket climbs past a waterfall, phone shows a chat bubble overlay; live-action + ui-overlay; green, teal water, blue jacket"
+s241,ui,r28,13.42,"yellow cartoon cat mascot appears in the footage; simple shapes (cube, triangle) appear in the air with labels; mascot-in-footage; jungle + yellow"
+s242,ui,r28,15.67,"yellow cartoon cat mascot appears in the footage; simple shapes (cube, triangle) appear in the air with labels; mascot-in-footage; jungle + yellow"
+s243,logo-end,r28,22.75,white card: 'Promo brief received. Starting with the reserve logo.'; agent-status-card; white + coral asterisk
+s244,logo-end,r28,27.5,"dark editor UI: a logo badge builds with glowing rings, mascot badge with speech bubble, timeline; editor-window ui; dark UI + jungle"
+s245,data,r28,34.0,"green map/board UI assembling, timeline lanes of colour bars; timeline-bars-slide; green + colour bars"
+s246,ui,r28,48.5,"cartoon trail map on green; pins, photo cards and route animate in; map-build; bright green map"
+s247,ui,r28,59.17,"generated page: temple photo in a green frame, 'THE SUN GATE' title, badges; result-card build; green + gold"

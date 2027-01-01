@@ -1,0 +1,837 @@
+{
+ "reel": "r25",
+ "format": {
+  "w": 1276,
+  "h": 718,
+  "aspect": "16:9",
+  "fps": 30.0,
+  "duration_s": 74.53,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "finished piece (AI fintech/mortgage launch, 16:9, long)",
+ "sub_look": "dark-keynote: black stage, white/grey type, one green accent (#3dbb6a), faint dot grid and glass panels",
+ "palette": [
+  {
+   "hex": "#000000",
+   "share": 0.742
+  },
+  {
+   "hex": "#100e11",
+   "share": 0.145
+  },
+  {
+   "hex": "#272628",
+   "share": 0.046
+  },
+  {
+   "hex": "#444545",
+   "share": 0.03
+  },
+  {
+   "hex": "#737374",
+   "share": 0.012
+  },
+  {
+   "hex": "#3aa759",
+   "share": 0.01
+  },
+  {
+   "hex": "#a3aaa5",
+   "share": 0.01
+  },
+  {
+   "hex": "#dfdfe0",
+   "share": 0.005
+  }
+ ],
+ "fonts": [
+  {
+   "role": "lines",
+   "look": "neutral grotesk regular, sentence case, small",
+   "lookalike": "Inter (OFL)"
+  },
+  {
+   "role": "kicker",
+   "look": "tiny spaced mono caps",
+   "lookalike": "IBM Plex Mono (OFL)"
+  },
+  {
+   "role": "numbers",
+   "look": "big light grotesk digits",
+   "lookalike": "Inter Light (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 4.5
+  },
+  {
+   "beat": "problem",
+   "t0": 4.5,
+   "t1": 18.5
+  },
+  {
+   "beat": "brand reveal",
+   "t0": 18.5,
+   "t1": 21.0
+  },
+  {
+   "beat": "features",
+   "t0": 21.0,
+   "t1": 33.0
+  },
+  {
+   "beat": "proof",
+   "t0": 33.0,
+   "t1": 43.0
+  },
+  {
+   "beat": "promise",
+   "t0": 43.0,
+   "t1": 66.5
+  },
+  {
+   "beat": "logo + CTA",
+   "t0": 66.5,
+   "t1": 74.5
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 4.5,
+   "beat": "hook",
+   "screen": "dot-matrix dollar sign becomes a green coin pushed into a slot, pixel hand drops a coin into a pixel house",
+   "technique": "pixel-dot-resolve + object-journey",
+   "text_anim": "word 'Income.' resolves around the coin",
+   "camera": "static",
+   "transition_in": "from black",
+   "transition_out": "cut",
+   "colour": "black + green",
+   "dur_ms": 4500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.639,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.72,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.824,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.312,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 5.0,
+   "t1": 12.0,
+   "beat": "problem",
+   "screen": "conveyor belt of document folders rolls left; a glass frame holds still and swaps labels 'Thousands of guidelines / Endless documents / Spreadsheets / Manual calculations'",
+   "technique": "conveyor-frame-swap",
+   "text_anim": "label swaps inside the frame each ~1 s",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "grey folders on black",
+   "dur_ms": 7000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 5.004,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.712,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.909,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.107,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 10.5,
+   "t1": 12.5,
+   "beat": "problem",
+   "screen": "big outlined numbers roll 01->03->05 inside the frame",
+   "technique": "counter-data (drum)",
+   "text_anim": "digits roll",
+   "camera": "static",
+   "transition_in": "-",
+   "transition_out": "cut",
+   "colour": "grey",
+   "dur_ms": 2000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 10.542,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.809,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.877,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.958,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 12.5,
+   "t1": 18.5,
+   "beat": "problem",
+   "screen": "small mono kicker 'sometimes days of work', 'What if AI didn't just read income' with a green arrow, 'but actually understood it?'",
+   "technique": "type-on + arrow draw",
+   "text_anim": "words fade in left to right",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "light sweep",
+   "colour": "white + green arrow",
+   "dur_ms": 6000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 12.527,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.748,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.98,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.05,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 18.5,
+   "t1": 21.0,
+   "beat": "brand reveal",
+   "screen": "huge 'Introducing' sweeps by with a light sweep, then 'IncomeAI'-style wordmark",
+   "technique": "giant-word-pan + logo-resolve",
+   "text_anim": "word slides",
+   "camera": "pan",
+   "transition_in": "light sweep",
+   "transition_out": "cut",
+   "colour": "white on black",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 18.599,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.762,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.901,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.203,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 21.0,
+   "t1": 27.0,
+   "beat": "features",
+   "screen": "list of income types with small photo chips beside each, rows stagger in",
+   "technique": "list-stagger with photo chips",
+   "text_anim": "rows stagger ~120 ms",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white on black",
+   "dur_ms": 6000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 21.177,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 21.351,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 21.432,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 21.606,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 27.0,
+   "t1": 30.0,
+   "beat": "features",
+   "screen": "chips connect with green lines into one node: 'Every income type.'",
+   "technique": "connector-lines merge",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "-",
+   "transition_out": "cut",
+   "colour": "green lines",
+   "dur_ms": 3000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 27.04,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 27.353,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 27.539,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 27.667,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 29.5,
+   "t1": 33.0,
+   "beat": "features",
+   "screen": "white line extends left and right of 'Every guideline.', then 'one intelligent system' resolves from dither",
+   "technique": "line-extend + dither-resolve",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white",
+   "dur_ms": 3500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 29.536,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 29.791,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 29.884,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.128,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 33.0,
+   "t1": 36.0,
+   "beat": "proof",
+   "screen": "'Hours of work.' then a rolling time counter 00:02:23 with green mins",
+   "technique": "counter-data",
+   "text_anim": "digits roll in 3D",
+   "camera": "tilt",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white + green",
+   "dur_ms": 3000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 33.646,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 33.855,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 34.04,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 34.145,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 36.0,
+   "t1": 39.5,
+   "beat": "proof",
+   "screen": "glass calculator object; 'not another calculator / an entirely new way'",
+   "technique": "glass-object + word-blur-in",
+   "text_anim": "words fade",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark glass",
+   "dur_ms": 3500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 36.084,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 36.258,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 36.432,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 36.606,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 40.0,
+   "t1": 43.0,
+   "beat": "proof",
+   "screen": "line chart draws, steps 'analyze -> calculate -> understand income' chain",
+   "technique": "line-chart-draw + step-chain",
+   "text_anim": "-",
+   "camera": "pan right",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "green on black",
+   "dur_ms": 3000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 40.414,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 40.623,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 40.832,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 41.076,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 43.0,
+   "t1": 45.5,
+   "beat": "promise",
+   "screen": "glowing green horizon of a dotted globe; 'just getting started'",
+   "technique": "globe-horizon",
+   "text_anim": "-",
+   "camera": "pull back",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "green glow",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 43.212,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 43.41,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 43.851,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 44.176,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 46.0,
+   "t1": 49.0,
+   "beat": "promise",
+   "screen": "line-art house with an AI chip builds stroke by stroke; 'AI-native Mortgage Platform'",
+   "technique": "line-icon-draw",
+   "text_anim": "title types",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white lines on black",
+   "dur_ms": 3000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 46.243,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 46.626,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 46.835,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 46.904,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 49.0,
+   "t1": 54.5,
+   "beat": "promise",
+   "screen": "icons (person, calendar, $) connect to the house with green lines, then a node chain",
+   "technique": "connector-lines merge",
+   "text_anim": "-",
+   "camera": "pan",
+   "transition_in": "-",
+   "transition_out": "cut",
+   "colour": "green",
+   "dur_ms": 5500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 49.342,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 49.482,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 49.691,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 50.016,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 54.5,
+   "t1": 59.5,
+   "beat": "promise",
+   "screen": "'Not AI bolted onto decades-old software' then a big green prohibition sign slams over old UI windows",
+   "technique": "stamp-slam",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "grey UI + green sign",
+   "dur_ms": 5000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 54.567,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 55.008,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 55.194,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 55.263,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 59.5,
+   "t1": 64.5,
+   "beat": "promise",
+   "screen": "3D chip layers stack up with a green glow: 'AI at the core. Intelligence at every step.'",
+   "technique": "layer-stack-3d",
+   "text_anim": "lines fade",
+   "camera": "orbit",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "dark + green",
+   "dur_ms": 5000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 59.617,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 59.803,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 60.012,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 60.151,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 65.0,
+   "t1": 69.5,
+   "beat": "logo",
+   "screen": "'We're not upgrading mortgage technology. We're reinventing it.' then huge name sweeps",
+   "technique": "type-on + giant-word-pan",
+   "text_anim": "caret type-on",
+   "camera": "pan",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white",
+   "dur_ms": 4500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 65.039,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 65.144,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 65.387,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 65.469,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 69.5,
+   "t1": 74.5,
+   "beat": "logo + CTA",
+   "screen": "logo with QR code and request-access button",
+   "technique": "logo-resolve",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "white on black",
+   "dur_ms": 5000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 69.904,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 70.391,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 70.519,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 70.705,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "coin into house (pixel)",
+   "t0": 1.5,
+   "t1": 4.0,
+   "active_ms": 1567,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 2.167 s: ease-in (slow start, hard end), peak 27.9"
+  },
+  {
+   "name": "conveyor frame label swap",
+   "t0": 5.0,
+   "t1": 12.0,
+   "active_ms": 267,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 5.433 s: ease-out (fast start, long settle), peak 7.2"
+  },
+  {
+   "name": "prohibition stamp slam",
+   "t0": 57.0,
+   "t1": 59.0,
+   "active_ms": 2067,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 56.9 s: ease-out (fast start, long settle), peak 18.6"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "conveyor-frame-swap",
+   "name": "Conveyor with a fixed frame",
+   "description": "A belt of objects (documents, folders) rolls through a still glass frame; the label in the frame swaps each step. Shows repetitive pain without cutting.",
+   "numbers": "belt speed ~15% frame/s; label swap every ~1 s",
+   "sfx": "mechanical tick per step"
+  },
+  {
+   "id": "connector-lines-merge",
+   "name": "Connector lines merge into one",
+   "description": "Many items (income types, people, icons) send thin accent lines into one node: the product is the thing that unifies them.",
+   "numbers": "4-6 lines draw in ~400 ms, ease-in-out",
+   "sfx": "soft rising swell"
+  },
+  {
+   "id": "stamp-slam",
+   "name": "Prohibition sign slams over the old way",
+   "description": "A big accent 'no' sign scales down hard over old software windows: a one-shot contrast beat.",
+   "numbers": "scale 1.6 -> 1.0 in ~150 ms",
+   "sfx": "impact"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 282,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pills, type",
+   "type": "click / tick / pop",
+   "count": 21,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 283,
+  "still_ratio": 0.386,
+  "shots": 18,
+  "hits_per_s": 4.07,
+  "notes": "3 detected cuts; 40.7 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 282, 'click / tick / pop': 21}); music likely masks SFX; shot times read from 2-4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "A long dark-keynote piece stays clear with one green accent.",
+  "Conveyor + fixed frame is a great \"repetitive pain\" device.",
+  "Connector lines say \"one platform\" visually.",
+  "74 s is too long; the strong moves fit in 20 s.",
+  "Small type is hard to read on phones."
+ ]
+}

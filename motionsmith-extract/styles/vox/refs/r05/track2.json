@@ -1,0 +1,254 @@
+[
+ {
+  "name": "jensen-rise",
+  "mode": "enter",
+  "t": [
+   5.6,
+   6.5
+  ],
+  "fps": 30.0,
+  "frames": 28,
+  "duration_ms": 933,
+  "channels": {
+   "x_pct": [
+    45.41,
+    47.02
+   ],
+   "y_pct": [
+    25.82,
+    46.97
+   ],
+   "size_pct": [
+    1.64,
+    45.32
+   ],
+   "height_pct": [
+    1.5,
+    77.02
+   ],
+   "width_pct": [
+    15.59,
+    88.23
+   ],
+   "angle_deg": [
+    -4.83,
+    0.14
+   ],
+   "area_pct": [
+    0.03,
+    20.54
+   ]
+  },
+  "dominant": "y_pct",
+  "curve": [
+   0.0,
+   1.15,
+   1.7,
+   2.21,
+   2.1,
+   1.83,
+   1.52,
+   1.34,
+   1.23,
+   1.13,
+   1.0
+  ],
+  "bezier": [
+   0.09,
+   1.09,
+   0.0,
+   2.07
+  ],
+  "fit_rmse": 0.04,
+  "shape": "overshoot (goes past, settles back)"
+ },
+ {
+  "name": "bag-drop",
+  "mode": "enter",
+  "t": [
+   0.55,
+   1.2
+  ],
+  "fps": 30.0,
+  "frames": 20,
+  "duration_ms": 667,
+  "channels": {
+   "x_pct": [
+    46.45,
+    49.37
+   ],
+   "y_pct": [
+    45.9,
+    48.78
+   ],
+   "size_pct": [
+    19.54,
+    93.76
+   ],
+   "height_pct": [
+    8.44,
+    96.48
+   ],
+   "width_pct": [
+    70.94,
+    96.46
+   ],
+   "angle_deg": [
+    3.41,
+    -89.06
+   ],
+   "area_pct": [
+    3.82,
+    87.91
+   ]
+  },
+  "dominant": "y_pct",
+  "curve": [
+   0.0,
+   0.2,
+   1.71,
+   5.72,
+   5.92,
+   1.26,
+   0.44,
+   0.6,
+   0.78,
+   0.89,
+   1.0
+  ],
+  "bezier": [
+   0.75,
+   3.82,
+   0.18,
+   -0.86
+  ],
+  "fit_rmse": 0.173,
+  "shape": "overshoot (goes past, settles back)"
+ },
+ {
+  "name": "subscribe-grow",
+  "mode": "enter",
+  "t": [
+   7.25,
+   7.65
+  ],
+  "fps": 30.0,
+  "frames": 12,
+  "duration_ms": 400,
+  "channels": {
+   "x_pct": [
+    55.71,
+    53.0
+   ],
+   "y_pct": [
+    52.52,
+    82.46
+   ],
+   "size_pct": [
+    30.73,
+    46.49
+   ],
+   "height_pct": [
+    95.31,
+    32.81
+   ],
+   "width_pct": [
+    71.45,
+    62.67
+   ],
+   "angle_deg": [
+    12.74,
+    2.47
+   ],
+   "area_pct": [
+    9.44,
+    21.61
+   ]
+  },
+  "dominant": "width_pct",
+  "curve": [
+   -0.0,
+   1.21,
+   3.5,
+   4.48,
+   4.1,
+   3.33,
+   2.6,
+   2.19,
+   1.66,
+   1.15,
+   1.0
+  ],
+  "bezier": [
+   0.0,
+   0.69,
+   0.0,
+   2.27
+  ],
+  "fit_rmse": 0.068,
+  "shape": "overshoot (goes past, settles back)"
+ },
+ {
+  "name": "twenty-rise",
+  "mode": "enter",
+  "t": [
+   0.05,
+   0.45
+  ],
+  "fps": 30.0,
+  "frames": 12,
+  "duration_ms": 400,
+  "channels": {
+   "x_pct": [
+    48.96,
+    49.9
+   ],
+   "y_pct": [
+    24.11,
+    49.94
+   ],
+   "size_pct": [
+    11.1,
+    100.0
+   ],
+   "height_pct": [
+    3.46,
+    95.9
+   ],
+   "width_pct": [
+    49.17,
+    96.04
+   ],
+   "angle_deg": [
+    -0.22,
+    90.0
+   ],
+   "area_pct": [
+    1.24,
+    100.0
+   ]
+  },
+  "dominant": "y_pct",
+  "curve": [
+   0.0,
+   0.08,
+   0.34,
+   0.61,
+   0.78,
+   0.95,
+   1.05,
+   1.06,
+   1.04,
+   1.01,
+   1.0
+  ],
+  "bezier": [
+   0.24,
+   -0.02,
+   0.26,
+   1.38
+  ],
+  "fit_rmse": 0.017,
+  "shape": "overshoot (goes past, settles back)"
+ }
+]

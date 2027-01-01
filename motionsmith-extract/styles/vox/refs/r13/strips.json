@@ -1,0 +1,16 @@
+[
+{
+"label": "camera drop 0.0-0.6",
+"video": "D:/Motion-Graphics/References/vox/r13.mp4",
+"t0": 0.0,
+"t1": 0.6,
+"n": 10
+},
+{
+"label": "stamp 15.25-15.9",
+"video": "D:/Motion-Graphics/References/vox/r13.mp4",
+"t0": 15.25,
+"t1": 15.9,
+"n": 10
+}
+]

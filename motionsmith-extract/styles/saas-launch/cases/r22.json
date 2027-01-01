@@ -1,0 +1,685 @@
+{
+ "reel": "r22",
+ "format": {
+  "w": 1276,
+  "h": 720,
+  "aspect": "16:9",
+  "fps": 30.0,
+  "duration_s": 34.64,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "finished piece (creative-studio AI platform launch, 16:9)",
+ "sub_look": "dark-keynote with blurred colour blobs: black/navy stage, white type, a single purple glow; bright gradient interludes",
+ "palette": [
+  {
+   "hex": "#010105",
+   "share": 0.557
+  },
+  {
+   "hex": "#efebec",
+   "share": 0.116
+  },
+  {
+   "hex": "#0b133b",
+   "share": 0.116
+  },
+  {
+   "hex": "#313228",
+   "share": 0.076
+  },
+  {
+   "hex": "#707658",
+   "share": 0.052
+  },
+  {
+   "hex": "#a4b3a6",
+   "share": 0.051
+  },
+  {
+   "hex": "#ddd45a",
+   "share": 0.016
+  },
+  {
+   "hex": "#513ee3",
+   "share": 0.016
+  }
+ ],
+ "fonts": [
+  {
+   "role": "wordmark + big words",
+   "look": "neutral grotesk bold",
+   "lookalike": "Inter Bold (OFL)"
+  },
+  {
+   "role": "UI",
+   "look": "small grotesk",
+   "lookalike": "Inter (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 1.5
+  },
+  {
+   "beat": "brand reveal",
+   "t0": 1.5,
+   "t1": 5.0
+  },
+  {
+   "beat": "problem/promise",
+   "t0": 5.0,
+   "t1": 12.0
+  },
+  {
+   "beat": "mascot reveal",
+   "t0": 12.0,
+   "t1": 14.5
+  },
+  {
+   "beat": "features",
+   "t0": 14.5,
+   "t1": 31.0
+  },
+  {
+   "beat": "CTA",
+   "t0": 31.0,
+   "t1": 34.6
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 1.5,
+   "beat": "hook",
+   "screen": "letters of 'Meet' scattered as coloured dots gather into the word",
+   "technique": "dots-to-word",
+   "text_anim": "letters fly in from scatter",
+   "camera": "static",
+   "transition_in": "from black",
+   "transition_out": "morph",
+   "colour": "white + RGB dots on black",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.708,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.813,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.906,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.3,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 1.5,
+   "t1": 3.0,
+   "beat": "brand reveal",
+   "screen": "wordmark in a text box with a yellow 'Aa' font chip, cursor clicks it",
+   "technique": "cursor-edit-wordmark",
+   "text_anim": "font swaps on click",
+   "camera": "static",
+   "transition_in": "morph",
+   "transition_out": "continuous",
+   "colour": "white on black, yellow chip",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 1.579,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.055,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.229,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.357,
+     "type": "low impact / boom",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 3.0,
+   "t1": 5.0,
+   "beat": "brand reveal",
+   "screen": "wordmark big; a blue '+ New doc' pill is dragged by a cursor across it",
+   "technique": "pill-toggle + cursor drag",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "-",
+   "transition_out": "cut",
+   "colour": "blue pill",
+   "dur_ms": 2000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 3.634,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.715,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.843,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.319,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 5.0,
+   "t1": 6.5,
+   "beat": "problem/promise",
+   "screen": "document card on aerial road footage",
+   "technique": "device-card-entrance",
+   "text_anim": "doc lines",
+   "camera": "slow drift",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "green aerial + white card",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 5.457,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.037,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.385,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 6.5,
+   "t1": 10.0,
+   "beat": "problem/promise",
+   "screen": "typing dots then 'Design... Motion... Sound...' each word fades in next to the dots on a dark blurred blob",
+   "technique": "word-swap with typing dots",
+   "text_anim": "word blur-swap every ~1 s",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "black + blurred colour blob",
+   "dur_ms": 3500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 6.56,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.221,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.291,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.361,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 10.0,
+   "t1": 12.0,
+   "beat": "problem/promise",
+   "screen": "coloured timeline bars slide past like an editor timeline",
+   "technique": "timeline-bars-slide",
+   "text_anim": "-",
+   "camera": "pan",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "purple/blue/yellow bars on black",
+   "dur_ms": 2000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 10.217,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.762,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.32,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.436,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 12.0,
+   "t1": 14.5,
+   "beat": "mascot reveal",
+   "screen": "'Meet [mascot cards] Goose' with 3D mascot tiles, then 'Goose is an AI coworker'",
+   "technique": "card-stack-fan + mascot",
+   "text_anim": "line builds left/right of the tile",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "iridescent gradient -> light grey",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 12.051,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.167,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.411,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.91,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 14.5,
+   "t1": 17.0,
+   "beat": "features",
+   "screen": "retro CRT computer on a grassy hill showing UI",
+   "technique": "object-in-landscape",
+   "text_anim": "-",
+   "camera": "push-in",
+   "transition_in": "cut",
+   "transition_out": "zoom-through screen",
+   "colour": "sky + green",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 14.605,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.791,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.977,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.151,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 17.0,
+   "t1": 19.4,
+   "beat": "features",
+   "screen": "dark workspace sidebar, cursor clicks items, cards appear",
+   "technique": "camera-ride over UI",
+   "text_anim": "labels",
+   "camera": "pan",
+   "transition_in": "zoom-through",
+   "transition_out": "cut",
+   "colour": "navy UI",
+   "dur_ms": 2400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 17.171,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 17.299,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 17.519,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 17.984,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 19.4,
+   "t1": 22.0,
+   "beat": "features",
+   "screen": "laptop in a scene with small avatar chat bubbles around it (people avatars: excluded from frames)",
+   "technique": "avatar-orbit",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "navy",
+   "dur_ms": 2600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 19.551,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.783,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 20.283,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 20.457,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 22.0,
+   "t1": 24.5,
+   "beat": "features",
+   "screen": "kanban board columns, cursor drags a green card",
+   "technique": "pill drag",
+   "text_anim": "-",
+   "camera": "pan",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "navy + green",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 22.105,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.477,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.779,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 23.394,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 24.5,
+   "t1": 27.0,
+   "beat": "features",
+   "screen": "brand-board collage cards fly into a stack",
+   "technique": "card-stack-fan",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "cream + blue + purple",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 24.683,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 24.857,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 25.217,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 25.403,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 27.0,
+   "t1": 31.0,
+   "beat": "features",
+   "screen": "send button, email draft card next to filmed man on a bench",
+   "technique": "device-card-entrance",
+   "text_anim": "text lines",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "navy",
+   "dur_ms": 4000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 27.051,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 27.225,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 27.597,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 27.783,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 31.0,
+   "t1": 34.6,
+   "beat": "CTA",
+   "screen": "'Book a call today' and URL on a purple light leak sweeping across black",
+   "technique": "accent-flood (light sweep)",
+   "text_anim": "word blur-in",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "purple #7b2bff glow on black",
+   "dur_ms": 3600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 31.985,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 32.171,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 32.729,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 32.845,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "dots gather into word",
+   "t0": 0,
+   "t1": 1.5,
+   "active_ms": 67,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 0.3 s: ease-in-out, peak 5.8"
+  },
+  {
+   "name": "word swap with typing dots",
+   "t0": 6.5,
+   "t1": 10.0,
+   "active_ms": 333,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 6.333 s: ease-in-out, peak 107.6"
+  },
+  {
+   "name": "purple light sweep CTA",
+   "t0": 31.0,
+   "t1": 33.0,
+   "active_ms": 33,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 31.833 s: ease-out (fast start, long settle), peak 4.5"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "dots-to-word",
+   "name": "Scattered dots gather into the word",
+   "description": "Opening word starts as scattered coloured dots/letters that converge into the line. A playful pixel-dot resolve for type.",
+   "numbers": "letters converge in ~0.8 s, ease-out",
+   "sfx": "sparkle ticks"
+  },
+  {
+   "id": "word-swap-typing-dots",
+   "name": "Typing dots + swapping word",
+   "description": "A 'typing...' three-dot indicator sits next to a word that swaps (Design / Motion / Sound): lists services as if the AI is answering.",
+   "numbers": "~1 s per word, blur swap 200 ms",
+   "sfx": "soft tick per swap"
+  },
+  {
+   "id": "timeline-bars-slide",
+   "name": "Editor-timeline bars",
+   "description": "Coloured rounded bars slide past like clips in a timeline; reads as \"production\" without showing a real editor.",
+   "numbers": "5-7 bars, 3 colours, ~1.5 s",
+   "sfx": "whoosh"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "hard cuts, slams, logo lands",
+   "type": "low impact / boom",
+   "count": 1,
+   "gain_db": -6,
+   "lead_s": 0.0
+  },
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 106,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pills, type",
+   "type": "click / tick / pop",
+   "count": 22,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 383,
+  "still_ratio": 0.563,
+  "shots": 14,
+  "hits_per_s": 3.72,
+  "notes": "11 detected cuts; 37.4 sound onsets/10s ({'low impact / boom': 1, 'whoosh / swell': 106, 'click / tick / pop': 22}); music likely masks SFX; shot times read from 2-4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "Dots-to-word is a good opener for creative/AI products.",
+  "The typing-dots word swap lists services quickly and clearly.",
+  "Mascot reveal needs one hero tile, not a crowded row.",
+  "Mixing filmed people with UI weakens the look; keep it optional.",
+  "Purple light sweep is a clean final CTA background."
+ ]
+}

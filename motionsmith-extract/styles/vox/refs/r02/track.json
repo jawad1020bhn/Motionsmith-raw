@@ -1,0 +1,434 @@
+[
+ {
+  "name": "lab-pan",
+  "mode": "camera",
+  "t": [
+   0.3,
+   2.1
+  ],
+  "fps": 30.0,
+  "frames": 55,
+  "duration_ms": 1833,
+  "channels": {
+   "zoom": [
+    0.98,
+    0.34
+   ],
+   "rotate_deg": [
+    0.04,
+    -1.2
+   ],
+   "pan_x_pct": [
+    1.02,
+    50.78
+   ],
+   "pan_y_pct": [
+    0.07,
+    4.62
+   ]
+  },
+  "dominant": "zoom",
+  "curve": [
+   -0.0,
+   0.24,
+   0.45,
+   0.67,
+   0.8,
+   0.85,
+   0.89,
+   0.94,
+   0.96,
+   0.98,
+   1.0
+  ],
+  "bezier": [
+   0.33,
+   0.78,
+   0.29,
+   0.87
+  ],
+  "fit_rmse": 0.015,
+  "shape": "ease-out (fast start, long settle)"
+ },
+ {
+  "name": "panel-wipe",
+  "mode": "wipe",
+  "t": [
+   4.8,
+   5.6
+  ],
+  "fps": 30.0,
+  "frames": 25,
+  "duration_ms": 833,
+  "channels": {
+   "reveal_area": [
+    0.06,
+    0.46
+   ]
+  },
+  "dominant": "reveal_area",
+  "curve": [
+   0.0,
+   0.5,
+   0.76,
+   0.79,
+   0.77,
+   0.78,
+   0.92,
+   1.1,
+   1.06,
+   1.02,
+   1.0
+  ],
+  "bezier": [
+   0.12,
+   0.55,
+   0.0,
+   0.89
+  ],
+  "fit_rmse": 0.076,
+  "shape": "overshoot (goes past, settles back)"
+ },
+ {
+  "name": "polaroid-fly",
+  "mode": "enter",
+  "t": [
+   6.4,
+   7.1
+  ],
+  "fps": 30.0,
+  "frames": 22,
+  "duration_ms": 733,
+  "channels": {
+   "x_pct": [
+    51.16,
+    50.87
+   ],
+   "y_pct": [
+    95.46,
+    53.31
+   ],
+   "size_pct": [
+    12.24,
+    33.93
+   ],
+   "height_pct": [
+    28.31,
+    31.07
+   ],
+   "width_pct": [
+    33.75,
+    46.25
+   ],
+   "angle_deg": [
+    -65.59,
+    81.51
+   ],
+   "area_pct": [
+    1.62,
+    11.51
+   ]
+  },
+  "dominant": "angle_deg",
+  "curve": [
+   0.0,
+   0.17,
+   0.78,
+   1.01,
+   1.0,
+   0.99,
+   0.97,
+   0.99,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "bezier": [
+   0.43,
+   1.28,
+   0.0,
+   0.96
+  ],
+  "fit_rmse": 0.051,
+  "shape": "ease-out (fast start, long settle)"
+ },
+ {
+  "name": "polaroid-flip",
+  "mode": "settle",
+  "t": [
+   7.5,
+   8.5
+  ],
+  "fps": 30.0,
+  "frames": 31,
+  "duration_ms": 1033,
+  "channels": {
+   "closeness_to_end": [
+    0.0,
+    0.91
+   ]
+  },
+  "dominant": "closeness_to_end",
+  "curve": [
+   0.0,
+   0.02,
+   -0.02,
+   0.06,
+   -0.06,
+   -0.05,
+   -0.04,
+   0.05,
+   0.23,
+   0.57,
+   1.0
+  ],
+  "bezier": [
+   0.52,
+   0.12,
+   0.66,
+   -0.61
+  ],
+  "fit_rmse": 0.022,
+  "shape": "ease-in (slow start, fast end)"
+ },
+ {
+  "name": "tape-label",
+  "mode": "enter",
+  "t": [
+   17.95,
+   18.6
+  ],
+  "fps": 30.0,
+  "frames": 21,
+  "duration_ms": 700,
+  "channels": {
+   "x_pct": [
+    NaN,
+    53.65
+   ],
+   "y_pct": [
+    NaN,
+    92.96
+   ],
+   "size_pct": [
+    NaN,
+    28.79
+   ],
+   "height_pct": [
+    NaN,
+    14.08
+   ],
+   "width_pct": [
+    NaN,
+    62.29
+   ],
+   "angle_deg": [
+    NaN,
+    1.05
+   ],
+   "area_pct": [
+    NaN,
+    8.31
+   ]
+  },
+  "dominant": "width_pct",
+  "curve": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   -0.0,
+   0.15,
+   0.44,
+   0.61,
+   0.75,
+   0.88,
+   1.0
+  ],
+  "bezier": [
+   0.89,
+   -0.02,
+   0.11,
+   0.01
+  ],
+  "fit_rmse": 0.005,
+  "shape": "ease-in (slow start, fast end)"
+ },
+ {
+  "name": "screen-in",
+  "mode": "enter",
+  "t": [
+   21.35,
+   22.3
+  ],
+  "fps": 30.0,
+  "frames": 29,
+  "duration_ms": 967,
+  "channels": {
+   "x_pct": [
+    74.07,
+    41.86
+   ],
+   "y_pct": [
+    50.52,
+    47.91
+   ],
+   "size_pct": [
+    14.3,
+    12.36
+   ],
+   "height_pct": [
+    64.77,
+    44.96
+   ],
+   "width_pct": [
+    96.35,
+    86.56
+   ],
+   "angle_deg": [
+    70.16,
+    5.74
+   ],
+   "area_pct": [
+    2.04,
+    1.53
+   ]
+  },
+  "dominant": "angle_deg",
+  "curve": [
+   -0.0,
+   0.01,
+   -0.24,
+   1.85,
+   2.39,
+   2.24,
+   2.21,
+   2.19,
+   1.86,
+   0.29,
+   1.0
+  ],
+  "bezier": [
+   0.45,
+   -0.68,
+   0.0,
+   2.63
+  ],
+  "fit_rmse": 0.311,
+  "shape": "overshoot (goes past, settles back)"
+ },
+ {
+  "name": "ui-card-rise",
+  "mode": "enter",
+  "t": [
+   35.6,
+   36.4
+  ],
+  "fps": 30.0,
+  "frames": 25,
+  "duration_ms": 833,
+  "channels": {
+   "x_pct": [
+    68.76,
+    58.52
+   ],
+   "y_pct": [
+    54.58,
+    50.01
+   ],
+   "size_pct": [
+    13.36,
+    22.42
+   ],
+   "height_pct": [
+    57.39,
+    57.33
+   ],
+   "width_pct": [
+    40.73,
+    72.29
+   ],
+   "angle_deg": [
+    -85.05,
+    80.88
+   ],
+   "area_pct": [
+    1.79,
+    5.03
+   ]
+  },
+  "dominant": "angle_deg",
+  "curve": [
+   0.0,
+   0.83,
+   0.99,
+   1.01,
+   1.0,
+   0.99,
+   1.0,
+   0.98,
+   0.99,
+   1.01,
+   1.0
+  ],
+  "bezier": [
+   0.19,
+   1.5,
+   0.0,
+   0.87
+  ],
+  "fit_rmse": 0.034,
+  "shape": "ease-out (fast start, long settle)"
+ },
+ {
+  "name": "cell-pan",
+  "mode": "camera",
+  "t": [
+   9.2,
+   10.6
+  ],
+  "fps": 30.0,
+  "frames": 43,
+  "duration_ms": 1433,
+  "channels": {
+   "zoom": [
+    1.0,
+    0.47
+   ],
+   "rotate_deg": [
+    0.0,
+    1.32
+   ],
+   "pan_x_pct": [
+    0.0,
+    34.58
+   ],
+   "pan_y_pct": [
+    0.0,
+    -54.15
+   ]
+  },
+  "dominant": "pan_y_pct",
+  "curve": [
+   -0.0,
+   0.55,
+   0.95,
+   1.18,
+   1.28,
+   1.29,
+   1.21,
+   1.13,
+   1.11,
+   1.05,
+   1.0
+  ],
+  "bezier": [
+   0.33,
+   1.85,
+   0.39,
+   1.22
+  ],
+  "fit_rmse": 0.021,
+  "shape": "overshoot (goes past, settles back)"
+ }
+]

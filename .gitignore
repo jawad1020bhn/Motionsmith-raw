@@ -1,0 +1,6 @@
+# No zip archives in the repository (all archives extracted, runtime installed in ~/.framewright)
+*.zip
+*.zip.*
+.env
+node_modules/
+cache/

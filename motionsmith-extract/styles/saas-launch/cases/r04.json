@@ -1,0 +1,716 @@
+{
+ "reel": "r04",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16",
+  "fps": 30,
+  "duration_s": 12.27,
+  "audio": true,
+  "music": false,
+  "notes": "effect breakdown wrapper: white page, 'Video' card (490x605, ~68% width) over a static DAW screenshot; full frame never cuts, all cuts inside the card"
+ },
+ "type": "effect-breakdown",
+ "sub_look": "iOS dark-glass data: near-black plum canvas with lavender top vignette, white SF-style type and ring strokes, colour only from data (cyan/blue/amber) and one red-magenta lock glow at the climax",
+ "palette": [
+  "#080508",
+  "#19161b",
+  "#2b2532",
+  "#3b3544",
+  "#464449",
+  "#faf9fa",
+  "#4fcde3",
+  "#85f3fe",
+  "#2099fc",
+  "#fdaa11",
+  "#720f3a",
+  "#710f53",
+  "#242226",
+  "#fdfdfd"
+ ],
+ "fonts": [
+  {
+   "role": "UI labels + numerals",
+   "look": "SF Pro-like grotesk, bold numerals, fixed-width digits",
+   "lookalike": "Inter (OFL) with tabular nums"
+  },
+  {
+   "role": "wordmark",
+   "look": "rounded geometric, O-ring plus lowercase 'pal'",
+   "lookalike": "unclear"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "data-hook",
+   "t0": 0.0,
+   "t1": 1.73
+  },
+  {
+   "beat": "metrics",
+   "t0": 1.73,
+   "t1": 5.73
+  },
+  {
+   "beat": "feature-block",
+   "t0": 5.73,
+   "t1": 8.45
+  },
+  {
+   "beat": "action",
+   "t0": 8.45,
+   "t1": 10.0
+  },
+  {
+   "beat": "logo",
+   "t0": 10.0,
+   "t1": 11.53
+  },
+  {
+   "beat": "credit",
+   "t0": 11.53,
+   "t1": 12.27
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 1.73,
+   "beat": "data-hook",
+   "screen": "dark dashboard panel tilted back in 3D; bars grow in stagger, Thursday bar fills cyan with amber cap; stacked mini-chart scrolls up",
+   "technique": "3d-tilt-dashboard + bar-grow-stagger + highlight-bar-fill",
+   "text_anim": "'Today, 20 October' / '11h 22m' ride with the panel",
+   "camera": "push-in zoom 1.0->1.78, pan up 61%, left 24%, roll 0->3.5deg, panel un-tilts; last ~150 ms accelerate with motion blur",
+   "transition_in": "video start",
+   "transition_out": "hard cut at 1.733 after whip blur",
+   "colour": "bars #464449 on #19161b, highlight #4fcde3->#85f3fe, cap #fdaa11, mini-bars #2099fc",
+   "dur_ms": 1733,
+   "easing": "two-stage: ease-out rise 0-0.6 s, ease-in whip 1.4-1.73 s (fit rmse 0.07 rejected)",
+   "sfx": [
+    {
+     "t": 0.12,
+     "type": "low whoosh",
+     "lead_ms": 0
+    },
+    {
+     "t": 0.18,
+     "type": "count ticks sparse",
+     "lead_ms": 0
+    },
+    {
+     "t": 1.76,
+     "type": "swell into cut",
+     "lead_ms": -30
+    }
+   ]
+  },
+  {
+   "t0": 1.73,
+   "t1": 2.25,
+   "beat": "metrics",
+   "screen": "one pill outline blurs in; white progress stroke draws clockwise from top-centre; counter 7->47; 'Sleep' label",
+   "technique": "ring-stroke-count",
+   "text_anim": "counter ~70 numbers/s, fixed-width digits; label opacity 0->1 over ~120 ms, ~120 ms after stroke start",
+   "camera": "static",
+   "transition_in": "hard cut from whip",
+   "transition_out": "continuous",
+   "colour": "stroke #faf9fa with soft glow, pill #19161b",
+   "dur_ms": 520,
+   "easing": "stroke 0->~70% perimeter in ~500 ms ease-out",
+   "sfx": [
+    {
+     "t": 1.87,
+     "type": "count-tick bed 77 ms interval, 7-10 kHz",
+     "lead_ms": -140
+    }
+   ]
+  },
+  {
+   "t0": 2.2,
+   "t1": 3.05,
+   "beat": "metrics",
+   "screen": "Sleep pill (to 67) slides left, Focus pill enters right counting 35->42",
+   "technique": "carousel-pan",
+   "text_anim": "counter roll, label fade",
+   "camera": "pan x 0->-48% card, roll -1.4deg",
+   "transition_in": "continuous",
+   "transition_out": "continuous",
+   "colour": "same",
+   "dur_ms": 900,
+   "easing": "cubic-bezier(0.52,0.15,0.31,0.93)",
+   "sfx": [
+    {
+     "t": 2.2,
+     "type": "tick bed continues; airy layer -33 dB, no whoosh on pan",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 3.33,
+   "t1": 3.93,
+   "beat": "metrics",
+   "screen": "pull-back: Sleep 67, Focus 42, Rest 20->21 share the frame",
+   "technique": "pull-back-reveal",
+   "text_anim": "Rest counter finishes",
+   "camera": "zoom 0.99->0.68, pan +9% x, +22% y",
+   "transition_in": "continuous",
+   "transition_out": "continuous",
+   "colour": "same",
+   "dur_ms": 600,
+   "easing": "cubic-bezier(0.37,0.2,0.44,0.82)",
+   "sfx": [
+    {
+     "t": 3.48,
+     "type": "mid whoosh",
+     "lead_ms": 120
+    }
+   ]
+  },
+  {
+   "t0": 4.2,
+   "t1": 5.2,
+   "beat": "metrics",
+   "screen": "stubs grow from each pill and join into one bracket with centre stem; 'Score' + ghosted 64 sharpens while counting to 69 with small up-triangle",
+   "technique": "connector-bracket-merge + score-count-sharpen",
+   "text_anim": "score opacity ~0.2->1 and de-blur while counting 64->69 (~6 numbers / 400 ms); triangle with last number; numerals ~11% card height",
+   "camera": "slow drift down ~8%",
+   "transition_in": "continuous",
+   "transition_out": "continuous",
+   "colour": "white strokes, score #faf9fa, 'Score' grey",
+   "dur_ms": 1000,
+   "easing": "bracket ~450 ms; settle flat to ~70% then ease-in (0.76,0.11,0.72,-0.39)",
+   "sfx": [
+    {
+     "t": 4.72,
+     "type": "granular tonal sweep with grains",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 5.2,
+   "t1": 5.73,
+   "beat": "metrics",
+   "screen": "hold on Score, group blurs, doubles, drifts down/smaller",
+   "technique": "blur-dissolve-out",
+   "text_anim": "none",
+   "camera": "slight pull-down",
+   "transition_in": "-",
+   "transition_out": "blur-smear cut at 5.733",
+   "colour": "same",
+   "dur_ms": 530,
+   "easing": "~330 ms blur ramp",
+   "sfx": [
+    {
+     "t": 5.6,
+     "type": "short dark swell",
+     "lead_ms": 130
+    }
+   ]
+  },
+  {
+   "t0": 5.73,
+   "t1": 6.33,
+   "beat": "feature-block",
+   "screen": "Instagram icon drops onto grey radial glow; white stroke traces its rounded square from ~6.07",
+   "technique": "icon-drop + border-trace",
+   "text_anim": "none",
+   "camera": "icon y 18%->30.5%, motion blur first 2 frames",
+   "transition_in": "blur cut",
+   "transition_out": "continuous",
+   "colour": "vignette #3b3544, Instagram gradient",
+   "dur_ms": 600,
+   "easing": "467 ms fast-start long settle, bezier (0.51,0.95,0.5,0.62)",
+   "sfx": [
+    {
+     "t": 6.12,
+     "type": "bright sparkle tick",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 6.33,
+   "t1": 6.8,
+   "beat": "feature-block",
+   "screen": "icon dark-tints, white lock glyph, red-magenta bloom behind, blurred lavender shockwave ring expands past card edges; bg to near black",
+   "technique": "lock-bloom-shockwave",
+   "text_anim": "none",
+   "camera": "static",
+   "transition_in": "-",
+   "transition_out": "-",
+   "colour": "glow #720f3a/#710f53, ring ~#b0a0c0 ~50% opacity",
+   "dur_ms": 470,
+   "easing": "ring ~400 ms fast-out (iris fit rmse 0.126 rejected)",
+   "sfx": [
+    {
+     "t": 6.32,
+     "type": "hit impact (loudest), hard-cut tail at ~7.0 then ~150 ms silence",
+     "lead_ms": 45
+    }
+   ]
+  },
+  {
+   "t0": 6.8,
+   "t1": 7.7,
+   "beat": "feature-block",
+   "screen": "hold on locked icon; 'Blocked apps', 'Unblock', 'Rules >' fade in from 7.3",
+   "technique": "text-fade-stagger",
+   "text_anim": "labels fade ~150 ms each, stagger ~100-150 ms, no slide",
+   "camera": "static",
+   "transition_in": "-",
+   "transition_out": "-",
+   "colour": "white title, grey 'Unblock'",
+   "dur_ms": 900,
+   "easing": "-",
+   "sfx": [
+    {
+     "t": 7.1,
+     "type": "silence then low riser start",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 7.7,
+   "t1": 8.45,
+   "beat": "feature-block",
+   "screen": "zoom-out to full layout; outlined locked icon, dark glass rules card rises (calendar->shield, '7h left', 'Work Time', 'Block')",
+   "technique": "zoom-out-reveal + ui-card-rise",
+   "text_anim": "none",
+   "camera": "zoom 1.0->0.63, pan +12% x, -7% y",
+   "transition_in": "-",
+   "transition_out": "-",
+   "colour": "glass card #242226 with lighter top edge",
+   "dur_ms": 800,
+   "easing": "cubic-bezier(0.58,0.23,0.18,0.84)",
+   "sfx": [
+    {
+     "t": 7.92,
+     "type": "riser-whoosh",
+     "lead_ms": 60
+    }
+   ]
+  },
+  {
+   "t0": 8.45,
+   "t1": 8.85,
+   "beat": "action",
+   "screen": "rules toggle switches, '7h left' pill shifts",
+   "technique": "toggle-flip",
+   "text_anim": "none",
+   "camera": "slow pull-back",
+   "transition_in": "-",
+   "transition_out": "-",
+   "colour": "same",
+   "dur_ms": 400,
+   "easing": "~300 ms",
+   "sfx": [
+    {
+     "t": 8.61,
+     "type": "glitch/granular ticks x4 ~80 ms apart",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 8.85,
+   "t1": 9.3,
+   "beat": "action",
+   "screen": "rules card scales and stretches into wide lavender-glass pill; contents blur away, 'Start' resolves",
+   "technique": "card-to-button-morph",
+   "text_anim": "'Start' fades in after morph",
+   "camera": "static",
+   "transition_in": "-",
+   "transition_out": "-",
+   "colour": "pill #3b3544->#2b2532, white text",
+   "dur_ms": 467,
+   "easing": "cubic-bezier(0.66,0.01,0.52,0.21) slow start, hard landing",
+   "sfx": [
+    {
+     "t": 9.28,
+     "type": "sparkle whoosh tonal 5-16 kHz",
+     "lead_ms": -100
+    }
+   ]
+  },
+  {
+   "t0": 9.3,
+   "t1": 10.0,
+   "beat": "action",
+   "screen": "hold on Start pill, shrinks ~20% as if pressed",
+   "technique": "button-press-shrink",
+   "text_anim": "none",
+   "camera": "static",
+   "transition_in": "-",
+   "transition_out": "blur-dissolve to logo ~10.0",
+   "colour": "same",
+   "dur_ms": 700,
+   "easing": "~500 ms shrink",
+   "sfx": []
+  },
+  {
+   "t0": 10.0,
+   "t1": 11.53,
+   "beat": "logo",
+   "screen": "'Opal' wordmark at centre",
+   "technique": "logo-blur-in",
+   "text_anim": "blur-to-sharp in ~100 ms (1-3 frames)",
+   "camera": "static",
+   "transition_in": "blur-dissolve",
+   "transition_out": "hard cut",
+   "colour": "white on #080508 with lavender top glow",
+   "dur_ms": 1530,
+   "easing": "-",
+   "sfx": [
+    {
+     "t": 10.0,
+     "type": "no hit; sparkle tail decays to -50 dB",
+     "lead_ms": 0
+    }
+   ]
+  },
+  {
+   "t0": 11.53,
+   "t1": 12.27,
+   "beat": "credit",
+   "screen": "small grey 'timixeditor' credit",
+   "technique": "credit-card",
+   "text_anim": "none",
+   "camera": "static",
+   "transition_in": "hard cut",
+   "transition_out": "end",
+   "colour": "#757989 on black",
+   "dur_ms": 740,
+   "easing": "-",
+   "sfx": [
+    {
+     "t": 11.52,
+     "type": "sharp bright click",
+     "lead_ms": 10
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "carousel-pan",
+   "t0": 2.2,
+   "t1": 3.05,
+   "active_ms": 900,
+   "curve": [
+    0,
+    0.04,
+    0.12,
+    0.25,
+    0.45,
+    0.66,
+    0.81,
+    0.9,
+    0.95,
+    0.98,
+    1
+   ],
+   "bezier": [
+    0.52,
+    0.15,
+    0.31,
+    0.93
+   ],
+   "from_to": "pan x 0 -> -48% card, roll -1.4deg",
+   "notes": "camera mode rmse 0.001; symmetric S, rests longer on exit"
+  },
+  {
+   "name": "pull-back-reveal",
+   "t0": 3.33,
+   "t1": 3.93,
+   "active_ms": 600,
+   "curve": [
+    0,
+    0.07,
+    0.18,
+    0.31,
+    0.46,
+    0.61,
+    0.73,
+    0.83,
+    0.9,
+    0.96,
+    1
+   ],
+   "bezier": [
+    0.37,
+    0.2,
+    0.44,
+    0.82
+   ],
+   "from_to": "zoom 0.99 -> 0.68, pan +9% x, +22% y",
+   "notes": "rmse 0.001"
+  },
+  {
+   "name": "zoom-out-reveal",
+   "t0": 7.7,
+   "t1": 8.45,
+   "active_ms": 800,
+   "curve": [
+    0,
+    0.05,
+    0.13,
+    0.26,
+    0.5,
+    0.71,
+    0.83,
+    0.9,
+    0.94,
+    0.98,
+    1
+   ],
+   "bezier": [
+    0.58,
+    0.23,
+    0.18,
+    0.84
+   ],
+   "from_to": "zoom 1.0 -> 0.63, pan +12% x, -7% y",
+   "notes": "rmse 0.001; steeper middle than the pull-back"
+  },
+  {
+   "name": "icon-drop",
+   "t0": 5.75,
+   "t1": 6.15,
+   "active_ms": 467,
+   "curve": [
+    0,
+    0.17,
+    0.35,
+    0.5,
+    0.62,
+    0.71,
+    0.77,
+    0.82,
+    0.86,
+    0.93,
+    1
+   ],
+   "bezier": [
+    0.51,
+    0.95,
+    0.5,
+    0.62
+   ],
+   "from_to": "y 18.3% -> 30.5% card, size ~21%",
+   "notes": "enter mode rmse 0.005; motion-blurred first frames"
+  },
+  {
+   "name": "card-to-button-morph",
+   "t0": 8.85,
+   "t1": 9.25,
+   "active_ms": 467,
+   "curve": [
+    0,
+    0.01,
+    0.02,
+    0.03,
+    0.06,
+    0.14,
+    0.27,
+    0.44,
+    0.64,
+    0.84,
+    1
+   ],
+   "bezier": [
+    0.66,
+    0.01,
+    0.52,
+    0.21
+   ],
+   "from_to": "rules card ~35% wide -> Start pill ~82% wide, ~10% tall",
+   "notes": "settle mode rmse 0.007; hard landing on the sparkle whoosh"
+  },
+  {
+   "name": "chart-3d-push-whip",
+   "t0": 0.0,
+   "t1": 1.73,
+   "active_ms": 1733,
+   "curve": [
+    0,
+    -0.03,
+    -0.07,
+    -0.01,
+    0.18,
+    0.34,
+    0.41,
+    0.45,
+    0.5,
+    0.59,
+    1
+   ],
+   "bezier": null,
+   "from_to": "zoom 1.0 -> 1.78, pan y -61%, x -24%, roll 3.5deg, tilt flattens",
+   "notes": "from strips (rmse 0.07 rejected); ~40% of zoom in last 5 frames"
+  },
+  {
+   "name": "ring-stroke-count",
+   "t0": 1.74,
+   "t1": 2.4,
+   "active_ms": 600,
+   "curve": null,
+   "bezier": null,
+   "from_to": "stroke 0 -> ~75% perimeter, counter 0 -> 61",
+   "notes": "from strips: outline at +0, stroke head top-right +60 ms, label + readable number +120 ms"
+  },
+  {
+   "name": "lock-bloom-shockwave",
+   "t0": 6.33,
+   "t1": 6.73,
+   "active_ms": 400,
+   "curve": null,
+   "bezier": null,
+   "from_to": "ring radius ~0.25 -> beyond card, opacity ~0.6 -> 0",
+   "notes": "soft blurred annulus ~15 px blur; red glow stays after ring leaves"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "ring-stroke-count",
+   "name": "Ring pill stroke + counter",
+   "description": "Pill outline blurs in, white stroke draws clockwise from top-centre while a fixed-width counter rolls; label fades in after.",
+   "numbers": "stroke ~500 ms ease-out to ~70-75%; counter ~70 numbers/s; label +120 ms, 120 ms fade",
+   "sfx": "steady tick bed 77 ms interval (13/s), 7-10 kHz, not 1 tick per number"
+  },
+  {
+   "id": "connector-bracket-merge",
+   "name": "Bracket merge into parent score",
+   "description": "Stubs grow from each child metric and join into one bracket with a stem; parent score above de-blurs while counting up.",
+   "numbers": "bracket ~450 ms; score 64->69 in 400 ms, opacity 0.2->1",
+   "sfx": "granular tonal sweep peaking on the join"
+  },
+  {
+   "id": "camera-continuity",
+   "name": "Camera-only continuity inside a chapter",
+   "description": "Pan, pull-back and drift link three UI states with no cuts; hard cuts reserved for chapter changes.",
+   "numbers": "pan 900 ms (0.52,0.15,0.31,0.93); pull-back 600 ms (0.37,0.2,0.44,0.82); zoom-out 800 ms (0.58,0.23,0.18,0.84)",
+   "sfx": "whoosh on zooms only, none on the pan"
+  },
+  {
+   "id": "lock-bloom-shockwave",
+   "name": "Lock bloom + shockwave climax",
+   "description": "Icon tints dark, lock glyph appears, red-magenta bloom behind, blurred annulus shockwave expands past frame; bg darkens.",
+   "numbers": "ring ~400 ms; only red in the piece; 0.9 s hold after",
+   "sfx": "loudest event: hit impact leading pulse by ~45 ms, tail cut hard, ~150 ms silence"
+  },
+  {
+   "id": "card-to-button-morph",
+   "name": "Card to CTA button morph",
+   "description": "Rules card stretches into a wide glass pill, contents blur out, 'Start' resolves; then a press shrink.",
+   "numbers": "467 ms, (0.66,0.01,0.52,0.21); press shrink ~20% over ~500 ms",
+   "sfx": "sparkle whoosh peaking on settle"
+  },
+  {
+   "id": "3d-tilt-dashboard",
+   "name": "3D-tilted dashboard push and whip",
+   "description": "Chart panel tilted back rises and flattens while bars pop in stagger, then motion-blurred whip into hard cut.",
+   "numbers": "1733 ms; zoom 1.0->1.78, roll 3.5deg; bar steps ~157 ms",
+   "sfx": "low whoosh on entrance, swell peaking +30 ms after the cut"
+  },
+  {
+   "id": "icon-drop-trace",
+   "name": "Icon drop + border trace",
+   "description": "App icon drops onto a radial glow with motion blur; thin white stroke traces its rounded square.",
+   "numbers": "467 ms drop, y 18%->30.5%",
+   "sfx": "bright sparkle tick on trace start"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "3D chart entrance",
+   "type": "big low whoosh",
+   "gain_db": -6,
+   "lead_s": 0.14
+  },
+  {
+   "event": "chart values / ring counters",
+   "type": "count-tick bed",
+   "gain_db": -18,
+   "lead_s": 0.0
+  },
+  {
+   "event": "whip into cut",
+   "type": "swell",
+   "gain_db": -8,
+   "lead_s": 0.96
+  },
+  {
+   "event": "pull-back reveal",
+   "type": "mid whoosh",
+   "gain_db": -8,
+   "lead_s": 0.97
+  },
+  {
+   "event": "bracket merge",
+   "type": "granular tonal sweep",
+   "gain_db": -10,
+   "lead_s": 0.45
+  },
+  {
+   "event": "blur cut to icon",
+   "type": "short dark swell",
+   "gain_db": -8,
+   "lead_s": 0.12
+  },
+  {
+   "event": "border trace",
+   "type": "sparkle tick",
+   "gain_db": -14,
+   "lead_s": 0.08
+  },
+  {
+   "event": "lock + shockwave",
+   "type": "hit impact",
+   "gain_db": -3,
+   "lead_s": 0.06
+  },
+  {
+   "event": "Blocked-apps zoom-out",
+   "type": "riser-whoosh",
+   "gain_db": -6,
+   "lead_s": 0.84
+  },
+  {
+   "event": "toggle flip",
+   "type": "glitch/granular ticks",
+   "gain_db": -14,
+   "lead_s": 0.06
+  },
+  {
+   "event": "card->Start morph",
+   "type": "sparkle whoosh",
+   "gain_db": -9,
+   "lead_s": 0.45
+  },
+  {
+   "event": "credit cut",
+   "type": "click",
+   "gain_db": -8,
+   "lead_s": 0.01
+  }
+ ],
+ "stats": {
+  "move_median_ms": 600,
+  "still_ratio": "unclear",
+  "shots": 15,
+  "hits_per_s": 1.0,
+  "notes": "derived from r04.md: 15 shot rows / 6 beats; ~12 designed events in 12.27 s; no music; onset density 2.04/s incl. layers; move median from the 8 measured/estimated moves; still ratio not in r04.md"
+ },
+ "lessons": [
+  "Let numbers tell the story: ring counters summed by a bracket into one score reads data -> insight with no copy.",
+  "Link scenes inside a chapter with camera moves only; save hard cuts for chapter changes.",
+  "Reserve one accent colour, the loudest sound and a silence gap for a single climax (the lock).",
+  "Use a steady ~77 ms tick bed under counters instead of one tick per digit.",
+  "Lead motion with sound by 30-130 ms (impact -45 ms, riser -60 ms, swell into cuts).",
+  "No hit on the logo: let a sparkle tail decay for a calm premium end.",
+  "Avoid: the breakdown wrapper (card uses ~32% of frame) and the blur-smear cut that doubles text."
+ ]
+}

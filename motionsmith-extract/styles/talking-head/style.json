@@ -1,0 +1,511 @@
+{
+  "id": "talking-head",
+  "sfx": {
+    "music": "forbidden",
+    "voice": "the voice is the bed: nothing loud under words",
+    "events": [
+      {
+        "id": "pop",
+        "when": "tags, logo, keyword pop",
+        "lead_s": 0.03,
+        "gain_db": -12
+      },
+      {
+        "id": "whoosh",
+        "when": "inserts in, whips, stage switches",
+        "lead_s": 0.13,
+        "gain_db": -14
+      },
+      {
+        "id": "low_hit",
+        "when": "giant word settles, cold-open cut",
+        "lead_s": 0,
+        "gain_db": -10
+      },
+      {
+        "id": "click",
+        "when": "UI clicks in demos",
+        "lead_s": 0,
+        "gain_db": -14
+      },
+      {
+        "id": "shimmer",
+        "when": "prop glow, logo",
+        "lead_s": 0.05,
+        "gain_db": -16
+      }
+    ],
+    "true_peak_db": -1,
+    "loudness_lufs": -14
+  },
+  "name": "Talking Head",
+  "tags": [
+    "talking-head",
+    "presenter",
+    "podcast",
+    "captions",
+    "creator",
+    "founder",
+    "split-screen",
+    "b-roll",
+    "no-music",
+    "sfx-only"
+  ],
+  "files": {
+    "sound.md": "sound-effect system (no music): events, leads, levels",
+    "recipe.md": "short summary, taste library, contact sheet and where to start",
+    "review.md": "self-review checklist, target stats, anti-slop list",
+    "frames.jpg": "contact sheet: settled reference frames labelled reel / time / technique (the quality bar, not content to copy)",
+    "prompts.md": "image/plate prompts for AI inserts and backgrounds",
+    "style.json": "machine-readable tokens",
+    "lib/core.js": "runtime: lib/core.js",
+    "lib/draw.js": "runtime: lib/draw.js",
+    "DIRECTION.md": "the brain: genre fit, principles, beat guide, sub-looks, twist menu, never-list, planning steps",
+    "cases/r01.json": "reference breakdown r01.json",
+    "cases/r02.json": "reference breakdown r02.json",
+    "cases/r03.json": "reference breakdown r03.json",
+    "cases/r04.json": "reference breakdown r04.json",
+    "cases/r05.json": "reference breakdown r05.json",
+    "cases/r06.json": "reference breakdown r06.json",
+    "cases/r07.json": "reference breakdown r07.json",
+    "cases/r08.json": "reference breakdown r08.json",
+    "cases/r09.json": "reference breakdown r09.json",
+    "lib/render.mjs": "runtime: lib/render.mjs",
+    "lib/review.mjs": "runtime: lib/review.mjs",
+    "lib/sfx_mix.mjs": "runtime: lib/sfx_mix.mjs",
+    "lib/package.json": "runtime: lib/package.json",
+    "refs/r01/cuts.txt": "r01 cut times (s)",
+    "refs/r02/cuts.txt": "r02 cut times (s)",
+    "refs/r03/cuts.txt": "r03 cut times (s)",
+    "refs/r04/cuts.txt": "r04 cut times (s)",
+    "refs/r05/cuts.txt": "r05 cut times (s)",
+    "refs/r06/cuts.txt": "r06 cut times (s)",
+    "refs/r07/cuts.txt": "r07 cut times (s)",
+    "refs/r08/cuts.txt": "r08 cut times (s)",
+    "refs/r09/cuts.txt": "r09 cut times (s)",
+    "refs/r01/info.json": "r01 format, fps, length",
+    "refs/r01/sheet.jpg": "r01 contact sheet, 4 frames per second (read with cases/r01.json; grey tiles are hidden on purpose)",
+    "refs/r02/info.json": "r02 format, fps, length",
+    "refs/r02/sheet.jpg": "r02 contact sheet, 4 frames per second (read with cases/r02.json; grey tiles are hidden on purpose)",
+    "refs/r03/info.json": "r03 format, fps, length",
+    "refs/r03/sheet.jpg": "r03 contact sheet, 4 frames per second (read with cases/r03.json; grey tiles are hidden on purpose)",
+    "refs/r04/info.json": "r04 format, fps, length",
+    "refs/r04/sheet.jpg": "r04 contact sheet, 4 frames per second (read with cases/r04.json; grey tiles are hidden on purpose)",
+    "refs/r05/info.json": "r05 format, fps, length",
+    "refs/r05/sheet.jpg": "r05 contact sheet, 4 frames per second (read with cases/r05.json; grey tiles are hidden on purpose)",
+    "refs/r06/info.json": "r06 format, fps, length",
+    "refs/r06/sheet.jpg": "r06 contact sheet, 4 frames per second (read with cases/r06.json; grey tiles are hidden on purpose)",
+    "refs/r07/info.json": "r07 format, fps, length",
+    "refs/r07/sheet.jpg": "r07 contact sheet, 4 frames per second (read with cases/r07.json; grey tiles are hidden on purpose)",
+    "refs/r08/info.json": "r08 format, fps, length",
+    "refs/r08/sheet.jpg": "r08 contact sheet, 4 frames per second (read with cases/r08.json; grey tiles are hidden on purpose)",
+    "refs/r09/info.json": "r09 format, fps, length",
+    "refs/r09/sheet.jpg": "r09 contact sheet, 4 frames per second (read with cases/r09.json; grey tiles are hidden on purpose)",
+    "fonts/OFL-Anton.txt": "SIL Open Font License",
+    "fonts/OFL-Inter.txt": "SIL Open Font License",
+    "refs/r01/strips.jpg": "r01 motion strip for a signature move (image)",
+    "refs/r02/strips.jpg": "r02 motion strip for a signature move (image)",
+    "refs/r03/strips.jpg": "r03 motion strip for a signature move (image)",
+    "refs/r03/track.json": "r03 tracked curves of the signature moves (data)",
+    "refs/r04/strips.jpg": "r04 motion strip for a signature move (image)",
+    "refs/r04/track.json": "r04 tracked curves of the signature moves (data)",
+    "refs/r05/strips.jpg": "r05 motion strip for a signature move (image)",
+    "refs/r05/track.json": "r05 tracked curves of the signature moves (data)",
+    "refs/r06/strips.jpg": "r06 motion strip for a signature move (image)",
+    "refs/r06/track.json": "r06 tracked curves of the signature moves (data)",
+    "refs/r07/strips.jpg": "r07 motion strip for a signature move (image)",
+    "refs/r07/track.json": "r07 tracked curves of the signature moves (data)",
+    "refs/r08/strips.jpg": "r08 motion strip for a signature move (image)",
+    "refs/r08/track.json": "r08 tracked curves of the signature moves (data)",
+    "refs/r09/strips.jpg": "r09 motion strip for a signature move (image)",
+    "refs/r09/track.json": "r09 tracked curves of the signature moves (data)",
+    "techniques/INDEX.md": "technique families table",
+    "cases/aggregate.json": "cross-reference statistics from all cases",
+    "refs/r01/motion.json": "r01 measured motion per frame (moves, stills)",
+    "refs/r01/strips.json": "r01 motion strip for a signature move (data)",
+    "refs/r02/motion.json": "r02 measured motion per frame (moves, stills)",
+    "refs/r02/strips.json": "r02 motion strip for a signature move (data)",
+    "refs/r03/motion.json": "r03 measured motion per frame (moves, stills)",
+    "refs/r03/strips.json": "r03 motion strip for a signature move (data)",
+    "refs/r04/motion.json": "r04 measured motion per frame (moves, stills)",
+    "refs/r04/strips.json": "r04 motion strip for a signature move (data)",
+    "refs/r05/motion.json": "r05 measured motion per frame (moves, stills)",
+    "refs/r05/strips.json": "r05 motion strip for a signature move (data)",
+    "refs/r06/motion.json": "r06 measured motion per frame (moves, stills)",
+    "refs/r06/strips.json": "r06 motion strip for a signature move (data)",
+    "refs/r07/motion.json": "r07 measured motion per frame (moves, stills)",
+    "refs/r07/strips.json": "r07 motion strip for a signature move (data)",
+    "refs/r08/motion.json": "r08 measured motion per frame (moves, stills)",
+    "refs/r08/strips.json": "r08 motion strip for a signature move (data)",
+    "refs/r09/motion.json": "r09 measured motion per frame (moves, stills)",
+    "refs/r09/strips.json": "r09 motion strip for a signature move (data)",
+    "techniques/logo-pop.md": "technique: logo-pop",
+    "fonts/Anton-Regular.ttf": "font (OFL): Anton-Regular.ttf",
+    "fonts/Inter-Variable.ttf": "font (OFL): Inter-Variable.ttf",
+    "refs/r01/strips_only.jpg": "r01 motion strip for a signature move (image)",
+    "refs/r02/strips_only.jpg": "r02 motion strip for a signature move (image)",
+    "refs/r03/strips_only.jpg": "r03 motion strip for a signature move (image)",
+    "refs/r04/strips_only.jpg": "r04 motion strip for a signature move (image)",
+    "refs/r05/strips_only.jpg": "r05 motion strip for a signature move (image)",
+    "refs/r06/strips_only.jpg": "r06 motion strip for a signature move (image)",
+    "refs/r07/strips_only.jpg": "r07 motion strip for a signature move (image)",
+    "refs/r08/strips_only.jpg": "r08 motion strip for a signature move (image)",
+    "refs/r09/strips_only.jpg": "r09 motion strip for a signature move (image)",
+    "fonts/OFL-ArchivoBlack.txt": "SIL Open Font License",
+    "techniques/graphic-beat.md": "technique: graphic-beat",
+    "techniques/split-layout.md": "technique: split-layout",
+    "fonts/OFL-KaushanScript.txt": "SIL Open Font License",
+    "techniques/walk-and-talk.md": "technique: walk-and-talk",
+    "techniques/authority-card.md": "technique: authority-card",
+    "techniques/caption-system.md": "technique: caption-system",
+    "techniques/graphic-insert.md": "technique: graphic-insert",
+    "fonts/OFL-PlayfairDisplay.txt": "SIL Open Font License",
+    "fonts/ArchivoBlack-Regular.ttf": "font (OFL): ArchivoBlack-Regular.ttf",
+    "techniques/podcast-multicam.md": "technique: podcast-multicam",
+    "techniques/prop-icon-on-mic.md": "technique: prop-icon-on-mic",
+    "fonts/KaushanScript-Regular.ttf": "font (OFL): KaushanScript-Regular.ttf",
+    "techniques/giant-word-behind.md": "technique: giant-word-behind",
+    "techniques/label-tags-around.md": "technique: label-tags-around",
+    "techniques/cinematic-cold-open.md": "technique: cinematic-cold-open",
+    "fonts/PlayfairDisplay-Variable.ttf": "font (OFL): PlayfairDisplay-Variable.ttf",
+    "techniques/presenter-cutout-stage.md": "technique: presenter-cutout-stage",
+    "fonts/PlayfairDisplay-Italic-Variable.ttf": "font (OFL): PlayfairDisplay-Italic-Variable.ttf"
+  },
+  "fonts": [
+    {
+      "use": "all captions and labels",
+      "file": "fonts/Inter-Variable.ttf",
+      "role": "captions",
+      "family": "Inter",
+      "licence": "OFL",
+      "weights": [
+        400,
+        700,
+        900
+      ]
+    },
+    {
+      "use": "giant word behind the talker, board words",
+      "file": "fonts/Anton-Regular.ttf",
+      "role": "giant word",
+      "family": "Anton",
+      "licence": "OFL",
+      "weights": [
+        400
+      ]
+    },
+    {
+      "use": "tags, keyword pops",
+      "file": "fonts/ArchivoBlack-Regular.ttf",
+      "role": "heavy statement",
+      "family": "Archivo Black",
+      "licence": "OFL",
+      "weights": [
+        400
+      ]
+    },
+    {
+      "use": "podcast titles, cold-open titles (r06, r09)",
+      "file": [
+        "fonts/PlayfairDisplay-Variable.ttf",
+        "fonts/PlayfairDisplay-Italic-Variable.ttf"
+      ],
+      "role": "editorial title",
+      "family": "Playfair Display",
+      "licence": "OFL",
+      "weights": [
+        400,
+        700
+      ]
+    },
+    {
+      "use": "one handwritten word or a marker note (r04)",
+      "file": "fonts/KaushanScript-Regular.ttf",
+      "role": "handwritten",
+      "family": "Kaushan Script",
+      "licence": "OFL",
+      "weights": [
+        400
+      ]
+    }
+  ],
+  "camera": {
+    "rules": [
+      "talker framed medium (chest up) or full-body seated; eyes on the upper third line",
+      "punch-in 115-130% on emphasis instead of a second camera",
+      "inserts always move (push 5-10%)",
+      "walk-and-talk: gimbal retreats, one room per line"
+    ]
+  },
+  "easing": {
+    "pop": {
+      "ms": 833,
+      "use": "logo / sticker pops (overshoot)",
+      "from": "r07 logo pop",
+      "bezier": [
+        0,
+        -0.25,
+        0.3,
+        1.71
+      ]
+    },
+    "burst": {
+      "ms": 633,
+      "from": "r05 radial burst",
+      "bezier": [
+        0.11,
+        0.81,
+        0,
+        0.93
+      ]
+    },
+    "glow_on": {
+      "ms": 833,
+      "from": "r08 key icon glow",
+      "bezier": [
+        0.19,
+        1.32,
+        0,
+        0.64
+      ]
+    },
+    "slide_in": {
+      "ms": 1533,
+      "from": "r08 icon slides in",
+      "bezier": [
+        0.02,
+        1.56,
+        0,
+        0.91
+      ]
+    },
+    "walk_push": {
+      "ms": 3033,
+      "from": "r07 walk push",
+      "bezier": [
+        0.22,
+        0.02,
+        0.65,
+        1.07
+      ]
+    },
+    "caption_cut": {
+      "ms": 0,
+      "use": "hard cut per phrase",
+      "bezier": null
+    },
+    "title_build": {
+      "ms": 1543,
+      "from": "r06 title build (near linear)",
+      "bezier": [
+        0.51,
+        0.61,
+        0.28,
+        0.46
+      ]
+    }
+  },
+  "format": {
+    "fps": 30,
+    "sizes": {
+      "vertical": [
+        1080,
+        1920
+      ],
+      "landscape": [
+        1920,
+        1080
+      ]
+    },
+    "default": "vertical",
+    "duration_s": {
+      "note": "teasers 7-14 s, talks 30-36 s",
+      "target": [
+        20,
+        45
+      ],
+      "refs_median": 20.6
+    }
+  },
+  "rhythm": {
+    "shot_ms": {
+      "p25": 1400,
+      "p75": 3700,
+      "median": 2280
+    },
+    "cuts_per_s": {
+      "talk": [
+        0.25,
+        0.4
+      ],
+      "teaser": [
+        0.8,
+        1
+      ]
+    },
+    "hits_per_s": {
+      "note": "mostly music in refs; our sfx density is lower (sound.md)",
+      "refs_median": 2.79
+    },
+    "broll_share": {
+      "range": [
+        0.15,
+        0.75
+      ],
+      "target": 0.4
+    },
+    "still_ratio": {
+      "refs": "median 0.289 (n=9)",
+      "target": 0.3,
+      "tolerance": [
+        0.1,
+        0.5
+      ]
+    },
+    "move_median_ms": {
+      "refs": "median 233, p25 167, p75 300 (n=9)",
+      "target": 250
+    }
+  },
+  "palette": {
+    "on-location": {
+      "refs": [
+        "r07"
+      ],
+      "rule": "bright real places; colourful pop captions",
+      "stone": "#999691",
+      "caption_red": "#e6372b",
+      "caption_cyan": "#2ad1e6",
+      "caption_yellow": "#ffd21a",
+      "interior_white": "#f9f9f9"
+    },
+    "split-board": {
+      "refs": [
+        "r03",
+        "r09"
+      ],
+      "type": "#ffffff",
+      "ui_peach": "#e9d2c8",
+      "card_dark": "#151915",
+      "accent_green": "#1d6b3c",
+      "backdrop_grey": "#848482"
+    },
+    "studio-talk": {
+      "refs": [
+        "r04",
+        "r06",
+        "r08"
+      ],
+      "rule": "low-key room, warm practicals, captions white with ONE accent colour",
+      "type": "#ffffff",
+      "wood": "#4f2a1d",
+      "cool_blue": "#1e1f2c",
+      "room_dark": "#090609",
+      "accent_red": "#c3122f",
+      "accent_purple": "#8b5cf6",
+      "accent_yellow": "#ffd400"
+    },
+    "designed-stage": {
+      "refs": [
+        "r01",
+        "r02",
+        "r05"
+      ],
+      "rule": "flat stages, one accent per video",
+      "type": "#ffffff",
+      "accent_red": "#c0102a",
+      "stage_dark": "#070001",
+      "stage_navy": "#0a1b38",
+      "accent_neon": "#e6ff3a",
+      "stage_white": "#fcfcfc",
+      "stage_maroon": "#440914"
+    }
+  },
+  "version": "1.0.0",
+  "sub_looks": [
+    "designed-stage",
+    "studio-talk",
+    "split-board",
+    "on-location"
+  ],
+  "timing_ms": {
+    "insert": [
+      1500,
+      5000
+    ],
+    "caption_pop": [
+      80,
+      150
+    ],
+    "move_median": 233,
+    "tag_stagger": 60,
+    "caption_card": [
+      300,
+      900
+    ],
+    "stage_switch": [
+      300,
+      600
+    ],
+    "sig_move_median": 833,
+    "giant_word_settle": [
+      500,
+      700
+    ]
+  },
+  "techniques": [
+    "caption-system",
+    "giant-word-behind",
+    "graphic-insert",
+    "presenter-cutout-stage",
+    "split-layout",
+    "podcast-multicam",
+    "label-tags-around",
+    "graphic-beat",
+    "logo-pop",
+    "cinematic-cold-open",
+    "prop-icon-on-mic",
+    "walk-and-talk",
+    "authority-card"
+  ],
+  "type_scale": {
+    "note": "refs ran captions at 2.5-4% (too small on phones, flagged in r06/r09 lessons); these sizes are a deliberate choice",
+    "unit": "fraction of frame height",
+    "vertical": {
+      "label": 0.032,
+      "title": 0.07,
+      "caption": 0.05,
+      "giant_word": [
+        0.4,
+        0.6
+      ],
+      "caption_keyword": 0.065
+    },
+    "landscape": {
+      "label": 0.045,
+      "caption": 0.07,
+      "giant_word": [
+        0.5,
+        0.75
+      ]
+    }
+  },
+  "description": "Talking-head and presenter videos for creators, founders and local businesses: one caption system, a giant word behind the speaker, split boards and screen demos, graphic inserts and podcast multicam rhythm. Sound effects only (no music). Built from 9 analysed reference reels.",
+  "transitions": {
+    "flash": {
+      "ms": 70,
+      "use": "top-card swaps, cold-open to talker"
+    },
+    "hard-cut": {
+      "use": "default between talker and inserts"
+    },
+    "whip-blur": {
+      "ms": 200,
+      "use": "walk-and-talk rooms"
+    },
+    "focus-pull": {
+      "ms": 250,
+      "use": "into the talker at the start"
+    }
+  }
+}

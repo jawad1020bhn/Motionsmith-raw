@@ -1,0 +1,395 @@
+[
+ {
+  "name": "use-rise",
+  "mode": "enter",
+  "t": [
+   0.0,
+   0.6
+  ],
+  "fps": 30.0,
+  "frames": 19,
+  "duration_ms": 633,
+  "channels": {
+   "x_pct": [
+    79.87,
+    65.23
+   ],
+   "y_pct": [
+    85.89,
+    65.18
+   ],
+   "size_pct": [
+    9.85,
+    12.55
+   ],
+   "height_pct": [
+    3.83,
+    35.89
+   ],
+   "width_pct": [
+    27.2,
+    58.63
+   ],
+   "angle_deg": [
+    0.83,
+    43.97
+   ],
+   "area_pct": [
+    0.97,
+    1.58
+   ]
+  },
+  "dominant": "y_pct",
+  "curve": [
+   -0.0,
+   0.1,
+   0.71,
+   1.22,
+   1.4,
+   1.45,
+   1.4,
+   1.27,
+   1.26,
+   1.14,
+   1.0
+  ],
+  "bezier": [
+   0.31,
+   -0.07,
+   0.0,
+   2.36
+  ],
+  "fit_rmse": 0.028,
+  "shape": "overshoot (goes past, settles back)"
+ },
+ {
+  "name": "thumb-to-card",
+  "mode": "enter",
+  "t": [
+   2.1,
+   2.5
+  ],
+  "fps": 30.0,
+  "frames": 13,
+  "duration_ms": 433,
+  "channels": {
+   "x_pct": [
+    53.19,
+    53.46
+   ],
+   "y_pct": [
+    51.17,
+    53.91
+   ],
+   "size_pct": [
+    20.24,
+    22.26
+   ],
+   "height_pct": [
+    26.79,
+    27.75
+   ],
+   "width_pct": [
+    21.73,
+    26.19
+   ],
+   "angle_deg": [
+    85.63,
+    89.08
+   ],
+   "area_pct": [
+    4.1,
+    4.95
+   ]
+  },
+  "dominant": "size_pct",
+  "curve": [
+   0.0,
+   0.25,
+   0.48,
+   0.6,
+   0.62,
+   0.6,
+   0.62,
+   0.69,
+   0.75,
+   0.84,
+   1.0
+  ],
+  "bezier": [
+   0.45,
+   1.29,
+   0.32,
+   0.04
+  ],
+  "fit_rmse": 0.013,
+  "shape": "near-linear"
+ },
+ {
+  "name": "card-drop",
+  "mode": "enter",
+  "t": [
+   6.5,
+   6.9
+  ],
+  "fps": 30.0,
+  "frames": 13,
+  "duration_ms": 433,
+  "channels": {
+   "x_pct": [
+    49.35,
+    47.85
+   ],
+   "y_pct": [
+    49.7,
+    45.62
+   ],
+   "size_pct": [
+    99.44,
+    88.09
+   ],
+   "height_pct": [
+    95.89,
+    96.84
+   ],
+   "width_pct": [
+    95.24,
+    96.19
+   ],
+   "angle_deg": [
+    -89.44,
+    -88.35
+   ],
+   "area_pct": [
+    98.89,
+    77.59
+   ]
+  },
+  "dominant": "y_pct",
+  "curve": [
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   -0.0,
+   0.0,
+   0.09,
+   0.39,
+   0.77,
+   0.96,
+   1.0
+  ],
+  "bezier": [
+   1.0,
+   -0.26,
+   0.52,
+   0.82
+  ],
+  "fit_rmse": 0.023,
+  "shape": "ease-in (slow start, fast end)"
+ },
+ {
+  "name": "results-blur",
+  "mode": "blur",
+  "t": [
+   6.5,
+   6.9
+  ],
+  "fps": 30.0,
+  "frames": 13,
+  "duration_ms": 433,
+  "channels": {
+   "blur_px": [
+    0.25,
+    0.0
+   ]
+  },
+  "dominant": "blur_px",
+  "curve": [
+   -0.0,
+   0.73,
+   0.73,
+   -0.27,
+   -0.4,
+   -11.0,
+   -20.0,
+   -6.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "bezier": [
+   0.35,
+   2.87,
+   0.0,
+   -2.5
+  ],
+  "fit_rmse": 0.302,
+  "shape": "ease-in (slow start, fast end)"
+ },
+ {
+  "name": "card-fan",
+  "mode": "enter",
+  "t": [
+   6.88,
+   7.3
+  ],
+  "fps": 30.0,
+  "frames": 14,
+  "duration_ms": 467,
+  "channels": {
+   "x_pct": [
+    37.63,
+    51.48
+   ],
+   "y_pct": [
+    48.38,
+    58.82
+   ],
+   "size_pct": [
+    39.83,
+    62.76
+   ],
+   "height_pct": [
+    77.7,
+    79.81
+   ],
+   "width_pct": [
+    58.33,
+    87.05
+   ],
+   "angle_deg": [
+    -30.72,
+    -1.11
+   ],
+   "area_pct": [
+    15.88,
+    39.4
+   ]
+  },
+  "dominant": "width_pct",
+  "curve": [
+   0.0,
+   0.06,
+   0.11,
+   0.29,
+   0.6,
+   0.82,
+   0.92,
+   0.98,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "bezier": [
+   0.56,
+   0.1,
+   0.14,
+   1.09
+  ],
+  "fit_rmse": 0.012,
+  "shape": "ease-out (fast start, long settle)"
+ },
+ {
+  "name": "logo-shrink",
+  "mode": "settle",
+  "t": [
+   7.72,
+   8.2
+  ],
+  "fps": 30.0,
+  "frames": 15,
+  "duration_ms": 500,
+  "channels": {
+   "closeness_to_end": [
+    0.01,
+    0.98
+   ]
+  },
+  "dominant": "closeness_to_end",
+  "curve": [
+   0.0,
+   0.03,
+   0.12,
+   0.23,
+   0.33,
+   0.44,
+   0.62,
+   0.81,
+   0.91,
+   0.96,
+   1.0
+  ],
+  "bezier": [
+   0.78,
+   0.46,
+   0.48,
+   0.86
+  ],
+  "fit_rmse": 0.014,
+  "shape": "near-linear"
+ },
+ {
+  "name": "cards-squash",
+  "mode": "exit",
+  "t": [
+   7.45,
+   7.7
+  ],
+  "fps": 30.0,
+  "frames": 9,
+  "duration_ms": 300,
+  "channels": {
+   "x_pct": [
+    50.42,
+    58.96
+   ],
+   "y_pct": [
+    52.83,
+    44.52
+   ],
+   "size_pct": [
+    52.68,
+    23.02
+   ],
+   "height_pct": [
+    54.67,
+    20.57
+   ],
+   "width_pct": [
+    82.59,
+    41.67
+   ],
+   "angle_deg": [
+    -0.26,
+    -20.86
+   ],
+   "area_pct": [
+    27.75,
+    5.3
+   ]
+  },
+  "dominant": "width_pct",
+  "curve": [
+   -0.0,
+   0.01,
+   0.03,
+   0.07,
+   0.11,
+   0.16,
+   0.26,
+   0.45,
+   0.68,
+   0.9,
+   1.0
+  ],
+  "bezier": [
+   0.95,
+   0.11,
+   0.61,
+   0.73
+  ],
+  "fit_rmse": 0.001,
+  "shape": "ease-in (slow start, fast end)"
+ }
+]

@@ -1,0 +1,751 @@
+{
+ "reel": "r02",
+ "format": {
+  "w": 960,
+  "h": 720,
+  "aspect": "4:3",
+  "fps": 25.0,
+  "duration_s": 39.08,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "cinematic creator monologue edit (4:3), dark and moody",
+ "sub_look": "low-key night studio, warm practicals, small white serif/grotesk words floating in the dark, a few red accents, grain",
+ "palette": [
+  {
+   "hex": "#090809",
+   "share": 0.557
+  },
+  {
+   "hex": "#1e191b",
+   "share": 0.176
+  },
+  {
+   "hex": "#3d3737",
+   "share": 0.071
+  },
+  {
+   "hex": "#918b83",
+   "share": 0.061
+  },
+  {
+   "hex": "#646460",
+   "share": 0.044
+  },
+  {
+   "hex": "#bab7af",
+   "share": 0.042
+  },
+  {
+   "hex": "#e5e4de",
+   "share": 0.03
+  },
+  {
+   "hex": "#8a4534",
+   "share": 0.019
+  }
+ ],
+ "fonts": [
+  {
+   "role": "words",
+   "look": "small grotesk white, sometimes bold caps, a few red words",
+   "lookalike": "Inter (OFL)"
+  },
+  {
+   "role": "hero words",
+   "look": "heavy condensed caps white on grey, letters hidden by the silhouette",
+   "lookalike": "Anton (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 3.3
+  },
+  {
+   "beat": "point",
+   "t0": 3.3,
+   "t1": 14.6
+  },
+  {
+   "beat": "turn",
+   "t0": 14.6,
+   "t1": 17.7
+  },
+  {
+   "beat": "point 2",
+   "t0": 17.7,
+   "t1": 30.4
+  },
+  {
+   "beat": "climax",
+   "t0": 30.4,
+   "t1": 32.2
+  },
+  {
+   "beat": "close",
+   "t0": 32.2,
+   "t1": 38.8
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 1.1,
+   "beat": "hook",
+   "screen": "creator sitting hunched in the dark, pixelated transition",
+   "technique": "pixel-dissolve",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "from black",
+   "transition_out": "pixel",
+   "colour": "black",
+   "dur_ms": 1100,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.906,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.068,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 1.1,
+   "t1": 2.0,
+   "beat": "hook",
+   "screen": "red poster title behind the creator, then giant white word",
+   "technique": "giant-word-behind",
+   "text_anim": "word scales",
+   "camera": "static",
+   "transition_in": "pixel",
+   "transition_out": "cut",
+   "colour": "red + black",
+   "dur_ms": 900,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 1.347,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.474,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 2.0,
+   "t1": 3.4,
+   "beat": "hook",
+   "screen": "editing desk at night, word floats in dark",
+   "technique": "floating-word",
+   "text_anim": "one word at a time",
+   "camera": "slow push",
+   "transition_in": "cut",
+   "transition_out": "white flash",
+   "colour": "dark warm",
+   "dur_ms": 1400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 2.055,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.403,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.682,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.972,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 3.7,
+   "t1": 9.2,
+   "beat": "point",
+   "screen": "over-the-shoulder at the monitors, small white words appear in the dark area",
+   "technique": "floating-word",
+   "text_anim": "word by word, centred low",
+   "camera": "slow drift",
+   "transition_in": "flash",
+   "transition_out": "cut",
+   "colour": "dark",
+   "dur_ms": 5500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 3.878,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.853,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.457,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.77,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 9.2,
+   "t1": 11.0,
+   "beat": "point",
+   "screen": "two people talking on a sofa (men), word between them",
+   "technique": "floating-word",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "blur",
+   "colour": "warm",
+   "dur_ms": 1800,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 9.265,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.217,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.356,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.53,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 11.0,
+   "t1": 12.0,
+   "beat": "point",
+   "screen": "editor at screen, words curve around the head",
+   "technique": "curved-text-around-subject",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "blur",
+   "transition_out": "white flash",
+   "colour": "blue screen",
+   "dur_ms": 1000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 11.238,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.331,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 12.2,
+   "t1": 14.4,
+   "beat": "point",
+   "screen": "typing close-up, 'might cost you' with red 'two years.'",
+   "technique": "red-accent-word",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "flash",
+   "transition_out": "white flash",
+   "colour": "dark + red",
+   "dur_ms": 2200,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 12.469,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.444,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.537,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.735,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 14.6,
+   "t1": 17.7,
+   "beat": "turn",
+   "screen": "near-black: one word at a time, a face barely lit",
+   "technique": "single-word dark beats",
+   "text_anim": "1 word per ~0.4 s",
+   "camera": "static",
+   "transition_in": "flash",
+   "transition_out": "cut",
+   "colour": "black",
+   "dur_ms": 3100,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 14.652,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.277,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.498,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.73,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 17.7,
+   "t1": 21.2,
+   "beat": "point 2",
+   "screen": "creator on a white chair, words in a vertical column beside him",
+   "technique": "vertical-word-column",
+   "text_anim": "words drop in",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "grey-white",
+   "dur_ms": 3500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 17.81,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.054,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.228,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.889,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 21.2,
+   "t1": 23.4,
+   "beat": "point 2",
+   "screen": "hand writing in a notebook, small words",
+   "technique": "floating-word",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 2200,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 21.293,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 21.397,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 21.722,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 22.013,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 23.4,
+   "t1": 28.0,
+   "beat": "point 2",
+   "screen": "monitor glow, bold caps one per beat: 'FAMILY. TEAM. MORTGAGE. RESPONSIBILITIES'",
+   "technique": "list-word-hits",
+   "text_anim": "1 caps word per ~0.5 s",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "white flash",
+   "colour": "black + white",
+   "dur_ms": 4600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 23.638,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 23.975,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 24.195,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 24.3,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 28.0,
+   "t1": 30.4,
+   "beat": "point 2",
+   "screen": "hands on a keyboard, paragraph lines build",
+   "technique": "line-build",
+   "text_anim": "line by line",
+   "camera": "static",
+   "transition_in": "flash",
+   "transition_out": "cut",
+   "colour": "warm red",
+   "dur_ms": 2400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 28.073,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 28.177,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 28.282,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 28.874,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 30.4,
+   "t1": 32.2,
+   "beat": "climax",
+   "screen": "silhouette in front of a giant caps word that the body hides: 'RECKLESS.'",
+   "technique": "silhouette-occludes-word",
+   "text_anim": "word changes per beat behind the silhouette",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "grey + black",
+   "dur_ms": 1800,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 30.465,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.755,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 30.836,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 31.277,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 32.2,
+   "t1": 36.1,
+   "beat": "close",
+   "screen": "creator at desk, red words",
+   "technique": "red-accent-word",
+   "text_anim": "-",
+   "camera": "slow push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "warm",
+   "dur_ms": 3900,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 32.276,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 32.694,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 33.042,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 33.414,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 36.1,
+   "t1": 38.8,
+   "beat": "close",
+   "screen": "light-leak glass refraction frame with one word",
+   "technique": "light-leak end",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "white + rainbow",
+   "dur_ms": 2700,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 36.351,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 36.931,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 37.187,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 37.314,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "floating word",
+   "t0": 4.0,
+   "t1": 4.6,
+   "mode": "settle",
+   "active_ms": 640,
+   "curve": [
+    0.0,
+    0.04,
+    0.1,
+    0.21,
+    0.31,
+    0.37,
+    0.46,
+    0.55,
+    0.63,
+    0.81,
+    1.0
+   ],
+   "bezier": [
+    1.0,
+    0.67,
+    0.85,
+    0.79
+   ],
+   "from_to": "closeness_to_end: [0.0, 0.96]",
+   "notes": "fit rmse 0.02"
+  },
+  {
+   "name": "caps word hits",
+   "t0": 23.5,
+   "t1": 25.0,
+   "mode": "settle",
+   "active_ms": 1560,
+   "curve": [
+    0.0,
+    0.95,
+    0.93,
+    0.94,
+    0.95,
+    0.95,
+    0.95,
+    0.96,
+    0.96,
+    0.99,
+    1.0
+   ],
+   "bezier": [
+    0.0,
+    1.43,
+    0.08,
+    0.77
+   ],
+   "from_to": "closeness_to_end: [0.47, 1.0]",
+   "notes": "fit rmse 0.027"
+  },
+  {
+   "name": "silhouette word",
+   "t0": 30.5,
+   "t1": 31.8,
+   "mode": "settle",
+   "active_ms": 1360,
+   "curve": [
+    0.0,
+    0.79,
+    0.82,
+    0.89,
+    0.9,
+    0.9,
+    0.87,
+    0.92,
+    0.94,
+    0.89,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "closeness_to_end: [-0.65, 0.91]",
+   "notes": "fit rmse 0.072; curve shape only, read the strip"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "floating-word",
+   "name": "Floating words in the dark",
+   "description": "Small white words appear one at a time in the darkest part of a low-key shot; the voice drives the timing.",
+   "numbers": "1 word per 0.3-0.5 s; text ~3-4% of frame height",
+   "sfx": "none or soft tick"
+  },
+  {
+   "id": "silhouette-occludes-word",
+   "name": "Silhouette hides a giant word",
+   "description": "A giant caps word sits behind a black silhouette, so the body hides part of it; it swaps per beat.",
+   "numbers": "word 25-35% of frame height",
+   "sfx": "low hit"
+  },
+  {
+   "id": "white-flash-cut",
+   "name": "White flash cut",
+   "description": "Hard 1-2 frame white flash between scenes for the turns.",
+   "numbers": "2 frames",
+   "sfx": "camera click / flash"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 106,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 5,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 40,
+  "still_ratio": 0.438,
+  "shots": 15,
+  "hits_per_s": 2.84,
+  "cuts_per_s": 0.74,
+  "notes": "29 detected cuts; 28.5 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 106, 'click / tick / pop': 5}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "One word at a time in the dark makes a monologue feel cinematic.",
+  "Keep words small; the darkness does the emphasis.",
+  "Flash cuts mark each new idea.",
+  "Grain and low key are the look; avoid bright UI."
+ ],
+ "edit": {
+  "captions": {
+   "words_per_card": 1,
+   "highlight": "red word",
+   "position": "in the darkest area of the shot",
+   "entrance": "fade/pop"
+  },
+  "cuts_per_s": 0.6,
+  "punch_in_pct": 0,
+  "broll_share": "~85%",
+  "framing": "wide and over-shoulder, rarely to camera",
+  "sound_on_cuts": "flashes get clicks"
+ }
+}

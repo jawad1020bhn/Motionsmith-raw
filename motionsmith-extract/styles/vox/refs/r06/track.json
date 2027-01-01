@@ -1,0 +1,323 @@
+[
+ {
+  "name": "tablet-pullback",
+  "mode": "camera",
+  "t": [
+   0.0,
+   1.1
+  ],
+  "fps": 16.0,
+  "frames": 19,
+  "duration_ms": 1188,
+  "channels": {
+   "zoom": [
+    1.04,
+    1.4
+   ],
+   "rotate_deg": [
+    0.0,
+    0.05
+   ],
+   "pan_x_pct": [
+    -1.91,
+    -17.11
+   ],
+   "pan_y_pct": [
+    -1.93,
+    -17.35
+   ]
+  },
+  "dominant": "zoom",
+  "curve": [
+   0.0,
+   0.22,
+   0.36,
+   0.46,
+   0.54,
+   0.6,
+   0.66,
+   0.71,
+   0.79,
+   0.91,
+   1.0
+  ],
+  "bezier": [
+   0.28,
+   0.71,
+   0.51,
+   0.43
+  ],
+  "fit_rmse": 0.01,
+  "shape": "near-linear"
+ },
+ {
+  "name": "tunnel-open",
+  "mode": "settle",
+  "t": [
+   1.125,
+   1.75
+  ],
+  "fps": 16.0,
+  "frames": 11,
+  "duration_ms": 688,
+  "channels": {
+   "closeness_to_end": [
+    -0.11,
+    0.93
+   ]
+  },
+  "dominant": "closeness_to_end",
+  "curve": [
+   0.0,
+   -0.08,
+   -0.12,
+   -0.11,
+   0.09,
+   0.41,
+   0.66,
+   0.79,
+   0.85,
+   0.92,
+   1.0
+  ],
+  "bezier": [
+   0.61,
+   -0.51,
+   0.18,
+   0.61
+  ],
+  "fit_rmse": 0.013,
+  "shape": "ease-in-out"
+ },
+ {
+  "name": "tag-slap",
+  "mode": "enter",
+  "t": [
+   1.85,
+   2.4
+  ],
+  "fps": 16.0,
+  "frames": 9,
+  "duration_ms": 562,
+  "channels": {
+   "x_pct": [
+    49.75,
+    50.37
+   ],
+   "y_pct": [
+    48.73,
+    49.8
+   ],
+   "size_pct": [
+    59.06,
+    86.74
+   ],
+   "height_pct": [
+    91.36,
+    96.26
+   ],
+   "width_pct": [
+    95.66,
+    95.49
+   ],
+   "angle_deg": [
+    2.76,
+    3.41
+   ],
+   "area_pct": [
+    36.58,
+    75.24
+   ]
+  },
+  "dominant": "area_pct",
+  "curve": [
+   0.0,
+   0.29,
+   0.57,
+   0.8,
+   0.91,
+   0.97,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "bezier": [
+   0.34,
+   0.94,
+   0.23,
+   1.04
+  ],
+  "fit_rmse": 0.001,
+  "shape": "ease-out (fast start, long settle)"
+ },
+ {
+  "name": "script-writeon",
+  "mode": "wipe",
+  "t": [
+   2.85,
+   3.9
+  ],
+  "fps": 16.0,
+  "frames": 17,
+  "duration_ms": 1062,
+  "channels": {
+   "reveal_area": [
+    0.08,
+    0.61
+   ]
+  },
+  "dominant": "reveal_area",
+  "curve": [
+   0.0,
+   0.29,
+   0.53,
+   0.68,
+   0.77,
+   0.84,
+   0.91,
+   0.94,
+   0.94,
+   0.96,
+   1.0
+  ],
+  "bezier": [
+   0.32,
+   1.16,
+   0.83,
+   0.86
+  ],
+  "fit_rmse": 0.012,
+  "shape": "ease-out (fast start, long settle)"
+ },
+ {
+  "name": "fan-spin",
+  "mode": "camera",
+  "t": [
+   4.0,
+   5.2
+  ],
+  "fps": 16.0,
+  "frames": 20,
+  "duration_ms": 1250,
+  "channels": {
+   "zoom": [
+    1.0,
+    1.0
+   ],
+   "rotate_deg": [
+    -2.46,
+    47.09
+   ],
+   "pan_x_pct": [
+    -3.82,
+    70.46
+   ],
+   "pan_y_pct": [
+    -0.8,
+    20.12
+   ]
+  },
+  "dominant": "rotate_deg",
+  "curve": [
+   0.0,
+   0.08,
+   0.29,
+   0.4,
+   0.46,
+   0.49,
+   0.53,
+   0.61,
+   0.79,
+   1.02,
+   1.0
+  ],
+  "bezier": [
+   0.8,
+   1.09,
+   0.0,
+   -0.19
+  ],
+  "fit_rmse": 0.052,
+  "shape": "near-linear"
+ },
+ {
+  "name": "greece-stack",
+  "mode": "wipe",
+  "t": [
+   5.25,
+   8.5
+  ],
+  "fps": 16.0,
+  "frames": 53,
+  "duration_ms": 3312,
+  "channels": {
+   "reveal_area": [
+    0.04,
+    0.33
+   ]
+  },
+  "dominant": "reveal_area",
+  "curve": [
+   0.0,
+   0.85,
+   1.12,
+   1.24,
+   1.34,
+   1.7,
+   1.89,
+   1.91,
+   1.88,
+   1.76,
+   1.0
+  ],
+  "bezier": [
+   0.02,
+   1.75,
+   1.0,
+   1.7
+  ],
+  "fit_rmse": 0.056,
+  "shape": "overshoot (goes past, settles back)"
+ },
+ {
+  "name": "caption-words",
+  "mode": "wipe",
+  "t": [
+   8.6,
+   9.5
+  ],
+  "fps": 16.0,
+  "frames": 15,
+  "duration_ms": 938,
+  "channels": {
+   "reveal_area": [
+    0.06,
+    0.23
+   ]
+  },
+  "dominant": "reveal_area",
+  "curve": [
+   0.0,
+   0.38,
+   0.52,
+   0.59,
+   0.68,
+   0.77,
+   0.85,
+   0.91,
+   0.95,
+   0.98,
+   1.0
+  ],
+  "bezier": [
+   0.0,
+   0.69,
+   1.0,
+   1.05
+  ],
+  "fit_rmse": 0.019,
+  "shape": "ease-out (fast start, long settle)"
+ }
+]

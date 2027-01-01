@@ -1,0 +1,528 @@
+{
+ "reel": "r08",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16",
+  "fps": 25.0,
+  "duration_s": 21.2,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "AI-scene promo for editing styles (9:16)",
+ "sub_look": "collage of worlds: sky-blue paper title, gilded frames on a dark wall, grid paper with taped cards, dark keyboard stage, retro TV on a rope, desktop window on green hill",
+ "palette": [
+  {
+   "hex": "#b2b0ad",
+   "share": 0.202
+  },
+  {
+   "hex": "#0a0806",
+   "share": 0.183
+  },
+  {
+   "hex": "#1d52b8",
+   "share": 0.162
+  },
+  {
+   "hex": "#cdcdcc",
+   "share": 0.156
+  },
+  {
+   "hex": "#312218",
+   "share": 0.136
+  },
+  {
+   "hex": "#644539",
+   "share": 0.074
+  },
+  {
+   "hex": "#928074",
+   "share": 0.058
+  },
+  {
+   "hex": "#3bad08",
+   "share": 0.029
+  }
+ ],
+ "fonts": [
+  {
+   "role": "title caps",
+   "look": "heavy block caps, yellow or white with black shadow/3D extrude",
+   "lookalike": "Anton / Archivo Black (OFL)"
+  },
+  {
+   "role": "labels",
+   "look": "serif bold italic on paper cards",
+   "lookalike": "DM Serif Display (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 2.75
+  },
+  {
+   "beat": "style 1",
+   "t0": 2.75,
+   "t1": 5.75
+  },
+  {
+   "beat": "style 2",
+   "t0": 5.75,
+   "t1": 8.75
+  },
+  {
+   "beat": "style 3",
+   "t0": 8.75,
+   "t1": 12.75
+  },
+  {
+   "beat": "style 4",
+   "t0": 12.75,
+   "t1": 17.25
+  },
+  {
+   "beat": "CTA",
+   "t0": 17.25,
+   "t1": 20.9
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 2.5,
+   "beat": "hook",
+   "screen": "torn-paper sticker title 'STOP EDITING LIKE IT'S 2022' on sky-blue cloud paper",
+   "technique": "sticker-title",
+   "text_anim": "year stamps in",
+   "camera": "slight push",
+   "transition_in": "from first frame",
+   "transition_out": "push-through",
+   "colour": "blue + white + black",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.07,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.232,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.546,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.068,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 2.75,
+   "t1": 5.6,
+   "beat": "style 1",
+   "screen": "gilded frame on a lit wall; camera pulls down to a second frame with a question mark",
+   "technique": "gallery-frames",
+   "text_anim": "-",
+   "camera": "tilt down",
+   "transition_in": "push-through",
+   "transition_out": "cut",
+   "colour": "brown wall + gold",
+   "dur_ms": 2850,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 2.937,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.332,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.087,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.609,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 5.75,
+   "t1": 8.6,
+   "beat": "style 2",
+   "screen": "grid paper with taped paper cards ('SaaS style', 'clean', 'smooth pop-ups')",
+   "technique": "taped-cards",
+   "text_anim": "card swaps",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "cream grid",
+   "dur_ms": 2850,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 5.77,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.118,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.653,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.931,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 8.75,
+   "t1": 11.4,
+   "beat": "style 3",
+   "screen": "collage figure peeking from a black strip (woman: hidden)",
+   "technique": "collage-peek",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white + black",
+   "dur_ms": 2650,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 8.766,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.87,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.963,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.102,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 11.5,
+   "t1": 12.7,
+   "beat": "style 3",
+   "screen": "dark stage: hands typing on a keyboard, 'SCRAPBOOK' serif + search bar",
+   "technique": "search-bar type",
+   "text_anim": "typing",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "black",
+   "dur_ms": 1200,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 11.529,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.005,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.249,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.353,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 12.75,
+   "t1": 14.4,
+   "beat": "style 4",
+   "screen": "retro PC on a desk in a striped room (screen shows a woman: hidden)",
+   "technique": "retro-pc scene",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "brown",
+   "dur_ms": 1650,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 12.98,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.142,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.224,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 13.468,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 14.5,
+   "t1": 17.0,
+   "beat": "style 4",
+   "screen": "photo card on paper with 'You're paying for privacy' + 'reveals' serif",
+   "technique": "photo-card + serif",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "cream",
+   "dur_ms": 2500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 14.675,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.919,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.151,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.221,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 17.25,
+   "t1": 19.25,
+   "beat": "CTA",
+   "screen": "retro TV hanging on a rope over blue sky, text builds",
+   "technique": "hanging-tv",
+   "text_anim": "caps type",
+   "camera": "swing",
+   "transition_in": "cut",
+   "transition_out": "blur",
+   "colour": "blue sky",
+   "dur_ms": 2000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 17.334,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 17.578,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 17.821,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 17.961,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 19.5,
+   "t1": 20.9,
+   "beat": "CTA",
+   "screen": "old desktop message window on a green-hill wallpaper, red phone, DM me (self-promo)",
+   "technique": "retro-os window",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "blur",
+   "transition_out": "end",
+   "colour": "blue + green",
+   "dur_ms": 1400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 19.516,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.749,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.83,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.992,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "frame tilt down",
+   "t0": 3.0,
+   "t1": 4.5,
+   "mode": "camera",
+   "active_ms": 1520,
+   "curve": [
+    -0.0,
+    0.2,
+    0.32,
+    0.48,
+    0.55,
+    0.68,
+    0.75,
+    0.83,
+    0.89,
+    0.97,
+    1.0
+   ],
+   "bezier": [
+    0.32,
+    0.69,
+    1.0,
+    1.02
+   ],
+   "from_to": "zoom: [0.98, 0.41]",
+   "notes": "fit rmse 0.011"
+  },
+  {
+   "name": "card swap",
+   "t0": 6.75,
+   "t1": 7.5,
+   "mode": "settle",
+   "active_ms": 760,
+   "curve": [
+    0.0,
+    -0.02,
+    -0.04,
+    -0.04,
+    -0.04,
+    -0.03,
+    -0.02,
+    0.02,
+    0.04,
+    0.11,
+    1.0
+   ],
+   "bezier": [
+    1.0,
+    -0.07,
+    0.91,
+    -0.12
+   ],
+   "from_to": "closeness_to_end: [-0.01, 0.52]",
+   "notes": "fit rmse 0.027"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "world-per-beat",
+   "name": "A new world per point",
+   "description": "Each point of a list gets its own physical world (gallery wall, grid paper, dark keyboard stage, retro room) with one object in it.",
+   "numbers": "one world per 2.5-4 s",
+   "sfx": "room tone change + whoosh"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 87,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 2,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 40,
+  "still_ratio": 0.46,
+  "shots": 9,
+  "hits_per_s": 4.2,
+  "cuts_per_s": 0.9,
+  "notes": "19 detected cuts; 42.2 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 87, 'click / tick / pop': 2}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "A list video can change the whole world per item.",
+  "Paper, frames and retro objects make AI scenes feel tactile.",
+  "Hook sticker title on sky paper is an instant read.",
+  "Skip the DM-me ending for client work."
+ ],
+ "hidden_ranges": {
+  "why": "frames show women; never shown in sheets, strips, taste or frames.jpg",
+  "ranges": [
+   [
+    8.7,
+    11.4
+   ],
+   [
+    12.7,
+    14.3
+   ]
+  ]
+ }
+}

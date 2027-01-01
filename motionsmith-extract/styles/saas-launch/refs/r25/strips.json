@@ -1,0 +1,23 @@
+[
+{
+"label": "coin into house (pixel) 1.5-4.0",
+"video": "D:/Motion-Graphics/References/saas-launch/r25.mp4",
+"t0": 1.5,
+"t1": 4.0,
+"n": 10
+},
+{
+"label": "conveyor frame label swap 5.0-12.0",
+"video": "D:/Motion-Graphics/References/saas-launch/r25.mp4",
+"t0": 5.0,
+"t1": 12.0,
+"n": 10
+},
+{
+"label": "prohibition stamp slam 57.0-59.0",
+"video": "D:/Motion-Graphics/References/saas-launch/r25.mp4",
+"t0": 57.0,
+"t1": 59.0,
+"n": 10
+}
+]

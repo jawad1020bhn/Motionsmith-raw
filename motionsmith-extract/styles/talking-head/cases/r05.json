@@ -1,0 +1,396 @@
+{
+ "reel": "r05",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16",
+  "fps": 30.0,
+  "duration_s": 6.89,
+  "audio": true,
+  "music": "unclear"
+ },
+ "type": "cut-out presenter teaser (9:16), single variant of talking-head r01",
+ "sub_look": "deep maroon studio, white-clad seated presenter (face blurred in source), white grotesk words, black graphic beats",
+ "palette": [
+  {
+   "hex": "#070001",
+   "share": 0.387
+  },
+  {
+   "hex": "#23050a",
+   "share": 0.23
+  },
+  {
+   "hex": "#440914",
+   "share": 0.121
+  },
+  {
+   "hex": "#fdfdfd",
+   "share": 0.12
+  },
+  {
+   "hex": "#5f242d",
+   "share": 0.053
+  },
+  {
+   "hex": "#824049",
+   "share": 0.042
+  },
+  {
+   "hex": "#a37e77",
+   "share": 0.024
+  },
+  {
+   "hex": "#c6b9b5",
+   "share": 0.023
+  }
+ ],
+ "fonts": [
+  {
+   "role": "words",
+   "look": "grotesk light/regular lowercase, white",
+   "lookalike": "Inter Light (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 2.4
+  },
+  {
+   "beat": "problem",
+   "t0": 2.4,
+   "t1": 3.6
+  },
+  {
+   "beat": "point",
+   "t0": 3.6,
+   "t1": 4.75
+  },
+  {
+   "beat": "brand",
+   "t0": 4.75,
+   "t1": 5.5
+  },
+  {
+   "beat": "payoff",
+   "t0": 5.5,
+   "t1": 6.9
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 0.25,
+   "beat": "hook",
+   "screen": "presenter blurred, rack focus in",
+   "technique": "focus-pull-in",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "from first frame",
+   "transition_out": "continuous",
+   "colour": "maroon",
+   "dur_ms": 250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.058,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.151,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 0.25,
+   "t1": 2.3,
+   "beat": "hook",
+   "screen": "black card behind the presenter with one word at a time ('Why', 'waste', 'on', 'work'), white dots at the corners",
+   "technique": "word-card-behind",
+   "text_anim": "word swaps every ~0.3 s",
+   "camera": "slight push",
+   "transition_in": "-",
+   "transition_out": "glitch squares",
+   "colour": "black card on maroon",
+   "dur_ms": 2050,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.255,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.337,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.43,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.499,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 2.4,
+   "t1": 3.6,
+   "beat": "problem",
+   "screen": "black: one small line 'that should take minutes?' with pixel squares",
+   "technique": "type-on",
+   "text_anim": "word by word",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "black",
+   "dur_ms": 1200,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 2.426,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.612,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.682,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.821,
+     "type": "low impact / boom",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 3.6,
+   "t1": 4.75,
+   "beat": "point",
+   "screen": "black: dots scatter, then radial lines burst from a centre square (word above)",
+   "technique": "radial-line-burst",
+   "text_anim": "word swap",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "black + white",
+   "dur_ms": 1150,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 3.611,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.704,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.773,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.901,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 4.75,
+   "t1": 5.5,
+   "beat": "brand",
+   "screen": "white: brand asterisk logo with a small line",
+   "technique": "logo card",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "blur",
+   "colour": "white + coral",
+   "dur_ms": 750,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 4.772,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 4.957,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.039,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 5.5,
+   "t1": 6.9,
+   "beat": "payoff",
+   "screen": "presenter, 'Handle the rest' with corner brackets",
+   "technique": "bracket-frame word",
+   "text_anim": "brackets snap",
+   "camera": "static",
+   "transition_in": "blur",
+   "transition_out": "end",
+   "colour": "maroon",
+   "dur_ms": 1400,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 5.654,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.817,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.886,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.956,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "word card swaps",
+   "t0": 0.25,
+   "t1": 2.3,
+   "mode": "settle",
+   "active_ms": 2100,
+   "curve": [
+    0.0,
+    -0.26,
+    -0.48,
+    -0.53,
+    -0.55,
+    -0.51,
+    -0.32,
+    -0.14,
+    -0.12,
+    -0.17,
+    1.0
+   ],
+   "bezier": null,
+   "from_to": "closeness_to_end: [-0.02, 0.52]",
+   "notes": "fit rmse 0.106; curve shape only, read the strip"
+  },
+  {
+   "name": "radial burst",
+   "t0": 4.0,
+   "t1": 4.6,
+   "mode": "iris",
+   "active_ms": 633,
+   "curve": [
+    0.0,
+    0.66,
+    0.81,
+    0.88,
+    0.91,
+    0.92,
+    0.98,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "bezier": [
+    0.11,
+    0.81,
+    0.0,
+    0.93
+   ],
+   "from_to": "reveal_radius: [0.06, 0.19]",
+   "notes": "fit rmse 0.016"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "word-card-behind",
+   "name": "Word card behind the talker",
+   "description": "A dark card sits behind the presenter and holds one word at a time, swapping on the beat of the voice.",
+   "numbers": "~0.3 s per word; card ~70% of frame height",
+   "sfx": "tick per word"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "cuts, slams, new worlds",
+   "type": "low impact / boom",
+   "count": 3,
+   "gain_db": -6,
+   "lead_s": 0.0
+  },
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 17,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 21,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 467,
+  "still_ratio": 0.148,
+  "shots": 6,
+  "hits_per_s": 5.95,
+  "cuts_per_s": 0.58,
+  "notes": "4 detected cuts; 60.5 sound onsets/10s ({'low impact / boom': 3, 'whoosh / swell': 17, 'click / tick / pop': 21}); music unclear; shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "One word per beat behind the subject reads instantly.",
+  "Graphic beats without the person give rhythm in a 7 s piece.",
+  "Brand card must stay on screen longer than 0.7 s."
+ ],
+ "edit": {
+  "captions": {
+   "words_per_card": 1,
+   "highlight": "none",
+   "position": "behind the presenter",
+   "entrance": "hard swap"
+  },
+  "cuts_per_s": 1.0,
+  "punch_in_pct": 0,
+  "broll_share": "~45% graphic beats",
+  "framing": "full body seated",
+  "sound_on_cuts": "whoosh"
+ }
+}

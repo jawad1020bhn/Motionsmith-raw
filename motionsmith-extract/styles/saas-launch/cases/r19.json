@@ -1,0 +1,562 @@
+{
+ "reel": "r19",
+ "format": {
+  "w": 960,
+  "h": 720,
+  "aspect": "16:9",
+  "fps": 30.0,
+  "duration_s": 38.97,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "finished piece (concept feature promo for a social app, 16:9)",
+ "sub_look": "bright-flat with dark interludes: white UI stage, black type, saturated app gradient as accent; dark dotted stage for the turn",
+ "palette": [
+  {
+   "hex": "#010101",
+   "share": 0.332
+  },
+  {
+   "hex": "#ecebeb",
+   "share": 0.267
+  },
+  {
+   "hex": "#5b4324",
+   "share": 0.14
+  },
+  {
+   "hex": "#29211a",
+   "share": 0.128
+  },
+  {
+   "hex": "#c0b2ac",
+   "share": 0.046
+  },
+  {
+   "hex": "#767979",
+   "share": 0.045
+  },
+  {
+   "hex": "#b67d3b",
+   "share": 0.024
+  },
+  {
+   "hex": "#35a6ee",
+   "share": 0.018
+  }
+ ],
+ "fonts": [
+  {
+   "role": "big words",
+   "look": "heavy grotesk caps, wide",
+   "lookalike": "Archivo Black (OFL)"
+  },
+  {
+   "role": "lines",
+   "look": "grotesk medium sentence case, keyword bold",
+   "lookalike": "Inter (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 2.0
+  },
+  {
+   "beat": "problem",
+   "t0": 2.0,
+   "t1": 6.5
+  },
+  {
+   "beat": "turn",
+   "t0": 6.5,
+   "t1": 8.0
+  },
+  {
+   "beat": "feature",
+   "t0": 8.0,
+   "t1": 13.5
+  },
+  {
+   "beat": "result",
+   "t0": 13.5,
+   "t1": 18.2
+  },
+  {
+   "beat": "proof / example",
+   "t0": 18.2,
+   "t1": 31.0
+  },
+  {
+   "beat": "credit end",
+   "t0": 31.0,
+   "t1": 38.5
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 2.0,
+   "beat": "hook",
+   "screen": "feed post with a giant bold headline sticker and a hand-drawn red scribble \"save\" arrow",
+   "technique": "post-zoom + scribble",
+   "text_anim": "scribble draws on",
+   "camera": "pull back from post",
+   "transition_in": "from first frame",
+   "transition_out": "blur-whip",
+   "colour": "white UI, blue photo",
+   "dur_ms": 2000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.836,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.265,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.521,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.765,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 2.0,
+   "t1": 4.6,
+   "beat": "problem",
+   "screen": "posts blur past, then dark gradient stage 'And just like that...' / 'You lose'",
+   "technique": "word-blur-in on dark gradient",
+   "text_anim": "words blur in, keyword highlighted",
+   "camera": "static",
+   "transition_in": "blur-whip",
+   "transition_out": "cut",
+   "colour": "near-black to magenta gradient",
+   "dur_ms": 2600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 2.81,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 2.961,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.239,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 4.6,
+   "t1": 6.5,
+   "beat": "problem",
+   "screen": "giant blurred caps words slide through the frame, then a row of thumbnails scrolls with a big arrow",
+   "technique": "giant-word-pan",
+   "text_anim": "huge caps with motion blur",
+   "camera": "fast pan",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white + magenta",
+   "dur_ms": 1900,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 5.712,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 6.165,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 6.5,
+   "t1": 8.0,
+   "beat": "turn",
+   "screen": "'But, what if' + app icon on a dark dotted LED-grid stage",
+   "technique": "word-blur-in + icon pop",
+   "text_anim": "word by word",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "black dot grid, magenta glow",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 6.548,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.338,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.477,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 7.581,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 8.0,
+   "t1": 9.6,
+   "beat": "feature",
+   "screen": "UI line 'had Save Reminders?' with bookmark icon; camera rides along the line",
+   "technique": "camera-ride",
+   "text_anim": "keyword in accent colour",
+   "camera": "pan right",
+   "transition_in": "cut",
+   "transition_out": "continuous",
+   "colour": "white UI, gradient keyword",
+   "dur_ms": 1600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 8.243,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.638,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 8.893,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.462,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 9.6,
+   "t1": 11.2,
+   "beat": "feature",
+   "screen": "cursor presses bookmark, a reminder sheet morphs out of the icon, toggle switches on, apply button",
+   "technique": "morph-from-icon + pill-toggle",
+   "text_anim": "-",
+   "camera": "push-in",
+   "transition_in": "continuous",
+   "transition_out": "whip",
+   "colour": "white sheet, blue button, green toggle",
+   "dur_ms": 1600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 10.077,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.414,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.519,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 11.2,
+   "t1": 13.5,
+   "beat": "feature",
+   "screen": "giant 3D bookmark icon spins in with 'And done..!'",
+   "technique": "hero-object-spin",
+   "text_anim": "words pop in",
+   "camera": "static",
+   "transition_in": "whip",
+   "transition_out": "cut",
+   "colour": "black icon on white",
+   "dur_ms": 2300,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 11.25,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.401,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 11.61,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 12.249,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 13.5,
+   "t1": 15.0,
+   "beat": "result",
+   "screen": "notification banners stack and slide in",
+   "technique": "notification-stack",
+   "text_anim": "line builds word by word",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white, app gradient icon",
+   "dur_ms": 1500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 13.607,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.199,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.78,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 15.0,
+   "t1": 18.2,
+   "beat": "result",
+   "screen": "post card with a big button word, then a tutorial post on a white feed",
+   "technique": "device-card-entrance",
+   "text_anim": "-",
+   "camera": "push",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white",
+   "dur_ms": 3200,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 15.372,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.952,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.091,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 16.289,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 18.2,
+   "t1": 31.0,
+   "beat": "proof / example",
+   "screen": "example post shows a photo of a person (woman) in warm light; comment overlay and handwritten word",
+   "technique": "photo-post (contains a woman: excluded from frames)",
+   "text_anim": "handwritten word draws on",
+   "camera": "slow push",
+   "transition_in": "cut",
+   "transition_out": "fade",
+   "colour": "warm gold",
+   "dur_ms": 12800,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 18.379,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.68,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.808,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 19.749,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 31.0,
+   "t1": 38.5,
+   "beat": "credit end",
+   "screen": "small white credit text on black",
+   "technique": "end card",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "fade",
+   "transition_out": "end",
+   "colour": "white on black",
+   "dur_ms": 7500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 31.196,
+     "type": "low impact / boom",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 32.067,
+     "type": "low impact / boom",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 33.03,
+     "type": "low impact / boom",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 33.46,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "scribble + pull back",
+   "t0": 0,
+   "t1": 2.0,
+   "active_ms": 2700,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 0.033 s: ease-out (fast start, long settle), peak 54.9"
+  },
+  {
+   "name": "giant word pan",
+   "t0": 4.3,
+   "t1": 4.7,
+   "active_ms": 1867,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 4.467 s: ease-out (fast start, long settle), peak 175.2"
+  },
+  {
+   "name": "icon -> reminder sheet morph",
+   "t0": 9.6,
+   "t1": 11.2,
+   "active_ms": 633,
+   "curve": "not tracked (see refs strips)",
+   "bezier": null,
+   "from_to": "see shot description",
+   "notes": "motion burst at 10.067 s: ease-in-out, peak 13.3"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "morph-from-icon",
+   "name": "Sheet grows out of the tapped icon",
+   "description": "The feature panel is not cut in: it scales out of the icon the cursor just pressed, so cause and effect read in one move.",
+   "numbers": "icon 4% -> sheet 35% of frame in ~0.4 s, overshoot",
+   "sfx": "click then soft pop"
+  },
+  {
+   "id": "scribble-annotation",
+   "name": "Hand-drawn annotation",
+   "description": "A red hand-drawn scribble/arrow draws on over clean UI to point at the problem. Adds a human, creator feel to a polished promo.",
+   "numbers": "stroke draws in ~0.5 s",
+   "sfx": "marker squeak or none"
+  },
+  {
+   "id": "led-dot-stage",
+   "name": "LED dot-grid stage for the turn",
+   "description": "The 'But what if' turn happens on a black stage of glowing dots: a world change without a colour change.",
+   "numbers": "dot grid ~2% spacing, magenta glow",
+   "sfx": "low swell"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "hard cuts, slams, logo lands",
+   "type": "low impact / boom",
+   "count": 22,
+   "gain_db": -6,
+   "lead_s": 0.0
+  },
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 57,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pills, type",
+   "type": "click / tick / pop",
+   "count": 2,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 1100,
+  "still_ratio": 0.407,
+  "shots": 11,
+  "hits_per_s": 2.08,
+  "notes": "3 detected cuts; 20.8 sound onsets/10s ({'low impact / boom': 22, 'whoosh / swell': 57, 'click / tick / pop': 2}); music likely masks SFX; shot times read from 2-4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "Problem -> 'But what if' turn on a different stage is a clear story hinge.",
+  "Make feature panels grow from the icon that was tapped.",
+  "Giant blurred caps words make the problem feel fast; keep them to 1-2 s.",
+  "The 7 s credit hold at the end is dead time.",
+  "Example content (photos of people) should be your own neutral material; never reuse reference people."
+ ]
+}

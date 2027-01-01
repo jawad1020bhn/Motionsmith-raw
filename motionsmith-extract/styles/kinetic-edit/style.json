@@ -1,0 +1,441 @@
+{
+  "id": "kinetic-edit",
+  "sfx": {
+    "music": "forbidden",
+    "events": [
+      {
+        "id": "slam",
+        "when": "giant words, poster words",
+        "lead_s": 0,
+        "gain_db": -10
+      },
+      {
+        "id": "swoosh",
+        "when": "bending/wrapping words, wipes",
+        "lead_s": 0.1,
+        "gain_db": -14
+      },
+      {
+        "id": "paper",
+        "when": "ransom letters, torn paper, print pages",
+        "lead_s": 0.02,
+        "gain_db": -14
+      },
+      {
+        "id": "click",
+        "when": "white flash cuts, UI",
+        "lead_s": 0,
+        "gain_db": -14
+      },
+      {
+        "id": "low_hit",
+        "when": "the turn, silhouette word",
+        "lead_s": 0,
+        "gain_db": -8
+      }
+    ],
+    "true_peak_db": -1,
+    "loudness_lufs": -14
+  },
+  "name": "Kinetic Edit",
+  "tags": [
+    "kinetic-typography",
+    "creator",
+    "video-editing",
+    "motion-design",
+    "storytelling",
+    "manifesto",
+    "b-roll",
+    "no-music",
+    "sfx-only"
+  ],
+  "files": {
+    "sound.md": "sound-effect system (no music): events, leads, levels",
+    "recipe.md": "short summary, taste library, contact sheet and where to start",
+    "review.md": "self-review checklist, target stats, anti-slop list",
+    "frames.jpg": "contact sheet: settled reference frames labelled reel / time / technique (the quality bar, not content to copy)",
+    "prompts.md": "image/plate prompts for AI inserts and backgrounds",
+    "style.json": "machine-readable tokens",
+    "lib/core.js": "runtime: lib/core.js",
+    "lib/draw.js": "runtime: lib/draw.js",
+    "DIRECTION.md": "the brain: genre fit, principles, beat guide, sub-looks, twist menu, never-list, planning steps",
+    "cases/r01.json": "reference breakdown r01.json",
+    "cases/r02.json": "reference breakdown r02.json",
+    "cases/r03.json": "reference breakdown r03.json",
+    "cases/r04.json": "reference breakdown r04.json",
+    "cases/r05.json": "reference breakdown r05.json",
+    "cases/r06.json": "reference breakdown r06.json",
+    "cases/r07.json": "reference breakdown r07.json",
+    "lib/render.mjs": "runtime: lib/render.mjs",
+    "lib/review.mjs": "runtime: lib/review.mjs",
+    "lib/sfx_mix.mjs": "runtime: lib/sfx_mix.mjs",
+    "lib/package.json": "runtime: lib/package.json",
+    "refs/r01/cuts.txt": "r01 cut times (s)",
+    "refs/r02/cuts.txt": "r02 cut times (s)",
+    "refs/r03/cuts.txt": "r03 cut times (s)",
+    "refs/r04/cuts.txt": "r04 cut times (s)",
+    "refs/r05/cuts.txt": "r05 cut times (s)",
+    "refs/r06/cuts.txt": "r06 cut times (s)",
+    "refs/r07/cuts.txt": "r07 cut times (s)",
+    "refs/r01/info.json": "r01 format, fps, length",
+    "refs/r01/sheet.jpg": "r01 contact sheet, 4 frames per second (read with cases/r01.json; grey tiles are hidden on purpose)",
+    "refs/r02/info.json": "r02 format, fps, length",
+    "refs/r02/sheet.jpg": "r02 contact sheet, 4 frames per second (read with cases/r02.json; grey tiles are hidden on purpose)",
+    "refs/r03/info.json": "r03 format, fps, length",
+    "refs/r03/sheet.jpg": "r03 contact sheet, 4 frames per second (read with cases/r03.json; grey tiles are hidden on purpose)",
+    "refs/r04/info.json": "r04 format, fps, length",
+    "refs/r04/sheet.jpg": "r04 contact sheet, 4 frames per second (read with cases/r04.json; grey tiles are hidden on purpose)",
+    "refs/r05/info.json": "r05 format, fps, length",
+    "refs/r05/sheet.jpg": "r05 contact sheet, 4 frames per second (read with cases/r05.json; grey tiles are hidden on purpose)",
+    "refs/r06/info.json": "r06 format, fps, length",
+    "refs/r06/sheet.jpg": "r06 contact sheet, 4 frames per second (read with cases/r06.json; grey tiles are hidden on purpose)",
+    "refs/r07/info.json": "r07 format, fps, length",
+    "refs/r07/sheet.jpg": "r07 contact sheet, 4 frames per second (read with cases/r07.json; grey tiles are hidden on purpose)",
+    "fonts/OFL-Anton.txt": "SIL Open Font License",
+    "fonts/OFL-Inter.txt": "SIL Open Font License",
+    "refs/r01/strips.jpg": "r01 motion strip for a signature move (image)",
+    "refs/r01/track.json": "r01 tracked curves of the signature moves (data)",
+    "refs/r02/strips.jpg": "r02 motion strip for a signature move (image)",
+    "refs/r02/track.json": "r02 tracked curves of the signature moves (data)",
+    "refs/r03/strips.jpg": "r03 motion strip for a signature move (image)",
+    "refs/r03/track.json": "r03 tracked curves of the signature moves (data)",
+    "refs/r04/strips.jpg": "r04 motion strip for a signature move (image)",
+    "refs/r04/track.json": "r04 tracked curves of the signature moves (data)",
+    "refs/r05/strips.jpg": "r05 motion strip for a signature move (image)",
+    "refs/r05/track.json": "r05 tracked curves of the signature moves (data)",
+    "refs/r06/strips.jpg": "r06 motion strip for a signature move (image)",
+    "refs/r06/track.json": "r06 tracked curves of the signature moves (data)",
+    "refs/r07/strips.jpg": "r07 motion strip for a signature move (image)",
+    "refs/r07/track.json": "r07 tracked curves of the signature moves (data)",
+    "techniques/INDEX.md": "technique families table",
+    "cases/aggregate.json": "cross-reference statistics from all cases",
+    "refs/r01/motion.json": "r01 measured motion per frame (moves, stills)",
+    "refs/r01/strips.json": "r01 motion strip for a signature move (data)",
+    "refs/r02/motion.json": "r02 measured motion per frame (moves, stills)",
+    "refs/r02/strips.json": "r02 motion strip for a signature move (data)",
+    "refs/r03/motion.json": "r03 measured motion per frame (moves, stills)",
+    "refs/r03/strips.json": "r03 motion strip for a signature move (data)",
+    "refs/r04/motion.json": "r04 measured motion per frame (moves, stills)",
+    "refs/r04/strips.json": "r04 motion strip for a signature move (data)",
+    "refs/r05/motion.json": "r05 measured motion per frame (moves, stills)",
+    "refs/r05/strips.json": "r05 motion strip for a signature move (data)",
+    "refs/r06/motion.json": "r06 measured motion per frame (moves, stills)",
+    "refs/r06/strips.json": "r06 motion strip for a signature move (data)",
+    "refs/r07/motion.json": "r07 measured motion per frame (moves, stills)",
+    "refs/r07/strips.json": "r07 motion strip for a signature move (data)",
+    "fonts/Anton-Regular.ttf": "font (OFL): Anton-Regular.ttf",
+    "fonts/OFL-RubikDirt.txt": "SIL Open Font License",
+    "fonts/Inter-Variable.ttf": "font (OFL): Inter-Variable.ttf",
+    "refs/r01/strips_only.jpg": "r01 motion strip for a signature move (image)",
+    "refs/r02/strips_only.jpg": "r02 motion strip for a signature move (image)",
+    "refs/r03/strips_only.jpg": "r03 motion strip for a signature move (image)",
+    "refs/r04/strips_only.jpg": "r04 motion strip for a signature move (image)",
+    "refs/r05/strips_only.jpg": "r05 motion strip for a signature move (image)",
+    "refs/r06/strips_only.jpg": "r06 motion strip for a signature move (image)",
+    "refs/r07/strips_only.jpg": "r07 motion strip for a signature move (image)",
+    "fonts/OFL-ArchivoBlack.txt": "SIL Open Font License",
+    "techniques/branded-wipe.md": "technique: branded-wipe",
+    "fonts/RubikDirt-Regular.ttf": "font (OFL): RubikDirt-Regular.ttf",
+    "techniques/print-collage.md": "technique: print-collage",
+    "techniques/doodle-overlay.md": "technique: doodle-overlay",
+    "fonts/OFL-PlayfairDisplay.txt": "SIL Open Font License",
+    "techniques/integrated-type.md": "technique: integrated-type",
+    "fonts/ArchivoBlack-Regular.ttf": "font (OFL): ArchivoBlack-Regular.ttf",
+    "techniques/giant-word-stack.md": "technique: giant-word-stack",
+    "techniques/flat-colour-stage.md": "technique: flat-colour-stage",
+    "techniques/silhouette-poster.md": "technique: silhouette-poster",
+    "techniques/floating-word-dark.md": "technique: floating-word-dark",
+    "techniques/screen-demo-keyword.md": "technique: screen-demo-keyword",
+    "fonts/PlayfairDisplay-Variable.ttf": "font (OFL): PlayfairDisplay-Variable.ttf",
+    "techniques/product-world-graphics.md": "technique: product-world-graphics",
+    "fonts/PlayfairDisplay-Italic-Variable.ttf": "font (OFL): PlayfairDisplay-Italic-Variable.ttf"
+  },
+  "fonts": [
+    {
+      "use": "giant stacks, poster words",
+      "file": "fonts/Anton-Regular.ttf",
+      "role": "heavy words",
+      "family": "Anton",
+      "licence": "OFL",
+      "weights": [
+        400
+      ]
+    },
+    {
+      "use": "bending words (900), small words (400)",
+      "file": "fonts/Inter-Variable.ttf",
+      "role": "heavy grotesk",
+      "family": "Inter",
+      "licence": "OFL",
+      "weights": [
+        400,
+        900
+      ]
+    },
+    {
+      "use": "tags, comic labels",
+      "file": "fonts/ArchivoBlack-Regular.ttf",
+      "role": "block",
+      "family": "Archivo Black",
+      "licence": "OFL",
+      "weights": [
+        400
+      ]
+    },
+    {
+      "use": "magazine serif lines",
+      "file": [
+        "fonts/PlayfairDisplay-Variable.ttf",
+        "fonts/PlayfairDisplay-Italic-Variable.ttf"
+      ],
+      "role": "editorial",
+      "family": "Playfair Display",
+      "licence": "OFL",
+      "weights": [
+        400,
+        900
+      ]
+    },
+    {
+      "use": "stencil/grunge stamp words (r05 TRENDS)",
+      "file": "fonts/RubikDirt-Regular.ttf",
+      "role": "grunge",
+      "family": "Rubik Dirt",
+      "licence": "OFL",
+      "weights": [
+        400
+      ]
+    }
+  ],
+  "camera": {
+    "rules": [
+      "mix top-down floor shots, silhouettes, macro inserts and medium talks",
+      "slow drifts on footage; speed ramps instead of punch-ins",
+      "one 3D fly-through moment max"
+    ]
+  },
+  "easing": {
+    "tunnel": {
+      "ms": 1320,
+      "from": "r07 timeline tunnel",
+      "bezier": [
+        0.36,
+        0.6,
+        0.32,
+        0.01
+      ]
+    },
+    "tag_pop": {
+      "ms": 1033,
+      "from": "r03 panel tags",
+      "bezier": [
+        0.36,
+        1.34,
+        0.27,
+        0.79
+      ]
+    },
+    "caps_hit": {
+      "ms": 1560,
+      "from": "r02 caps word hits",
+      "bezier": [
+        0,
+        1.43,
+        0.08,
+        0.77
+      ]
+    },
+    "float_fade": {
+      "ms": 640,
+      "from": "r02 floating word",
+      "bezier": [
+        1,
+        0.67,
+        0.85,
+        0.79
+      ]
+    },
+    "letters_drop": {
+      "ms": 1125,
+      "from": "r04 RESILIENT",
+      "bezier": [
+        0.16,
+        1.34,
+        1,
+        0.93
+      ]
+    },
+    "stack_settle": {
+      "ms": 750,
+      "from": "r06 30 seconds",
+      "bezier": [
+        0.36,
+        0.61,
+        0.22,
+        0.86
+      ]
+    }
+  },
+  "format": {
+    "fps": 30,
+    "sizes": {
+      "vertical": [
+        1080,
+        1920
+      ],
+      "landscape": [
+        1920,
+        1080
+      ],
+      "landscape_4_3": [
+        1440,
+        1080
+      ]
+    },
+    "default": "landscape_4_3",
+    "anim_fps": {
+      "footage": 30,
+      "designed": 15
+    },
+    "duration_s": {
+      "target": [
+        25,
+        40
+      ],
+      "refs_median": 32.3
+    }
+  },
+  "rhythm": {
+    "shot_ms": {
+      "p25": 1100,
+      "p75": 2600,
+      "median": 1800
+    },
+    "cuts_per_s": [
+      0.55,
+      0.9
+    ],
+    "broll_share": {
+      "range": [
+        0.4,
+        0.85
+      ],
+      "target": 0.7
+    },
+    "still_ratio": {
+      "refs": "median 0.066: always moving",
+      "target": 0.08,
+      "tolerance": [
+        0.04,
+        0.16
+      ]
+    },
+    "move_median_ms": {
+      "refs": "median 187 (n=7)",
+      "target": 200
+    }
+  },
+  "palette": {
+    "red-poster": {
+      "red": "#d2030f",
+      "refs": [
+        "r01",
+        "r04",
+        "r06"
+      ],
+      "rule": "red + white type over warm footage; yellow only for one poster stage",
+      "black": "#0e0c13",
+      "white": "#ffffff",
+      "yellow": "#f2d21b",
+      "deep_red": "#621912"
+    },
+    "product-pop": {
+      "refs": [
+        "r03",
+        "r07"
+      ],
+      "stage": "#131211",
+      "yellow": "#f5d400",
+      "block_blue": "#2a5bff",
+      "block_green": "#2bd45a",
+      "orange_wall": "#c2541c",
+      "block_magenta": "#e0218a"
+    },
+    "print-collage": {
+      "ink": "#0c0b0b",
+      "red": "#e0101a",
+      "blue": "#1d3fd1",
+      "refs": [
+        "r05",
+        "r04"
+      ],
+      "cream": "#dad7c3",
+      "paper": "#fbfafa",
+      "comic_yellow": "#ffd51a"
+    },
+    "cinematic-dark": {
+      "refs": [
+        "r02"
+      ],
+      "rule": "low key, words in the darkest area, one red word",
+      "type": "#f5f2ea",
+      "black": "#090809",
+      "shadow": "#1e191b",
+      "accent_red": "#c8101e",
+      "warm_practical": "#918b83"
+    }
+  },
+  "version": "1.0.0",
+  "sub_looks": [
+    "red-poster",
+    "cinematic-dark",
+    "print-collage",
+    "product-pop"
+  ],
+  "timing_ms": {
+    "wipe": 500,
+    "move_median": 187,
+    "flash_frames": 2,
+    "word_entrance": [
+      120,
+      250
+    ],
+    "word_per_beat": [
+      250,
+      500
+    ],
+    "sig_move_median": 958
+  },
+  "techniques": [
+    "integrated-type",
+    "giant-word-stack",
+    "branded-wipe",
+    "doodle-overlay",
+    "silhouette-poster",
+    "flat-colour-stage",
+    "product-world-graphics",
+    "screen-demo-keyword",
+    "print-collage",
+    "floating-word-dark"
+  ],
+  "type_scale": {
+    "note": "measured from the refs: small words 3-4%, stacks 15-60%",
+    "unit": "fraction of frame height",
+    "word": 0.08,
+    "giant": [
+      0.3,
+      0.6
+    ],
+    "big_word": 0.18,
+    "small_word": 0.04
+  },
+  "description": "Heavily designed creator edits: the type lives inside the picture (on surfaces, bending around the person, behind silhouettes), giant two-tone word stacks, flat colour poster stages, print and collage worlds, one branded transition and the product's own world as graphics. Sound effects only (no music). Built from 7 analysed reference reels.",
+  "transitions": {
+    "branded": {
+      "use": "one family per video: grid wipe, torn paper, white flash or glitch"
+    },
+    "hard-cut": {
+      "use": "inside a chapter"
+    }
+  }
+}

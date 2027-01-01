@@ -1,0 +1,467 @@
+{
+ "reel": "r06",
+ "format": {
+  "w": 720,
+  "h": 1280,
+  "aspect": "9:16",
+  "fps": 23.976,
+  "duration_s": 32.06,
+  "audio": true,
+  "music": "likely"
+ },
+ "type": "podcast clip with designed intro (9:16)",
+ "sub_look": "dark stage: blue-black studio, two people at a lit table seen wide; mid/close multicam; red serif title; projected brand logo + portrait",
+ "palette": [
+  {
+   "hex": "#050308",
+   "share": 0.278
+  },
+  {
+   "hex": "#1e1f2c",
+   "share": 0.243
+  },
+  {
+   "hex": "#2e3646",
+   "share": 0.181
+  },
+  {
+   "hex": "#888fa6",
+   "share": 0.089
+  },
+  {
+   "hex": "#b5b2ca",
+   "share": 0.085
+  },
+  {
+   "hex": "#566071",
+   "share": 0.076
+  },
+  {
+   "hex": "#ae6565",
+   "share": 0.025
+  },
+  {
+   "hex": "#712d2f",
+   "share": 0.023
+  }
+ ],
+ "fonts": [
+  {
+   "role": "title",
+   "look": "serif italic bold red for the key words, small white grotesk 'Money is'",
+   "lookalike": "Playfair Display Italic (OFL) + Inter"
+  },
+  {
+   "role": "captions",
+   "look": "small white grotesk, 1-3 words, centred mid-low",
+   "lookalike": "Inter SemiBold (OFL)"
+  }
+ ],
+ "beats": [
+  {
+   "beat": "hook",
+   "t0": 0,
+   "t1": 2.25
+  },
+  {
+   "beat": "context",
+   "t0": 2.25,
+   "t1": 4.1
+  },
+  {
+   "beat": "talk",
+   "t0": 4.1,
+   "t1": 32.0
+  }
+ ],
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 0.25,
+   "beat": "hook",
+   "screen": "orange flash frame with the wide table shot",
+   "technique": "flash-in",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "from first frame",
+   "transition_out": "flash",
+   "colour": "orange",
+   "dur_ms": 250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.012,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.139,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 0.25,
+   "t1": 2.25,
+   "beat": "hook",
+   "screen": "wide dark stage: two small people at a glowing table; title builds above 'Money is pure psychology' (red serif)",
+   "technique": "title-over-wide",
+   "text_anim": "words fade in one by one",
+   "camera": "very slow push",
+   "transition_in": "flash",
+   "transition_out": "cut",
+   "colour": "black-blue + red",
+   "dur_ms": 2000,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 0.348,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.604,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 0.743,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 1.057,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 2.25,
+   "t1": 4.1,
+   "beat": "context",
+   "screen": "same wide stage, a brand logo and a b/w portrait of a famous founder projected behind the table",
+   "technique": "projected-backdrop",
+   "text_anim": "-",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "grey projection",
+   "dur_ms": 1850,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 2.345,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 3.274,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 4.1,
+   "t1": 8.75,
+   "beat": "talk",
+   "screen": "medium close guest at the mic, name lower-third tag top-left, small caption",
+   "technique": "multicam podcast",
+   "text_anim": "captions 1-3 words",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "cool blue",
+   "dur_ms": 4650,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 4.481,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.085,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.213,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 5.387,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 8.75,
+   "t1": 14.0,
+   "beat": "talk",
+   "screen": "guest medium/close alternating every ~2 s",
+   "technique": "multicam cuts",
+   "text_anim": "captions",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "cool blue",
+   "dur_ms": 5250,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 9.242,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 9.451,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.054,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 10.136,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 14.0,
+   "t1": 16.6,
+   "beat": "talk",
+   "screen": "wide stage again as a breather",
+   "technique": "wide breather",
+   "text_anim": "captions",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "black-blue",
+   "dur_ms": 2600,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 14.454,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 14.896,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.186,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 15.406,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 16.6,
+   "t1": 25.1,
+   "beat": "talk",
+   "screen": "guest close-ups",
+   "technique": "multicam cuts",
+   "text_anim": "captions",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "cool blue",
+   "dur_ms": 8500,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 16.753,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 17.276,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.123,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 18.564,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 25.1,
+   "t1": 26.8,
+   "beat": "talk",
+   "screen": "host reaction close-up",
+   "technique": "reaction cut",
+   "text_anim": "captions",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "cut",
+   "colour": "white",
+   "dur_ms": 1700,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 26.006,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 26.088,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 26.413,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  },
+  {
+   "t0": 26.8,
+   "t1": 32.0,
+   "beat": "talk",
+   "screen": "guest close; small red tag top-left",
+   "technique": "multicam cuts",
+   "text_anim": "captions",
+   "camera": "static",
+   "transition_in": "cut",
+   "transition_out": "end",
+   "colour": "cool blue",
+   "dur_ms": 5200,
+   "easing": "unclear",
+   "sfx": [
+    {
+     "t": 27.179,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 27.295,
+     "type": "click / tick / pop",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 27.864,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    },
+    {
+     "t": 28.05,
+     "type": "whoosh / swell",
+     "lead_ms": "unclear"
+    }
+   ]
+  }
+ ],
+ "signature_moves": [
+  {
+   "name": "title build",
+   "t0": 0.5,
+   "t1": 2.0,
+   "mode": "settle",
+   "active_ms": 1543,
+   "curve": [
+    0.0,
+    0.12,
+    0.26,
+    0.38,
+    0.5,
+    0.61,
+    0.69,
+    0.77,
+    0.85,
+    0.92,
+    1.0
+   ],
+   "bezier": [
+    0.51,
+    0.61,
+    0.28,
+    0.46
+   ],
+   "from_to": "closeness_to_end: [0.01, 0.98]",
+   "notes": "fit rmse 0.005"
+  }
+ ],
+ "techniques": [
+  {
+   "id": "title-over-wide",
+   "name": "Title over the wide stage",
+   "description": "Open on the widest shot of the set (people tiny, lit table) with a two-weight title above them; it reads like a film poster before the talk starts.",
+   "numbers": "people ~15% of frame height; title in top third",
+   "sfx": "low swell"
+  },
+  {
+   "id": "podcast-multicam-rhythm",
+   "name": "Podcast multicam rhythm",
+   "description": "Cut between guest medium, guest close and host reaction roughly every 2-4 s, return to the wide as a breather every ~10 s.",
+   "numbers": "shots 2-4 s; wide breather ~2.5 s",
+   "sfx": "none (voice only)"
+  }
+ ],
+ "sfx_map": [
+  {
+   "event": "pans, zoom-throughs, word swaps",
+   "type": "whoosh / swell",
+   "count": 86,
+   "gain_db": -12,
+   "lead_s": 0.13
+  },
+  {
+   "event": "UI taps, pops, type",
+   "type": "click / tick / pop",
+   "count": 2,
+   "gain_db": -10,
+   "lead_s": 0.0
+  }
+ ],
+ "stats": {
+  "move_median_ms": 167,
+  "still_ratio": 0.515,
+  "shots": 9,
+  "hits_per_s": 2.74,
+  "cuts_per_s": 0.5,
+  "notes": "16 detected cuts; 27.5 sound onsets/10s ({'low impact / boom': 0, 'whoosh / swell': 86, 'click / tick / pop': 2}); music likely (masks SFX); shot times read from 4 fps sheets (+-0.25 s)"
+ },
+ "lessons": [
+  "Open a podcast clip on the wide set with a poster-style title.",
+  "Projecting the subject of the story behind the set adds context without leaving it.",
+  "Captions are too small for phones here; go bigger.",
+  "Faces of real public figures: never reproduce them."
+ ],
+ "edit": {
+  "captions": {
+   "words_per_card": "1-3",
+   "highlight": "none",
+   "position": "centre, just under the mouth",
+   "entrance": "hard cut per phrase"
+  },
+  "cuts_per_s": 0.35,
+  "punch_in_pct": "~15% between medium and close",
+  "broll_share": "~15%",
+  "framing": "medium close, mic in frame",
+  "sound_on_cuts": "none"
+ }
+}
