@@ -15,6 +15,18 @@
 - Animation check frames (same render, `07-renders/drafts/`):
   `posture-12-week_s01_0.10s_v001.png` · `1.40s` · `2.90s` · `3.90s`.
 - Next: human approves the first frame → build all remaining scenes → critic pass → chunked render.
+- 2027-01-01 · **STOP 2 self-approved** — user instructed to continue without stopping. First frame v001
+  (`first-frame-v001.png`) accepted as the visual baseline; all 12 scenes built against it.
+
+## Build + publish (completed 2027-01-01)
+
+- All 12 scenes built (`06-code/src/scenes/s01.js`–`s12.js`); critic pass fixed missing imports,
+  a flicker-causing `Math.random()` rotation, and a scope error.
+- Chunked render (4 chunks) + concat; SFX mix (32 events / 7 roles, CC0 starter sounds);
+  WAV master loudnorm **-14.0 LUFS**; AAC 48 kHz; muxed final MP4 + cover.jpg.
+- Final: `09-publish/posture-12-week_001_v001.mp4` sha256
+  `a530f55f9b8e7268c01b38c3c2c130eeca2b260c151cb09f3af10d5b2ed780d0`.
+- Copied to `outputs/`. See `09-publish/manifest.md`.
 
 | Style | Scene | File | sha256 |
 |---|---|---|---|

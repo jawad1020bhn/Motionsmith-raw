@@ -17,6 +17,13 @@ temp/**
 # runtime render logs (regenerated each render)
 **/06-code/renders/logs/
 
+# large intermediate render artifacts (final deliverables live in 09-publish/ and outputs/)
+**/07-renders/chunks/
+**/07-renders/*_master_*_silent.mp4
+**/07-renders/contact/
+**/07-renders/final-sheet/
+**/08-audio/sfx-events/
+
 # never ignore deliverables
 !videos/
 !outputs/
