@@ -1,0 +1,49 @@
+{
+  "items": [
+    {
+      "id": "font-noto-sans-arabic",
+      "path": "library/assets/fonts/NotoSansArabic/NotoSansArabic[wdth,wght].ttf",
+      "source": "https://github.com/google/fonts/tree/main/ofl/notosansarabic",
+      "licence": "SIL OFL 1.1",
+      "sha256": "63111b5b2e074dd48cc67692e0a2726d86ee94c1c37fe8598257b7b4e87e869e",
+      "used_in": "2027-01-01_posture-12-week_001",
+      "note": "Arabic RTL display + labels"
+    },
+    {
+      "id": "font-anton",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/06-code/src/fonts/Anton-Regular.ttf",
+      "source": "motionsmith-extract/styles/vox/fonts/Anton-Regular.ttf",
+      "licence": "SIL OFL 1.1",
+      "sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab",
+      "used_in": "2027-01-01_posture-12-week_001",
+      "note": "Latin display / numerals / metadata"
+    },
+    {
+      "id": "font-archivoblack",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/06-code/src/fonts/ArchivoBlack-Regular.ttf",
+      "source": "motionsmith-extract/styles/vox/fonts/ArchivoBlack-Regular.ttf",
+      "licence": "SIL OFL 1.1",
+      "sha256": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+      "used_in": "2027-01-01_posture-12-week_001",
+      "note": "Latin display / numerals / metadata"
+    },
+    {
+      "id": "font-inter",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/06-code/src/fonts/Inter-Variable.ttf",
+      "source": "motionsmith-extract/styles/vox/fonts/Inter-Variable.ttf",
+      "licence": "SIL OFL 1.1",
+      "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+      "used_in": "2027-01-01_posture-12-week_001",
+      "note": "Latin display / numerals / metadata"
+    },
+    {
+      "id": "font-courierprime",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/06-code/src/fonts/CourierPrime-Regular.ttf",
+      "source": "motionsmith-extract/styles/vox/fonts/CourierPrime-Regular.ttf",
+      "licence": "SIL OFL 1.1",
+      "sha256": "72f793376f8e2841656bf21d77a5de010f2929bd6956a22ee848ad0c7eb978af",
+      "used_in": "2027-01-01_posture-12-week_001",
+      "note": "Latin display / numerals / metadata"
+    }
+  ]
+}
