@@ -1,0 +1,13 @@
+{
+  "items": [
+    {
+      "id": "font-noto-sans-arabic",
+      "path": "library/assets/fonts/NotoSansArabic/NotoSansArabic[wdth,wght].ttf",
+      "source": "https://github.com/google/fonts/tree/main/ofl/notosansarabic",
+      "licence": "SIL Open Font License 1.1 (library/assets/fonts/NotoSansArabic/OFL.txt)",
+      "sha256": "63111b5b2e074dd48cc67692e0a2726d86ee94c1c37fe8598257b7b4e87e869e",
+      "added": "2027-01-01",
+      "note": "Only non-Latin font in the repo; variable width/weight, supports Arabic RTL joined script."
+    }
+  ]
+}

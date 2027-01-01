@@ -1,6 +1,21 @@
-# No zip archives in the repository (all archives extracted, runtime installed in ~/.framewright)
-*.zip
-*.zip.*
+# credentials & packages
 .env
 node_modules/
+.cache/
 cache/
+*.pyc
+__pycache__/
+.venv/
+venv/
+.pytest_cache/
+
+# scratch — never committed content
+temp/
+temp/**
+!temp/.gitkeep
+
+# never ignore deliverables
+!videos/
+!outputs/
+!library/
+!install-report.md
