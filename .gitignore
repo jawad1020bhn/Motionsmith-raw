@@ -36,3 +36,17 @@ temp/**
 !outputs/
 !library/
 !install-report.md
+
+# v003 render artifacts (source + evidence kept, chunks/masters/smoke dropped)
+**/06-code-v003/renders/chunks/
+**/06-code-v003/renders/smoke/
+**/06-code-v003/renders/evidence/
+**/06-code-v003/renders/concat.txt
+**/06-code-v003/node_modules
+**/06-code-v003/posture-12-week_master_v003.mp4
+**/08-audio/v003-stereo/
+**/08-audio/v003-pre-loudnorm-stereo.wav
+**/08-audio/v003_sfx.m4a
+**/08-audio/v003-sfx-final.wav
+**/06-code-v003/renders/logs/
+**/06-code-v003/renders/*master*silent*.mp4

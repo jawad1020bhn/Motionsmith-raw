@@ -118,6 +118,83 @@
       "sha256": "9c18d15a32f4878402f18c644e165995428fe8114d4d0c2da5c23c43c6def58a",
       "used_in": "2027-01-01_posture-12-week_001 (A/B hook test: vox/pictogram/flatspace)",
       "note": "Character/world sheet + posture hook hero: side-profile posture figure (slouched vs tall), teal/cream palette, red correction line. No text baked in; all type is MotionSmith."
+    },
+    {
+      "id": "img-v003_problem-world",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/05-assets/used/images/v003_problem-world.png",
+      "source": "agent image tool (generate_image), text-to-image per 04-design/image-prompts.md",
+      "tool": "generate_image (Arena image generation)",
+      "date": "2027-01-01",
+      "licence": "agent-generated; owner-approved generated images (Part 3 pipeline)",
+      "sha256": "c8bceec03028c971f8e2639a20587ee6615d3c125db57652fd64a5dc1d44f13a",
+      "used_in": "2027-01-01_posture-12-week_001 (v003 pictogram-motion)",
+      "note": "Problem world: slouched spine side-profile scene plate. Same character/palette as hook hero; no text baked in."
+    },
+    {
+      "id": "img-v003_ex1_row",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/05-assets/used/images/v003_ex1_row.png",
+      "source": "agent image tool (generate_image), text-to-image per 04-design/image-prompts.md",
+      "tool": "generate_image (Arena image generation)",
+      "date": "2027-01-01",
+      "licence": "agent-generated; owner-approved generated images (Part 3 pipeline)",
+      "sha256": "dd71f11ceae1742ae33692fa387817dbae191fe20193e5c76c85009ae58fb165",
+      "used_in": "2027-01-01_posture-12-week_001 (v003 pictogram-motion)",
+      "note": "Montage 01: chest-supported row. Same character/palette as hook hero; no text baked in."
+    },
+    {
+      "id": "img-v003_ex2_rdl",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/05-assets/used/images/v003_ex2_rdl.png",
+      "source": "agent image tool (generate_image), text-to-image per 04-design/image-prompts.md",
+      "tool": "generate_image (Arena image generation)",
+      "date": "2027-01-01",
+      "licence": "agent-generated; owner-approved generated images (Part 3 pipeline)",
+      "sha256": "f0da81ab3ec9a12b5af98682f21ebe96ef4d1c6965e755f044400ce5964115ef",
+      "used_in": "2027-01-01_posture-12-week_001 (v003 pictogram-motion)",
+      "note": "Montage 02: Romanian deadlift. Same character/palette as hook hero; no text baked in."
+    },
+    {
+      "id": "img-v003_ex3_yraise",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/05-assets/used/images/v003_ex3_yraise.png",
+      "source": "agent image tool (generate_image), text-to-image per 04-design/image-prompts.md",
+      "tool": "generate_image (Arena image generation)",
+      "date": "2027-01-01",
+      "licence": "agent-generated; owner-approved generated images (Part 3 pipeline)",
+      "sha256": "6cbbaee6b87caa216c69d3bd8d7a39420acd3f163ee05075d3f3240c92951c45",
+      "used_in": "2027-01-01_posture-12-week_001 (v003 pictogram-motion)",
+      "note": "Montage 03: prone Y-raise. Same character/palette as hook hero; no text baked in."
+    },
+    {
+      "id": "img-v003_ex4_thrust",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/05-assets/used/images/v003_ex4_thrust.png",
+      "source": "agent image tool (generate_image), text-to-image per 04-design/image-prompts.md",
+      "tool": "generate_image (Arena image generation)",
+      "date": "2027-01-01",
+      "licence": "agent-generated; owner-approved generated images (Part 3 pipeline)",
+      "sha256": "3c4217a91f095f2e5ec09759c351fa8d3e5f0b8747942d014767e8d29bcb06fc",
+      "used_in": "2027-01-01_posture-12-week_001 (v003 pictogram-motion)",
+      "note": "Montage 04: hip thrust. Same character/palette as hook hero; no text baked in."
+    },
+    {
+      "id": "img-v003_ex5_deadbug",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/05-assets/used/images/v003_ex5_deadbug.png",
+      "source": "agent image tool (generate_image), text-to-image per 04-design/image-prompts.md",
+      "tool": "generate_image (Arena image generation)",
+      "date": "2027-01-01",
+      "licence": "agent-generated; owner-approved generated images (Part 3 pipeline)",
+      "sha256": "8b5eea8900fcd28d296b995113c76ba3d2a934e7c13df3ed631671d12b3a25c7",
+      "used_in": "2027-01-01_posture-12-week_001 (v003 pictogram-motion)",
+      "note": "Montage 05: dead bug. Same character/palette as hook hero; no text baked in."
+    },
+    {
+      "id": "img-v003_cta",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/05-assets/used/images/v003_cta.png",
+      "source": "agent image tool (generate_image), text-to-image per 04-design/image-prompts.md",
+      "tool": "generate_image (Arena image generation)",
+      "date": "2027-01-01",
+      "licence": "agent-generated; owner-approved generated images (Part 3 pipeline)",
+      "sha256": "49cde49d652bc7cd0453661791a453f11f6dafbcd94a6001576e664fd9fc915a",
+      "used_in": "2027-01-01_posture-12-week_001 (v003 pictogram-motion)",
+      "note": "CTA: confident straight-spine closing scene. Same character/palette as hook hero; no text baked in."
     }
   ]
 }
