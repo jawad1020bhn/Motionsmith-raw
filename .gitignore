@@ -1,6 +1,31 @@
-# No zip archives in the repository (all archives extracted, runtime installed in ~/.framewright)
-*.zip
-*.zip.*
+# credentials & packages
 .env
 node_modules/
+.cache/
 cache/
+*.pyc
+__pycache__/
+.venv/
+venv/
+.pytest_cache/
+
+# scratch — never committed content
+temp/
+temp/**
+!temp/.gitkeep
+
+# runtime render logs (regenerated each render)
+**/06-code/renders/logs/
+
+# large intermediate render artifacts (final deliverables live in 09-publish/ and outputs/)
+**/07-renders/chunks/
+**/07-renders/*_master_*_silent.mp4
+**/07-renders/contact/
+**/07-renders/final-sheet/
+**/08-audio/sfx-events/
+
+# never ignore deliverables
+!videos/
+!outputs/
+!library/
+!install-report.md

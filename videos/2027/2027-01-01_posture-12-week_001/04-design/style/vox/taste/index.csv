@@ -1,0 +1,167 @@
+id,family,reel,time_s,description
+v001,transition,r01,1.14,"black poster: gold spartan helmet centre with red crest, red glow arcs behind, gold blocks and an axe in the bottom corners, tiny body copy bottom-left; 'YOU DON'T NEED!' across the top, red bar label below; blur-pullback-reveal; near-black with gold and one red accent word"
+v002,3d-camera,r01,3.29,"gold 3D brain centred on black, ornate gold divider at the bottom, magenta-pink lightning slashes on both edges, three dark UI tags 'ATTENTION' 'CURIOSITY' 'RETENTION' around the brain, faint magenta haze top; exposure-fade-up + tag-pop; black, gold, magenta accents"
+v003,map-archive,r01,5.54,"grey paper panels; a man's face peeks through a vertical gap, his hands gripping the panel edges (cut-out with soft shadow); a pink-to-white colour band across his eyes; left 'UNDERSTAND / WHAT CAPTURES' (red + grey condensed caps) with a quote mark, right 'their' italic serif + 'ATTENTION' red caps"
+v004,type,r01,9.29,"black; a wavy one-dollar bill across the top like a ribbon, big white 'turn that attention.' centre; then 'INTO ACTION' red serif caps rises behind as the white line blurs; focus-swap-headline; black, banknote green-grey, white type, red serif"
+v005,transition,r01,11.43,"cream paper quote card: dark-teal quote mark, 'Because the right message doesn't reach everyone it reaches the right one' left-aligned, small; print-style metadata in margins; karaoke-word-reveal + black-highlighter; cream, black, dark teal quote mark"
+v006,data,r01,13.54,"same card seen as a whole poster: vertical side text, metadata columns; 'right one' in red script italic; a thin black border closes in at the end; poster-pullback; cream, black, red script"
+v007,ui,r02,7.44,"warm orange wall with a moving window-light shadow; '1780' white condensed italic; a polaroid 'William Addis' portrait; polaroid-fly-flip; #925722 orange-brown wall, white card, grey photo"
+v008,type,r02,14.7,"top-down dark wood table; hands in a suit sleeve enter holding a carved bone handle and a tuft of bristles; one-word-caption-table; charcoal wood, warm bone"
+v009,map-archive,r02,19.93,"white grid paper with vignette; wooden toothbrushes slide in and stand vertical; a red tape strip across the top carries an italic sentence; tape-ticker-label + object-swap; #a59e9e paper, #c13437 tape, wood"
+v010,logo-end,r02,24.13,"charcoal rock texture; a rounded-rectangle TV/phone screen with a dashed white outline; neon retro type inside; retro-screen-typeon; near-black #212121 with neon #f0424c red, cyan, yellow, green"
+v011,map-archive,r02,32.09,"white grid paper; red and navy fabric sweep in from the corners on diagonals; the 'William Addis' prison polaroid slides in from the right; fabric-corner-collage; white paper, deep red, navy"
+v012,logo-end,r02,38.04,"charcoal; frosted-glass tablet card showing a colourful step-timeline (stair of coloured blocks); one thin grey word above it; at the end a search pill grows above the card; glass-card-cta; #181818 charcoal, glass white edges, rainbow blocks"
+v013,3d-camera,r03,6.05,"bright blue sky over a green field; a red-backed portrait photo card; a long 3D headline line floating in the sky; paper-flutter-card + headline-truck; #3fbbec sky, #5eaa0c grass, red word"
+v014,data,r03,13.13,"grid-paper desk with window-light shadow; '1840s' bold serif; an old photo of women with a cream border slides in rotated, tape strips; a second card with a black line chart ('Women Deaths' vs 'Years'); taped-photo-desk + chart-line-draw; #b2adaa grid paper, cream photo borders, black chart, red lin"
+v015,other,r03,18.46,"grey seamless studio; a doctor in a white coat steps out of an 'Autopsy Room' door, walks right; doors scroll past; he enters a 'Patient Room' door; side-scroll-walk; cool grey-blue, white coat, mahogany doors"
+v016,map-archive,r03,29.58,"newspaper 'The Daily Chronicle' 'Scientific evidence confirms microbes cause disease' with a microbe photo, on red medical cloth with a stethoscope and thermometer; newspaper-highlighter; #9d423b red cloth, newsprint cream, #e0a704 highlighter"
+v017,ui,r03,34.3,"grey paper with a window-frame shadow and a triangle of light; a hand rises from the bottom to an open palm; spotlight-word-swap; cool grey, warm skin"
+v018,logo-end,r03,39.64,"laptop on a cardboard box against white; site on screen; a dark search pill grows above and types the product name; laptop-search-cta; white, kraft brown, dark UI"
+v019,transition,r04,1.48,"white clouds fill the frame, part upward to reveal a sepia studio: a young painter in a black frock coat at an easel with The Scream, tall window left; cloud-part-reveal + mixed-serif-word-stack; #e9e5df clouds, #382720 room, #e43f16 'Fear'"
+v020,data,r04,3.6,"symmetric dark wood corridor, one brass sconce casting a cone of light on the end wall; '1892' sits in the light with a red bar; lit-wall-date-rack; #382720 / #5a4439 wood, warm sconce light, white + red date"
+v021,map-archive,r04,5.55,"sepia sky with flat cloud cut-outs, a waving Norwegian flag lower left, a small red house and mountains at the bottom; a man in a three-piece suit (Munch) slides in from the right, raises a hand; layered-collage-slide-in; sepia #88583f sky, white clouds, red/blue flag"
+v022,map-archive,r04,8.09,"back in the corridor: The Scream in a gold frame hangs crooked under the sconce; 'THE / SCREAM' below it; later small labels 'oil', 'paster', 'paper' around the frame; painting-swing-hang + letter-fade-title + annotation-type-on; warm wood, gold frame, orange/blue painting, white type"
+v023,transition,r04,11.23,"a circle of an aerial WWII bombed-town photo grows out of the painting and fills the frame; becomes a pile of rotated archival photos on a grey table (smoke, planes, soldiers); red brush 'WWII' stamped centre; plane silhouettes and their shadows glide across; painting-to-photo-iris + archival-photo-"
+v024,other,r04,14.64,"The Scream in its gold frame on the lit wood wall, seen close and tilted, rotating back toward level; blur-cut-tilt-settle; #88583f wall, gold, orange painting"
+v025,data,r05,0.91,"lime green backdrop; 'BILLION' in black caps; a green quilted envelope full of dollar bills flies in from bottom left, huge and blurred, and lands centre; prop-fly-in-blur; #73b700 / #699810 green, black type"
+v026,type,r05,2.32,"white sky with grey clouds; the bag sits on a wooden stool over grass; 'BILLION' peels away up-left with blur; then 'HE SAID' (red) and a huge red 'NO'; pull-back-backdrop-swap + colour-drain + word-pop; white sky, green bag drains to greyscale 1.9-2.7 (the world loses colour on 'he said no'), red t"
+v027,logo-end,r05,4.68,"deep red backdrop with faint building-like stripes; a hand holding a green Nvidia logo enters from the left, another hand holding a cash stack enters from the right, both with wobbly white scribble outlines; '2008' rolls in at the top; invert-flash-cut + scribble-outline-cutouts + digit-roll; #68020"
+v028,ui,r05,7.68,"the CEO in a leather jacket rises from the bottom, cut out over the red set with '2008' behind his head; a yellow 'subscribe & like' button grows at his chest; portrait-rise + subscribe-button-pop; #100404 dark red, black leather, #c2a400 yellow button"
+v029,ui,r05,10.57,"1 frame invert (cyan negative), then a dark red-tinted, softened portrait with glowing red eyes; the button is now grey ('pressed'); invert-flash-red-eyes; #180000 dark red, red eye glow, grey button"
+v030,other,r05,18.63,"the whole 0-11.63 s piece again, identical; double-play-loop; same"
+v031,map-archive,r06,0.67,"top-down grid cutting mat; a corner of a map, red notebook, banknotes, receipts, a passport; a black tablet shows a caricature of Buffett on a blue sky + grass with a speech bubble; desk-tablet-push; #b3b0aa grid paper, #3371bb sky on the tablet"
+v032,data,r06,2.81,caricature cut-out with a red sticker border stands on white; a white paper label '300' under him; red-and-white paper-cut rings bloom outward behind him into a wobbly op-art tunnel; a red tag '81' slaps over '00' to make '381'; yellow script 'Billion Dollars' writes on above his head; paper-cut-tun
+v033,transition,r06,4.7,"close-up of $100 bills fanned out like a hand of cards, rotating; spin-wipe + bill-fan-rotate; #848a8b grey-green banknotes"
+v034,logo-end,r06,7.22,"top-down desk: Greek flag as a tablecloth, a bowl of olives top left, gold coins, a blue Greek stamp and a $100 bill corner; two pens and two pencils lie as a rectangle framing a central type block; pen-frame-type-stack; #133b6b / #00264d flag blue, white, gold coins"
+v035,map-archive,r06,9.43,"real photo of Buffett in a dark suit and red tie, smiling, holding a single dollar bill, against a dark brick wall; gold caption lower third; photo-gold-caption; #161717 dark, #af7c00 gold caption, red tie"
+v036,news-doc,r07,12.67,"black stage: white spy-hat icon with red corner brackets, small words"
+v037,news-doc,r07,14.17,manila folder with 'ANONYMOUS' stencil caps on black
+v038,news-doc,r07,17.67,chip die spinning on black
+v039,data,r07,23.42,server racks with '$4 TRILLION COMPANY' white caps
+v040,news-doc,r07,45.5,Earth from space with small words
+v041,hook-title,r08,0.08,torn-paper sticker title on sky-blue cloud paper
+v042,flat-colour,r08,3.5,gilded frame lit on a dark wall
+v043,flat-colour,r08,5.08,"two gilded frames, second with a question mark"
+v044,paper-desk,r08,7.87,taped paper cards on grid paper
+v045,flat-colour,r08,12.58,"dark stage: hands on keyboard, serif title and search bar"
+v046,flat-colour,r08,17.92,retro TV hanging on a rope over blue sky
+v047,flat-colour,r09,1.08,pixel brick wall with gold key and pixel caps
+v048,flat-colour,r09,4.0,chained pixel padlock with app icons on a grid
+v049,flat-colour,r09,5.5,golden pixel key glowing on black
+v050,flat-colour,r09,7.92,"pixel laptop on a star burst, SOMETHING NEW label"
+v051,flat-colour,r09,12.67,red LIVE pixel badge under a mic on brick
+v052,flat-colour,r09,26.17,pixel tiles on sky and grass with icons
+v053,flat-colour,r09,30.67,pixel toolbox with IMPROVE YOUR WORKFLOW
+v054,flat-colour,r09,32.92,"dark brick wall, CREATIVE DIRECTION with compass and map"
+v055,hook-title,r09,34.25,night sky with pixel caps YOU'LL HAVE PEOPLE
+v056,news-doc,r10,7.5,white magazine article headline card
+v057,news-doc,r10,9.58,article with yellow marker highlight
+v058,data,r10,11.58,falling red stock chart on black with serif words
+v059,news-doc,r10,15.42,article paragraph with yellow highlight
+v060,news-doc,r10,16.42,white card: small serif italic 'here's the story'
+v061,news-doc,r10,34.42,data-centre corridor b-roll with serif word
+v062,news-doc,r10,37.08,"robotic arms in a factory, serif words"
+v063,news-doc,r10,41.08,serif headline card with yellow highlight
+v064,news-doc,r10,59.67,company letter with cyan and yellow highlights
+v065,hook-title,r11,2.25,"top-down open grave with a figure, 'OUT OF HIS GRAVE' caps, sky above"
+v066,hook-title,r11,4.25,candlelit trial hall with 'PUT ON TRIAL' yellow caps
+v067,paper-desk,r11,5.83,warm parchment with serif '897 AD'
+v068,paper-desk,r11,11.25,sepia engraved portrait card on parchment
+v069,ai-scene,r11,13.25,robed figure pointing in a candlelit hall
+v070,ai-scene,r11,16.42,trial scene with red robe colour pop
+v071,ai-scene,r11,23.75,red-tinted trial scene with quote caption
+v072,paper-desk,r11,26.92,parchment document on red with red highlight bar
+v073,hook-title,r11,34.08,"sepia figure with red glitch eyes, 'WHO WAS ALREADY' caps"
+v074,hook-title,r12,0.58,app frame: moon with red 'THE MOON' sticker
+v075,ai-scene,r12,4.42,night launch pad with rocket and moon
+v076,hook-title,r12,6.58,moon on a screen with red '1950s' label
+v077,ai-scene,r12,11.25,"b/w lab, scientist at a desk under a lamp, newspapers"
+v078,ai-scene,r12,13.42,Earth and moon in black space
+v079,hook-title,r12,19.42,moon surface with red 'DESTROY' sticker
+v080,paper-desk,r12,26.08,newspaper front page on red wood desk
+v081,ai-scene,r12,31.42,scientists in white coats on the moon horizon
+v082,hook-title,r13,1.42,vintage camera on a grass hill with 3D red/yellow title
+v083,hook-title,r13,3.67,black textured card with boxed '1975'
+v084,paper-desk,r13,5.92,"top-down dark wood desk: blueprint, polaroid, notepad"
+v085,flat-colour,r13,9.42,film canister on a red/cream sunburst
+v086,paper-desk,r13,11.67,torn red paper band across black with black caps
+v087,paper-desk,r13,15.58,"desk with press release, date tag and a stamping hand"
+v088,hook-title,r14,1.42,chrome-blue 3D '2ND POSITION' title on white
+v089,flat-colour,r14,2.67,blue rounded word on dark
+v090,flat-colour,r14,5.42,"red field: hand holding a black star card, grabbing hands, italic word"
+v091,flat-colour,r14,6.58,pink retro desk computer with generating bar
+v092,flat-colour,r14,8.92,finger above a blue Download button
+v093,flat-colour,r14,9.83,"blue chessboard with glass king, italic 'Timing'"
+v094,flat-colour,r14,11.67,"glass pawn on blue chessboard, italic 'Feeling'"
+v095,end,r14,14.08,pixel trophy on black
+v096,data,r15,4.75,three stacked red panels with giant '70%'
+v097,data,r15,1.42,"three stacked red data panels: map, flag, number"
+v098,hook-title,r16,1.42,"man in suit in front of a plane, yellow 'HE HIJACKED A PLANE' caps"
+v099,ai-scene,r16,4.33,cabin seat with briefcase of green money
+v100,hook-title,r16,6.75,"skydiver into a storm, yellow caps"
+v101,paper-desk,r16,7.92,WANTED poster and papers on a wooden desk
+v102,ai-scene,r16,13.42,man on an airfield with yellow name label
+v103,ai-scene,r16,16.58,plane over clouds with 'OVER THE' caps
+v104,hook-title,r16,19.75,"man at a desk, yellow caps stack HE DEMANDED"
+v105,paper-desk,r16,21.58,top-down plane on wood with yellow banner
+v106,paper-desk,r16,25.92,newspaper with yellow headline on wood
+v107,ai-scene,r16,30.58,"man by a river with a case of money, RANSOM MONEY"
+v108,ai-scene,r16,32.17,"TV on a table in a 70s room, caps title"
+v109,end,r16,33.67,mustard flat field with white 'ONE MAN'
+v110,hook-title,r17,1.42,blood moon and 3D 'HALLOWEEN' title over a street
+v111,hook-title,r17,5.92,ghost figure in a dark corridor with red caps
+v112,paper-desk,r17,7.75,"black slate with red '2,000 YEARS AGO' label"
+v113,paper-desk,r17,10.5,polaroid pinned on a red string on black slate
+v114,ai-scene,r17,11.42,green mountain valley with small caption
+v115,ai-scene,r17,12.58,snowy mountains with small caption
+v116,ai-scene,r17,15.75,split light/dark moon in a ring with serif title
+v117,hook-title,r17,18.58,bonfire with 'PEOPLE LIT BONFIRES' caps
+v118,flat-colour,r17,24.42,orange bats over dark texture with one serif word
+v119,ai-scene,r17,28.83,grand hall full of glowing jack-o-lanterns
+v120,hook-title,r17,32.25,"robed figure before a bonfire, 3D caps title"
+v121,data,r18,3.67,dark HUD with orange alert and rolling numbers
+v122,data,r18,5.17,giant orange '460' with 'billion Dollars' tag on dark
+v123,news-doc,r18,7.75,orange sparks dark card with serif '2004'
+v124,news-doc,r18,15.17,amber code close-up
+v125,news-doc,r18,20.08,b/w archive conference room with orange serif word
+v126,hook-title,r19,2.0,brand HQ tower with 3D 'BILLION' caps
+v127,hook-title,r19,4.75,dusty small workshop with yellow 3D caps
+v128,ai-scene,r19,5.75,"stylised old craftsman character at a bench, 'IN 1932'"
+v129,paper-desk,r19,11.75,company registration parchment with signature
+v130,ai-scene,r19,13.5,craftsman character by a window with caps
+v131,end,r19,14.75,golden glow card 'PLAY WELL'
+v132,ai-scene,r19,17.0,workshop burning at night
+v133,hook-title,r19,19.75,glowing yellow caps 'FACED DIFFICULT' on dark
+v134,paper-desk,r19,21.0,wooden teddy bear on a wood table
+v135,paper-desk,r19,26.92,pinned patent sheet with yellow caps
+v136,flat-colour,r19,30.5,colourful toy brick wall with 'MODERN BUILDING' caps
+v137,paper-desk,r20,1.92,laptop screen: torn blue sea paper with a paper ship
+v138,paper-desk,r20,3.58,paper ship on torn sea with red coral cut-outs
+v139,paper-desk,r20,11.0,"paper diorama: ship, iceberg, moon, yellow date tag '1912'"
+v140,hook-title,r21,3.5,"prison window light, red 3D caps 'THIS ONE' with a toothbrush"
+v141,ai-scene,r21,4.42,man standing behind prison bars
+v142,paper-desk,r21,5.75,"amber window light on grid wood, '1780'"
+v143,paper-desk,r21,8.42,polaroid portrait card behind bars on amber
+v144,ai-scene,r21,11.08,"prisoners in brown with a gentleman, prison bars"
+v145,paper-desk,r21,14.42,"top-down dark wood: hands carve a bone, serif word"
+v146,ai-scene,r21,17.08,man walks out of the prison gate
+v147,paper-desk,r21,20.08,grid paper: toothbrushes line up under a red tape label
+v148,data,r21,24.17,dark device with multicolour glowing caps
+v149,flat-colour,r21,26.92,dark texture with scattered serif words
+v150,ai-scene,r21,28.42,fisheye comic shot of a man brushing his teeth
+v151,paper-desk,r21,31.17,polaroid on red/white/blue paper over grid
+v152,paper-desk,r21,33.58,grid paper with a vertical serif sentence
+v153,ai-scene,r22,1.25,"hospital building lit red with a cross, ambulance"
+v154,ai-scene,r22,2.92,surgeon in green operating
+v155,hook-title,r22,4.25,red photo card over a green field and blue sky
+v156,hook-title,r22,7.25,scrolling caps over sky and green field
+v157,ai-scene,r22,9.42,doctor in black coat in an old lab with torn name label
+v158,data,r22,13.75,"chalkboard chart card on grid paper, red line rising"
+v159,ai-scene,r22,16.33,doctor walking past a labelled door in a white corridor
+v160,ai-scene,r22,19.75,"second labelled door, white corridor"
+v161,paper-desk,r22,22.75,top-down hands washing in a white sink
+v162,data,r22,24.67,"green chalk graph dropping, 'THE DEATH RATE DROPPED'"
+v163,paper-desk,r22,26.58,clipboard 'DOCTORS REJECTED HIS IDEA' on red wood
+v164,paper-desk,r22,29.75,newspaper on red with stethoscope and thermometer
+v165,ai-scene,r22,32.08,red germs in a macro circle
+v166,end,r22,35.08,white light shaft with one raised hand and a serif word

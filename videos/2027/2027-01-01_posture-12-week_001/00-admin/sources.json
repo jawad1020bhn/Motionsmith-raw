@@ -1,0 +1,11 @@
+{
+  "video": "2027-01-01_posture-12-week_001",
+  "facts_source": "owner-supplied exact 12-scene script in the task brief (no external claims)",
+  "claims_policy": "no invented claims, no medical promises, no fake before/after",
+  "style_pack": "motionsmith-extract/styles/vox",
+  "alternate_style_pack_for_comparison": "motionsmith-extract/styles/kinetic-edit",
+  "sfx_source": "motionsmith-extract/assets/sfx/sound_index.json (69 CC0 starter sounds)",
+  "font": "library/assets/fonts/NotoSansArabic/NotoSansArabic[wdth,wght].ttf (OFL 1.1)",
+  "external_references": [],
+  "provided_audio": []
+}

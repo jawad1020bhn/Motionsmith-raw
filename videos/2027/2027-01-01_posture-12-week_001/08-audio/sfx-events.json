@@ -1,0 +1,194 @@
+[
+  {
+    "index": 0,
+    "role": "impact",
+    "start_s": 0.0,
+    "file": "05-assets/used/sfx/impact.mp3"
+  },
+  {
+    "index": 1,
+    "role": "impact",
+    "start_s": 2.1,
+    "file": "05-assets/used/sfx/impact.mp3"
+  },
+  {
+    "index": 2,
+    "role": "tick",
+    "start_s": 4.2,
+    "file": "05-assets/used/sfx/tick.mp3"
+  },
+  {
+    "index": 3,
+    "role": "tick",
+    "start_s": 5.25,
+    "file": "05-assets/used/sfx/tick.mp3"
+  },
+  {
+    "index": 4,
+    "role": "tick",
+    "start_s": 6.3,
+    "file": "05-assets/used/sfx/tick.mp3"
+  },
+  {
+    "index": 5,
+    "role": "tick",
+    "start_s": 7.35,
+    "file": "05-assets/used/sfx/tick.mp3"
+  },
+  {
+    "index": 6,
+    "role": "pop",
+    "start_s": 8.4,
+    "file": "05-assets/used/sfx/pop.mp3"
+  },
+  {
+    "index": 7,
+    "role": "whoosh",
+    "start_s": 9.0,
+    "file": "05-assets/used/sfx/whoosh.mp3"
+  },
+  {
+    "index": 8,
+    "role": "riser",
+    "start_s": 11.4,
+    "file": "05-assets/used/sfx/riser.mp3"
+  },
+  {
+    "index": 9,
+    "role": "tick",
+    "start_s": 14.6,
+    "file": "05-assets/used/sfx/tick.mp3"
+  },
+  {
+    "index": 10,
+    "role": "pop",
+    "start_s": 15.6,
+    "file": "05-assets/used/sfx/pop.mp3"
+  },
+  {
+    "index": 11,
+    "role": "impact",
+    "start_s": 17.8,
+    "file": "05-assets/used/sfx/impact.mp3"
+  },
+  {
+    "index": 12,
+    "role": "impact",
+    "start_s": 19.1,
+    "file": "05-assets/used/sfx/impact.mp3"
+  },
+  {
+    "index": 13,
+    "role": "impact",
+    "start_s": 20.45,
+    "file": "05-assets/used/sfx/impact.mp3"
+  },
+  {
+    "index": 14,
+    "role": "impact",
+    "start_s": 21.8,
+    "file": "05-assets/used/sfx/impact.mp3"
+  },
+  {
+    "index": 15,
+    "role": "tick",
+    "start_s": 23.3,
+    "file": "05-assets/used/sfx/tick.mp3"
+  },
+  {
+    "index": 16,
+    "role": "whoosh",
+    "start_s": 24.8,
+    "file": "05-assets/used/sfx/whoosh.mp3"
+  },
+  {
+    "index": 17,
+    "role": "whoosh",
+    "start_s": 26.0,
+    "file": "05-assets/used/sfx/whoosh.mp3"
+  },
+  {
+    "index": 18,
+    "role": "whoosh",
+    "start_s": 27.2,
+    "file": "05-assets/used/sfx/whoosh.mp3"
+  },
+  {
+    "index": 19,
+    "role": "whoosh",
+    "start_s": 28.4,
+    "file": "05-assets/used/sfx/whoosh.mp3"
+  },
+  {
+    "index": 20,
+    "role": "whoosh",
+    "start_s": 29.6,
+    "file": "05-assets/used/sfx/whoosh.mp3"
+  },
+  {
+    "index": 21,
+    "role": "tick",
+    "start_s": 30.8,
+    "file": "05-assets/used/sfx/tick.mp3"
+  },
+  {
+    "index": 22,
+    "role": "tick",
+    "start_s": 31.8,
+    "file": "05-assets/used/sfx/tick.mp3"
+  },
+  {
+    "index": 23,
+    "role": "tick",
+    "start_s": 32.8,
+    "file": "05-assets/used/sfx/tick.mp3"
+  },
+  {
+    "index": 24,
+    "role": "pop",
+    "start_s": 33.5,
+    "file": "05-assets/used/sfx/pop.mp3"
+  },
+  {
+    "index": 25,
+    "role": "tick",
+    "start_s": 34.0,
+    "file": "05-assets/used/sfx/tick.mp3"
+  },
+  {
+    "index": 26,
+    "role": "tick",
+    "start_s": 35.0,
+    "file": "05-assets/used/sfx/tick.mp3"
+  },
+  {
+    "index": 27,
+    "role": "tick",
+    "start_s": 36.0,
+    "file": "05-assets/used/sfx/tick.mp3"
+  },
+  {
+    "index": 28,
+    "role": "tick",
+    "start_s": 37.0,
+    "file": "05-assets/used/sfx/tick.mp3"
+  },
+  {
+    "index": 29,
+    "role": "paper",
+    "start_s": 38.0,
+    "file": "05-assets/used/sfx/paper.mp3"
+  },
+  {
+    "index": 30,
+    "role": "impact",
+    "start_s": 40.8,
+    "file": "05-assets/used/sfx/impact.mp3"
+  },
+  {
+    "index": 31,
+    "role": "sub-boom",
+    "start_s": 44.0,
+    "file": "05-assets/used/sfx/sub-boom.mp3"
+  }
+]

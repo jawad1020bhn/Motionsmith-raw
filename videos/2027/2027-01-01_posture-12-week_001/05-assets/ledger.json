@@ -1,0 +1,112 @@
+{
+  "items": [
+    {
+      "id": "font-noto-sans-arabic",
+      "path": "library/assets/fonts/NotoSansArabic/NotoSansArabic[wdth,wght].ttf",
+      "source": "https://github.com/google/fonts/tree/main/ofl/notosansarabic",
+      "licence": "SIL OFL 1.1",
+      "sha256": "63111b5b2e074dd48cc67692e0a2726d86ee94c1c37fe8598257b7b4e87e869e",
+      "used_in": "2027-01-01_posture-12-week_001",
+      "note": "Arabic RTL display + labels"
+    },
+    {
+      "id": "font-anton",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/06-code/src/fonts/Anton-Regular.ttf",
+      "source": "motionsmith-extract/styles/vox/fonts/Anton-Regular.ttf",
+      "licence": "SIL OFL 1.1",
+      "sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab",
+      "used_in": "2027-01-01_posture-12-week_001",
+      "note": "Latin display / numerals / metadata"
+    },
+    {
+      "id": "font-archivoblack",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/06-code/src/fonts/ArchivoBlack-Regular.ttf",
+      "source": "motionsmith-extract/styles/vox/fonts/ArchivoBlack-Regular.ttf",
+      "licence": "SIL OFL 1.1",
+      "sha256": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+      "used_in": "2027-01-01_posture-12-week_001",
+      "note": "Latin display / numerals / metadata"
+    },
+    {
+      "id": "font-inter",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/06-code/src/fonts/Inter-Variable.ttf",
+      "source": "motionsmith-extract/styles/vox/fonts/Inter-Variable.ttf",
+      "licence": "SIL OFL 1.1",
+      "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+      "used_in": "2027-01-01_posture-12-week_001",
+      "note": "Latin display / numerals / metadata"
+    },
+    {
+      "id": "font-courierprime",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/06-code/src/fonts/CourierPrime-Regular.ttf",
+      "source": "motionsmith-extract/styles/vox/fonts/CourierPrime-Regular.ttf",
+      "licence": "SIL OFL 1.1",
+      "sha256": "72f793376f8e2841656bf21d77a5de010f2929bd6956a22ee848ad0c7eb978af",
+      "used_in": "2027-01-01_posture-12-week_001",
+      "note": "Latin display / numerals / metadata"
+    },
+    {
+      "id": "sfx-impact",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/05-assets/used/sfx/impact.mp3",
+      "source": "motionsmith-extract/assets/sfx/starter/impact/impact-02-impact-hit-at-soft-but-big-material.mp3",
+      "licence": "Freesound CC0",
+      "sha256": "37fb2e64859dee353614d2e7e2e462508db4ab90a8fe9f45d3df7f7cdf11729c",
+      "used_in": "2027-01-01_posture-12-week_001",
+      "note": "SFX: hook impacts, pillar drops, balance, CTA (4 events)"
+    },
+    {
+      "id": "sfx-tick",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/05-assets/used/sfx/tick.mp3",
+      "source": "motionsmith-extract/assets/sfx/starter/tick/tick-05-metal-tick-1.mp3",
+      "licence": "Freesound CC0",
+      "sha256": "afc7027bf6de7fee61a2d70017c64e0032f491f039e7d3cbc7a3c3582a9272c4",
+      "used_in": "2027-01-01_posture-12-week_001",
+      "note": "SFX: checklist/calendar/dose/balance ticks (13 events)"
+    },
+    {
+      "id": "sfx-pop",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/05-assets/used/sfx/pop.mp3",
+      "source": "motionsmith-extract/assets/sfx/starter/pop/pop-01-pop-made-by-duffybro.mp3",
+      "licence": "Freesound CC0",
+      "sha256": "408946edb51d8e50f465e422fd0e2416b8164cbfb66b8bbb777f80a9e18dc410",
+      "used_in": "2027-01-01_posture-12-week_001",
+      "note": "SFX: myth-kill pop, expectation, dose pop (3 events)"
+    },
+    {
+      "id": "sfx-whoosh",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/05-assets/used/sfx/whoosh.mp3",
+      "source": "motionsmith-extract/assets/sfx/starter/whoosh/whoosh-01-deep-whoosh-1.mp3",
+      "licence": "Freesound CC0",
+      "sha256": "8e4dccf0697f7faff1104e58a1b38ebdd692f26294e3a53649e73e4cf7e9801f",
+      "used_in": "2027-01-01_posture-12-week_001",
+      "note": "SFX: montage whoosh cuts + myth whoosh (6 events)"
+    },
+    {
+      "id": "sfx-riser",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/05-assets/used/sfx/riser.mp3",
+      "source": "motionsmith-extract/assets/sfx/starter/riser/riser-02-energy-riser.mp3",
+      "licence": "Freesound CC0",
+      "sha256": "44947e7d15eb5c16d90ba3d363d8d6c478d1302d6751ace01eba24f5576a7609",
+      "used_in": "2027-01-01_posture-12-week_001",
+      "note": "SFX: truth-scene riser (1 event)"
+    },
+    {
+      "id": "sfx-paper",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/05-assets/used/sfx/paper.mp3",
+      "source": "motionsmith-extract/assets/sfx/starter/paper/paper-02-paper-flip-3-wav.mp3",
+      "licence": "Freesound CC0",
+      "sha256": "da370dab1b8f043c1d2a41d75f6f25e015a38b5a09514410b2e70d9a26990f61",
+      "used_in": "2027-01-01_posture-12-week_001",
+      "note": "SFX: safety scene soft paper (1 event)"
+    },
+    {
+      "id": "sfx-sub-boom",
+      "path": "videos/2027/2027-01-01_posture-12-week_001/05-assets/used/sfx/sub-boom.mp3",
+      "source": "motionsmith-extract/assets/sfx/starter/sub-boom/sub-boom-04-boom-wav.mp3",
+      "licence": "Freesound CC0",
+      "sha256": "112261aa0daaea5acf367f4e179258aba397b341fe027040a2f46da04e781011",
+      "used_in": "2027-01-01_posture-12-week_001",
+      "note": "SFX: CTA resolve sub-boom (1 event)"
+    }
+  ]
+}
