@@ -19,10 +19,13 @@ temp/**
 
 # large intermediate render artifacts (final deliverables live in 09-publish/ and outputs/)
 **/07-renders/chunks/
+**/07-renders/v002-chunks/
+**/07-renders/v002-final-sheet/
 **/07-renders/*_master_*_silent.mp4
 **/07-renders/contact/
 **/07-renders/final-sheet/
 **/08-audio/sfx-events/
+**/08-audio/sfx-stereo/
 
 # never ignore deliverables
 !videos/
