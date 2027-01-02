@@ -1,0 +1,19 @@
+{
+  "name": "motion-graphics-harness-toolkit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pinned Node toolkit for the AI Motion Graphics Harness: Playwright for deterministic frame capture, HyperFrames for HTML/GSAP rendering.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0",
+    "@gsap/react": "^2.1.1",
+    "gsap": "^3.12.5"
+  },
+  "scripts": {
+    "install-chromium": "playwright install chromium",
+    "check": "playwright --version"
+  }
+}

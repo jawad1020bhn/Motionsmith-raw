@@ -1,0 +1,100 @@
+name: Render Project
+
+# CI rendering when local hardware is slow.
+# Mirrors render/render_all.sh for heavy 30s+ WebGL renders.
+# Uploads the final MP4 plus QA contact sheets as workflow artifacts.
+
+on:
+  push:
+    paths:
+      - "specs/**"
+      - "scenes/**"
+      - "render/**"
+      - "qa/**"
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Project ID (matches specs/<project>.json)"
+        required: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install FFmpeg 7+
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y wget
+          wget -q https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz
+          tar -xf ffmpeg-release-amd64-static.tar.xz
+          sudo mv ffmpeg-*-static/ffmpeg /usr/local/bin/
+          sudo mv ffmpeg-*-static/ffprobe /usr/local/bin/
+          ffmpeg -version | head -1
+
+      - name: Install Playwright Chromium
+        run: |
+          cd plug-ins/toolkit
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+
+      - name: Install plugins
+        run: |
+          bash plug-ins/install.sh --runtime
+
+      - name: Pre-render gate
+        run: |
+          PROJECT="${{ github.event.inputs.project || 'example-rocket-30s' }}"
+          python3 qa/check_gates.py --project "$PROJECT" --stage pre-render
+
+      - name: Render (draft verify)
+        run: |
+          PROJECT="${{ github.event.inputs.project || 'example-rocket-30s' }}"
+          bash render/render_all.sh --project "$PROJECT" --draft
+
+      - name: Capture contact sheets
+        run: |
+          PROJECT="${{ github.event.inputs.project || 'example-rocket-30s' }}"
+          python3 qa/contact_sheet.py --project "$PROJECT" --cols 3
+
+      - name: Visual QA gate
+        run: |
+          PROJECT="${{ github.event.inputs.project || 'example-rocket-30s' }}"
+          python3 qa/check_gates.py --project "$PROJECT" --stage qa
+
+      - name: Render (final)
+        run: |
+          PROJECT="${{ github.event.inputs.project || 'example-rocket-30s' }}"
+          bash render/render_all.sh --project "$PROJECT" --final
+
+      - name: Encode final MP4
+        run: |
+          PROJECT="${{ github.event.inputs.project || 'example-rocket-30s' }}"
+          bash render/encode_ffmpeg.sh --project "$PROJECT"
+
+      - name: Publish gate
+        run: |
+          PROJECT="${{ github.event.inputs.project || 'example-rocket-30s' }}"
+          python3 qa/check_gates.py --project "$PROJECT" --stage publish
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: render-${{ github.event.inputs.project || 'example-rocket-30s' }}
+          path: |
+            out/*.mp4
+            qa/reports/*.png
+          retention-days: 30

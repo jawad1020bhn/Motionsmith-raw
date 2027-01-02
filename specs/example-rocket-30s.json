@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "project_id": "rocket-launch-v001",
+  "title": "Orbital Ascent Showcase",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 24,
+    "duration_seconds": 30,
+    "total_frames": 720,
+    "color_space": "sRGB",
+    "tone_mapping": "ACESFilmic"
+  },
+  "style": {
+    "source": "lemo-opuscar",
+    "style_id": "exploded-3d-or-custom",
+    "palette": ["#0B0E14", "#1C2A3A", "#E8EEF5", "#FF6B2B"],
+    "typography": {
+      "display_font": "Inter",
+      "min_font_size_px": 42,
+      "safe_margin_pct": 8
+    }
+  },
+  "audio": {
+    "enabled": false,
+    "sample_rate_hz": 48000,
+    "channels": 2,
+    "voiceover_script": null
+  },
+  "render_config": {
+    "chunk_seconds": 1,
+    "draft_samples": 1,
+    "final_samples": 2,
+    "max_retries_per_scene": 3
+  },
+  "scenes": [
+    {
+      "id": "s1_hook",
+      "start_sec": 0,
+      "end_sec": 5,
+      "engine": "threejs-hyperframes",
+      "skills": ["threejs-graphics", "shader-glsl", "hyperframes"],
+      "goal": "Establish rocket silhouette with metallic PBR shine and Earth blue atmospheric halo below.",
+      "active_layers": [
+        "pbr-materials",
+        "normal-mapping",
+        "atmospheric-scattering",
+        "soft-shadows",
+        "aces-tone-mapping"
+      ],
+      "camera": {
+        "shot": "low-orbit-chase",
+        "motion": "slow dolly-in with slight roll"
+      },
+      "text_overlays": [
+        {
+          "text": "ESCAPE VELOCITY",
+          "in_sec": 0.4,
+          "out_sec": 4.2,
+          "position": "upper-third"
+        }
+      ],
+      "qa_checkpoints_sec": [0.2, 1.5, 3.0, 4.7]
+    }
+  ]
+}
