@@ -1,52 +1,34 @@
-# credentials & packages
-.env
+# Render output (gitignored — final MP4s are artifacts, not source)
+out/
+out/**
+
+# Scene render artifacts (regenerated each render)
+**/renders/chunks/
+**/renders/smoke/
+**/renders/evidence/
+**/renders/logs/
+**/renders/*master*silent*.mp4
+**/renders/concat.txt
+
+# Plugin runtime installs (submodules + node_modules are pinned separately)
+plug-ins/hyperframes/
+plug-ins/motionmaxxing/
+plug-ins/lemo-opuscar/
+plug-ins/toolkit/node_modules/
+plug-ins/toolkit/package-lock.json
+
+# Python venvs
+.venv*
+venv/
+
+# Node
 node_modules/
-.cache/
-cache/
 *.pyc
 __pycache__/
-.venv/
-venv/
-.pytest_cache/
 
-# scratch — never committed content
-temp/
-temp/**
-!temp/.gitkeep
+# QA reports are kept (evidence), but large intermediates are not
+qa/reports/**/*.mp4
+qa/reports/**/*.wav
 
-# runtime render logs (regenerated each render)
-**/06-code/renders/logs/
-
-# large intermediate render artifacts (final deliverables live in 09-publish/ and outputs/)
-**/07-renders/chunks/
-**/07-renders/v002-chunks/
-**/07-renders/v002-final-sheet/
-**/07-renders/*_master_*_silent.mp4
-**/07-renders/contact/
-**/07-renders/final-sheet/
-**/08-audio/sfx-events/
-**/08-audio/sfx-stereo/
-
-# A/B test render artifacts (source + evidence sheets kept, renders/ dropped)
-**/ab-test/*/renders/
-**/ab-test/*/node_modules
-
-# never ignore deliverables
-!videos/
-!outputs/
-!library/
-!install-report.md
-
-# v003 render artifacts (source + evidence kept, chunks/masters/smoke dropped)
-**/06-code-v003/renders/chunks/
-**/06-code-v003/renders/smoke/
-**/06-code-v003/renders/evidence/
-**/06-code-v003/renders/concat.txt
-**/06-code-v003/node_modules
-**/06-code-v003/posture-12-week_master_v003.mp4
-**/08-audio/v003-stereo/
-**/08-audio/v003-pre-loudnorm-stereo.wav
-**/08-audio/v003_sfx.m4a
-**/08-audio/v003-sfx-final.wav
-**/06-code-v003/renders/logs/
-**/06-code-v003/renders/*master*silent*.mp4
+# Credentials
+.env

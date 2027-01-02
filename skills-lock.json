@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "locked_at": "2027-01-02",
+  "harness_blueprint": "AI Motion Graphics Harness Blueprint (made with Sesame)",
+  "skills": [
+    {
+      "name": "remotion-best-practices",
+      "source": "https://github.com/remotion-dev/skills",
+      "version": "latest",
+      "license": "Free for individuals and small teams; commercial license for larger teams",
+      "role": "React/TypeScript video composition, UI/SaaS demos, data reveals",
+      "install": "npx remotion skills add  OR  npx skills add remotion-dev/skills"
+    },
+    {
+      "name": "gsap-skills",
+      "source": "https://github.com/greensock/gsap-skills",
+      "version": "latest",
+      "license": "MIT",
+      "role": "GSAP core API, timelines, ScrollTrigger, plugins",
+      "install": "npx skills add https://github.com/greensock/gsap-skills"
+    },
+    {
+      "name": "hyperframes",
+      "source": "https://github.com/heygen-com/hyperframes",
+      "version": "0.10.10",
+      "pin_commit": "15fdd42",
+      "license": "Apache-2.0",
+      "role": "HTML/CSS/GSAP deterministic MP4 renderer; pauses GSAP timeline and seeks frame by frame",
+      "install": "npx skills add heygen-com/hyperframes  OR  GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/heygen-com/hyperframes.git plug-ins/hyperframes"
+    },
+    {
+      "name": "motionmaxxing",
+      "source": "https://github.com/Tejashmakwana/motionmaxxing",
+      "version": "latest",
+      "pin_commit": "8c8ec0f",
+      "license": "Apache-2.0",
+      "role": "Launch films, kinetic type, measured timing, visual QA scripts",
+      "install": "git clone https://github.com/Tejashmakwana/motionmaxxing.git plug-ins/motionmaxxing && bash plug-ins/motionmaxxing/install.sh"
+    },
+    {
+      "name": "lemo-opuscar",
+      "source": "https://github.com/lemomo-ai/lemo-opuscar",
+      "version": "latest",
+      "pin_commit": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+      "license": "Code MIT; style prompts CC BY-NC; credit Lemo-Opuscar by Lemomo (LemoLab)",
+      "role": "99 code-based film styles and STYLE.md prompts; 3 styles need external image generator, 96 run pure code",
+      "install": "git clone https://github.com/lemomo-ai/lemo-opuscar.git plug-ins/lemo-opuscar"
+    },
+    {
+      "name": "motionsmith-extract",
+      "source": "https://github.com/jawad1020bhn/AIig",
+      "version": "bundle",
+      "license": "Keep original license and notices intact",
+      "role": "Existing reel scene templates (title-card, data-reveal, chart-bars, kinetic-quote); vendored bundle",
+      "install": "Vendored at plug-ins/motionsmith-extract/ (139+ files, intact license)"
+    },
+    {
+      "name": "threejs-graphics",
+      "source": "https://github.com/Harrydtt/threejs-awesome-graphics-agent-skills",
+      "version": "latest",
+      "license": "Audit for overlap before merging",
+      "role": "Primary 3D graphics: PBR, procedural fields, atmospheric scattering, volumetric clouds, particles, ACES tone mapping",
+      "install": "git clone https://github.com/Harrydtt/threejs-awesome-graphics-agent-skills.git _staging/threejs-awesome-graphics"
+    },
+    {
+      "name": "3d-world-skills",
+      "source": "https://github.com/Ryvanmedia/3d-world-skills",
+      "version": "latest",
+      "license": "MIT",
+      "role": "Normal mapping, procedural noise, roughness, soft directional shadows, subsurface scattering, Three.js and Blender checking tools",
+      "install": "git clone https://github.com/Ryvanmedia/3d-world-skills.git _staging/3d-world-skills"
+    },
+    {
+      "name": "shader-glsl",
+      "source": "https://github.com/gokayfem/shader-skills",
+      "version": "latest",
+      "role": "275 GLSL functions across 25 modules (noise, SDF 3D, relativity, patterns) plus bundler and checker",
+      "install": "git clone https://github.com/gokayfem/shader-skills.git _staging/shader-skills"
+    },
+    {
+      "name": "3dviz-pro-max",
+      "source": "https://github.com/viettranx/3dviz-pro-max",
+      "version": "latest",
+      "license": "MIT",
+      "role": "223 recipes, 440 knowledge records, 22 kits, 37 runnable Three.js studies",
+      "install": "git clone https://github.com/viettranx/3dviz-pro-max.git _staging/3dviz-pro-max"
+    },
+    {
+      "name": "blender-3d",
+      "source": "https://github.com/EL4CTEO/blender-skills",
+      "version": "latest",
+      "license": "MIT",
+      "role": "Blender 5.2 LTS+ (verified on 5.3): modeling, SubDiv, UVs, PBR, baking, Geometry Nodes, glTF export",
+      "install": "npx @el4cteo/blender-skills --agent codex --project .  OR  git clone https://github.com/EL4CTEO/blender-skills.git _staging/blender-skills"
+    },
+    {
+      "name": "manim-explainer",
+      "source": "https://github.com/ManimCommunity/manim",
+      "version": "latest",
+      "license": "MIT",
+      "role": "Python mathematical, physics, and STEM animation engine (isolated venv)",
+      "install": "python3 -m venv .venv-manim && source .venv-manim/bin/activate && pip install manim"
+    },
+    {
+      "name": "ffmpeg-post",
+      "source": "https://github.com/kajisho5/ffmpeg-skill",
+      "version": "latest",
+      "license": "MIT",
+      "role": "42 local FFmpeg/ffprobe Python tools + MCP server; probe -> edit -> check -> verify; look.py contact sheets",
+      "install": "npx ffmpeg-skill setup"
+    },
+    {
+      "name": "playwright",
+      "source": "https://github.com/microsoft/playwright",
+      "version": "latest",
+      "license": "Apache-2.0 (Playwright)",
+      "role": "Headless Chromium deterministic frame capture and console error capture",
+      "install": "Node dependency inside plug-ins/toolkit/"
+    }
+  ]
+}
