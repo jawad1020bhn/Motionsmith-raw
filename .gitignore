@@ -32,3 +32,13 @@ qa/reports/**/*.wav
 
 # Credentials
 .env
+
+# banana project render artifacts (frames + masters kept out, evidence + source kept)
+scenes/banana/renders/*.png
+scenes/banana/renders/*_master_*_silent.mp4
+scenes/banana/renders/evidence/
+scenes/banana/audio/banana-sfx.m4a
+scenes/banana/audio/banana-sfx-test.wav
+scenes/banana/audio/filter_complex.txt
+scenes/banana/banana_final.mp4
+scenes/banana/banana_master_silent.mp4
